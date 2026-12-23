@@ -1,50 +1,39 @@
 # DnD-Build-Content-Repo
 
-Rules content for the D&D character app: everything from [AuroraLegacy/elements](https://github.com/AuroraLegacy/elements), plus our own books. The app downloads its content from here.
+Rules content for our own D&D character app, which downloads it from here. This is an unofficial fan project for **personal use only**. It is **not for commercial use**: nothing here is sold, and nothing here may be used to make money.
 
-- `core`, `supplements`, `unearthed-arcana`, `collaborations`: from the Aurora Legacy project, with its full history.
-- Our own books are in `supplements` too, one folder each: `arcana-unleashed`, `eberron-forge-of-the-artificer`, `heroes-of-faerun`, `ravenloft-the-horror-within` and `world-of-warcraft`. The app downloads every `.xml` file in a book's folder when the book has no index file beside it, so ours need none.
+## Where the content comes from
 
-To bring in later changes from Aurora Legacy, merge the `master` branch of `https://github.com/AuroraLegacy/elements.git`.
+The data was originally pulled from **[AuroraLegacy/elements](https://github.com/AuroraLegacy/elements)**, the community project that maintains content files for the Aurora character builder. We used it as our baseline, and its full history is kept in this repository so that its contributors keep their credit. Thank you to everyone who worked on it.
 
-Everything below is Aurora Legacy's own readme.
+We have built on that baseline since:
 
----
-# Aurora Builder
-Visit the [website](http://www.aurorabuilder.com "Aurora Website") for more information about the Aurora character builder app.
+- **Checks and corrections.** We have made several passes over the content to check that it is correct and up to date. So far that has included checking that every file loads without errors and correcting book titles and release dates. Checking the rules themselves is still in progress, so mistakes may remain.
+- **Newer content.** We have added books that were not in the baseline:
+  - Arcana Unleashed
+  - Eberron: Forge of the Artificer
+  - Heroes of Faerûn
+  - Ravenloft: The Horrors Within
+  - World of Warcraft
 
-# Aurora Legacy Project
-The goal of Aurora Legacy is to continually support Aurora Builder app with updates to content files.  <br>
-[Project's Discord Server](https://discord.gg/3n5uakXT2a "Project Discord Server"), where you can find the announcements, discuss relevant news and receive help with your homebrew files.  <br>
-Please take a moment to review the [contributing guidelines](https://github.com/AuroraLegacy/elements/blob/master/.github/CONTRIBUTING.md) when creating an issue, making a content request, or submitting a pull request.
+Please report problems with this version here, not to Aurora Legacy.
 
-## Extending Content
-Go to the _Additional Content_ tab in Aurora, enter the URL of the index file, and have Aurora download the content to the custom folder for you. When these files get updated, Aurora will be able to keep content files up to date automatically.
+## Using it
 
-<u>**Warning:**</u> Users who previously used content from now archived Aurora repository, must first delete following folders and files in "_custom_" folder (you can open it through the Additional Content tab's "Content Folder" button), before using links below: "core" folder, "_supplements_" folder, "_unearthed-arcana_" folder, "_core.index_" file, "_supplements.index_" file, "_unearthed-arcana.index_" file. <br/>
-This also applies to users who want to change from Individual Indexes Download to All in One Download. <br/>
-_**Additionally**_, old characters may require re-selecting some options, due to changes in new files (that includes errata, and general fixes).
+These files are meant for use with books you already own. They are not a replacement for the books, so please buy them and support the people who make them. Only access content in line with your local laws.
 
-### Download Options:
-<details>
-  <summary><b>Option 1: All In One Download</b></summary>
-  • Master Index: https://raw.githubusercontent.com/AuroraLegacy/elements/master/AuroraLegacy.index
-</details>
-<hr style="width:750px; height:2px; margin-top:-10px; margin-bottom:5px; background-color:rgb(150,150,150)">
-<details>
-  <summary><b>Option 2: Individual Indexes Download</b> </summary>
- • Core Index: https://raw.githubusercontent.com/AuroraLegacy/elements/master/core.index <b>(Required by following Indexes)</b> <br>
-  • Supplements Index: https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements.index <b>(Requires Core Index)</b> <br>
-  • Unearthed Arcana Index: https://raw.githubusercontent.com/AuroraLegacy/elements/master/unearthed-arcana.index <b>(Requires Core Index)</b> <br>
-  • Collaborations Index: https://raw.githubusercontent.com/AuroraLegacy/elements/master/collaborations.index <b>(Requires Core Index)</b>
-</details>
+## Rights and credits
 
-## Disclaimer
-Aurora Legacy repository is intended as a place for easily-accessible Aurora Builder content (xml) files of products you already own. Please ensure you only access content in accordance with your local laws.
+- Dungeons & Dragons, its settings and its rules text belong to Wizards of the Coast LLC.
+- Warcraft and World of Warcraft, with their characters and settings, belong to Blizzard Entertainment, Inc.
+- Content from other publishers, and all images, belong to their respective owners.
 
-All images are property of the respected owners and are stored for static links.
+We claim no ownership of any of this material, and we grant no licence to it. This project is not affiliated with, endorsed by or sponsored by Wizards of the Coast, Blizzard Entertainment, Aurora Builder, Aurora Legacy or any other publisher.
 
-Project's contact email: aurorabuilderlegacy@gmail.com. Aurora Legacy is a fan project, and isn't affiliated with the Aurora Builder or Wizards of the Coast.
+If you own the rights to something here and have a concern, please [open an issue](https://github.com/XplosiveP3nguin/DnD-Build-Content-Repo/issues) and we will look into it promptly.
 
-## Other Community Driven Repositories
-A collection of community driven content can be found [here](https://github.com/community-elements "Community Elements") which includes some homebrew content posted on Reddit and D&D Wiki.
+## How the files are organised
+
+- `core`, `supplements`, `unearthed-arcana` and `collaborations` follow Aurora Legacy's layout.
+- The books we added are in `supplements`, one folder each: `arcana-unleashed`, `eberron-forge-of-the-artificer`, `heroes-of-faerun`, `ravenloft-the-horror-within` and `world-of-warcraft`. They need no index file, because the app downloads every `.xml` file in a book's folder when there is no index beside it.
+- To bring in later changes from the baseline, merge the `master` branch of `https://github.com/AuroraLegacy/elements.git`.
