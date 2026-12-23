@@ -2,10 +2,10 @@
 <elements>
 	<info>
 		<name>Backgrounds</name>
-		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+		<description>Personal-use Aurora content for Ravenloft: The Horrors Within. Summarised rules text; see the book for full wording.</description>
 	</info>
 
-	<element name="Haunted One" type="Background" source="Ravenloft: The Horror Within" id="ID_RHW_BACKGROUND_HAUNTED_ONE">
+	<element name="Haunted One" type="Background" source="Ravenloft: The Horrors Within" id="ID_RHW_BACKGROUND_HAUNTED_ONE">
 		<description>
 			<p><b><i>Ability Scores:</i></b> Constitution, Wisdom, Charisma</p>
 			<p class="indent"><b><i>Feat:</i></b> Survivor or a Dark Gift feat of your choice</p>
@@ -13,7 +13,7 @@
 			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Gaming Set</p>
 			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Gaming Set (same as above), Crowbar, Holy Water (1 flask), Mirror, Oil (2 flasks), Signal Whistle, Tinderbox, Traveler’s Clothes, 5 Torches, Waterskin, 14 GP; or (B) 50 GP</p>
 			<p class="indent">Something happened that you can’t put down, however far you run. No blade or spell will settle it, so you carry it with you and keep going.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 26</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 26</i></p>
 			<div class="reference"><div element="ID_RHW_FEAT_SURVIVOR" /></div>
 		</description>
 		<setters>
@@ -29,7 +29,7 @@
 		</rules>
 	</element>
 
-	<element name="Investigator" type="Background" source="Ravenloft: The Horror Within" id="ID_RHW_BACKGROUND_INVESTIGATOR">
+	<element name="Investigator" type="Background" source="Ravenloft: The Horrors Within" id="ID_RHW_BACKGROUND_INVESTIGATOR">
 		<description>
 			<p><b><i>Ability Scores:</i></b> Intelligence, Wisdom, Charisma</p>
 			<p class="indent"><b><i>Feat:</i></b> Sharp Eye or a Dark Gift feat of your choice</p>
@@ -37,7 +37,7 @@
 			<p class="indent"><b><i>Tool Proficiency:</i></b> Disguise Kit</p>
 			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Disguise Kit, Manacles, Shovel, Traveler’s Clothes, 3 Vials, 16 GP; or (B) 50 GP</p>
 			<p class="indent">Secrets offend you. A strange event or a stubborn sense of justice set you digging, and you will chase petty crooks and cosmic plots with equal zeal.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 26</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 26</i></p>
 			<div class="reference"><div element="ID_RHW_FEAT_SHARP_EYE" /></div>
 		</description>
 		<setters>
@@ -53,7 +53,7 @@
 		</rules>
 	</element>
 
-	<element name="Mist Wanderer" type="Background" source="Ravenloft: The Horror Within" id="ID_RHW_BACKGROUND_MIST_WANDERER">
+	<element name="Mist Wanderer" type="Background" source="Ravenloft: The Horrors Within" id="ID_RHW_BACKGROUND_MIST_WANDERER">
 		<description>
 			<p><b><i>Ability Scores:</i></b> Dexterity, Constitution, Wisdom</p>
 			<p class="indent"><b><i>Feat:</i></b> A Dark Gift feat of your choice (Mist Walker is recommended)</p>
@@ -61,7 +61,7 @@
 			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Artisan’s Tools</p>
 			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Artisan’s Tools (same as above), Lamp, Oil (5 flasks), Pouch, Rope, Tinderbox, Traveler’s Clothes, 30 GP; or (B) 50 GP</p>
 			<p class="indent">The Mists took you from home, and you have crossed one Domain of Dread after another looking for the way back. Other lost travelers have become your family.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 27</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 27</i></p>
 			<div class="reference"><div element="ID_RHW_FEAT_MIST_WALKER" /></div>
 		</description>
 		<setters>
@@ -77,7 +77,7 @@
 		</rules>
 	</element>
 
-	<element name="Spirit Medium" type="Background" source="Ravenloft: The Horror Within" id="ID_RHW_BACKGROUND_SPIRIT_MEDIUM">
+	<element name="Spirit Medium" type="Background" source="Ravenloft: The Horrors Within" id="ID_RHW_BACKGROUND_SPIRIT_MEDIUM">
 		<description>
 			<p><b><i>Ability Scores:</i></b> Constitution, Intelligence, Wisdom</p>
 			<p class="indent"><b><i>Feat:</i></b> A Dark Gift feat of your choice (Gathered Whispers is recommended)</p>
@@ -85,7 +85,7 @@
 			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Gaming Set</p>
 			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Gaming Set (same as above), Basket, Bell, 8 Candles, Ink, Ink Pen, Paper (5 sheets), Tinderbox, Traveler’s Clothes, 32 GP; or (B) 50 GP</p>
 			<p class="indent">The dead speak through you. Their insight is real, but so are their grudges, and every favor they do you is paid for in unquiet nights.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 27</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 27</i></p>
 			<div class="reference"><div element="ID_RHW_FEAT_GATHERED_WHISPERS" /></div>
 		</description>
 		<setters>

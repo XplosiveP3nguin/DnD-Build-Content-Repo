@@ -2,10 +2,10 @@
 <elements>
 	<info>
 		<name>Reborn</name>
-		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+		<description>Personal-use Aurora content for Ravenloft: The Horrors Within. Summarised rules text; see the book for full wording.</description>
 	</info>
 
-	<element name="Reborn" type="Race" source="Ravenloft: The Horror Within" id="ID_RHW_RACE_REBORN">
+	<element name="Reborn" type="Race" source="Ravenloft: The Horrors Within" id="ID_RHW_RACE_REBORN">
 		<description>
 			<p>Reborn have died, and yet here they are. Some still wear the wounds that killed them; others were sewn together or wake as unexplained minds in built bodies. Fragments of who they were surface when least expected.</p>
 			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
@@ -15,7 +15,7 @@
 			<div element="ID_RHW_RACIAL_TRAIT_REBORN_EVERLASTING" />
 			<div element="ID_RHW_RACIAL_TRAIT_REBORN_KNOWLEDGE_FROM_A_PAST_LIFE" />
 			<div element="ID_RHW_RACIAL_TRAIT_REBORN_STRANGE_ENDURANCE" />
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 31</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 31</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -32,31 +32,31 @@
 		</rules>
 	</element>
 
-	<element name="Escaped Death" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_REBORN_ESCAPED_DEATH">
+	<element name="Escaped Death" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_REBORN_ESCAPED_DEATH">
 		<description>
 			<p>You have Advantage on Death Saving Throws.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 31</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 31</i></p>
 		</description>
 		<sheet>
 			<description>You have Advantage on Death Saving Throws. [RHW]</description>
 		</sheet>
 	</element>
 
-	<element name="Everlasting" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_REBORN_EVERLASTING">
+	<element name="Everlasting" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_REBORN_EVERLASTING">
 		<description>
 			<p>You don’t need sleep, and magic can’t make you sleep. Dehydration, malnutrition, and suffocation don’t give you Exhaustion. You can finish a Long Rest in 4 hours by staying still and inactive, fully conscious.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 31</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 31</i></p>
 		</description>
 		<sheet>
 			<description>You don’t need sleep, and magic can’t make you sleep. Dehydration, malnutrition, and suffocation don’t give you Exhaustion. You can finish a Long Rest in 4 hours by staying still and inactive, fully conscious. [RHW]</description>
 		</sheet>
 	</element>
 
-	<element name="Knowledge from a Past Life" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_REBORN_KNOWLEDGE_FROM_A_PAST_LIFE">
+	<element name="Knowledge from a Past Life" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_REBORN_KNOWLEDGE_FROM_A_PAST_LIFE">
 		<description>
 			<p>You are proficient in one skill of your choice.</p>
 			<p class="indent">When you fail an ability check, you can also draw on an old memory to add 1d6 to the d20, perhaps making it succeed. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 31</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 31</i></p>
 		</description>
 		<sheet usage="{{proficiency}}/Long Rest">
 			<description>When you fail an ability check, add 1d6 to it, potentially turning it into a success. [RHW]</description>
@@ -66,10 +66,10 @@
 		</rules>
 	</element>
 
-	<element name="Strange Endurance" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_REBORN_STRANGE_ENDURANCE">
+	<element name="Strange Endurance" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_REBORN_STRANGE_ENDURANCE">
 		<description>
 			<p>You have Resistance to Cold, Necrotic, or Poison damage (your choice).</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 31</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 31</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -77,11 +77,11 @@
 		</rules>
 	</element>
 
-	<element name="Cold" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_REBORN_STRANGE_ENDURANCE_COLD">
+	<element name="Cold" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_REBORN_STRANGE_ENDURANCE_COLD">
 		<compendium display="false" />
 		<description>
 			<p>You have Resistance to Cold damage.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 31</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 31</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -89,11 +89,11 @@
 		</rules>
 	</element>
 
-	<element name="Necrotic" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_REBORN_STRANGE_ENDURANCE_NECROTIC">
+	<element name="Necrotic" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_REBORN_STRANGE_ENDURANCE_NECROTIC">
 		<compendium display="false" />
 		<description>
 			<p>You have Resistance to Necrotic damage.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 31</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 31</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -101,11 +101,11 @@
 		</rules>
 	</element>
 
-	<element name="Poison" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_REBORN_STRANGE_ENDURANCE_POISON">
+	<element name="Poison" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_REBORN_STRANGE_ENDURANCE_POISON">
 		<compendium display="false" />
 		<description>
 			<p>You have Resistance to Poison damage.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 31</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 31</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>

@@ -2,10 +2,10 @@
 <elements>
 	<info>
 		<name>Hexblood</name>
-		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+		<description>Personal-use Aurora content for Ravenloft: The Horrors Within. Summarised rules text; see the book for full wording.</description>
 	</info>
 
-	<element name="Hexblood" type="Race" source="Ravenloft: The Horror Within" id="ID_RHW_RACE_HEXBLOOD">
+	<element name="Hexblood" type="Race" source="Ravenloft: The Horrors Within" id="ID_RHW_RACE_HEXBLOOD">
 		<description>
 			<p>Fey magic runs in a hexblood’s veins. Some struck a deal with a hag and others were simply born to it, but all share uncanny sight and a knack for bewitchment.</p>
 			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
@@ -14,7 +14,7 @@
 			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
 			<div element="ID_RHW_RACIAL_TRAIT_HEXBLOOD_EERIE_TOKEN" />
 			<div element="ID_RHW_RACIAL_TRAIT_HEXBLOOD_HEX_MAGIC" />
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 29</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 29</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -30,22 +30,22 @@
 		</rules>
 	</element>
 
-	<element name="Eerie Token" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_HEXBLOOD_EERIE_TOKEN">
+	<element name="Eerie Token" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_HEXBLOOD_EERIE_TOKEN">
 		<description>
 			<p>As a Bonus Action, you painlessly shed a lock of hair, a nail, or the like to make a magical token. It lasts until you finish a Long Rest, and you can make one once per Long Rest.</p>
 			<p class="indent"><b><i>Distant Message.</i></b> As a Magic action, you can send up to 25 words telepathically to whoever holds or carries the token, if you are within 10 miles of it.</p>
 			<p class="indent"><b><i>Remote Viewing.</i></b> As a Magic action within 10 miles of the token, you can see and hear from its position for 1 minute, or until you are Incapacitated or stop (no action). The token is then harmlessly destroyed.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 29</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 29</i></p>
 		</description>
 		<sheet action="Bonus Action" usage="1/Long Rest">
 			<description>Create a token that lasts until you finish a Long Rest. Within 10 miles of it, take a Magic action to send a 25-word telepathic message to its holder, or to see and hear from it for 1 minute, which destroys it. [RHW]</description>
 		</sheet>
 	</element>
 
-	<element name="Hex Magic" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_HEXBLOOD_HEX_MAGIC">
+	<element name="Hex Magic" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_HEXBLOOD_HEX_MAGIC">
 		<description>
 			<p><i>Disguise Self</i> and <i>Hex</i> are always prepared. You can cast each once per Long Rest without a slot, or with any suitable slots. When you pick this species, choose Intelligence, Wisdom, or Charisma as the spellcasting ability.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 29</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 29</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -55,33 +55,33 @@
 		</rules>
 	</element>
 
-	<element name="Intelligence" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_HEXBLOOD_HEX_MAGIC_INTELLIGENCE">
+	<element name="Intelligence" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_HEXBLOOD_HEX_MAGIC_INTELLIGENCE">
 		<compendium display="false" />
 		<description>
 			<p>Intelligence is your spellcasting ability for the spells you cast with Hex Magic.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 29</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 29</i></p>
 		</description>
 		<sheet alt="Hex Magic">
 			<description>Cast Disguise Self and Hex once each per Long Rest without a slot, or with spell slots. Intelligence is your spellcasting ability for them. [RHW]</description>
 		</sheet>
 	</element>
 
-	<element name="Wisdom" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_HEXBLOOD_HEX_MAGIC_WISDOM">
+	<element name="Wisdom" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_HEXBLOOD_HEX_MAGIC_WISDOM">
 		<compendium display="false" />
 		<description>
 			<p>Wisdom is your spellcasting ability for the spells you cast with Hex Magic.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 29</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 29</i></p>
 		</description>
 		<sheet alt="Hex Magic">
 			<description>Cast Disguise Self and Hex once each per Long Rest without a slot, or with spell slots. Wisdom is your spellcasting ability for them. [RHW]</description>
 		</sheet>
 	</element>
 
-	<element name="Charisma" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_HEXBLOOD_HEX_MAGIC_CHARISMA">
+	<element name="Charisma" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_HEXBLOOD_HEX_MAGIC_CHARISMA">
 		<compendium display="false" />
 		<description>
 			<p>Charisma is your spellcasting ability for the spells you cast with Hex Magic.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 29</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 29</i></p>
 		</description>
 		<sheet alt="Hex Magic">
 			<description>Cast Disguise Self and Hex once each per Long Rest without a slot, or with spell slots. Charisma is your spellcasting ability for them. [RHW]</description>

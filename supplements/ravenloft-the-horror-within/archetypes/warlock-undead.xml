@@ -2,10 +2,10 @@
 <elements>
 	<info>
 		<name>Undead Patron</name>
-		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+		<description>Personal-use Aurora content for Ravenloft: The Horrors Within. Summarised rules text; see the book for full wording.</description>
 	</info>
 
-	<element name="Undead Patron" type="Archetype" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_WARLOCK_UNDEAD_PATRON">
+	<element name="Undead Patron" type="Archetype" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_WARLOCK_UNDEAD_PATRON">
 		<supports>Warlock Subclass</supports>
 		<description>
 			<p class="flavor">Defy Death for Profane Power</p>
@@ -15,7 +15,7 @@
 			<div element="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_GRAVE_TOUCHED" />
 			<div element="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_NECROTIC_HUSK" />
 			<div element="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_SUPERIOR_DREAD" />
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 24-25</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 24-25</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -27,13 +27,13 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Form of Dread" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_FORM_OF_DREAD">
+	<element name="Level 3: Form of Dread" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_FORM_OF_DREAD">
 		<description>
 			<p>As a Bonus Action, you take on your patron’s terrible aspect for 1 minute, or until you are Incapacitated or stop (no action). You can do this a number of times equal to your Charisma modifier (minimum once) per Long Rest.</p>
 			<p class="indent"><b><i>Facsimile of Life.</i></b> You gain Temporary Hit Points equal to 1d10 + your Warlock level.</p>
 			<p class="indent"><b><i>Fearless Form.</i></b> You are immune to the Frightened condition, and transforming ends it on you.</p>
 			<p class="indent"><b><i>Frightful Avatar.</i></b> One creature per turn that your attack roll hits can be made to roll a Wisdom save against your spell save DC. On a failure, it is Frightened until your next turn ends.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 24-25</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 24-25</i></p>
 		</description>
 		<sheet alt="Form of Dread" action="Bonus Action" usage="{{form of dread:uses}}/Long Rest">
 			<description>Transform for 1 minute: gain 1d10+{{level:warlock}} Temporary HP and Immunity to Frightened. Once per turn when you hit with an attack roll, the target makes a DC {{warlock:spellcasting:dc}} Wisdom save or is Frightened until the end of your next turn. [RHW]</description>
@@ -44,11 +44,11 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Undead Spells" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_UNDEAD_SPELLS">
+	<element name="Level 3: Undead Spells" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_UNDEAD_SPELLS">
 		<description>
 			<p>These spells are always prepared for you from the listed Warlock level.</p>
 			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Bane, Blindness/Deafness, Phantasmal Force, Ray of Sickness</i></td></tr><tr><td>5</td><td><i>Speak with Dead, Summon Undead</i></td></tr><tr><td>7</td><td><i>Greater Invisibility, Phantasmal Killer</i></td></tr><tr><td>9</td><td><i>Antilife Shell, Cloudkill</i></td></tr></table>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 24-25</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 24-25</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -65,12 +65,12 @@
 		</rules>
 	</element>
 
-	<element name="Level 6: Grave Touched" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_GRAVE_TOUCHED">
+	<element name="Level 6: Grave Touched" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_GRAVE_TOUCHED">
 		<description>
 			<p><b><i>Arcane Necrosis.</i></b> Resistance doesn’t reduce Necrotic damage you deal with attacks, Warlock spells, or Warlock features. Once per turn when you cast a damaging spell, you can turn its damage Necrotic.</p>
 			<p class="indent"><b><i>Dreaded Necrosis.</i></b> Once per turn while in your Form of Dread, when your attack roll hits and deals Necrotic damage, you can add one more damage die to that Necrotic damage.</p>
 			<p class="indent"><b><i>Undead Endurance.</i></b> You don’t need sleep and magic can’t make you sleep. Dehydration, malnutrition, and suffocation don’t give you Exhaustion.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 24-25</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 24-25</i></p>
 		</description>
 		<sheet alt="Grave Touched">
 			<description>Arcane Necrosis. Resistance doesn’t reduce Necrotic damage you deal with attacks, Warlock spells, or Warlock features. Once per turn when you cast a damaging spell, you can turn its damage Necrotic.
@@ -79,11 +79,11 @@ Undead Endurance. You don’t need sleep and magic can’t make you sleep. Dehyd
 		</sheet>
 	</element>
 
-	<element name="Level 10: Necrotic Husk" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_NECROTIC_HUSK">
+	<element name="Level 10: Necrotic Husk" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_NECROTIC_HUSK">
 		<description>
 			<p><b><i>Necrotic Resilience.</i></b> You have Resistance to Necrotic damage, or Immunity while in your Form of Dread.</p>
 			<p class="indent"><b><i>Unholy Resuscitation.</i></b> If you drop to 0 Hit Points and aren’t killed outright, you can burst with deathly energy. Creatures of your choice in a 30-foot Emanation make a Constitution save against your spell save DC, taking 2d10 + your Charisma modifier Necrotic damage on a failure or half on a success. Your Hit Points then become twice your Warlock level, and you gain 1 Exhaustion level. This recharges on a Short or Long Rest.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 24-25</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 24-25</i></p>
 		</description>
 		<sheet alt="Necrotic Husk" usage="1/Short Rest">
 			<description>Immune to Necrotic damage in your Form of Dread. When you drop to 0 HP, creatures of your choice within 30 ft. make a DC {{warlock:spellcasting:dc}} Constitution save, taking 2d10+{{charisma:modifier}} Necrotic damage or half; your HP becomes {{unholy resuscitation:hp}} and you gain 1 Exhaustion level. [RHW]</description>
@@ -95,13 +95,13 @@ Undead Endurance. You don’t need sleep and magic can’t make you sleep. Dehyd
 		</rules>
 	</element>
 
-	<element name="Level 14: Superior Dread" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_SUPERIOR_DREAD">
+	<element name="Level 14: Superior Dread" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_SUPERIOR_DREAD">
 		<description>
 			<p>Your Form of Dread gains these benefits.</p>
 			<p class="indent"><b><i>Dread Resistance.</i></b> You have Resistance to Bludgeoning, Piercing, and Slashing damage.</p>
 			<p class="indent"><b><i>Ghostly Flight.</i></b> You can fly and hover, with a Fly Speed that matches your Speed. You can pass through creatures and objects as though they were Difficult Terrain, though ending your turn inside one costs you 1d10 Force damage.</p>
 			<p class="indent"><b><i>Profane Casting.</i></b> Your Conjuration and Necromancy Warlock spells need no Verbal, Somatic, or Material components, other than costly or consumed materials.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 24-25</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 24-25</i></p>
 		</description>
 		<sheet alt="Superior Dread">
 			<description>In your Form of Dread: Resistance to Bludgeoning, Piercing, and Slashing damage; Fly {{speed}} ft. (hover); Conjuration and Necromancy Warlock spells need no components except costly or consumed materials. Move through creatures and objects as Difficult Terrain (1d10 Force damage if you end your turn inside one). [RHW]</description>

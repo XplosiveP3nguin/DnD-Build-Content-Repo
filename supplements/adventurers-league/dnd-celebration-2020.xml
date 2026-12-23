@@ -19,7 +19,7 @@
 			<set name="official">true</set>
 			<set name="supplement">true</set>
 			<set name="league">true</set>
-			<set name="release">20200917</set>
+			<set name="release">20200918</set>
 		</setters>
 	</element>
 

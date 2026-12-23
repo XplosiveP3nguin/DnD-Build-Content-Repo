@@ -2,10 +2,10 @@
 <elements>
 	<info>
 		<name>Source</name>
-		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+		<description>Personal-use Aurora content for Ravenloft: The Horrors Within. Summarised rules text; see the book for full wording.</description>
 	</info>
 
-	<element name="Ravenloft: The Horror Within" type="Source" source="Core" id="ID_WOTC_SOURCE_RAVENLOFT_THE_HORROR_WITHIN">
+	<element name="Ravenloft: The Horrors Within" type="Source" source="Core" id="ID_WOTC_SOURCE_RAVENLOFT_THE_HORROR_WITHIN">
 		<description>
 			<p>Seven subclasses, four species, four backgrounds, Origin and Dark Gift feats, and supernatural gifts for horror campaigns under the 2024 rules. Personal-use conversion with condensed rules text; keep the book to hand for the full wording.</p>
 		</description>

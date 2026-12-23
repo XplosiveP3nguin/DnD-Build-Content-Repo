@@ -2,10 +2,10 @@
 <elements>
 	<info>
 		<name>Lupin</name>
-		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+		<description>Personal-use Aurora content for Ravenloft: The Horrors Within. Summarised rules text; see the book for full wording.</description>
 	</info>
 
-	<element name="Lupin" type="Race" source="Ravenloft: The Horror Within" id="ID_RHW_RACE_LUPIN">
+	<element name="Lupin" type="Race" source="Ravenloft: The Horrors Within" id="ID_RHW_RACE_LUPIN">
 		<description>
 			<p>Most lupins survived a werewolf’s curse that never quite finished its work. They stay forever between wolf and person, with fur, fangs, sharp instincts, and a howl that freezes the blood.</p>
 			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
@@ -15,7 +15,7 @@
 			<div element="ID_RHW_RACIAL_TRAIT_LUPIN_FERAL_POUNCE" />
 			<div element="ID_RHW_RACIAL_TRAIT_LUPIN_HOWL" />
 			<div element="ID_RHW_RACIAL_TRAIT_LUPIN_WEREWOLF_INSTINCTS" />
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 30</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 30</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -32,21 +32,21 @@
 		</rules>
 	</element>
 
-	<element name="Feral Pounce" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_LUPIN_FERAL_POUNCE">
+	<element name="Feral Pounce" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_LUPIN_FERAL_POUNCE">
 		<description>
 			<p>Your Unarmed Strikes deal Slashing damage rather than Bludgeoning. Once per turn, when you hit with an Unarmed Strike during the Attack action on your turn, you can apply both its Damage and Shove options.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 30</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 30</i></p>
 		</description>
 		<sheet>
 			<description>Your Unarmed Strikes deal Slashing damage rather than Bludgeoning. Once per turn, when you hit with an Unarmed Strike during the Attack action on your turn, you can apply both its Damage and Shove options. [RHW]</description>
 		</sheet>
 	</element>
 
-	<element name="Howl" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_LUPIN_HOWL">
+	<element name="Howl" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_LUPIN_HOWL">
 		<description>
 			<p>As a Bonus Action, you howl. Creatures of your choice within 15 feet must succeed on a Wisdom save (DC 8 + your Constitution modifier + your Proficiency Bonus) or have Disadvantage on attack rolls and saves until your next turn starts.</p>
 			<p class="indent">You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 30</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 30</i></p>
 		</description>
 		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
 			<description>Creatures of your choice within 15 ft. make a DC {{lupin howl:dc}} Wisdom save or have Disadvantage on attack rolls and saves until your next turn. [RHW]</description>
@@ -58,10 +58,10 @@
 		</rules>
 	</element>
 
-	<element name="Werewolf Instincts" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_LUPIN_WEREWOLF_INSTINCTS">
+	<element name="Werewolf Instincts" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_LUPIN_WEREWOLF_INSTINCTS">
 		<description>
 			<p>You are proficient in Perception, Stealth, or Survival.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 30</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 30</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>

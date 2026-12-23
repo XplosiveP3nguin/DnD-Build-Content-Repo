@@ -2,10 +2,10 @@
 <elements>
 	<info>
 		<name>Shadow Sorcery</name>
-		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+		<description>Personal-use Aurora content for Ravenloft: The Horrors Within. Summarised rules text; see the book for full wording.</description>
 	</info>
 
-	<element name="Shadow Sorcery" type="Archetype" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_SORCERER_SHADOW_SORCERY">
+	<element name="Shadow Sorcery" type="Archetype" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_SORCERER_SHADOW_SORCERY">
 		<supports>Sorcerer Subclass</supports>
 		<description>
 			<p class="flavor">Bend Doom and Darkness to Your Will</p>
@@ -15,7 +15,7 @@
 			<div element="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_BEASTS_OF_ILL_OMEN" />
 			<div element="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_SHADOW_WALK" />
 			<div element="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_UMBRAL_FORM" />
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 23-24</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 23-24</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -27,11 +27,11 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Shadow Spells" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_SHADOW_SPELLS">
+	<element name="Level 3: Shadow Spells" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_SHADOW_SPELLS">
 		<description>
 			<p>These spells are always prepared for you from the listed Sorcerer level.</p>
 			<table><thead><tr><td>Sorcerer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Bane, Darkness, Inflict Wounds, Pass without Trace</i></td></tr><tr><td>5</td><td><i>Hunger of Hadar, Nondetection</i></td></tr><tr><td>7</td><td><i>Greater Invisibility, Phantasmal Killer</i></td></tr><tr><td>9</td><td><i>Contagion, Creation</i></td></tr></table>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 23-24</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 23-24</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -48,11 +48,11 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Power of Shadow" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_POWER_OF_SHADOW">
+	<element name="Level 3: Power of Shadow" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_POWER_OF_SHADOW">
 		<description>
 			<p><b><i>Eyes of the Dark.</i></b> You have Darkvision out to 120 feet and Blindsight out to 10 feet. Darkness created by your own spells never blocks your sight.</p>
 			<p class="indent"><b><i>Strength of the Grave.</i></b> If you would drop to 0 Hit Points without being killed outright, you can make a Charisma save (DC 5 + the damage taken). On a success, your Hit Points become your Charisma modifier + your Sorcerer level instead, and you can’t use this again until you finish a Long Rest.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 23-24</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 23-24</i></p>
 		</description>
 		<sheet alt="Power of Shadow" usage="1/Long Rest">
 			<description>You see normally through Darkness created by your spells. When you would drop to 0 HP, make a Charisma save (DC 5 + damage taken); on a success, your HP becomes {{strength of the grave:hp}} instead (once per Long Rest on a success). [RHW]</description>
@@ -67,11 +67,11 @@
 		</rules>
 	</element>
 
-	<element name="Level 6: Beasts of Ill Omen" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_BEASTS_OF_ILL_OMEN">
+	<element name="Level 6: Beasts of Ill Omen" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_BEASTS_OF_ILL_OMEN">
 		<description>
 			<p>For 3 Sorcery Points and a Bonus Action, you cast <i>Summon Beast</i> without preparing it and with no spell slot or Material components. The beast is made of shadow, and enemies within 5 feet of it have Disadvantage on saves against your spells.</p>
 			<p class="indent">Whenever you cast <i>Summon Beast</i>, you can drop its Concentration. That casting lasts 1 minute and ends early if you cast the spell again.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 23-24</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 23-24</i></p>
 			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUMMON_BEAST" /></div>
 		</description>
 		<sheet alt="Beasts of Ill Omen" action="Bonus Action" usage="3 Sorcery Points">
@@ -79,22 +79,22 @@
 		</sheet>
 	</element>
 
-	<element name="Level 14: Shadow Walk" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_SHADOW_WALK">
+	<element name="Level 14: Shadow Walk" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_SHADOW_WALK">
 		<description>
 			<p>As a Bonus Action while in Dim Light or Darkness, you can teleport up to 120 feet. You must arrive in a free space you can see that is also dim or dark.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 23-24</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 23-24</i></p>
 		</description>
 		<sheet alt="Shadow Walk" action="Bonus Action">
 			<description>While in Dim Light or Darkness, teleport up to 120 ft. to a free space you can see in Dim Light or Darkness. [RHW]</description>
 		</sheet>
 	</element>
 
-	<element name="Level 18: Umbral Form" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_UMBRAL_FORM">
+	<element name="Level 18: Umbral Form" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_SORCERER_SHADOW_SORCERY_UMBRAL_FORM">
 		<description>
 			<p>When you use Innate Sorcery, you can become a living shadow until it ends or you stop (no action). You can do this once per Long Rest, or again by spending 6 Sorcery Points (no action).</p>
 			<p class="indent"><b><i>Incorporeal Movement.</i></b> You can pass through creatures and objects as though they were Difficult Terrain, though ending your turn inside one costs you 1d10 Force damage.</p>
 			<p class="indent"><b><i>Shadow Resilience.</i></b> You have Resistance to all damage except Force and Radiant.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 23-24</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 23-24</i></p>
 		</description>
 		<sheet alt="Umbral Form" usage="1/Long Rest or 6 Sorcery Points">
 			<description>When you use Innate Sorcery, gain until it ends: Resistance to all damage except Force and Radiant. Move through creatures and objects as Difficult Terrain (1d10 Force damage if you end your turn inside one). [RHW]</description>

@@ -2,10 +2,10 @@
 <elements>
 	<info>
 		<name>Dhampir</name>
-		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+		<description>Personal-use Aurora content for Ravenloft: The Horrors Within. Summarised rules text; see the book for full wording.</description>
 	</info>
 
-	<element name="Dhampir" type="Race" source="Ravenloft: The Horror Within" id="ID_RHW_RACE_DHAMPIR">
+	<element name="Dhampir" type="Race" source="Ravenloft: The Horrors Within" id="ID_RHW_RACE_DHAMPIR">
 		<description>
 			<p>Dhampirs are alive but touched by vampirism, through a bloodline, an unfinished bite, or a grim bargain. Each lives with a hunger, most often for blood, sometimes for dreams or life itself, and decides daily how far to feed it.</p>
 			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
@@ -15,7 +15,7 @@
 			<div element="ID_RHW_RACIAL_TRAIT_DHAMPIR_SPIDER_CLIMB" />
 			<div element="ID_RHW_RACIAL_TRAIT_DHAMPIR_TRACE_OF_UNDEATH" />
 			<div element="ID_RHW_RACIAL_TRAIT_DHAMPIR_VAMPIRIC_BITE" />
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 28</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 28</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -33,10 +33,10 @@
 		</rules>
 	</element>
 
-	<element name="Spider Climb" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_DHAMPIR_SPIDER_CLIMB">
+	<element name="Spider Climb" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_DHAMPIR_SPIDER_CLIMB">
 		<description>
 			<p>You have a Climb Speed equal to your Speed. From character level 3, you can also climb walls and ceilings hands-free.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 28</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 28</i></p>
 		</description>
 		<sheet>
 			<description>You have a Climb Speed equal to your Speed. [RHW]</description>
@@ -47,10 +47,10 @@
 		</rules>
 	</element>
 
-	<element name="Trace of Undeath" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_DHAMPIR_TRACE_OF_UNDEATH">
+	<element name="Trace of Undeath" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_DHAMPIR_TRACE_OF_UNDEATH">
 		<description>
 			<p>You have Resistance to Necrotic damage.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 28</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 28</i></p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -58,13 +58,13 @@
 		</rules>
 	</element>
 
-	<element name="Vampiric Bite" type="Racial Trait" source="Ravenloft: The Horror Within" id="ID_RHW_RACIAL_TRAIT_DHAMPIR_VAMPIRIC_BITE">
+	<element name="Vampiric Bite" type="Racial Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_RACIAL_TRAIT_DHAMPIR_VAMPIRIC_BITE">
 		<description>
 			<p>When your Unarmed Strike deals damage, you can bite, dealing Piercing damage equal to 1d4 + your Constitution modifier in place of the strike’s usual damage.</p>
 			<p class="indent">If the creature bitten isn’t a Construct or an Undead, you can also empower yourself, a number of times equal to your Proficiency Bonus per Long Rest.</p>
 			<p class="indent"><b><i>Drain.</i></b> You regain Hit Points equal to the Piercing damage.</p>
 			<p class="indent"><b><i>Strengthen.</i></b> Add the Piercing damage dealt to your next ability check or attack roll within 1 minute.</p>
-			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 28</i></p>
+			<p><i>Source: Ravenloft: The Horrors Within, Chapter 1, p. 28</i></p>
 		</description>
 		<sheet usage="{{proficiency}}/Long Rest">
 			<description>When your Unarmed Strike deals damage, it can deal 1d4+{{constitution:modifier}} Piercing instead. If the target isn’t a Construct or Undead, expend a use to regain HP equal to that damage, or add it to your next ability check or attack roll within 1 minute. [RHW]</description>

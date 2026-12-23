@@ -18,6 +18,7 @@
 			<set name="author" abbreviation="WOTC" url="http://dnd.wizards.com">Wizards of the Coast</set>
 			<set name="official">true</set>
 			<set name="playtest">true</set>
+			<set name="release">20170705</set>
 		</setters>
 	</element>
 	<element name="Plane Shift: Innistrad" type="Source" source="Core" id="ID_WOTC_SOURCE_UNEARTHED_ARCANA_PLANE_SHIFT_INNISTRAD">

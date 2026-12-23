@@ -3,7 +3,7 @@
 Rules content for the D&D character app: everything from [AuroraLegacy/elements](https://github.com/AuroraLegacy/elements), plus our own books. The app downloads its content from here.
 
 - `core`, `supplements`, `unearthed-arcana`, `collaborations`: from the Aurora Legacy project, with its full history.
-- `homebrew`: our own content, one folder per book. New books go here, so that they never clash with Aurora's files. The app downloads every `.xml` file in it; no index file is needed.
+- Our own books are in `supplements` too, one folder each: `arcana-unleashed`, `eberron-forge-of-the-artificer`, `heroes-of-faerun`, `ravenloft-the-horror-within` and `world-of-warcraft`. The app downloads every `.xml` file in a book's folder when the book has no index file beside it, so ours need none.
 
 To bring in later changes from Aurora Legacy, merge the `master` branch of `https://github.com/AuroraLegacy/elements.git`.
 

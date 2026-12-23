@@ -17,7 +17,7 @@
 			<set name="official">true</set>
 			<set name="supplement">true</set>
 			<set name="league">true</set>
-			<set name="release">20150401</set>
+			<set name="release">20150301</set>
 		</setters>
 	</element>	
 
