@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Bladesinger</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Bladesinger" type="Archetype" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_WIZARD_BLADESINGER">
+		<supports>Wizard Subclass</supports>
+		<description>
+			<p class="flavor">Wield Weapon and Wizardry in Elegant Tandem</p>
+			<p>An art born among elves, bladesinging joins sword, dance, and spell. Its graceful patterns turn blows aside even as they give magic a cutting edge.</p>
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_BLADESONG" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_TRAINING_IN_WAR_AND_SONG" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_EXTRA_ATTACK" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_SONG_OF_DEFENSE" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_SONG_OF_VICTORY" />
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 26-27</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_BLADESONG" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_TRAINING_IN_WAR_AND_SONG" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_EXTRA_ATTACK" level="6" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_SONG_OF_DEFENSE" level="10" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_SONG_OF_VICTORY" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bladesong" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_BLADESONG">
+		<description>
+			<p>As a Bonus Action while you wear no armor and use no Shield, you begin the Bladesong. It lasts 1 minute, or until you are Incapacitated, put on armor or a Shield, attack with a weapon using two hands, or dismiss it (no action).</p>
+			<p class="indent">You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest, and using Arcane Recovery restores one use.</p>
+			<p class="indent"><b><i>Agility.</i></b> You add your Intelligence modifier (minimum +1) to your AC, your Speed increases by 10 feet, and you have Advantage on Dexterity (Acrobatics) checks.</p>
+			<p class="indent"><b><i>Bladework.</i></b> You can use Intelligence for the attack and damage rolls of weapons you’re proficient with.</p>
+			<p class="indent"><b><i>Focus.</i></b> You can add your Intelligence modifier to Constitution saves to keep Concentration.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 26-27</i></p>
+		</description>
+		<sheet alt="Bladesong" action="Bonus Action" usage="{{bladesong:uses}}/Long Rest">
+			<description>1 min, no armor or Shield: +{{bladesong:uses}} AC, +10 ft. Speed, Advantage on Acrobatics, use Intelligence for attack and damage rolls with proficient weapons, +{{intelligence:modifier}} to Constitution saves for Concentration. Ends if Incapacitated, you don armor or a Shield, or attack with two hands. Arcane Recovery restores one use. [FRHF]</description>
+		</sheet>
+		<rules>
+			<stat name="bladesong:uses" value="1" bonus="base" />
+			<stat name="bladesong:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Training in War and Song" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_TRAINING_IN_WAR_AND_SONG">
+		<description>
+			<p>You are proficient with Martial Melee weapons that lack the Two-Handed and Heavy properties, and any Melee weapon you’re proficient with can be your Wizard spellcasting focus. You are also proficient in Acrobatics, Athletics, Performance, or Persuasion.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 26-27</i></p>
+		</description>
+		<sheet alt="Training in War and Song">
+			<description>Melee weapons you are proficient with work as your spellcasting focus. [FRHF]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_BATTLEAXE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_FLAIL" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGSWORD" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MORNINGSTAR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_RAPIER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SCIMITAR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTSWORD" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_TRIDENT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_WARHAMMER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_WAR_PICK" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_WHIP" />
+			<select type="Proficiency" name="Skill Proficiency (Training in War and Song)" supports="ID_PROFICIENCY_SKILL_ACROBATICS|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Extra Attack" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_EXTRA_ATTACK">
+		<description>
+			<p>You can attack twice whenever you take the Attack action on your turn, and you can swap one of those attacks for a Wizard cantrip that takes an action to cast.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 26-27</i></p>
+		</description>
+		<sheet alt="Extra Attack">
+			<description>You can replace one attack of your Attack action with a Wizard cantrip that takes an action to cast. [FRHF]</description>
+		</sheet>
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Song of Defense" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_SONG_OF_DEFENSE">
+		<description>
+			<p>When you take damage during your Bladesong, you can take a Reaction and spend a spell slot to reduce it by five times the slot’s level.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 26-27</i></p>
+		</description>
+		<sheet alt="Song of Defense" action="Reaction">
+			<description>When you take damage during your Bladesong, you can take a Reaction and spend a spell slot to reduce it by five times the slot’s level. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Song of Victory" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_WIZARD_BLADESINGER_SONG_OF_VICTORY">
+		<description>
+			<p>After you cast a spell that takes an action, you can make one weapon attack as a Bonus Action.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 26-27</i></p>
+		</description>
+		<sheet alt="Song of Victory" action="Bonus Action">
+			<description>After you cast a spell that takes an action, you can make one weapon attack as a Bonus Action. [FRHF]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Oath of the Holy</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Oath of the Holy" type="Archetype" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_PALADIN_OATH_OF_THE_HOLY">
+		<supports>Paladin Subclass</supports>
+		<description>
+			<p class="flavor">Serve as a Beacon of the Light</p>
+			<p>These Paladins turn the Light to healing and support, backing deep faith with skill at arms. Their tenets are to serve good people, relieve the suffering of the innocent, and drive back darkness by letting the Light shine through them.</p>
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_OATH_OF_THE_HOLY_SPELLS" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_BEACON_OF_LIGHT" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_LIGHTBRINGERS_AURA" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_INFUSION_OF_LIGHT" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_HOLY_DELIVERANCE" />
+			<p><i>Source: World of Warcraft, Chapter 1, p. 48-49</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_OATH_OF_THE_HOLY_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_BEACON_OF_LIGHT" level="3" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_LIGHTBRINGERS_AURA" level="7" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_INFUSION_OF_LIGHT" level="15" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_HOLY_DELIVERANCE" level="20" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Oath of the Holy Spells" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_OATH_OF_THE_HOLY_SPELLS">
+		<description>
+			<p>From the listed Paladin levels, you always have these spells prepared.</p>
+			<table><thead><tr><td>Paladin Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Cure Wounds, Healing Word</i></td></tr><tr><td>5</td><td><i>Lesser Restoration, Prayer of Healing</i></td></tr><tr><td>9</td><td><i>Dispel Magic, Mass Healing Word</i></td></tr><tr><td>13</td><td><i>Aura of Life, Death Ward</i></td></tr><tr><td>17</td><td><i>Greater Restoration, Mass Cure Wounds</i></td></tr></table>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 48-49</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CURE_WOUNDS" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEALING_WORD" level="3" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PRAYER_OF_HEALING" level="5" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISPEL_MAGIC" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MASS_HEALING_WORD" level="9" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_LIFE" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="13" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_RESTORATION" level="17" spellcasting="Paladin" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MASS_CURE_WOUNDS" level="17" spellcasting="Paladin" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Beacon of Light" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_BEACON_OF_LIGHT">
+		<description>
+			<p>As a Magic action, spend a use of Channel Divinity to wreathe an ally within 60 feet in holy energy for 1 minute. Whenever you heal someone else with a spell or Lay On Hands during that time, the ally regains half as many Hit Points.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 48-49</i></p>
+		</description>
+		<sheet alt="Beacon of Light" action="Magic Action" usage="Channel Divinity">
+			<description>As a Magic action, spend a use of Channel Divinity to wreathe an ally within 60 feet in holy energy for 1 minute. Whenever you heal someone else with a spell or Lay On Hands during that time, the ally regains half as many Hit Points. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Lightbringer’s Aura" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_LIGHTBRINGERS_AURA">
+		<description>
+			<p>When you restore Hit Points to a Bloodied creature in your Aura of Protection with a spell or Lay On Hands, it regains 1d6 more.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 48-49</i></p>
+		</description>
+		<sheet alt="Lightbringer’s Aura">
+			<description>When you restore Hit Points to a Bloodied creature in your Aura of Protection with a spell or Lay On Hands, it regains 1d6 more. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Infusion of Light" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_INFUSION_OF_LIGHT">
+		<description>
+			<p>When you cast a spell that deals Radiant damage, your Lay On Hands pool regains points equal to the total Radiant damage rolled, up to its maximum of five times your Paladin level.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 48-49</i></p>
+		</description>
+		<sheet alt="Infusion of Light">
+			<description>When you cast a spell that deals Radiant damage, your Lay On Hands pool regains points equal to the total Radiant damage rolled, up to its maximum of five times your Paladin level. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 20: Holy Deliverance" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_HOLY_DELIVERANCE">
+		<description>
+			<p>As a Bonus Action, you fill your Aura of Protection with holy power for 10 minutes or until you end it (no action). You can do this once per Long Rest, or again by spending a level 5 spell slot (no action).</p>
+			<p class="indent"><b><i>Healing Power.</i></b> An ally that starts its turn Bloodied in the aura regains Hit Points equal to your Charisma modifier + your Proficiency Bonus.</p>
+			<p class="indent"><b><i>Sunlight.</i></b> Bright Light that counts as sunlight fills the aura.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 48-49</i></p>
+		</description>
+		<sheet alt="Holy Deliverance" action="Bonus Action" usage="1/Long Rest or level 5 slot">
+			<description>For 10 minutes, your Aura of Protection is filled with sunlight, and an ally that starts its turn there Bloodied regains {{charisma:modifier}}+{{proficiency}} HP. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Mechagnome</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Mechagnome" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_MECHAGNOME">
+		<description>
+			<p>Mechagnomes are the clockwork kin of gnomes, whose ancestors the titans built before a curse turned most of them to flesh.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Construct</p>
+			<p class="indent"><b><i>Size:</i></b> Small (about 4 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> 3 with Gnomeregan (Alliance)</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_BUILT_FOR_SUCCESS" />
+			<div element="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_EMERGENCY_FAIL_SAFE" />
+			<div element="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_MECHANICAL_NATURE" />
+			<div element="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_SENTRYS_REST" />
+			<div element="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_SPECIALIZED_DESIGN" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 81</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_GNOME" />
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Mechagnome)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_SMALL" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Mechagnome)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Mechagnome)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Mechagnome)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_BUILT_FOR_SUCCESS" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_EMERGENCY_FAIL_SAFE" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_MECHANICAL_NATURE" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_SENTRYS_REST" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_SPECIALIZED_DESIGN" />
+		</rules>
+	</element>
+
+	<element name="Built for Success" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_BUILT_FOR_SUCCESS">
+		<description>
+			<p>You can add 1d4 to a D20 Test after you roll it but before its effects are resolved. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 81</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Add 1d4 to a D20 Test after rolling but before the effects are resolved. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Emergency Fail-Safe" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_EMERGENCY_FAIL_SAFE">
+		<description>
+			<p>Once per Short or Long Rest when you become Bloodied, you can take a Reaction to spend and roll one Hit Point Die, regaining the roll + your Constitution modifier in Hit Points (minimum 1).</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 81</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>When you become Bloodied, spend one Hit Point Die and regain the roll + {{constitution:modifier}} HP (minimum 1). [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Mechanical Nature" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_MECHANICAL_NATURE">
+		<description>
+			<p>You have Resistance to Poison damage and Advantage on saves to avoid or end the Paralyzed or Poisoned condition. Dehydration, malnutrition, and suffocation don’t give you Exhaustion.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 81</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves to avoid or end the Paralyzed or Poisoned condition. No Exhaustion from dehydration, malnutrition, or suffocation. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Sentry’s Rest" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_SENTRYS_REST">
+		<description>
+			<p>You don’t need sleep. You can finish a Long Rest in 6 hours by staying motionless but aware.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 81</i></p>
+		</description>
+		<sheet>
+			<description>You don’t need sleep. You can finish a Long Rest in 6 hours by staying motionless but aware. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Specialized Design" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_MECHAGNOME_SPECIALIZED_DESIGN">
+		<description>
+			<p>You are proficient with two tools you choose.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 81</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Tool Proficiency (Specialized Design)" supports="Tool" number="2" />
+		</rules>
+	</element>
+</elements>

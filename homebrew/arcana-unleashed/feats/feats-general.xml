@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>General Feats</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Abjuration Adept" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ABJURATION_ADEPT">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Additional Spells.</i></b> Each spell in the table is always prepared once you have spell slots of its level.</p>
+			<p class="indent"><b><i>Protective Ward.</i></b> When you cast an Abjuration spell with a slot, you or a creature you can see within 30 feet gains Temporary Hit Points equal to twice the slot’s level.</p>
+			<table><thead><tr><td>Slot Level</td><td>Spell</td></tr></thead><tr><td>1</td><td><i>Shield</i></td></tr><tr><td>2</td><td><i>Lesser Restoration</i></td></tr><tr><td>3</td><td><i>Protection from Energy</i></td></tr><tr><td>4</td><td><i>Banishment</i></td></tr><tr><td>5</td><td><i>Mass Cure Wounds</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 33)</i></p>
+		</description>
+		<sheet>
+			<description>When you cast an Abjuration spell with a slot, you or a creature you can see within 30 ft. gains Temporary HP equal to twice the slot level. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Abjuration Adept)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHIELD" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" requirements="[level:bard:3]||[level:cleric:3]||[level:druid:3]||[level:sorcerer:3]||[level:warlock:3]||[level:wizard:3]||[level:artificer:5]||[level:paladin:5]||[level:ranger:5]||([level:fighter:7],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:7],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:7],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_ENERGY" requirements="[level:bard:5]||[level:cleric:5]||[level:druid:5]||[level:sorcerer:5]||[level:warlock:5]||[level:wizard:5]||[level:artificer:9]||[level:paladin:9]||[level:ranger:9]||([level:fighter:13],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:13],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:13],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANISHMENT" requirements="[level:bard:7]||[level:cleric:7]||[level:druid:7]||[level:sorcerer:7]||[level:warlock:7]||[level:wizard:7]||[level:artificer:13]||[level:paladin:13]||[level:ranger:13]||([level:fighter:19],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:19],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:19],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MASS_CURE_WOUNDS" requirements="[level:bard:9]||[level:cleric:9]||[level:druid:9]||[level:sorcerer:9]||[level:warlock:9]||[level:wizard:9]||[level:artificer:17]||[level:paladin:17]||[level:ranger:17]" />
+		</rules>
+	</element>
+
+	<element name="Conjuration Adept" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_CONJURATION_ADEPT">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Additional Spells.</i></b> Each spell in the table is always prepared once you have spell slots of its level.</p>
+			<p class="indent"><b><i>Persistent Conjuration.</i></b> Your Constitution saves to keep Concentration on a Conjuration spell gain a bonus equal to the modifier of the ability this feat raised.</p>
+			<table><thead><tr><td>Slot Level</td><td>Spell</td></tr></thead><tr><td>1</td><td><i>Entangle</i></td></tr><tr><td>2</td><td><i>Misty Step</i></td></tr><tr><td>3</td><td><i>Conjure Animals</i></td></tr><tr><td>4</td><td><i>Dimension Door</i></td></tr><tr><td>5</td><td><i>Conjure Elemental</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 34)</i></p>
+		</description>
+		<sheet>
+			<description>Add the modifier of the ability this feat raised to Constitution saves to keep Concentration on Conjuration spells. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Conjuration Adept)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENTANGLE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISTY_STEP" requirements="[level:bard:3]||[level:cleric:3]||[level:druid:3]||[level:sorcerer:3]||[level:warlock:3]||[level:wizard:3]||[level:artificer:5]||[level:paladin:5]||[level:ranger:5]||([level:fighter:7],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:7],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:7],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONJURE_ANIMALS" requirements="[level:bard:5]||[level:cleric:5]||[level:druid:5]||[level:sorcerer:5]||[level:warlock:5]||[level:wizard:5]||[level:artificer:9]||[level:paladin:9]||[level:ranger:9]||([level:fighter:13],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:13],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:13],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIMENSION_DOOR" requirements="[level:bard:7]||[level:cleric:7]||[level:druid:7]||[level:sorcerer:7]||[level:warlock:7]||[level:wizard:7]||[level:artificer:13]||[level:paladin:13]||[level:ranger:13]||([level:fighter:19],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:19],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:19],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONJURE_ELEMENTAL" requirements="[level:bard:9]||[level:cleric:9]||[level:druid:9]||[level:sorcerer:9]||[level:warlock:9]||[level:wizard:9]||[level:artificer:17]||[level:paladin:17]||[level:ranger:17]" />
+		</rules>
+	</element>
+
+	<element name="Divination Adept" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_DIVINATION_ADEPT">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Additional Spells.</i></b> Each spell in the table is always prepared once you have spell slots of its level.</p>
+			<p class="indent"><b><i>Prescient Intervention.</i></b> When a creature you can see within 60 feet makes a D20 Test, you can take a Reaction to give the roll Advantage or Disadvantage. This recharges on a Long Rest, or when you cast a Divination spell with a slot.</p>
+			<table><thead><tr><td>Slot Level</td><td>Spell</td></tr></thead><tr><td>1</td><td><i>Detect Evil and Good</i></td></tr><tr><td>2</td><td><i>Mind Spike</i></td></tr><tr><td>3</td><td><i>Clairvoyance</i></td></tr><tr><td>4</td><td><i>Divination</i></td></tr><tr><td>5</td><td><i>Scrying</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 34)</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Long Rest">
+			<description>When a creature you can see within 60 ft. makes a D20 Test, give it Advantage or Disadvantage. Also recharges when you cast a Divination spell with a slot. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Divination Adept)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIND_SPIKE" requirements="[level:bard:3]||[level:cleric:3]||[level:druid:3]||[level:sorcerer:3]||[level:warlock:3]||[level:wizard:3]||[level:artificer:5]||[level:paladin:5]||[level:ranger:5]||([level:fighter:7],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:7],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:7],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE" requirements="[level:bard:5]||[level:cleric:5]||[level:druid:5]||[level:sorcerer:5]||[level:warlock:5]||[level:wizard:5]||[level:artificer:9]||[level:paladin:9]||[level:ranger:9]||([level:fighter:13],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:13],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:13],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIVINATION" requirements="[level:bard:7]||[level:cleric:7]||[level:druid:7]||[level:sorcerer:7]||[level:warlock:7]||[level:wizard:7]||[level:artificer:13]||[level:paladin:13]||[level:ranger:13]||([level:fighter:19],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:19],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:19],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCRYING" requirements="[level:bard:9]||[level:cleric:9]||[level:druid:9]||[level:sorcerer:9]||[level:warlock:9]||[level:wizard:9]||[level:artificer:17]||[level:paladin:17]||[level:ranger:17]" />
+		</rules>
+	</element>
+
+	<element name="Enchantment Adept" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ENCHANTMENT_ADEPT">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Additional Spells.</i></b> Each spell in the table is always prepared once you have spell slots of its level.</p>
+			<p class="indent"><b><i>Subtle Enchantments.</i></b> When you cast an Enchantment spell with a slot, it needs no Verbal, Somatic, or Material components, other than materials that are consumed or have a listed cost.</p>
+			<table><thead><tr><td>Slot Level</td><td>Spell</td></tr></thead><tr><td>1</td><td><i>Dissonant Whispers</i></td></tr><tr><td>2</td><td><i>Enthrall</i></td></tr><tr><td>3</td><td><i>Hold Person</i></td></tr><tr><td>4</td><td><i>Dominate Beast</i></td></tr><tr><td>5</td><td><i>Modify Memory</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 35)</i></p>
+		</description>
+		<sheet>
+			<description>Enchantment spells you cast with a slot need no components, except consumed or costly materials. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Enchantment Adept)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISSONANT_WHISPERS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENTHRALL" requirements="[level:bard:3]||[level:cleric:3]||[level:druid:3]||[level:sorcerer:3]||[level:warlock:3]||[level:wizard:3]||[level:artificer:5]||[level:paladin:5]||[level:ranger:5]||([level:fighter:7],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:7],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:7],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" requirements="[level:bard:5]||[level:cleric:5]||[level:druid:5]||[level:sorcerer:5]||[level:warlock:5]||[level:wizard:5]||[level:artificer:9]||[level:paladin:9]||[level:ranger:9]||([level:fighter:13],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:13],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:13],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_BEAST" requirements="[level:bard:7]||[level:cleric:7]||[level:druid:7]||[level:sorcerer:7]||[level:warlock:7]||[level:wizard:7]||[level:artificer:13]||[level:paladin:13]||[level:ranger:13]||([level:fighter:19],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:19],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:19],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MODIFY_MEMORY" requirements="[level:bard:9]||[level:cleric:9]||[level:druid:9]||[level:sorcerer:9]||[level:warlock:9]||[level:wizard:9]||[level:artificer:17]||[level:paladin:17]||[level:ranger:17]" />
+		</rules>
+	</element>
+
+	<element name="Evocation Adept" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_EVOCATION_ADEPT">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Additional Spells.</i></b> Each spell in the table is always prepared once you have spell slots of its level.</p>
+			<p class="indent"><b><i>Fueled Evocation.</i></b> Once per turn when you deal damage with an Evocation spell, you can spend up to two Hit Dice, roll them, and add the total to one of its damage rolls.</p>
+			<table><thead><tr><td>Slot Level</td><td>Spell</td></tr></thead><tr><td>1</td><td><i>Chromatic Orb</i></td></tr><tr><td>2</td><td><i>Shatter</i></td></tr><tr><td>3</td><td><i>Fireball</i></td></tr><tr><td>4</td><td><i>Vitriolic Sphere</i></td></tr><tr><td>5</td><td><i>Wall of Force</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 36)</i></p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>When you deal damage with an Evocation spell, spend up to two Hit Dice and add the total to one damage roll. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Evocation Adept)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHROMATIC_ORB" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHATTER" requirements="[level:bard:3]||[level:cleric:3]||[level:druid:3]||[level:sorcerer:3]||[level:warlock:3]||[level:wizard:3]||[level:artificer:5]||[level:paladin:5]||[level:ranger:5]||([level:fighter:7],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:7],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:7],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIREBALL" requirements="[level:bard:5]||[level:cleric:5]||[level:druid:5]||[level:sorcerer:5]||[level:warlock:5]||[level:wizard:5]||[level:artificer:9]||[level:paladin:9]||[level:ranger:9]||([level:fighter:13],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:13],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:13],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VITRIOLIC_SPHERE" requirements="[level:bard:7]||[level:cleric:7]||[level:druid:7]||[level:sorcerer:7]||[level:warlock:7]||[level:wizard:7]||[level:artificer:13]||[level:paladin:13]||[level:ranger:13]||([level:fighter:19],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:19],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:19],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FORCE" requirements="[level:bard:9]||[level:cleric:9]||[level:druid:9]||[level:sorcerer:9]||[level:warlock:9]||[level:wizard:9]||[level:artificer:17]||[level:paladin:17]||[level:ranger:17]" />
+		</rules>
+	</element>
+
+	<element name="Illusion Adept" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ILLUSION_ADEPT">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Additional Spells.</i></b> Each spell in the table is always prepared once you have spell slots of its level.</p>
+			<p class="indent"><b><i>Masterful Illusions.</i></b> When you cast an Illusion spell with a slot, it needs no Verbal, Somatic, or Material components, other than materials that are consumed or have a listed cost. Creatures also have Disadvantage on Intelligence (Investigation) checks to see through illusions made by your spells.</p>
+			<table><thead><tr><td>Slot Level</td><td>Spell</td></tr></thead><tr><td>1</td><td><i>Silent Image</i></td></tr><tr><td>2</td><td><i>Phantasmal Force</i></td></tr><tr><td>3</td><td><i>Major Image</i></td></tr><tr><td>4</td><td><i>Hallucinatory Terrain</i></td></tr><tr><td>5</td><td><i>Seeming</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 36)</i></p>
+		</description>
+		<sheet>
+			<description>Illusion spells you cast with a slot need no components, except consumed or costly materials. Creatures have Disadvantage on Investigation checks to discern your spells’ illusions. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Illusion Adept)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENT_IMAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PHANTASMAL_FORCE" requirements="[level:bard:3]||[level:cleric:3]||[level:druid:3]||[level:sorcerer:3]||[level:warlock:3]||[level:wizard:3]||[level:artificer:5]||[level:paladin:5]||[level:ranger:5]||([level:fighter:7],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:7],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:7],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAJOR_IMAGE" requirements="[level:bard:5]||[level:cleric:5]||[level:druid:5]||[level:sorcerer:5]||[level:warlock:5]||[level:wizard:5]||[level:artificer:9]||[level:paladin:9]||[level:ranger:9]||([level:fighter:13],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:13],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:13],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HALLUCINATORY_TERRAIN" requirements="[level:bard:7]||[level:cleric:7]||[level:druid:7]||[level:sorcerer:7]||[level:warlock:7]||[level:wizard:7]||[level:artificer:13]||[level:paladin:13]||[level:ranger:13]||([level:fighter:19],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:19],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:19],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SEEMING" requirements="[level:bard:9]||[level:cleric:9]||[level:druid:9]||[level:sorcerer:9]||[level:warlock:9]||[level:wizard:9]||[level:artificer:17]||[level:paladin:17]||[level:ranger:17]" />
+		</rules>
+	</element>
+
+	<element name="Necromancy Adept" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_NECROMANCY_ADEPT">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Additional Spells.</i></b> Each spell in the table is always prepared once you have spell slots of its level.</p>
+			<p class="indent"><b><i>Life Manipulation.</i></b> When you cast a Necromancy spell with a slot, you can spend up to two Hit Dice and regain Hit Points equal to their total + the slot’s level.</p>
+			<table><thead><tr><td>Slot Level</td><td>Spell</td></tr></thead><tr><td>1</td><td><i>Inflict Wounds</i></td></tr><tr><td>2</td><td><i>Ray of Enfeeblement</i></td></tr><tr><td>3</td><td><i>Vampiric Touch</i></td></tr><tr><td>4</td><td><i>Blight</i></td></tr><tr><td>5</td><td><i>Raise Dead</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 37)</i></p>
+		</description>
+		<sheet>
+			<description>When you cast a Necromancy spell with a slot, spend up to two Hit Dice to regain their total + the slot level in HP. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Necromancy Adept)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INFLICT_WOUNDS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" requirements="[level:bard:3]||[level:cleric:3]||[level:druid:3]||[level:sorcerer:3]||[level:warlock:3]||[level:wizard:3]||[level:artificer:5]||[level:paladin:5]||[level:ranger:5]||([level:fighter:7],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:7],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:7],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VAMPIRIC_TOUCH" requirements="[level:bard:5]||[level:cleric:5]||[level:druid:5]||[level:sorcerer:5]||[level:warlock:5]||[level:wizard:5]||[level:artificer:9]||[level:paladin:9]||[level:ranger:9]||([level:fighter:13],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:13],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:13],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" requirements="[level:bard:7]||[level:cleric:7]||[level:druid:7]||[level:sorcerer:7]||[level:warlock:7]||[level:wizard:7]||[level:artificer:13]||[level:paladin:13]||[level:ranger:13]||([level:fighter:19],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:19],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:19],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAISE_DEAD" requirements="[level:bard:9]||[level:cleric:9]||[level:druid:9]||[level:sorcerer:9]||[level:warlock:9]||[level:wizard:9]||[level:artificer:17]||[level:paladin:17]||[level:ranger:17]" />
+		</rules>
+	</element>
+
+	<element name="Transmutation Adept" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_TRANSMUTATION_ADEPT">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Additional Spells.</i></b> Each spell in the table is always prepared once you have spell slots of its level.</p>
+			<p class="indent"><b><i>Magical Augmentation.</i></b> When you cast a Transmutation spell with a slot on your turn, your Speed rises by 5 feet per slot level until the turn ends.</p>
+			<table><thead><tr><td>Slot Level</td><td>Spell</td></tr></thead><tr><td>1</td><td><i>Jump</i></td></tr><tr><td>2</td><td><i>Spider Climb</i></td></tr><tr><td>3</td><td><i>Slow</i></td></tr><tr><td>4</td><td><i>Polymorph</i></td></tr><tr><td>5</td><td><i>Animate Objects</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 38)</i></p>
+		</description>
+		<sheet>
+			<description>When you cast a Transmutation spell with a slot on your turn, your Speed increases by 5 ft. per slot level until the end of the turn. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Transmutation Adept)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_JUMP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIDER_CLIMB" requirements="[level:bard:3]||[level:cleric:3]||[level:druid:3]||[level:sorcerer:3]||[level:warlock:3]||[level:wizard:3]||[level:artificer:5]||[level:paladin:5]||[level:ranger:5]||([level:fighter:7],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:7],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:7],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SLOW" requirements="[level:bard:5]||[level:cleric:5]||[level:druid:5]||[level:sorcerer:5]||[level:warlock:5]||[level:wizard:5]||[level:artificer:9]||[level:paladin:9]||[level:ranger:9]||([level:fighter:13],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:13],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:13],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_POLYMORPH" requirements="[level:bard:7]||[level:cleric:7]||[level:druid:7]||[level:sorcerer:7]||[level:warlock:7]||[level:wizard:7]||[level:artificer:13]||[level:paladin:13]||[level:ranger:13]||([level:fighter:19],ID_WOTC_PHB24_ARCHETYPE_FIGHTER_ELDRITCH_KNIGHT)||([level:rogue:19],ID_WOTC_PHB24_ARCHETYPE_ROGUE_ARCANE_TRICKSTER)||([level:monk:19],ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMATE_OBJECTS" requirements="[level:bard:9]||[level:cleric:9]||[level:druid:9]||[level:sorcerer:9]||[level:warlock:9]||[level:wizard:9]||[level:artificer:17]||[level:paladin:17]||[level:ranger:17]" />
+		</rules>
+	</element>
+
+	<element name="Elemental Familiar" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ELEMENTAL_FAMILIAR">
+		<supports>General</supports>
+		<requirements>([character:4],ID_ARCU_FEAT_FAMILIAR_FRIEND)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Familiar Friend Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Familiar Friend Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Elemental Energy.</i></b> When you cast <i>Find Familiar</i>, pick Acid, Cold, Fire, Lightning, or Thunder. Your familiar has the following benefits until you cast the spell again.</p>
+			<p class="indent"><b><i>Elemental Resistance.</i></b> It has Resistance to that damage type.</p>
+			<p class="indent"><b><i>Energy Pulse.</i></b> As a Bonus Action, you can have it use its Reaction to release a burst if it is within 120 feet of you. Creatures in a 5-foot Emanation from it make a Dexterity save (DC 8 + your <i>Find Familiar</i> spellcasting modifier + your Proficiency Bonus). On a failure, they take 2d4 damage of that type, and Medium or smaller ones fall Prone.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 35)</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>When you cast Find Familiar, choose Acid, Cold, Fire, Lightning, or Thunder: it resists that type. Your familiar (within 120 ft., using its Reaction) bursts: 5-ft. Emanation, Dex save (DC 8 + PB + spellcasting modifier) or 2d4 damage of the type and Prone if Medium or smaller. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Elemental Familiar)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Otherworldly Familiar" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_OTHERWORLDLY_FAMILIAR">
+		<supports>General</supports>
+		<requirements>([character:4],ID_ARCU_FEAT_FAMILIAR_FRIEND)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Familiar Friend Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Familiar Friend Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Otherworldly Power.</i></b> When you cast <i>Find Familiar</i>, you can give your familiar these benefits until you cast it again.</p>
+			<p class="indent"><b><i>Energy Resistance.</i></b> It has Resistance to Necrotic, Poison, Psychic, Radiant, or Thunder damage (your choice).</p>
+			<p class="indent"><b><i>Phase Walk.</i></b> It can move through creatures and objects as though they were Difficult Terrain. If it ends its turn inside an object, it is pushed back to the last free space it was in.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 37)</i></p>
+		</description>
+		<sheet>
+			<description>When you cast Find Familiar, your familiar can gain Resistance to Necrotic, Poison, Psychic, Radiant, or Thunder damage and move through creatures and objects as if they were Difficult Terrain. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Otherworldly Familiar)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Soothing Familiar" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_SOOTHING_FAMILIAR">
+		<supports>General</supports>
+		<requirements>([character:4],ID_ARCU_FEAT_FAMILIAR_FRIEND)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Familiar Friend Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Familiar Friend Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Healing Beacon.</i></b> While your familiar is within 120 feet of you, it gives off a 5-foot Emanation of positive energy. When an ally there rolls a die to restore Hit Points to a creature, a 1 or 2 can count as a 3.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 38)</i></p>
+		</description>
+		<sheet>
+			<description>While your familiar is within 120 ft. of you, allies within 5 ft. of it treat a 1 or 2 on healing dice as a 3. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Soothing Familiar)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Warlike Familiar" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_WARLIKE_FAMILIAR">
+		<supports>General</supports>
+		<requirements>([character:4],ID_ARCU_FEAT_FAMILIAR_FRIEND)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Familiar Friend Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Familiar Friend Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Battle Familiar.</i></b> <i>Battle Familiar</i> is always prepared, with the spellcasting ability you chose for Familiar Friend. You can cast it once per Long Rest without a slot, or with any suitable slots.</p>
+			<p class="indent"><b><i>Intercept Attack.</i></b> When an attack hits a creature within 5 feet of your familiar, the familiar can take a Reaction to add your Proficiency Bonus to that creature’s AC against the attack, which might make it miss.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+			<div class="reference"><div element="ID_ARCU_SPELL_BATTLE_FAMILIAR" /></div>
+		</description>
+		<sheet>
+			<description>Cast Battle Familiar once per Long Rest without a slot. When a creature within 5 ft. of your familiar is hit, the familiar can use its Reaction to add {{proficiency}} to that creature’s AC against the attack. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Warlike Familiar)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_ARCU_SPELL_BATTLE_FAMILIAR" />
+		</rules>
+	</element>
+
+	<element name="Magic Connoisseur" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_MAGIC_CONNOISSEUR">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_CLERIC||ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_DRUID||ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_WIZARD))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Magic Initiate Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Magic Initiate Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Additional Spells.</i></b> Choose a level 1 and a level 2 spell from the list you picked for Magic Initiate. Both are always prepared and use that feat’s spellcasting ability. You can cast each once per Long Rest without a slot, or with any suitable slots.</p>
+			<p class="indent"><b><i>Spell Change.</i></b> Whenever you gain a level, you can swap one of them for another spell of the same level from that list.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 37)</i></p>
+		</description>
+		<sheet>
+			<description>Cast each spell from this feat once per Long Rest without a slot, using your Magic Initiate spellcasting ability. Swap one whenever you gain a level. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Magic Connoisseur)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<select type="Spell" name="Level 1 Cleric Spell (Magic Connoisseur)" supports="1,Cleric" requirements="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_CLERIC" />
+			<select type="Spell" name="Level 2 Cleric Spell (Magic Connoisseur)" supports="2,Cleric" requirements="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_CLERIC" />
+			<select type="Spell" name="Level 1 Druid Spell (Magic Connoisseur)" supports="1,Druid" requirements="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_DRUID" />
+			<select type="Spell" name="Level 2 Druid Spell (Magic Connoisseur)" supports="2,Druid" requirements="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_DRUID" />
+			<select type="Spell" name="Level 1 Wizard Spell (Magic Connoisseur)" supports="1,Wizard" requirements="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_WIZARD" />
+			<select type="Spell" name="Level 2 Wizard Spell (Magic Connoisseur)" supports="2,Wizard" requirements="ID_WOTC_PHB24_FEAT_MAGIC_INITIATE_WIZARD" />
+		</rules>
+	</element>
+
+	<element name="Spell Resistant" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_SPELL_RESISTANT">
+		<supports>General</supports>
+		<requirements>([character:4])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Dexterity or Constitution by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Magical Resilience.</i></b> You have Resistance to Necrotic, Psychic, Radiant, or Thunder damage (your choice when you take this feat).</p>
+			<p class="indent"><b><i>Magic Resistant.</i></b> When you would fail a save against a spell or magical effect, you can add 1d6 to it, which might turn it into a success. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 38)</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>When you would fail a save against a spell or magical effect, add 1d6 to it. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Spell Resistant)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION" />
+			<select type="Feat Feature" name="Damage Resistance (Spell Resistant)" supports="ID_ARCU_FEAT_FEATURE_SPELL_RESISTANT_NECROTIC|ID_ARCU_FEAT_FEATURE_SPELL_RESISTANT_PSYCHIC|ID_ARCU_FEAT_FEATURE_SPELL_RESISTANT_RADIANT|ID_ARCU_FEAT_FEATURE_SPELL_RESISTANT_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Necrotic" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_SPELL_RESISTANT_NECROTIC">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Necrotic damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 37)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Psychic" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_SPELL_RESISTANT_PSYCHIC">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Psychic damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 37)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Radiant" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_SPELL_RESISTANT_RADIANT">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Radiant damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 37)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+		</rules>
+	</element>
+
+	<element name="Thunder" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_SPELL_RESISTANT_THUNDER">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Thunder damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Spell Subterfuge" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_SPELL_SUBTERFUGE">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Shrouding Spells.</i></b> After you use a slot to cast a spell that takes an action, you can take the Dash and Hide actions together as one Bonus Action. You can do this a number of times equal to the modifier of the ability this feat raised per Long Rest.</p>
+			<p class="indent"><b><i>Sneaky Casting.</i></b> While Invisible from the Hide action, you stay hidden after casting a spell with a Verbal component or making a spell attack, as long as you end the turn behind Three-Quarters or Total Cover.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 38)</i></p>
+		</description>
+		<sheet>
+			<description>After casting an action spell with a slot, Dash and Hide as one Bonus Action (uses per Long Rest equal to the modifier of the ability this feat raised). Verbal spells and spell attacks don’t reveal you if you end the turn behind Three-Quarters or Total Cover. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Spell Subterfuge)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+</elements>

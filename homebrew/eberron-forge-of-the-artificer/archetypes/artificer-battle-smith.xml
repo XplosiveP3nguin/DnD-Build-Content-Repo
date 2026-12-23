@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Battle Smith</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Battle Smith" type="Archetype" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_ARTIFICER_BATTLE_SMITH">
+		<supports>Artificer Subclass</supports>
+		<description>
+			<p class="flavor">Command a Construct Guardian</p>
+			<p>Part guardian and part medic, a Battle Smith patches up people and gear alike, with a Steel Defender of their own making at their side.</p>
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_TOOLS_OF_THE_TRADE" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_BATTLE_SMITH_SPELLS" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_BATTLE_READY" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_STEEL_DEFENDER" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_EXTRA_ATTACK" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_ARCANE_JOLT" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_IMPROVED_DEFENDER" />
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_TOOLS_OF_THE_TRADE" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_BATTLE_SMITH_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_BATTLE_READY" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_STEEL_DEFENDER" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_EXTRA_ATTACK" level="5" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_ARCANE_JOLT" level="9" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_IMPROVED_DEFENDER" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Tools of the Trade" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_TOOLS_OF_THE_TRADE">
+		<description>
+			<p><b><i>Tool Proficiency.</i></b> You are proficient with Smith’s Tools. For any you already had, pick another kind of Artisan’s Tools.</p>
+			<p class="indent"><b><i>Weapon Crafting.</i></b> You craft magic and nonmagical weapons in half the time.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_SMITHS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Battle Smith Spells" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_BATTLE_SMITH_SPELLS">
+		<description>
+			<p>These spells are always prepared for you once you reach the listed Artificer level.</p>
+			<table><thead><tr><td>Artificer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Heroism, Shield</i></td></tr><tr><td>5</td><td><i>Shining Smite, Warding Bond</i></td></tr><tr><td>9</td><td><i>Aura of Vitality, Conjure Barrage</i></td></tr><tr><td>13</td><td><i>Aura of Purity, Fire Shield</i></td></tr><tr><td>17</td><td><i>Banishing Smite, Mass Cure Wounds</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEROISM" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHIELD" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHINING_SMITE" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WARDING_BOND" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_VITALITY" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONJURE_BARRAGE" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_PURITY" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_SHIELD" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANISHING_SMITE" level="17" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MASS_CURE_WOUNDS" level="17" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Battle Ready" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_BATTLE_READY">
+		<description>
+			<p><b><i>Arcane Empowerment.</i></b> You can use Intelligence for the attack and damage rolls of magic weapons.</p>
+			<p class="indent"><b><i>Weapon Knowledge.</i></b> You are proficient with Martial weapons, and any weapon you are proficient with can be your Artificer spellcasting focus.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet alt="Battle Ready">
+			<description>Use Intelligence for attack and damage rolls with magic weapons. Weapons you are proficient with work as your spellcasting focus. [EFA]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Steel Defender" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_STEEL_DEFENDER">
+		<description>
+			<p>You build a Steel Defender with two or four legs and any look you like. It is Friendly to you and your allies, obeys you, and vanishes if you die.</p>
+			<p class="indent"><b><i>In Combat.</i></b> It acts during your turn, moving and using its Reaction freely, but it only Dodges unless you spend a Bonus Action to command something else. If you are Incapacitated, it acts on its own without that limit.</p>
+			<p class="indent"><b><i>Repair or Replace.</i></b> Within an hour of its death, you can take a Magic action to touch it and spend a spell slot, reviving it at full Hit Points after 1 minute. After a Long Rest with Smith’s Tools in hand, you can build a new one, and the old one vanishes.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet alt="Steel Defender">
+			<description>Commanding the defender to do anything but Dodge takes a Bonus Action. Magic action + spell slot within 1 hour of its death: it returns after 1 minute at full HP. Build a new one after a Long Rest. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Steel Defender" supports="ID_EFA_COMPANION_STEEL_DEFENDER" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Extra Attack" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_EXTRA_ATTACK">
+		<description>
+			<p>You can attack twice whenever you take the Attack action on your turn. You can give up one of those attacks to have your Steel Defender use Force-Empowered Rend.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet alt="Extra Attack">
+			<description>You can give up one attack of your Attack action to have your Steel Defender use Force-Empowered Rend. [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Arcane Jolt" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_ARCANE_JOLT">
+		<description>
+			<p>Once per turn when you hit with a magic weapon or your Steel Defender hits, you can add one effect.</p>
+			<p class="indent"><b><i>Destructive Energy.</i></b> The target takes 2d6 more Force damage.</p>
+			<p class="indent"><b><i>Restorative Energy.</i></b> A creature or object you can see within 30 feet of the target regains 2d6 Hit Points.</p>
+			<p class="indent">You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet alt="Arcane Jolt" usage="{{arcane jolt:uses}}/Long Rest">
+			<description>Once per turn when you hit with a magic weapon or your defender hits: deal {{arcane jolt:dice}}d6 extra Force damage, or restore {{arcane jolt:dice}}d6 HP to a creature or object within 30 ft. of the target. [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="arcane jolt:uses" value="1" bonus="base" />
+			<stat name="arcane jolt:uses" value="intelligence:modifier" bonus="base" />
+			<stat name="arcane jolt:dice" value="2" bonus="base" />
+			<stat name="arcane jolt:dice" value="4" bonus="base" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Improved Defender" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_IMPROVED_DEFENDER">
+		<description>
+			<p><b><i>Improved Jolt.</i></b> Arcane Jolt’s damage and healing both become 4d6.</p>
+			<p class="indent"><b><i>Improved Deflection.</i></b> When your Steel Defender uses Deflect Attack, the attacker takes 1d4 + your Intelligence modifier Force damage.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet alt="Improved Defender">
+			<description>When your Steel Defender uses Deflect Attack, the attacker takes 1d4+{{intelligence:modifier}} Force damage. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Steel Defender" type="Companion" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_STEEL_DEFENDER">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 19</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">12 + your Intelligence modifier</set>
+			<set name="hp">5 + five times your Artificer level (Hit Dice: one d8 per Artificer level)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Charmed, Exhaustion, Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 10</set>
+			<set name="languages">Understands the languages you know</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_EFA_COMPANION_TRAIT_STEEL_DEFENDER_STEEL_BOND</set>
+			<set name="actions">ID_EFA_COMPANION_ACTION_STEEL_DEFENDER_FORCE_EMPOWERED_REND,ID_EFA_COMPANION_ACTION_STEEL_DEFENDER_REPAIR_3_DAY</set>
+			<set name="reactions">ID_EFA_COMPANION_REACTION_STEEL_DEFENDER_DEFLECT_ATTACK</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" bonus="base" />
+			<stat name="companion:ac" value="intelligence:modifier" bonus="ability" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:hp:max" value="level:artificer" />
+			<stat name="companion:hp:max" value="level:artificer" />
+			<stat name="companion:hp:max" value="level:artificer" />
+			<stat name="companion:hp:max" value="level:artificer" />
+			<stat name="companion:hp:max" value="level:artificer" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_EFA_COMPANION_TRAIT_STEEL_DEFENDER_STEEL_BOND" />
+		</rules>
+	</element>
+
+	<element name="Steel Bond" type="Companion Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_TRAIT_STEEL_DEFENDER_STEEL_BOND">
+		<compendium display="false" />
+		<description>
+			<p>It adds your Proficiency Bonus to its ability checks and saves.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 19</i></p>
+		</description>
+		<sheet>
+			<description>It adds your Proficiency Bonus to its ability checks and saves. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Force-Empowered Rend" type="Companion Action" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_ACTION_STEEL_DEFENDER_FORCE_EMPOWERED_REND">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee Attack Roll:</i> your spell attack modifier, reach 5 ft. <i>Hit:</i> 1d8 + 2 + your Intelligence modifier Force damage.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 19</i></p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d8 + 2 + your Intelligence modifier Force damage. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Repair (3/Day)" type="Companion Action" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_ACTION_STEEL_DEFENDER_REPAIR_3_DAY">
+		<compendium display="false" />
+		<description>
+			<p>The defender, or a Construct or object it can see within 5 feet, regains 2d8 + your Intelligence modifier Hit Points.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 19</i></p>
+		</description>
+		<sheet>
+			<description>The defender, or a Construct or object it can see within 5 feet, regains 2d8 + your Intelligence modifier Hit Points. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Deflect Attack" type="Companion Reaction" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_REACTION_STEEL_DEFENDER_DEFLECT_ATTACK">
+		<compendium display="false" />
+		<description>
+			<p>When a creature it can see within 5 feet attacks someone other than the defender, that attack roll has Disadvantage.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 19</i></p>
+		</description>
+		<sheet>
+			<description>When a creature it can see within 5 feet attacks someone other than the defender, that attack roll has Disadvantage. [EFA]</description>
+		</sheet>
+	</element>
+</elements>

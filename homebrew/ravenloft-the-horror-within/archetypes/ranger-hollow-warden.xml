@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Hollow Warden</name>
+		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Hollow Warden" type="Archetype" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_RANGER_HOLLOW_WARDEN">
+		<supports>Ranger Subclass</supports>
+		<description>
+			<p class="flavor">Draw on the Might of Ancient Wild Terrors</p>
+			<p>Something old and hungry lives in the lonely places, and Hollow Wardens have made peace with it. They borrow its strength, and its shape, to guard the wild from intruders.</p>
+			<div element="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_HOLLOW_WARDEN_SPELLS" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_WRATH_OF_THE_WILD" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_HUNGERING_MIGHT" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_ROT_AND_VIOLENCE" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_ANCIENT_MIGHT" />
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_HOLLOW_WARDEN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_WRATH_OF_THE_WILD" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_HUNGERING_MIGHT" level="7" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_ROT_AND_VIOLENCE" level="11" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_ANCIENT_MIGHT" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hollow Warden Spells" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_HOLLOW_WARDEN_SPELLS">
+		<description>
+			<p>These spells are always prepared for you from the listed Ranger level.</p>
+			<table><thead><tr><td>Ranger Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Wrathful Smite</i></td></tr><tr><td>5</td><td><i>Alter Self</i></td></tr><tr><td>9</td><td><i>Phantom Steed</i></td></tr><tr><td>13</td><td><i>Dominate Beast</i></td></tr><tr><td>17</td><td><i>Steel Wind Strike</i></td></tr></table>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WRATHFUL_SMITE" level="3" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ALTER_SELF" level="5" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PHANTOM_STEED" level="9" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_BEAST" level="13" spellcasting="Ranger" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STEEL_WIND_STRIKE" level="17" spellcasting="Ranger" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Wrath of the Wild" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_WRATH_OF_THE_WILD">
+		<description>
+			<p>As a Bonus Action, spend a use of Favored Enemy to take on a ghastly form, perhaps with gory antlers, rotting fangs, or a writhing shadow. It lasts 1 minute, or until you are Incapacitated, die, or drop it (no action).</p>
+			<p class="indent"><b><i>Ancient Armor.</i></b> You have a +1 bonus to AC, or +2 from Ranger level 11.</p>
+			<p class="indent"><b><i>Prowling Retribution.</i></b> Right after a creature you can see within 5 feet damages you or an ally, you can make an Opportunity Attack against it.</p>
+			<p class="indent"><b><i>Unnerving Aura.</i></b> On transforming, and as each of your later turns starts, creatures of your choice in a 10-foot Emanation make a Wisdom save against your spell save DC. A creature that fails is Frightened until your next turn starts.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet alt="Wrath of the Wild" action="Bonus Action" usage="Favored Enemy">
+			<description>Transform for 1 minute: +1 AC. When a creature you can see within 5 ft. damages you or an ally, you can make an Opportunity Attack against it. When you transform and at the start of your turns, creatures of your choice within 10 ft. make a DC {{ranger:spellcasting:dc}} Wisdom save or are Frightened until your next turn. [RHW]</description>
+			<description level="11">Transform for 1 minute: +2 AC. When a creature you can see within 5 ft. damages you or an ally, you can make an Opportunity Attack against it. When you transform and at the start of your turns, creatures of your choice within 10 ft. make a DC {{ranger:spellcasting:dc}} Wisdom save or are Frightened and can’t regain HP or take Reactions until your next turn. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Hungering Might" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_HUNGERING_MIGHT">
+		<description>
+			<p>Add your Wisdom modifier (minimum +1) to your Constitution saves.</p>
+			<p class="indent">Also, once per turn while transformed by Wrath of the Wild, hitting a creature with an attack roll when you are Bloodied restores 1d10 + your Wisdom modifier Hit Points to you.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet alt="Hungering Might">
+			<description>Once per turn while transformed and Bloodied, regain 1d10+{{wisdom:modifier}} HP when you hit a creature with an attack roll. [RHW]</description>
+		</sheet>
+		<rules>
+			<stat name="hungering might:save" value="1" bonus="base" />
+			<stat name="hungering might:save" value="wisdom:modifier" bonus="base" />
+			<stat name="constitution:save:misc" value="hungering might:save" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Rot and Violence" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_ROT_AND_VIOLENCE">
+		<description>
+			<p>Your Wrath of the Wild form improves.</p>
+			<p class="indent"><b><i>Menacing Aura.</i></b> A creature that fails its save against Unnerving Aura also can’t take Reactions or regain Hit Points until your next turn starts.</p>
+			<p class="indent"><b><i>Strangling Roots.</i></b> When you hit a creature with a weapon, you can use the Sap or Slow mastery property on top of another mastery property you are using with that weapon.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet alt="Rot and Violence">
+			<description>While transformed, when you hit with a weapon you can apply the Sap or Slow mastery property in addition to another mastery property you’re using. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Ancient Might" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_RANGER_HOLLOW_WARDEN_ANCIENT_MIGHT">
+		<description>
+			<p><b><i>Ominous Strikes.</i></b> Your attack rolls that hit a Frightened creature deal extra damage equal to your Wisdom modifier.</p>
+			<p class="indent"><b><i>Persistent Wrath.</i></b> If you drop to 0 Hit Points while transformed by Wrath of the Wild and aren’t killed outright, your Hit Points can become twice your Ranger level instead. You can do this once per Long Rest, or again by spending a level 4+ spell slot (no action).</p>
+			<p class="indent"><b><i>Timeless.</i></b> You are immune to the Exhaustion condition.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet alt="Ancient Might" usage="1/Long Rest or level 4+ slot">
+			<description>Hits against Frightened creatures deal {{wisdom:modifier}} extra damage. If you drop to 0 HP while transformed, your HP becomes {{persistent wrath:hp}} instead. You are immune to Exhaustion. [RHW]</description>
+		</sheet>
+		<rules>
+			<stat name="persistent wrath:hp" value="level:ranger" />
+			<stat name="persistent wrath:hp" value="level:ranger" />
+		</rules>
+	</element>
+</elements>

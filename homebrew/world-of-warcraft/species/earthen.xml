@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Earthen</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Earthen" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_EARTHEN">
+		<description>
+			<p>The titans made the earthen from living stone to shape the world, and dwarves descend from those who became flesh. Crystals jut from their Azerite-infused bodies, and minerals serve them as hair and food.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 120 feet.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 4–5 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> None</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_EARTHEN_AZERITE_SURGE" />
+			<div element="ID_DWOW_RACIAL_TRAIT_EARTHEN_EARTHEN_RESILIENCE" />
+			<div element="ID_DWOW_RACIAL_TRAIT_EARTHEN_INGEST_MINERALS" />
+			<div element="ID_DWOW_RACIAL_TRAIT_EARTHEN_QUIET_CONTEMPLATION" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 75</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Earthen)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Earthen)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Earthen)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Earthen)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_EARTHEN_AZERITE_SURGE" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_EARTHEN_EARTHEN_RESILIENCE" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_EARTHEN_INGEST_MINERALS" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_EARTHEN_QUIET_CONTEMPLATION" />
+		</rules>
+	</element>
+
+	<element name="Azerite Surge" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_EARTHEN_AZERITE_SURGE">
+		<description>
+			<p>When you take the Attack action on your turn, you can swap one attack for a 15-foot Cone of Azerite energy. Creatures you choose in it regain 1d10 Hit Points. The others make a Dexterity save (DC 8 + your Constitution modifier + your Proficiency Bonus), taking 1d10 Radiant damage on a failure or half as much on a success. The healing and damage both become 2d10 at character level 5, 3d10 at level 11, and 4d10 at level 17.</p>
+			<p class="indent">You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 75</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Replace one attack of the Attack action with a 15-ft. Cone: creatures you choose regain {{azerite surge:dice}}d10 HP; others make a DC {{azerite surge:dc}} Dex save, {{azerite surge:dice}}d10 Radiant or half. [DWOW]</description>
+		</sheet>
+		<rules>
+			<stat name="azerite surge:dice" value="1" bonus="base" level="1" />
+			<stat name="azerite surge:dice" value="2" bonus="base" level="5" />
+			<stat name="azerite surge:dice" value="3" bonus="base" level="11" />
+			<stat name="azerite surge:dice" value="4" bonus="base" level="17" />
+			<stat name="azerite surge:dc" value="8" bonus="base" />
+			<stat name="azerite surge:dc" value="proficiency" bonus="proficiency" />
+			<stat name="azerite surge:dc" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Earthen Resilience" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_EARTHEN_EARTHEN_RESILIENCE">
+		<description>
+			<p>You have Resistance to Poison damage and Advantage on saves to avoid or end the Poisoned condition.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 75</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves to avoid or end the Poisoned condition. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Ingest Minerals" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_EARTHEN_INGEST_MINERALS">
+		<description>
+			<p>Malnutrition doesn’t give you Exhaustion.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 75</i></p>
+		</description>
+		<sheet>
+			<description>Malnutrition doesn’t give you Exhaustion. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Quiet Contemplation" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_EARTHEN_QUIET_CONTEMPLATION">
+		<description>
+			<p>When you finish a Short Rest and spend Hit Point Dice, you regain 1 more Hit Point per die.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 75</i></p>
+		</description>
+		<sheet>
+			<description>When you finish a Short Rest and spend Hit Point Dice, you regain 1 more Hit Point per die. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

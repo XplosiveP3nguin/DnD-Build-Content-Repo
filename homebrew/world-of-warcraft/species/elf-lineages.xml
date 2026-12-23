@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Azeroth Elven Lineages</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Blood Elf" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_BLOOD_ELF">
+		<supports>Elven Lineage 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>Most of the high elves took this name after the Scourge ruined Quel’Thalas, and later joined the Horde. Your Renown Score with Silvermoon City (Horde) starts at 3.</p>
+			<p class="indent"><b><i>Level 1.</i></b> You know <i>Prestidigitation</i>. After each Long Rest, you can swap that cantrip for another Wizard cantrip.</p>
+			<p class="indent"><b><i>Level 3.</i></b> You always have <i>Detect Magic</i> prepared.</p>
+			<p class="indent"><b><i>Level 5.</i></b> You always have <i>Arcane Vigor</i> prepared.</p>
+			<p class="indent">You can cast each of these two spells once per Long Rest without a slot, or with any suitable slots you have.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Spellcasting Ability (Elven Lineage)" supports="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_BLOOD_ELF_INTELLIGENCE|ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_BLOOD_ELF_WISDOM|ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_BLOOD_ELF_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_BLOOD_ELF_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Blood Elf)">
+			<description>You know a Wizard cantrip, which you can swap after each Long Rest. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know a Wizard cantrip, which you can swap after each Long Rest. Cast Detect Magic once per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know a Wizard cantrip, which you can swap after each Long Rest. Cast Detect Magic and Arcane Vigor once each per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Wizard Cantrip (Blood Elf)" supports="Wizard,0" default="ID_WOTC_PHB24_SPELL_PRESTIDIGITATION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_MAGIC" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_VIGOR" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_BLOOD_ELF_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Blood Elf)">
+			<description>You know a Wizard cantrip, which you can swap after each Long Rest. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know a Wizard cantrip, which you can swap after each Long Rest. Cast Detect Magic once per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know a Wizard cantrip, which you can swap after each Long Rest. Cast Detect Magic and Arcane Vigor once each per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Wizard Cantrip (Blood Elf)" supports="Wizard,0" default="ID_WOTC_PHB24_SPELL_PRESTIDIGITATION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_MAGIC" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_VIGOR" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_BLOOD_ELF_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Blood Elf)">
+			<description>You know a Wizard cantrip, which you can swap after each Long Rest. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know a Wizard cantrip, which you can swap after each Long Rest. Cast Detect Magic once per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know a Wizard cantrip, which you can swap after each Long Rest. Cast Detect Magic and Arcane Vigor once each per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Wizard Cantrip (Blood Elf)" supports="Wizard,0" default="ID_WOTC_PHB24_SPELL_PRESTIDIGITATION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_MAGIC" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_VIGOR" level="5" />
+		</rules>
+	</element>
+
+	<element name="Night Elf" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHT_ELF">
+		<supports>Elven Lineage 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>The night elves, or kaldorei, long guarded the forests and World Trees of Kalimdor. Your Renown Score with Darnassus (Alliance) starts at 3.</p>
+			<p class="indent"><b><i>Level 1.</i></b> You are proficient in Stealth, and you can Hide as a Bonus Action while in Dim Light or Darkness.</p>
+			<p class="indent"><b><i>Level 3.</i></b> You always have <i>Longstrider</i> prepared.</p>
+			<p class="indent"><b><i>Level 5.</i></b> You always have <i>Pass without Trace</i> prepared.</p>
+			<p class="indent">You can cast each of these two spells once per Long Rest without a slot, or with any suitable slots you have.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<select type="Racial Trait" name="Spellcasting Ability (Elven Lineage)" supports="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHT_ELF_INTELLIGENCE|ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHT_ELF_WISDOM|ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHT_ELF_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHT_ELF_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Night Elf)">
+			<description>You can Hide as a Bonus Action while in Dim Light or Darkness. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You can Hide as a Bonus Action while in Dim Light or Darkness. Cast Longstrider once per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You can Hide as a Bonus Action while in Dim Light or Darkness. Cast Longstrider and Pass without Trace once each per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LONGSTRIDER" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASS_WITHOUT_TRACE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHT_ELF_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Night Elf)">
+			<description>You can Hide as a Bonus Action while in Dim Light or Darkness. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You can Hide as a Bonus Action while in Dim Light or Darkness. Cast Longstrider once per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You can Hide as a Bonus Action while in Dim Light or Darkness. Cast Longstrider and Pass without Trace once each per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LONGSTRIDER" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASS_WITHOUT_TRACE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHT_ELF_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Night Elf)">
+			<description>You can Hide as a Bonus Action while in Dim Light or Darkness. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You can Hide as a Bonus Action while in Dim Light or Darkness. Cast Longstrider once per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You can Hide as a Bonus Action while in Dim Light or Darkness. Cast Longstrider and Pass without Trace once each per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LONGSTRIDER" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASS_WITHOUT_TRACE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Nightborne" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHTBORNE">
+		<supports>Elven Lineage 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>The nightborne lived for ages in the sealed city of Suramar, changed by a magical fount called the Nightwell. Your Renown Score with Silvermoon City (Horde) starts at 3.</p>
+			<p class="indent"><b><i>Level 1.</i></b> Your Darkvision reaches 120 feet, and you know <i>Arcane Pulse</i>.</p>
+			<p class="indent"><b><i>Level 3.</i></b> You always have <i>Faerie Fire</i> prepared.</p>
+			<p class="indent"><b><i>Level 5.</i></b> You always have <i>Darkness</i> prepared.</p>
+			<p class="indent">You can cast each of these two spells once per Long Rest without a slot, or with any suitable slots you have.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+			<select type="Racial Trait" name="Spellcasting Ability (Elven Lineage)" supports="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHTBORNE_INTELLIGENCE|ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHTBORNE_WISDOM|ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHTBORNE_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHTBORNE_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Nightborne)">
+			<description>You know Arcane Pulse. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Arcane Pulse. Cast Faerie Fire once per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Arcane Pulse. Cast Faerie Fire and Darkness once each per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_DWOW_SPELL_ARCANE_PULSE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHTBORNE_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Nightborne)">
+			<description>You know Arcane Pulse. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Arcane Pulse. Cast Faerie Fire once per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Arcane Pulse. Cast Faerie Fire and Darkness once each per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_DWOW_SPELL_ARCANE_PULSE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_NIGHTBORNE_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Nightborne)">
+			<description>You know Arcane Pulse. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Arcane Pulse. Cast Faerie Fire once per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Arcane Pulse. Cast Faerie Fire and Darkness once each per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_DWOW_SPELL_ARCANE_PULSE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" level="5" />
+		</rules>
+	</element>
+
+	<element name="Void Elf" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_VOID_ELF">
+		<supports>Elven Lineage 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>Blood elf scholars banished for studying the Void were transformed by it. Your Renown Score with Darnassus (Alliance) starts at 3.</p>
+			<p class="indent"><b><i>Level 1.</i></b> Your Darkvision reaches 120 feet, and you know <i>Mind Sliver</i>.</p>
+			<p class="indent"><b><i>Level 3.</i></b> You always have <i>Entropic Embrace</i> prepared.</p>
+			<p class="indent"><b><i>Level 5.</i></b> You always have <i>Misty Step</i> prepared.</p>
+			<p class="indent">You can cast each of these two spells once per Long Rest without a slot, or with any suitable slots you have.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+			<select type="Racial Trait" name="Spellcasting Ability (Elven Lineage)" supports="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_VOID_ELF_INTELLIGENCE|ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_VOID_ELF_WISDOM|ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_VOID_ELF_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_VOID_ELF_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Void Elf)">
+			<description>You know Mind Sliver. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Mind Sliver. Cast Entropic Embrace once per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Mind Sliver. Cast Entropic Embrace and Misty Step once each per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIND_SLIVER" />
+			<grant type="Spell" id="ID_DWOW_SPELL_ENTROPIC_EMBRACE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISTY_STEP" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_VOID_ELF_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Void Elf)">
+			<description>You know Mind Sliver. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Mind Sliver. Cast Entropic Embrace once per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Mind Sliver. Cast Entropic Embrace and Misty Step once each per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIND_SLIVER" />
+			<grant type="Spell" id="ID_DWOW_SPELL_ENTROPIC_EMBRACE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISTY_STEP" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_VOID_ELF_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Void Elf)">
+			<description>You know Mind Sliver. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Mind Sliver. Cast Entropic Embrace once per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Mind Sliver. Cast Entropic Embrace and Misty Step once each per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIND_SLIVER" />
+			<grant type="Spell" id="ID_DWOW_SPELL_ENTROPIC_EMBRACE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISTY_STEP" level="5" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Equipment</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Bright Fungal Cloak" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_BRIGHT_FUNGAL_CLOAK">
+		<description>
+			<p>As a Bonus Action while wearing this cloak, furl or unfurl it. Unfurled, it sheds Bright Light for 5 feet and Dim Light 5 feet beyond that. The pound of fungus sewn into it is edible, and once it is eaten, the cloak is just Traveler’s Clothes.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 132</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">25</set>
+			<set name="weight" lb="4">4 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Desert Clothing" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_DESERT_CLOTHING">
+		<description>
+			<p>While wearing this without Medium or Heavy armor, you automatically succeed on saves against extreme heat.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 133</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">10</set>
+			<set name="weight" lb="4">4 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Devil Mask" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_DEVIL_MASK">
+		<description>
+			<p>While you wear this fiendish mask, others have Disadvantage on Intelligence (Investigation) and Wisdom (Insight) checks to work out who you are or what you intend.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 133</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">25</set>
+			<set name="weight" lb="0">—</set>
+		</setters>
+	</element>
+
+	<element name="Garb of Light and Shadow" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_GARB_OF_LIGHT_AND_SHADOW">
+		<description>
+			<p>This outfit suits one Domain of Delight, such as the Gloaming Court or Summer Court. While wearing it, you have Advantage on ability checks to influence Fey of that domain.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 133</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="6">6 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Genie Robe" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_GENIE_ROBE">
+		<description>
+			<p>This robe is styled for the Elemental Plane of Air, Earth, Fire, or Water. While wearing it, you have Advantage on ability checks to influence Elementals of that plane.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 133</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="6">6 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Locking Spellbook" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_LOCKING_SPELLBOOK">
+		<description>
+			<p>This 100-page leather book works as a Spellbook and has a lock and key. As a Utilize action, a creature with Thieves’ Tools can try to pick the lock with a DC 15 Dexterity (Sleight of Hand) check.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 133</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">35</set>
+			<set name="weight" lb="3">3 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Monster Camouflage" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_MONSTER_CAMOUFLAGE">
+		<description>
+			<p>This suit makes you look like a Beast or Monstrosity, such as an owlbear. Seeing through it takes the Study action and a DC 10 Intelligence (Investigation or Nature) check. The check has Advantage within 30 feet and succeeds automatically if you do something the monster couldn’t.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 133</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="6">6 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Warm Fungal Clothing" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_WARM_FUNGAL_CLOTHING">
+		<description>
+			<p>While wearing this, you automatically succeed on saves against extreme cold. The pound of fungus sewn into it is edible, and once it is eaten, this is just Traveler’s Clothes.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 133</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">15</set>
+			<set name="weight" lb="4">4 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Winter Camouflage" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_WINTER_CAMOUFLAGE">
+		<description>
+			<p>While you wear this in a suitable environment, you have Advantage on Dexterity (Stealth) checks.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 134</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="4">4 lb.</set>
+		</setters>
+	</element>
+
+	<element name="Axe Beak" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_AXE_BEAK">
+		<description>
+			<p>A sturdy riding and sled bird with a carrying capacity of 210 lb. It uses the Axe Beak stat block in the <i>Monster Manual</i>.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 134</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+		</setters>
+	</element>
+
+	<element name="Flying Snake" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_FLYING_SNAKE">
+		<description>
+			<p>A tame pet trained to carry messages, with a carrying capacity of 60 lb. It uses the Flying Snake stat block in the <i>Monster Manual</i>.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 134</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">25</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+		</setters>
+	</element>
+
+	<element name="Sled Dog" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_SLED_DOG">
+		<description>
+			<p>This dog uses the Wolf stat block in the <i>Monster Manual</i> and has a carrying capacity of 210 lb. If it pulls a sled alone for 1 hour, it must take a Short Rest or gain 1 Exhaustion level.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 134</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+		</setters>
+	</element>
+
+	<element name="Covered Wagon" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_COVERED_WAGON">
+		<description>
+			<p>A Wagon with a tough canvas cover. Creatures riding inside have Three-Quarters Cover.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 135</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">250</set>
+			<set name="weight" lb="1300">1,300 lb.</set>
+			<set name="type">Vehicle</set>
+		</setters>
+	</element>
+
+	<element name="Bandore" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_BANDORE">
+		<description>
+			<p>A stringed Musical Instrument popular across Faerûn.</p>
+			<p class="indent"><b><i>Ability:</i></b> Charisma</p>
+			<p class="indent"><b><i>Utilize:</i></b> Play a known tune (DC 10), or improvise a song (DC 15)</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 135</i></p>
+		</description>
+		<setters>
+			<set name="category">Musical Instruments</set>
+			<set name="cost" currency="gp">65</set>
+			<set name="weight" lb="3">3 lb.</set>
+			<set name="slot">onehand</set>
+			<set name="type">Tool</set>
+			<set name="proficiency">ID_FRHF_PROFICIENCY_TOOL_PROFICIENCY_BANDORE</set>
+		</setters>
+	</element>
+
+	<element name="Cittern" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_CITTERN">
+		<description>
+			<p>A stringed Musical Instrument popular across Faerûn.</p>
+			<p class="indent"><b><i>Ability:</i></b> Charisma</p>
+			<p class="indent"><b><i>Utilize:</i></b> Play a known tune (DC 10), or improvise a song (DC 15)</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 135</i></p>
+		</description>
+		<setters>
+			<set name="category">Musical Instruments</set>
+			<set name="cost" currency="gp">65</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="slot">onehand</set>
+			<set name="type">Tool</set>
+			<set name="proficiency">ID_FRHF_PROFICIENCY_TOOL_PROFICIENCY_CITTERN</set>
+		</setters>
+	</element>
+
+	<element name="Yarting" type="Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ITEM_YARTING">
+		<description>
+			<p>A stringed Musical Instrument popular across Faerûn.</p>
+			<p class="indent"><b><i>Ability:</i></b> Charisma</p>
+			<p class="indent"><b><i>Utilize:</i></b> Play a known tune (DC 10), or improvise a song (DC 15)</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 135</i></p>
+		</description>
+		<setters>
+			<set name="category">Musical Instruments</set>
+			<set name="cost" currency="gp">40</set>
+			<set name="weight" lb="2">2 lb.</set>
+			<set name="slot">onehand</set>
+			<set name="type">Tool</set>
+			<set name="proficiency">ID_SCAG_PROFICIENCY_TOOL_PROFICIENCY_YARTING</set>
+		</setters>
+	</element>
+</elements>

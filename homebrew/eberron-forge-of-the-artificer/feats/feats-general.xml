@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>General Feats</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Greater Aberrant Mark" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_ABERRANT_MARK">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_ABERRANT_DRAGONMARK)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Aberrant Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Aberrant Dragonmark Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Constitution by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Fortitude.</i></b> Aberrant Fortitude now adds 1d6 and recharges on a Short or Long Rest.</p>
+			<p class="indent"><b><i>Mark of Inspiration.</i></b> When you cast a cantrip, you can spend and roll one or two Hit Dice. You gain Temporary Hit Points equal to the total + your Constitution modifier, and another creature of your choice within 30 feet takes Force damage equal to the total. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 43</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>When you cast a cantrip, spend 1 or 2 Hit Dice: gain the total + {{constitution:modifier}} Temporary HP, and another creature within 30 ft. takes that total as Force damage. Aberrant Fortitude adds 1d6 and recharges on a Short Rest. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Aberrant Mark)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Detection" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_DETECTION">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_DETECTION)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Detection Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Detection Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Deductive Intuition now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Shared Detection.</i></b> When you cast <i>See Invisibility</i> with your mark instead of a slot, a creature you can see within 30 feet can share its benefits.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Deductive Intuition adds 1d6 instead of 1d4. See Invisibility cast without a slot also benefits a creature within 30 ft. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Detection)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Finding" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_FINDING">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_FINDING)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Finding Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Finding Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Hunter’s Intuition now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Finding.</i></b> When you cast <i>Hunter’s Mark</i> with your mark instead of a slot, its range doubles, and you can stop the target from benefiting from the Invisible condition while it lasts.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Hunter’s Intuition adds 1d6 instead of 1d4. Hunter’s Mark cast without a slot has double range and can deny the target the Invisible condition. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Finding)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Handling" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_HANDLING">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_HANDLING)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Handling Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Handling Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Wild Intuition now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Handling.</i></b> While you are mounted, right after you hit a target within 5 feet of your mount in melee, the mount can take a Reaction to move up to its Speed or make one attack.</p>
+			<p class="indent"><b><i>Subdue Animal.</i></b> As a Magic action, a Beast or Monstrosity you can see within 30 feet must succeed on a Wisdom save (DC 8 + your Wisdom modifier + your Proficiency Bonus) or be Frightened until the start of your next turn. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 43-44</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Wild Intuition adds 1d6 instead of 1d4. After you hit a target within 5 ft. of your mount in melee, it can use its Reaction to move or make one attack. Magic action: a Beast or Monstrosity within 30 ft. makes a Wis save (DC 8 + PB + Wis modifier) or is Frightened until your next turn. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Handling)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Healing" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_HEALING">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_HEALING)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Healing Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Healing Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Medical Intuition now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Healing.</i></b> Your mark now lets you cast <i>Cure Wounds</i> without a slot a number of times equal to your Proficiency Bonus per Long Rest. Whenever you cast <i>Cure Wounds</i>, 1s and 2s on its healing dice count as 3s.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 44</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Medical Intuition adds 1d6 instead of 1d4. Cast Cure Wounds without a slot. 1s and 2s on its healing dice count as 3s. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Healing)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Hospitality" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_HOSPITALITY">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_HOSPITALITY)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Hospitality Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Hospitality Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Ever Hospitable now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Inspired Hospitality.</i></b> Once per Long Rest when you cast <i>Purify Food and Drink</i>, you can refresh creatures of your choice within 30 feet instead of its usual effect. Each loses 1 Exhaustion level and gains Temporary Hit Points equal to your Proficiency Bonus + your Intelligence, Wisdom, or Charisma modifier (chosen when you take this feat).</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 44</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Ever Hospitable adds 1d6 instead of 1d4. Purify Food and Drink can instead remove 1 Exhaustion level from creatures within 30 ft. and give them PB + modifier Temporary HP. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Hospitality)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Making" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_MAKING">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_MAKING)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Making Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Making Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Artisan’s Intuition now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Making.</i></b> When you cast <i>Magic Weapon</i> with your mark instead of a slot, it counts as a level 3 casting.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 44</i></p>
+		</description>
+		<sheet>
+			<description>Artisan’s Intuition adds 1d6 instead of 1d4. Magic Weapon cast without a slot is cast at level 3. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Making)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Passage" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_PASSAGE">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_PASSAGE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Passage Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Passage Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Intuitive Motion now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Inspired Passage.</i></b> When you cast <i>Misty Step</i> with your mark instead of a slot, choose up to two willing creatures you can see within 30 feet before you go. Each can take a Reaction to teleport up to 30 feet to a free space it can see.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 44</i></p>
+		</description>
+		<sheet>
+			<description>Intuitive Motion adds 1d6 instead of 1d4. Misty Step cast without a slot lets up to two willing creatures within 30 ft. use a Reaction to teleport 30 ft. too. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Passage)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Scribing" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_SCRIBING">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_SCRIBING)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Scribing Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Scribing Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Gifted Scribe now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Inspired Scribing.</i></b> Once per Long Rest when you cast <i>Comprehend Languages</i>, you can include up to three willing creatures you can see within 50 feet. While it lasts, all of you can also speak telepathically within 1 mile of each other.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 44</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Gifted Scribe adds 1d6 instead of 1d4. Comprehend Languages can include up to three willing creatures within 50 ft., who share telepathy within 1 mile. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Scribing)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Sentinel" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_SENTINEL">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_SENTINEL)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Sentinel Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Sentinel Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Sentinel’s Intuition now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Sentinel.</i></b> When you use Vigilant Guardian, you can also attack once with a weapon or Unarmed Strike as part of the Reaction.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 44</i></p>
+		</description>
+		<sheet>
+			<description>Sentinel’s Intuition adds 1d6 instead of 1d4. Vigilant Guardian includes one weapon attack or Unarmed Strike. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Sentinel)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Shadow" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_SHADOW">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_SHADOW)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Shadow Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Shadow Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Cunning Intuition now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Shadow.</i></b> When you cast <i>Invisibility</i> with your mark instead of a slot, it counts as a level 3 casting.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Cunning Intuition adds 1d6 instead of 1d4. Invisibility cast without a slot is cast at level 3. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Shadow)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Storm" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_STORM">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_STORM)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Storm Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Storm Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Windwright’s Intuition now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Storm.</i></b> When you cast <i>Gust of Wind</i> with your mark instead of a slot, you also have a Fly Speed of 60 feet while it lasts.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 45</i></p>
+		</description>
+		<sheet>
+			<description>Windwright’s Intuition adds 1d6 instead of 1d4. Gust of Wind cast without a slot also gives you a Fly Speed of 60 ft. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Storm)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Greater Mark of Warding" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_GREATER_MARK_OF_WARDING">
+		<supports>General</supports>
+		<requirements>([character:4],ID_EFA_FEAT_MARK_OF_WARDING)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Mark of Warding Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Mark of Warding Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Improved Intuition.</i></b> Warder’s Intuition now adds 1d6 instead of 1d4.</p>
+			<p class="indent"><b><i>Improved Warding.</i></b> When a creature makes an attack roll against you or a creature you can see within 30 feet, you can take a Reaction to impose Disadvantage on it. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 45</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Warder’s Intuition adds 1d6 instead of 1d4. Reaction: impose Disadvantage on an attack roll against you or a creature you can see within 30 ft. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Greater Mark of Warding)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Potent Dragonmark" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_POTENT_DRAGONMARK">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Any Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Any Dragonmark Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise the ability your Dragonmark feat uses for spellcasting by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Dragonmark Preparation.</i></b> The spells on your Spells of the Mark list, if you have one, are always prepared.</p>
+			<p class="indent"><b><i>Dragonmark Spellcasting.</i></b> You have one extra spell slot, of a level equal to half your level (round up, maximum 5), that you regain on a Short or Long Rest. It can only cast spells you have from your Dragonmark feat or this one.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 45</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>One extra spell slot (level = half your level, rounded up, maximum 5), only for your Dragonmark spells. Regained on a Short or Long Rest. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Potent Dragonmark)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" requirements="ID_EFA_FEAT_MARK_OF_DETECTION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_IDENTIFY" requirements="ID_EFA_FEAT_MARK_OF_DETECTION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" requirements="ID_EFA_FEAT_MARK_OF_DETECTION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_TRAPS" requirements="ID_EFA_FEAT_MARK_OF_DETECTION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE" requirements="ID_EFA_FEAT_MARK_OF_DETECTION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_NONDETECTION" requirements="ID_EFA_FEAT_MARK_OF_DETECTION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_EYE" requirements="ID_EFA_FEAT_MARK_OF_DETECTION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIVINATION" requirements="ID_EFA_FEAT_MARK_OF_DETECTION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEGEND_LORE" requirements="ID_EFA_FEAT_MARK_OF_DETECTION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" requirements="ID_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LONGSTRIDER" requirements="ID_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_ANIMALS_OR_PLANTS" requirements="ID_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIND_SPIKE" requirements="ID_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE" requirements="ID_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_PLANTS" requirements="ID_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIVINATION" requirements="ID_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" requirements="ID_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMUNE_WITH_NATURE" requirements="ID_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" requirements="ID_EFA_FEAT_MARK_OF_HANDLING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" requirements="ID_EFA_FEAT_MARK_OF_HANDLING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BEAST_SENSE" requirements="ID_EFA_FEAT_MARK_OF_HANDLING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CALM_EMOTIONS" requirements="ID_EFA_FEAT_MARK_OF_HANDLING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BEACON_OF_HOPE" requirements="ID_EFA_FEAT_MARK_OF_HANDLING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONJURE_ANIMALS" requirements="ID_EFA_FEAT_MARK_OF_HANDLING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_LIFE" requirements="ID_EFA_FEAT_MARK_OF_HANDLING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_BEAST" requirements="ID_EFA_FEAT_MARK_OF_HANDLING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AWAKEN" requirements="ID_EFA_FEAT_MARK_OF_HANDLING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FALSE_LIFE" requirements="ID_EFA_FEAT_MARK_OF_HEALING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEALING_WORD" requirements="ID_EFA_FEAT_MARK_OF_HEALING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_VIGOR" requirements="ID_EFA_FEAT_MARK_OF_HEALING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PRAYER_OF_HEALING" requirements="ID_EFA_FEAT_MARK_OF_HEALING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_VITALITY" requirements="ID_EFA_FEAT_MARK_OF_HEALING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MASS_HEALING_WORD" requirements="ID_EFA_FEAT_MARK_OF_HEALING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_LIFE" requirements="ID_EFA_FEAT_MARK_OF_HEALING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_PURITY" requirements="ID_EFA_FEAT_MARK_OF_HEALING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_RESTORATION" requirements="ID_EFA_FEAT_MARK_OF_HEALING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GOODBERRY" requirements="ID_EFA_FEAT_MARK_OF_HOSPITALITY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SLEEP" requirements="ID_EFA_FEAT_MARK_OF_HOSPITALITY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AID" requirements="ID_EFA_FEAT_MARK_OF_HOSPITALITY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENHANCE_ABILITY" requirements="ID_EFA_FEAT_MARK_OF_HOSPITALITY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CREATE_FOOD_AND_WATER" requirements="ID_EFA_FEAT_MARK_OF_HOSPITALITY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEOMUNDS_TINY_HUT" requirements="ID_EFA_FEAT_MARK_OF_HOSPITALITY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_PURITY" requirements="ID_EFA_FEAT_MARK_OF_HOSPITALITY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MORDENKAINENS_PRIVATE_SANCTUM" requirements="ID_EFA_FEAT_MARK_OF_HOSPITALITY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HALLOW" requirements="ID_EFA_FEAT_MARK_OF_HOSPITALITY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_IDENTIFY" requirements="ID_EFA_FEAT_MARK_OF_MAKING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TENSERS_FLOATING_DISK" requirements="ID_EFA_FEAT_MARK_OF_MAKING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTINUAL_FLAME" requirements="ID_EFA_FEAT_MARK_OF_MAKING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIRITUAL_WEAPON" requirements="ID_EFA_FEAT_MARK_OF_MAKING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONJURE_BARRAGE" requirements="ID_EFA_FEAT_MARK_OF_MAKING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ELEMENTAL_WEAPON" requirements="ID_EFA_FEAT_MARK_OF_MAKING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FABRICATE" requirements="ID_EFA_FEAT_MARK_OF_MAKING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STONE_SHAPE" requirements="ID_EFA_FEAT_MARK_OF_MAKING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CREATION" requirements="ID_EFA_FEAT_MARK_OF_MAKING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_EXPEDITIOUS_RETREAT" requirements="ID_EFA_FEAT_MARK_OF_PASSAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_JUMP" requirements="ID_EFA_FEAT_MARK_OF_PASSAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_STEED" requirements="ID_EFA_FEAT_MARK_OF_PASSAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASS_WITHOUT_TRACE" requirements="ID_EFA_FEAT_MARK_OF_PASSAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLINK" requirements="ID_EFA_FEAT_MARK_OF_PASSAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PHANTOM_STEED" requirements="ID_EFA_FEAT_MARK_OF_PASSAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIMENSION_DOOR" requirements="ID_EFA_FEAT_MARK_OF_PASSAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT" requirements="ID_EFA_FEAT_MARK_OF_PASSAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEPORTATION_CIRCLE" requirements="ID_EFA_FEAT_MARK_OF_PASSAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" requirements="ID_EFA_FEAT_MARK_OF_SCRIBING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ILLUSORY_SCRIPT" requirements="ID_EFA_FEAT_MARK_OF_SCRIBING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMAL_MESSENGER" requirements="ID_EFA_FEAT_MARK_OF_SCRIBING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENCE" requirements="ID_EFA_FEAT_MARK_OF_SCRIBING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SENDING" requirements="ID_EFA_FEAT_MARK_OF_SCRIBING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TONGUES" requirements="ID_EFA_FEAT_MARK_OF_SCRIBING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_EYE" requirements="ID_EFA_FEAT_MARK_OF_SCRIBING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONFUSION" requirements="ID_EFA_FEAT_MARK_OF_SCRIBING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DREAM" requirements="ID_EFA_FEAT_MARK_OF_SCRIBING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMPELLED_DUEL" requirements="ID_EFA_FEAT_MARK_OF_SENTINEL" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHIELD_OF_FAITH" requirements="ID_EFA_FEAT_MARK_OF_SENTINEL" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WARDING_BOND" requirements="ID_EFA_FEAT_MARK_OF_SENTINEL" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ZONE_OF_TRUTH" requirements="ID_EFA_FEAT_MARK_OF_SENTINEL" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" requirements="ID_EFA_FEAT_MARK_OF_SENTINEL" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_ENERGY" requirements="ID_EFA_FEAT_MARK_OF_SENTINEL" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" requirements="ID_EFA_FEAT_MARK_OF_SENTINEL" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUARDIAN_OF_FAITH" requirements="ID_EFA_FEAT_MARK_OF_SENTINEL" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BIGBYS_HAND" requirements="ID_EFA_FEAT_MARK_OF_SENTINEL" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" requirements="ID_EFA_FEAT_MARK_OF_SHADOW" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENT_IMAGE" requirements="ID_EFA_FEAT_MARK_OF_SHADOW" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" requirements="ID_EFA_FEAT_MARK_OF_SHADOW" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASS_WITHOUT_TRACE" requirements="ID_EFA_FEAT_MARK_OF_SHADOW" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE" requirements="ID_EFA_FEAT_MARK_OF_SHADOW" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAJOR_IMAGE" requirements="ID_EFA_FEAT_MARK_OF_SHADOW" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY" requirements="ID_EFA_FEAT_MARK_OF_SHADOW" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HALLUCINATORY_TERRAIN" requirements="ID_EFA_FEAT_MARK_OF_SHADOW" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISLEAD" requirements="ID_EFA_FEAT_MARK_OF_SHADOW" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEATHER_FALL" requirements="ID_EFA_FEAT_MARK_OF_STORM" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FOG_CLOUD" requirements="ID_EFA_FEAT_MARK_OF_STORM" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEVITATE" requirements="ID_EFA_FEAT_MARK_OF_STORM" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHATTER" requirements="ID_EFA_FEAT_MARK_OF_STORM" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SLEET_STORM" requirements="ID_EFA_FEAT_MARK_OF_STORM" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WIND_WALL" requirements="ID_EFA_FEAT_MARK_OF_STORM" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONJURE_MINOR_ELEMENTALS" requirements="ID_EFA_FEAT_MARK_OF_STORM" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONTROL_WATER" requirements="ID_EFA_FEAT_MARK_OF_STORM" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONJURE_ELEMENTAL" requirements="ID_EFA_FEAT_MARK_OF_STORM" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARMOR_OF_AGATHYS" requirements="ID_EFA_FEAT_MARK_OF_WARDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SANCTUARY" requirements="ID_EFA_FEAT_MARK_OF_WARDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_KNOCK" requirements="ID_EFA_FEAT_MARK_OF_WARDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_NYSTULS_MAGIC_AURA" requirements="ID_EFA_FEAT_MARK_OF_WARDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GLYPH_OF_WARDING" requirements="ID_EFA_FEAT_MARK_OF_WARDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_CIRCLE" requirements="ID_EFA_FEAT_MARK_OF_WARDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEOMUNDS_SECRET_CHEST" requirements="ID_EFA_FEAT_MARK_OF_WARDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MORDENKAINENS_FAITHFUL_HOUND" requirements="ID_EFA_FEAT_MARK_OF_WARDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANTILIFE_SHELL" requirements="ID_EFA_FEAT_MARK_OF_WARDING" />
+		</rules>
+	</element>
+</elements>

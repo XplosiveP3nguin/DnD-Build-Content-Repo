@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Evolved Item Properties</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Evolved Property: Amicable" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_AMICABLE">
+		<description>
+			<p>While holding or wearing the evolved item, when you fail an ability check to influence a creature, you can add 1d6 to it, which might turn it into a success. This has 3 uses, all regained daily at dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Studious" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_STUDIOUS">
+		<description>
+			<p>While holding or wearing the evolved item, when you fail an ability check made as part of the Study action, you can add 1d6 to it, which might turn it into a success. This has 3 uses, all regained daily at dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Conversational" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_CONVERSATIONAL">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Tongues</i>. You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_TONGUES" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Crusading" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_CRUSADING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Crusader’s Mantle</i>. You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CRUSADERS_MANTLE" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Displacing" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_DISPLACING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Blur</i>. You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BLUR" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Frightening" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_FRIGHTENING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Fear</i> (save DC 15). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FEAR" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Fulminating" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_FULMINATING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Lightning Bolt</i> (save DC 15). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_LIGHTNING_BOLT" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Immolating" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_IMMOLATING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Fireball</i> (save DC 15). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FIREBALL" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Skulking" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_SKULKING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Pass without Trace</i>. You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PASS_WITHOUT_TRACE" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Quickening" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_QUICKENING">
+		<description>
+			<p>While holding or wearing the evolved item, you can take a Bonus Action to double your Speed for 1 minute or until your Concentration ends. Opportunity Attacks against you have Disadvantage during that time. It can’t be used this way again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Restorative" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_RESTORATIVE">
+		<description>
+			<p>While holding or wearing the evolved item, you can take a Magic action to cast both <i>Cure Wounds</i> and <i>Lesser Restoration</i> on the same creature. It can’t be used this way again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CURE_WOUNDS" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Vigilant" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_VIGILANT">
+		<description>
+			<p>While holding or wearing the evolved item, you have Advantage on Initiative rolls and Wisdom (Perception) checks.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 142)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Chilling" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_CHILLING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Cone of Cold</i> (save DC 17). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CONE_OF_COLD" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Deceptive" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_DECEPTIVE">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Mislead</i> (save DC 17). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MISLEAD" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Far-Seeing" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_FAR_SEEING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Scrying</i> (save DC 17). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SCRYING" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Lunar" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_LUNAR">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Fount of Moonlight</i> or <i>Moonbeam</i> (save DC 17). Each spell can be cast this way once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FOUNT_OF_MOONLIGHT" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MOONBEAM" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Paralyzing" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_PARALYZING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Hold Monster</i> (save DC 17). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_HOLD_MONSTER" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Regal" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_REGAL">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Yolande’s Regal Presence</i> (save DC 17). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_YOLANDES_REGAL_PRESENCE" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Resilient" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_RESILIENT">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Otiluke’s Resilient Sphere</i> (save DC 17). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_OTILUKES_RESILIENT_SPHERE" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Psionic" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_PSIONIC">
+		<description>
+			<p>While holding or wearing the evolved item, you have telepathy out to 30 feet and can cast <i>Synaptic Static</i> (save DC 17) once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SYNAPTIC_STATIC" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Fortunate" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_FORTUNATE">
+		<description>
+			<p>While attuned to the evolved item, you can reroll a failed D20 Test and must use the second roll. This has 2 uses, all regained daily at dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Resistant (Acid)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_RESISTANT_ACID">
+		<description>
+			<p>While attuned to the evolved item, you have Resistance to Acid damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Resistant (Cold)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_RESISTANT_COLD">
+		<description>
+			<p>While attuned to the evolved item, you have Resistance to Cold damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Resistant (Fire)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_RESISTANT_FIRE">
+		<description>
+			<p>While attuned to the evolved item, you have Resistance to Fire damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Resistant (Lightning)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_RESISTANT_LIGHTNING">
+		<description>
+			<p>While attuned to the evolved item, you have Resistance to Lightning damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Resistant (Necrotic)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_RESISTANT_NECROTIC">
+		<description>
+			<p>While attuned to the evolved item, you have Resistance to Necrotic damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Resistant (Poison)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_RESISTANT_POISON">
+		<description>
+			<p>While attuned to the evolved item, you have Resistance to Poison damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Resistant (Psychic)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_RESISTANT_PSYCHIC">
+		<description>
+			<p>While attuned to the evolved item, you have Resistance to Psychic damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Resistant (Radiant)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_RESISTANT_RADIANT">
+		<description>
+			<p>While attuned to the evolved item, you have Resistance to Radiant damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Resistant (Thunder)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_RESISTANT_THUNDER">
+		<description>
+			<p>While attuned to the evolved item, you have Resistance to Thunder damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Traversing" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_TRAVERSING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Dimension Door</i> or <i>Freedom of Movement</i>. Each spell can be cast this way once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DIMENSION_DOOR" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Withering" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_WITHERING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Blight</i> or <i>Vampiric Touch</i> (save DC 17) with a +9 bonus to spell attacks. Each spell can be cast this way once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BLIGHT" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_VAMPIRIC_TOUCH" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: All-Seeing" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_ALL_SEEING">
+		<description>
+			<p>While attuned to the evolved item, you have Truesight out to 30 feet.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+		<rules>
+			<grant type="Vision" id="ID_VISION_TRUESIGHT" />
+			<stat name="truesight:range" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Empowering (Strength)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_EMPOWERING_STRENGTH">
+		<description>
+			<p>While attuned to the evolved item, your Strength score increases by 2, to a maximum of 24.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+		<rules>
+			<stat name="strength:max" value="24" bonus="base" />
+			<stat name="strength" value="2" alt="Empowering Item" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Empowering (Dexterity)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_EMPOWERING_DEXTERITY">
+		<description>
+			<p>While attuned to the evolved item, your Dexterity score increases by 2, to a maximum of 24.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+		<rules>
+			<stat name="dexterity:max" value="24" bonus="base" />
+			<stat name="dexterity" value="2" alt="Empowering Item" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Empowering (Constitution)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_EMPOWERING_CONSTITUTION">
+		<description>
+			<p>While attuned to the evolved item, your Constitution score increases by 2, to a maximum of 24.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+		<rules>
+			<stat name="constitution:max" value="24" bonus="base" />
+			<stat name="constitution" value="2" alt="Empowering Item" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Empowering (Intelligence)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_EMPOWERING_INTELLIGENCE">
+		<description>
+			<p>While attuned to the evolved item, your Intelligence score increases by 2, to a maximum of 24.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+		<rules>
+			<stat name="intelligence:max" value="24" bonus="base" />
+			<stat name="intelligence" value="2" alt="Empowering Item" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Empowering (Wisdom)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_EMPOWERING_WISDOM">
+		<description>
+			<p>While attuned to the evolved item, your Wisdom score increases by 2, to a maximum of 24.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+		<rules>
+			<stat name="wisdom:max" value="24" bonus="base" />
+			<stat name="wisdom" value="2" alt="Empowering Item" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Empowering (Charisma)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_EMPOWERING_CHARISMA">
+		<description>
+			<p>While attuned to the evolved item, your Charisma score increases by 2, to a maximum of 24.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+		<rules>
+			<stat name="charisma:max" value="24" bonus="base" />
+			<stat name="charisma" value="2" alt="Empowering Item" />
+		</rules>
+	</element>
+
+	<element name="Evolved Property: Gravitational" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_GRAVITATIONAL">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Reverse Gravity</i> (save DC 18). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_REVERSE_GRAVITY" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Heliacal" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_HELIACAL">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Sunburst</i> (save DC 18). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUNBURST" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Prismatic" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_PRISMATIC">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Prismatic Spray</i> (save DC 18). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PRISMATIC_SPRAY" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Stupefying" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_STUPEFYING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Power Word Stun</i> (save DC 18). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_POWER_WORD_STUN" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Subjugating" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_SUBJUGATING">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Dominate Monster</i> (save DC 18). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DOMINATE_MONSTER" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Tranquil" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_TRANQUIL">
+		<description>
+			<p>While holding or wearing the evolved item, you can cast <i>Mind Blank</i> (yourself only). You can do so once, then not again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MIND_BLANK" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Spellguarding" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_SPELLGUARDING">
+		<description>
+			<p>While holding or wearing the evolved item, you have Advantage on saves against spells and other magical effects.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Evolved Property: Vanishing" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVOLVED_PROPERTY_VANISHING">
+		<description>
+			<p>While holding or wearing the evolved item, you can take a Magic action to become Invisible for 1 hour or until you end it (no action). It can’t be used this way again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 143)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+</elements>

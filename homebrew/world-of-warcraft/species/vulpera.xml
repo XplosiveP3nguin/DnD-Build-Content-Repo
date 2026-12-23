@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Vulpera</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Vulpera" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_VULPERA">
+		<description>
+			<p>These foxlike scavengers travel the deserts of Vol’dun in wagon caravans. They look small and harmless, and their enemies tend to find out too late that they are neither easy prey nor alone.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Small (about 4–5 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> 3 with Orgrimmar (Horde)</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_VULPERA_FIRE_RESISTANCE" />
+			<div element="ID_DWOW_RACIAL_TRAIT_VULPERA_NOSE_FOR_TROUBLE" />
+			<div element="ID_DWOW_RACIAL_TRAIT_VULPERA_VULPERA_NIMBLENESS" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 92</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Vulpera)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_SMALL" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Vulpera)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_DWOW_LANGUAGE_ORCISH" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Vulpera)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Vulpera)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_VULPERA_FIRE_RESISTANCE" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_VULPERA_NOSE_FOR_TROUBLE" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_VULPERA_VULPERA_NIMBLENESS" />
+		</rules>
+	</element>
+
+	<element name="Fire Resistance" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_VULPERA_FIRE_RESISTANCE">
+		<description>
+			<p>You have Resistance to Fire damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 92</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Nose for Trouble" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_VULPERA_NOSE_FOR_TROUBLE">
+		<description>
+			<p>The first time you take damage after rolling Initiative, reduce that damage by your level (minimum 0).</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 92</i></p>
+		</description>
+		<sheet>
+			<description>The first time you take damage after rolling Initiative, reduce it by {{level}}. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Vulpera Nimbleness" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_VULPERA_VULPERA_NIMBLENESS">
+		<description>
+			<p>You can move through the space of any creature a size larger than you, but you can’t stop there.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 92</i></p>
+		</description>
+		<sheet>
+			<description>You can move through the space of any creature a size larger than you, but you can’t stop there. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

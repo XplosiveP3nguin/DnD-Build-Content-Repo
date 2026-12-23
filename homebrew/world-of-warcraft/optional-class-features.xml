@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Optional Class Features</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Druid, LV03: Cat Form and Bear Form" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_OCF_DRUID_CAT_AND_BEAR_FORM">
+		<compendium display="false" />
+		<description>
+			<p><i>Equip this item to switch the option on. It stays hidden on the character sheet.</i></p>
+			<p class="indent">For Circle of the Moon Druids: adds the Cat Form and Bear Form stat blocks to your Wild Shape options.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 24</i></p>
+			<div class="reference"><div element="ID_DWOW_ARCHETYPE_FEATURE_DRUID_CIRCLE_FORM_CAT" /></div>
+			<div class="reference"><div element="ID_DWOW_ARCHETYPE_FEATURE_DRUID_CIRCLE_FORM_BEAR" /></div>
+		</description>
+		<setters>
+			<set name="category">Optional Class Features</set>
+			<set name="keywords">World of Warcraft, wild shape, feral, guardian</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_DRUID_CIRCLE_FORM_CAT" requirements="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_CIRCLE_FORMS" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_DRUID_CIRCLE_FORM_BEAR" requirements="ID_WOTC_PHB24_ARCHETYPE_FEATURE_DRUID_MOON_CIRCLE_FORMS" />
+		</rules>
+	</element>
+
+	<element name="Sorcerer, LV03: Evoker Spells" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_OCF_SORCERER_EVOKER_SPELLS">
+		<compendium display="false" />
+		<description>
+			<p><i>Equip this item to switch the option on. It stays hidden on the character sheet.</i></p>
+			<p class="indent">For Draconic Sorcery Sorcerers playing an evoker: replaces Draconic Spells with Evoker Spells. Evokers are a Hero Class, usually open only to characters who start at level 3 or higher, and in the setting they are all dracthyr.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 29</i></p>
+			<div class="reference"><div element="ID_DWOW_ARCHETYPE_FEATURE_SORCERER_DRACONIC_SORCERY_EVOKER_SPELLS" /></div>
+		</description>
+		<setters>
+			<set name="category">Optional Class Features</set>
+			<set name="keywords">World of Warcraft, draconic sorcery, evoker, dragon</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_DRACONIC_SORCERY_DRACONIC_SPELLS" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_SORCERER_DRACONIC_SORCERY_EVOKER_SPELLS" requirements="ID_WOTC_PHB24_ARCHETYPE_SORCERER_DRACONIC_SORCERY" />
+		</rules>
+	</element>
+
+	<element name="Ranger, LV06: Pet Specialization (Hunter)" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_OCF_RANGER_PET_SPECIALIZATION">
+		<compendium display="false" />
+		<description>
+			<p><i>Equip this item to switch the option on. It stays hidden on the character sheet.</i></p>
+			<p class="indent">For Beast Master Rangers playing a beast mastery hunter: replaces Roving with Pet Specialization.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 35</i></p>
+			<div class="reference"><div element="ID_DWOW_CLASS_FEATURE_RANGER_PET_SPECIALIZATION" /></div>
+		</description>
+		<setters>
+			<set name="category">Optional Class Features</set>
+			<set name="keywords">World of Warcraft, beast master, hunter, roving</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_RANGER_ROVING" />
+			<grant type="Class Feature" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_SPECIALIZATION" requirements="[level:ranger:6],ID_WOTC_PHB24_ARCHETYPE_FEATURE_RANGER_BEAST_MASTER_PRIMAL_COMPANION" />
+		</rules>
+	</element>
+
+	<element name="Ranger, LV03: Hunter Pets" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_OCF_RANGER_HUNTER_PETS">
+		<compendium display="false" />
+		<description>
+			<p><i>Equip this item to switch the option on. It stays hidden on the character sheet.</i></p>
+			<p class="indent">For Beast Master Rangers playing a hunter: choose a pet family for your primal beast.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+			<div class="reference"><div element="ID_DWOW_CLASS_FEATURE_RANGER_HUNTER_PETS" /></div>
+		</description>
+		<setters>
+			<set name="category">Optional Class Features</set>
+			<set name="keywords">World of Warcraft, beast master, hunter, pet, primal companion</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Class Feature" id="ID_DWOW_CLASS_FEATURE_RANGER_HUNTER_PETS" requirements="ID_WOTC_PHB24_ARCHETYPE_FEATURE_RANGER_BEAST_MASTER_PRIMAL_COMPANION" />
+		</rules>
+	</element>
+
+	<element name="Wizard, LV01: Mage Spells" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_OCF_WIZARD_MAGE_SPELLS">
+		<compendium display="false" />
+		<description>
+			<p><i>Equip this item to switch the option on. It stays hidden on the character sheet.</i></p>
+			<p class="indent">Adds a few <i>Player’s Handbook</i> spells to your Wizard list, as this book does for mages.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 41</i></p>
+			<div class="reference"><div element="ID_DWOW_CLASS_FEATURE_WIZARD_MAGE_SPELLS" /></div>
+		</description>
+		<setters>
+			<set name="category">Optional Class Features</set>
+			<set name="keywords">World of Warcraft, spell list, mage</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Class Feature" id="ID_DWOW_CLASS_FEATURE_WIZARD_MAGE_SPELLS" requirements="[level:wizard:1]" />
+		</rules>
+	</element>
+
+	<element name="Cleric, LV01: Priest Spells" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_OCF_CLERIC_PRIEST_SPELLS">
+		<compendium display="false" />
+		<description>
+			<p><i>Equip this item to switch the option on. It stays hidden on the character sheet.</i></p>
+			<p class="indent">Adds a few <i>Player’s Handbook</i> spells to your Cleric list, as this book does for priests. Discipline Domain and Shadow Domain Clerics from this book get them automatically.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 54</i></p>
+			<div class="reference"><div element="ID_DWOW_CLASS_FEATURE_CLERIC_PRIEST_SPELLS" /></div>
+		</description>
+		<setters>
+			<set name="category">Optional Class Features</set>
+			<set name="keywords">World of Warcraft, spell list, priest</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Class Feature" id="ID_DWOW_CLASS_FEATURE_CLERIC_PRIEST_SPELLS" requirements="[level:cleric:1],!(ID_DWOW_ARCHETYPE_CLERIC_DISCIPLINE_DOMAIN||ID_DWOW_ARCHETYPE_CLERIC_SHADOW_DOMAIN)" />
+		</rules>
+	</element>
+
+	<element name="Barbarian, LV03: Totems (Shaman)" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_OCF_BARBARIAN_TOTEMS">
+		<compendium display="false" />
+		<description>
+			<p><i>Equip this item to switch the option on. It stays hidden on the character sheet.</i></p>
+			<p class="indent">For Barbarians playing a shaman: replaces Primal Knowledge with Totems. Playing a shaman also raises your Renown Score with the Earthen Ring by 3.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 59</i></p>
+			<div class="reference"><div element="ID_DWOW_CLASS_FEATURE_BARBARIAN_TOTEMS" /></div>
+		</description>
+		<setters>
+			<set name="category">Optional Class Features</set>
+			<set name="keywords">World of Warcraft, shaman, totem, primal knowledge</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_BARBARIAN_PRIMAL_KNOWLEDGE" />
+			<grant type="Class Feature" id="ID_DWOW_CLASS_FEATURE_BARBARIAN_TOTEMS" requirements="[level:barbarian:3]" />
+		</rules>
+	</element>
+</elements>

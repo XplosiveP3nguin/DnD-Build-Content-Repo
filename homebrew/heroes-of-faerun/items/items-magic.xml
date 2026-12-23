@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Adventurer’s Ring" type="Magic Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_MAGIC_ITEM_ADVENTURERS_RING">
+		<description>
+			<p>While this ring’s cover is open, it gives off a heatless flame that needs no fuel, shedding Bright Light for 20 feet and Dim Light 20 feet beyond that. As a Bonus Action, you can open or close the cover.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 132</i></p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">250</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Windskiff" type="Magic Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_MAGIC_ITEM_WINDSKIFF">
+		<description>
+			<p>This small piece of jewelry has 3 charges and regains them all daily at dawn. As a Magic action while holding it, spend 1 charge to turn it into a door-sized vehicle with a 10-foot sail. It turns back after 1 hour, or when you speak a command word (no action).</p>
+			<p class="indent">The vehicle is a Medium object with AC 12, 30 Hit Points, and a Speed of 40 feet. It hovers a few inches up and can glide, moving 5 feet forward per foot it drops. Neither it nor its riders take falling damage.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 133-134</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Mechanical Wonder (Domestic)" type="Magic Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_MAGIC_ITEM_MECHANICAL_WONDER_DOMESTIC">
+		<description>
+			<p>This two-legged helper is built for household chores and is modeled on whatever species its maker had in mind. Winding it with its unique key takes 1 minute, using the Utilize action each turn. Once wound, it uses the Domestic Wonder stat block.</p>
+			<p class="indent">It is an ally that shares your Initiative, acts right after you, and follows spoken commands at no action cost. Without orders, it Dodges and keeps out of danger. It is destroyed at 0 Hit Points.</p>
+			<p class="indent"><b><i>Statistics.</i></b> AC 9; HP 5 (1d8 + 1); Speed 30 ft.; immune to Poison damage, Exhaustion, and Poisoned; Str 13, Dex 8, Con 13, Int 3, Wis 8, Cha 1.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 134</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+		<rules>
+			<select type="Companion" name="Domestic Wonder" supports="ID_FRHF_COMPANION_DOMESTIC_WONDER" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Thayan Spell Tattoo (Level 1)" type="Magic Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_MAGIC_ITEM_THAYAN_SPELL_TATTOO_LEVEL_1">
+		<description>
+			<p>This tattoo holds a level 1 spell chosen by the artist who inked it. While it is on your body, the spell is always prepared, and you can cast it with suitable slots. You use your spellcasting ability if you have Spellcasting or Pact Magic. Otherwise, the save DC is 13 and the attack bonus is +5.</p>
+			<p class="indent">You can also cast it once without a slot or components, which makes the tattoo vanish. It also vanishes if your Attunement ends.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 6, p. 176-177</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Spell (Thayan Spell Tattoo, Level 1)" supports="1" />
+		</rules>
+	</element>
+
+	<element name="Thayan Spell Tattoo (Level 2)" type="Magic Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_MAGIC_ITEM_THAYAN_SPELL_TATTOO_LEVEL_2">
+		<description>
+			<p>This tattoo holds a level 2 spell chosen by the artist who inked it. While it is on your body, the spell is always prepared, and you can cast it with suitable slots. You use your spellcasting ability if you have Spellcasting or Pact Magic. Otherwise, the save DC is 13 and the attack bonus is +5.</p>
+			<p class="indent">You can also cast it once without a slot or components, which makes the tattoo vanish. It also vanishes if your Attunement ends.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 6, p. 176-177</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Spell (Thayan Spell Tattoo, Level 2)" supports="2" />
+		</rules>
+	</element>
+
+	<element name="Thayan Spell Tattoo (Level 3)" type="Magic Item" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_MAGIC_ITEM_THAYAN_SPELL_TATTOO_LEVEL_3">
+		<description>
+			<p>This tattoo holds a level 3 spell chosen by the artist who inked it. While it is on your body, the spell is always prepared, and you can cast it with suitable slots. You use your spellcasting ability if you have Spellcasting or Pact Magic. Otherwise, the save DC is 13 and the attack bonus is +5.</p>
+			<p class="indent">You can also cast it once without a slot or components, which makes the tattoo vanish. It also vanishes if your Attunement ends.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 6, p. 176-177</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+		<rules>
+			<select type="Spell" name="Spell (Thayan Spell Tattoo, Level 3)" supports="3" />
+		</rules>
+	</element>
+
+	<element name="Domestic Wonder" type="Companion" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_COMPANION_DOMESTIC_WONDER">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 134</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">9</set>
+			<set name="hp">5 (1d8 + 1)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">1</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="senses">Passive Perception 9</set>
+			<set name="languages">Understands Common but can’t speak</set>
+			<set name="challenge">—</set>
+			<set name="proficiency">2</set>
+			<set name="traits">ID_FRHF_COMPANION_TRAIT_DOMESTIC_WONDER_MECHANICAL_DETERMINATION,ID_FRHF_COMPANION_TRAIT_DOMESTIC_WONDER_WIND_UP_OPERATION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="9" bonus="base" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<grant type="Companion Trait" id="ID_FRHF_COMPANION_TRAIT_DOMESTIC_WONDER_MECHANICAL_DETERMINATION" />
+			<grant type="Companion Trait" id="ID_FRHF_COMPANION_TRAIT_DOMESTIC_WONDER_WIND_UP_OPERATION" />
+		</rules>
+	</element>
+
+	<element name="Mechanical Determination" type="Companion Trait" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_COMPANION_TRAIT_DOMESTIC_WONDER_MECHANICAL_DETERMINATION">
+		<compendium display="false" />
+		<description>
+			<p>When damage drops it to 0 Hit Points, it makes a Constitution save (DC 5 + the damage taken), dropping to 1 Hit Point instead on a success. This doesn’t work against Lightning damage or a Critical Hit.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 134</i></p>
+		</description>
+		<sheet>
+			<description>When damage drops it to 0 Hit Points, it makes a Constitution save (DC 5 + the damage taken), dropping to 1 Hit Point instead on a success. This doesn’t work against Lightning damage or a Critical Hit. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Wind-Up Operation" type="Companion Trait" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_COMPANION_TRAIT_DOMESTIC_WONDER_WIND_UP_OPERATION">
+		<compendium display="false" />
+		<description>
+			<p>It is Unconscious until someone winds it with its own key for 1 minute. It then runs for 10 days, or until a creature touches it with the key as a Utilize action to shut it down.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 134</i></p>
+		</description>
+		<sheet>
+			<description>It is Unconscious until someone winds it with its own key for 1 minute. It then runs for 10 days, or until a creature touches it with the key as a Utilize action to shut it down. [FRHF]</description>
+		</sheet>
+	</element>
+</elements>

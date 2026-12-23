@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Fighting Style Feats</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Arcane Warrior" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ARCANE_WARRIOR">
+		<supports>Fighting Style</supports>
+		<requirements>(ID_INTERNAL_GRANTS_FIGHTING_STYLE_FEATURE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Fighting Style Feature</prerequisite>
+		<description>
+			<p class="flavor">Fighting Style Feat (Prerequisite: Fighting Style Feature)</p>
+			<p>You learn two Wizard cantrips (choose Intelligence, Wisdom, or Charisma as the spellcasting ability). <i>Mage Hand</i> and <i>Ray of Frost</i> suit this feat well. Whenever you gain a level, you can swap one for another Wizard cantrip.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Arcane Warrior)" supports="ID_ARCU_FEAT_FEATURE_ARCANE_WARRIOR_INTELLIGENCE|ID_ARCU_FEAT_FEATURE_ARCANE_WARRIOR_WISDOM|ID_ARCU_FEAT_FEATURE_ARCANE_WARRIOR_CHARISMA" />
+			<select type="Spell" name="Cantrip (Arcane Warrior)" supports="0,Wizard" number="2" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_WARRIOR_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 38)</i></p>
+		</description>
+		<sheet alt="Arcane Warrior: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_WARRIOR_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 38)</i></p>
+		</description>
+		<sheet alt="Arcane Warrior: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_WARRIOR_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 38)</i></p>
+		</description>
+		<sheet alt="Arcane Warrior: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+</elements>

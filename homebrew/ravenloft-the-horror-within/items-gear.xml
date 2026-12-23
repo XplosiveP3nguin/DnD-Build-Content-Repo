@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Adventuring Gear</name>
+		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Mist Talisman" type="Item" source="Ravenloft: The Horror Within" id="ID_RHW_ITEM_MIST_TALISMAN">
+		<description>
+			<p>A nonmagical object attuned in spirit to one Domain of Dread, or sometimes several. Note which domain yours belongs to.</p>
+			<p class="indent">While in the Mists, hold or wear it and concentrate on that domain to arrive there after 1d6 hours of travel. Anyone who stays within 30 feet of you arrives too.</p>
+			<p class="indent">It can’t get you out of a domain whose borders are closed. If your destination’s borders are closed, the DM rolls on the Wandering the Mists table.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Introduction, p. 7</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Tarokka Deck" type="Item" source="Ravenloft: The Horror Within" id="ID_RHW_ITEM_TAROKKA_DECK">
+		<description>
+			<p>A Vistani fortune-telling deck of 54 cards: a common deck of 40 in four suits (coins, glyphs, stars, and swords) and a high deck of 14.</p>
+			<p class="indent">Once every 24 hours while in the Mists, you can draw a random card and use it as a Mist talisman for the domain that card is aligned with (the book lists the pairings on p. 189).</p>
+			<p class="indent">Be careful where you read it. If the card opposed to a domain comes up during a reading there, its Darklord notices, and can see through your eyes and speak with your voice for 1 minute. You won’t remember what was said.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 2, p. 37</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+		</setters>
+	</element>
+</elements>

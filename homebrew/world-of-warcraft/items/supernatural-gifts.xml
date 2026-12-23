@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Blessings and Charms</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Blessing of the Aquatic Companion" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_AQUATIC_COMPANION">
+		<description>
+			<p>You have this Blessing while a companion creature of the right kind is with you and its Loyalty Score is 10 or higher.</p>
+			<p class="indent"><b><i>Companions of this kind:</i></b> fish, crabs, frogs, turtles, otters, and other water-dwellers.</p>
+			<p class="indent"><b><i>Benefit.</i></b> You have a Swim Speed equal to your Speed.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 105</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Blessing of the Beast Companion" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_BEAST_COMPANION">
+		<description>
+			<p>You have this Blessing while a companion creature of the right kind is with you and its Loyalty Score is 10 or higher.</p>
+			<p class="indent"><b><i>Companions of this kind:</i></b> natural animals that neither fly nor swim.</p>
+			<p class="indent"><b><i>Benefit.</i></b> You have proficiency and Expertise in Animal Handling and Survival.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 105</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ANIMALHANDLING" />
+			<grant type="Proficiency" id="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_ANIMAL_HANDLING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Proficiency" id="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_SURVIVAL" />
+		</rules>
+	</element>
+
+	<element name="Blessing of the Dragonkin Companion" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_DRAGONKIN_COMPANION">
+		<description>
+			<p>You have this Blessing while a companion creature of the right kind is with you and its Loyalty Score is 10 or higher.</p>
+			<p class="indent"><b><i>Companions of this kind:</i></b> dragon whelplings and draconic animals.</p>
+			<p class="indent"><b><i>Benefit.</i></b> You have Advantage on saves to avoid or end the Frightened condition.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 105</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Blessing of the Elemental Companion" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_ELEMENTAL_COMPANION">
+		<description>
+			<p>You have this Blessing while a companion creature of the right kind is with you and its Loyalty Score is 10 or higher.</p>
+			<p class="indent"><b><i>Companions of this kind:</i></b> living plants, elemental motes, and remnants of the Old Gods’ power.</p>
+			<p class="indent"><b><i>Benefit.</i></b> You have Advantage on saves to avoid or end the Exhaustion condition.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 105</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Blessing of the Flying Companion" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_FLYING_COMPANION">
+		<description>
+			<p>You have this Blessing while a companion creature of the right kind is with you and its Loyalty Score is 10 or higher.</p>
+			<p class="indent"><b><i>Companions of this kind:</i></b> birds, bats, moths, and other fliers, magical or not.</p>
+			<p class="indent"><b><i>Benefit.</i></b> Your Speed increases by 5 feet.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 105</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<stat name="innate speed" value="5" bonus="flying companion" alt="Flying Companion" />
+		</rules>
+	</element>
+
+	<element name="Blessing of the Humanoid Companion" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_HUMANOID_COMPANION">
+		<description>
+			<p>You have this Blessing while a companion creature of the right kind is with you and its Loyalty Score is 10 or higher.</p>
+			<p class="indent"><b><i>Companions of this kind:</i></b> imps, kobolds, baby murlocs, and the like.</p>
+			<p class="indent"><b><i>Benefit.</i></b> You have proficiency and Expertise in Persuasion.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 105-106</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Proficiency" id="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Blessing of the Magic Companion" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_MAGIC_COMPANION">
+		<description>
+			<p>You have this Blessing while a companion creature of the right kind is with you and its Loyalty Score is 10 or higher.</p>
+			<p class="indent"><b><i>Companions of this kind:</i></b> oozes, spirits, Void creatures, stray eyes, and animated tomes.</p>
+			<p class="indent"><b><i>Benefit.</i></b> You have proficiency and Expertise in Arcana.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 106</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_ARCANA" />
+		</rules>
+	</element>
+
+	<element name="Blessing of the Mechanical Companion" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_MECHANICAL_COMPANION">
+		<description>
+			<p>You have this Blessing while a companion creature of the right kind is with you and its Loyalty Score is 10 or higher.</p>
+			<p class="indent"><b><i>Companions of this kind:</i></b> clockwork and other engineered creatures.</p>
+			<p class="indent"><b><i>Benefit.</i></b> When you take Psychic damage, you can roll 1d4 and reduce it by the result.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 106</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Blessing of the Undead Companion" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_UNDEAD_COMPANION">
+		<description>
+			<p>You have this Blessing while a companion creature of the right kind is with you and its Loyalty Score is 10 or higher.</p>
+			<p class="indent"><b><i>Companions of this kind:</i></b> skeletal or ghostly animals.</p>
+			<p class="indent"><b><i>Benefit.</i></b> You have Advantage on Death Saving Throws.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 106</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Sight of the Earth-Warder" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_SIGHT_OF_THE_EARTH_WARDER">
+		<description>
+			<p><i>Renown 10+ with the Obsidian Warders</i></p>
+			<p class="indent">You have Advantage on Initiative rolls and Wisdom (Perception) checks. It ends if your Renown Score with the Obsidian Warders drops under 10.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 119</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Strike of the Earth-Warder" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_STRIKE_OF_THE_EARTH_WARDER">
+		<description>
+			<p><i>Renown 10+ with the Dark Talons</i></p>
+			<p class="indent">Your Unarmed Strikes have a +1 bonus to attack and damage rolls, and the save DC of their Grapple and Shove options goes up by 1. It ends if your Renown Score with the Dark Talons drops under 10.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 122</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Clockwerk Charm" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CLOCKWERK_CHARM">
+		<description>
+			<p><i>Renown 25+ with the Bilgewater Cartel</i></p>
+			<p class="indent">You can cast <i>Summon Construct</i> (Metal only) once. It lasts 1 hour without Concentration, and the Construct Spirit looks like a mechanical goblin. When it drops to 0 Hit Points or the spell ends, it explodes in a 10-foot-radius Sphere of fire. Creatures there make a DC 13 Dexterity save, taking 2d6 Fire damage on a failure or half as much on a success. The Charm vanishes after one use. It also vanishes if you finish or give up the quest you requested it for.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 122</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUMMON_CONSTRUCT" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">1</set>
+		</setters>
+	</element>
+
+	<element name="Charm of Terror" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_TERROR">
+		<description>
+			<p><i>Renown 25+ with the Dark Talons</i></p>
+			<p class="indent">As a Magic action, release a wave of terror. Creatures you choose within 30 feet must succeed on a DC 15 Wisdom save or be Frightened for 1 minute. While Frightened, a creature must spend its turns getting as far from you as it can and can’t make Opportunity Attacks. Its only actions are Dash, trying to escape something that stops it from moving, or Dodge if it has nowhere to go. It repeats the save at the end of each of its turns, ending the effect on a success. The Charm vanishes after three uses. It also vanishes if you finish or give up the quest you requested it for.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 123</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Charm of the Loa" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_THE_LOA">
+		<description>
+			<p><i>Renown 10+ with the Darkspear Tribe (the book gives this Charm no name)</i></p>
+			<p class="indent">You can make offerings to the loa during a Short Rest, then make a DC 15 Intelligence (Religion) check. On a success, you gain this Charm and pick a potion. As a Bonus Action, you can use the Charm to gain that potion’s effect, and the Charm vanishes.</p>
+			<p class="indent"><b><i>Renown 10+.</i></b> Animal Friendship, Climbing, Comprehension, Fire Breath, Giant Strength (hill), Growth, Healing (greater), Mana (greater), Pugilism, Resistance (any type), Water Breathing.</p>
+			<p class="indent"><b><i>Renown 25+.</i></b> Clairvoyance, Diminution, Gaseous Form, Giant Strength (fire), Healing (superior), Heroism, Invisibility, Invulnerability, Mana (superior), Mind Reading.</p>
+			<p class="indent">The Charm also vanishes if you use this feature again or if your Renown Score falls below the option’s minimum. You can’t gain another until your Renown Score with the tribe rises.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 123</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">1</set>
+		</setters>
+	</element>
+
+	<element name="Charm of the Magisters" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_THE_MAGISTERS">
+		<description>
+			<p><i>Renown 25+ with Silvermoon City (the book gives this Charm no name)</i></p>
+			<p class="indent">It copies one of these wands, chosen when you receive it: Binding, Enemy Detection, Fear, Fireballs, Lightning Bolts, Magic Missiles, Paralysis, Polymorph, or Web. It never regains charges. The Charm vanishes when the charges run out or if your Renown Score with Silvermoon City falls below 25. It also vanishes if you finish or give up the quest you requested it for.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 124</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Charm of An’she" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_ANSHE">
+		<description>
+			<p><i>Renown 25+ with Thunder Bluff</i></p>
+			<p class="indent">You can cast the level 3 version of <i>Summon Beast</i>. The Charm vanishes after three uses. It also vanishes if you finish or give up the quest you requested it for.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 125</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUMMON_BEAST" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Charm of the Banshee" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_THE_BANSHEE">
+		<description>
+			<p><i>Renown 25+ with Undercity</i></p>
+			<p class="indent">You can cast <i>Summon Undead</i>. The Charm vanishes after three uses. It also vanishes if you finish or give up the quest you requested it for.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 125</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUMMON_UNDEAD" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Blessing of Argent Will" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_ARGENT_WILL">
+		<description>
+			<p><i>Renown 3+ with the Argent Dawn</i></p>
+			<p class="indent">You have Advantage on saves to avoid or end the Charmed condition when a Fiend or Undead causes it. It ends if your Renown Score with the Argent Dawn drops under 3.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 126</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Charm of the Argent Dawn" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_THE_ARGENT_DAWN">
+		<description>
+			<p><i>Renown 10+ with the Argent Dawn (the book gives this Charm no name)</i></p>
+			<p class="indent">You gain this Charm by spending a Long Rest in Light’s Hope Chapel or another Argent Dawn sanctuary. It lets you cast <i>Healing Word</i> once, and it vanishes when used or after 7 days.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 126</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_HEALING_WORD" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">1</set>
+		</setters>
+	</element>
+
+	<element name="Blessing of Argent Fortitude" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_ARGENT_FORTITUDE">
+		<description>
+			<p><i>Renown 25+ with the Argent Dawn</i></p>
+			<p class="indent">You are immune to Poison damage and the Poisoned condition. It ends if your Renown Score with the Argent Dawn drops under 25.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 126</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+		</rules>
+	</element>
+
+	<element name="Wildguard Blessing" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_WILDGUARD_BLESSING">
+		<description>
+			<p><i>Renown 25+ with the Cenarion Circle</i></p>
+			<p class="indent">You have Advantage on saves against spells. It ends if your Renown Score with the Cenarion Circle drops under 25.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 127</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Charm of the Earthen Ring" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_THE_EARTHEN_RING">
+		<description>
+			<p><i>Renown 10+ with the Earthen Ring</i></p>
+			<p class="indent">You gain this Charm by spending a Long Rest in an Earthen Ring sanctuary. It lets you cast <i>Summon Elemental</i>, and it vanishes after three uses, after 7 days, or if your Renown Score with the Earthen Ring falls below 10.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 127</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUMMON_ELEMENTAL" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Blessing of the Earthen Ring" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_EARTHEN_RING">
+		<description>
+			<p><i>Renown 25+ with the Earthen Ring</i></p>
+			<p class="indent">As a Magic action, summon an Air, Earth, Fire, or Water Elemental in a free space within 30 feet of you. It obeys you and takes its turn right after yours. It disappears after 1 hour, when it dies, or when you dismiss it as a Bonus Action. It can’t be used this way again until the next dawn. It ends if your Renown Score with the Earthen Ring drops under 25.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 127</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Blessing of the Farseer" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_FARSEER">
+		<description>
+			<p><i>Renown 50+ with the Earthen Ring</i></p>
+			<p class="indent">You have the benefits of a <i>Ring of Elemental Command</i> linked to an Elemental Plane you choose. After a Long Rest, you can change the plane. It ends if your Renown Score with the Earthen Ring drops under 50.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 127</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Charm of Draenor" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_DRAENOR">
+		<description>
+			<p><i>Renown 25+ with the Explorers’ League or the Reliquary</i></p>
+			<p class="indent">You gain this Charm by studying relics for 7 days at one of the faction’s great halls, then finishing a Long Rest there. It lasts 7 days or until used, and you can have only one of these relic Charms at a time.</p>
+			<p class="indent">While you have it, you know Draenei and Orcish. You can use it up to cast <i>Conjure Minor Elementals</i>.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 128</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CONJURE_MINOR_ELEMENTALS" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">1</set>
+		</setters>
+		<rules>
+			<grant type="Language" id="ID_DWOW_LANGUAGE_DRAENEI" />
+			<grant type="Language" id="ID_DWOW_LANGUAGE_ORCISH" />
+		</rules>
+	</element>
+
+	<element name="Charm of Pandaria" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_PANDARIA">
+		<description>
+			<p><i>Renown 25+ with the Explorers’ League or the Reliquary</i></p>
+			<p class="indent">You gain this Charm by studying relics for 7 days at one of the faction’s great halls, then finishing a Long Rest there. It lasts 7 days or until used, and you can have only one of these relic Charms at a time.</p>
+			<p class="indent">While you have it, you know Pandaren. You can use it up to cast <i>Gaseous Form</i> on yourself. It lasts 1 hour or until you end it as a Bonus Action.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 128</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_GASEOUS_FORM" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">1</set>
+		</setters>
+		<rules>
+			<grant type="Language" id="ID_DWOW_LANGUAGE_PANDAREN" />
+		</rules>
+	</element>
+
+	<element name="Charm of the Burning Legion" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_THE_BURNING_LEGION">
+		<description>
+			<p><i>Renown 25+ with the Explorers’ League or the Reliquary</i></p>
+			<p class="indent">You gain this Charm by studying relics for 7 days at one of the faction’s great halls, then finishing a Long Rest there. It lasts 7 days or until used, and you can have only one of these relic Charms at a time.</p>
+			<p class="indent">While you have it, you know Eredun. You can use it up to cast the level 4 version of <i>Rain of Fire</i>.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 129</i></p>
+			<div class="reference"><div element="ID_DWOW_SPELL_RAIN_OF_FIRE" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">1</set>
+		</setters>
+		<rules>
+			<grant type="Language" id="ID_DWOW_LANGUAGE_EREDUN" />
+		</rules>
+	</element>
+
+	<element name="Charm of the Highborne" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_THE_HIGHBORNE">
+		<description>
+			<p><i>Renown 25+ with the Explorers’ League or the Reliquary</i></p>
+			<p class="indent">You gain this Charm by studying relics for 7 days at one of the faction’s great halls, then finishing a Long Rest there. It lasts 7 days or until used, and you can have only one of these relic Charms at a time.</p>
+			<p class="indent">While you have it, you know Thalassian. You can use it up to cast <i>Charm Monster</i>.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 129</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CHARM_MONSTER" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">1</set>
+		</setters>
+		<rules>
+			<grant type="Language" id="ID_DWOW_LANGUAGE_THALASSIAN" />
+		</rules>
+	</element>
+
+	<element name="Charm of the Old Gods" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_THE_OLD_GODS">
+		<description>
+			<p><i>Renown 25+ with the Explorers’ League or the Reliquary</i></p>
+			<p class="indent">You gain this Charm by studying relics for 7 days at one of the faction’s great halls, then finishing a Long Rest there. It lasts 7 days or until used, and you can have only one of these relic Charms at a time.</p>
+			<p class="indent">While you have it, you know Shath’Yar. You can use it up to cast <i>Summon Aberration</i>.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 129</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUMMON_ABERRATION" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">1</set>
+		</setters>
+		<rules>
+			<grant type="Language" id="ID_DWOW_LANGUAGE_SHATHYAR" />
+		</rules>
+	</element>
+
+	<element name="Charm of the Titan-Forged" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_THE_TITAN_FORGED">
+		<description>
+			<p><i>Renown 25+ with the Explorers’ League or the Reliquary</i></p>
+			<p class="indent">You gain this Charm by studying relics for 7 days at one of the faction’s great halls, then finishing a Long Rest there. It lasts 7 days or until used, and you can have only one of these relic Charms at a time.</p>
+			<p class="indent">While you have it, you know Titan. You can use it up to turn your flesh mineral, gaining Resistance to all damage for 1 minute.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 129</i></p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">1</set>
+		</setters>
+		<rules>
+			<grant type="Language" id="ID_DWOW_LANGUAGE_TITAN" />
+		</rules>
+	</element>
+
+	<element name="Charm of the Zandalari" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CHARM_OF_THE_ZANDALARI">
+		<description>
+			<p><i>Renown 25+ with the Explorers’ League or the Reliquary</i></p>
+			<p class="indent">You gain this Charm by studying relics for 7 days at one of the faction’s great halls, then finishing a Long Rest there. It lasts 7 days or until used, and you can have only one of these relic Charms at a time.</p>
+			<p class="indent">While you have it, you know Zandali. You can use it up to cast the level 4 version of <i>Summon Beast</i>. The Bestial Spirit looks like a loa.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 129</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUMMON_BEAST" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+			<set name="charges">1</set>
+		</setters>
+		<rules>
+			<grant type="Language" id="ID_DWOW_LANGUAGE_ZANDALI" />
+		</rules>
+	</element>
+
+	<element name="Blessing of the Proto-Whelp" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_PROTO_WHELP">
+		<description>
+			<p><i>Renown 10+ with the Valdrakken Accord</i></p>
+			<p class="indent">Once per Long Rest, you can cast <i>Find Familiar</i> without Material components. The familiar is a crimson proto-whelp that uses the Pseudodragon stat block. You lose the Blessing, and the proto-whelp vanishes, if your Renown Score with the Valdrakken Accord falls below 10.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 131</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Blessing of the Wylderdrake" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_BLESSING_OF_THE_WYLDERDRAKE">
+		<description>
+			<p><i>Renown 25+ with the Valdrakken Accord</i></p>
+			<p class="indent">You can cast the level 4 version of <i>Find Steed</i>. The Otherworldly Steed is a cliffside wylderdrake: a Dragon whose Otherworldly Slam deals Force damage. In place of the usual Bonus Action options, it has Flyby, so flying out of an enemy’s reach doesn’t provoke an Opportunity Attack.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 131</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FIND_STEED" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+</elements>

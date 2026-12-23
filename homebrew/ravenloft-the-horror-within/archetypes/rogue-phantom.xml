@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Phantom</name>
+		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Phantom" type="Archetype" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_ROGUE_PHANTOM">
+		<supports>Rogue Subclass</supports>
+		<description>
+			<p class="flavor">Embrace Death and Wield Ghostly Power</p>
+			<p>A Phantom has one foot in the grave and finds it useful there. The dead whisper secrets to them, and their blades carry a chill that spreads from one victim to the next.</p>
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_WAILS_FROM_THE_GRAVE" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_WHISPERS_OF_THE_DEAD" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_TOKENS_OF_THE_DEPARTED" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_VOICE_OF_DEATH" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_GHOST_WALK" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_DEATHS_FRIEND" />
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 21-23</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_WAILS_FROM_THE_GRAVE" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_WHISPERS_OF_THE_DEAD" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_TOKENS_OF_THE_DEPARTED" level="9" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_VOICE_OF_DEATH" level="9" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_GHOST_WALK" level="13" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_DEATHS_FRIEND" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Wails from the Grave" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_WAILS_FROM_THE_GRAVE">
+		<description>
+			<p>Right after you deal Sneak Attack damage on your turn, choose a second creature you can see within 30 feet of the first. It takes Necrotic damage equal to a roll of half your Sneak Attack dice (round up).</p>
+			<p class="indent">You can do this a number of times equal to your Dexterity modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 21-23</i></p>
+		</description>
+		<sheet alt="Wails from the Grave" usage="{{wails from the grave:uses}}/Long Rest">
+			<description>After you deal Sneak Attack damage on your turn, a second creature you can see within 30 ft. of the first takes {{wails from the grave:dice}}d6 Necrotic damage. [RHW]</description>
+		</sheet>
+		<rules>
+			<stat name="wails from the grave:uses" value="1" bonus="base" />
+			<stat name="wails from the grave:uses" value="dexterity:modifier" bonus="base" />
+			<stat name="wails from the grave:dice" value="1" bonus="base" level="3" />
+			<stat name="wails from the grave:dice" value="2" bonus="base" level="5" />
+			<stat name="wails from the grave:dice" value="3" bonus="base" level="9" />
+			<stat name="wails from the grave:dice" value="4" bonus="base" level="13" />
+			<stat name="wails from the grave:dice" value="5" bonus="base" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Whispers of the Dead" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_WHISPERS_OF_THE_DEAD">
+		<description>
+			<p>After a Short or Long Rest, a spirit lends you one skill or tool proficiency you don’t have. You keep it until you use this feature to pick another.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 21-23</i></p>
+		</description>
+		<sheet alt="Whispers of the Dead">
+			<description>After a Short or Long Rest, change this feature’s skill or tool proficiency. [RHW]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill or Tool Proficiency (Whispers of the Dead)" supports="Skill||Tool" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Tokens of the Departed" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_TOKENS_OF_THE_DEPARTED">
+		<description>
+			<p>You have two soul trinkets, Tiny keepsakes that hold an echo of someone dead. The DM decides what each looks like, or you roll on the Trinkets table in the <i>Player’s Handbook</i>. A trinket more than 30 feet from you teleports back onto your person.</p>
+			<p class="indent"><b><i>Death’s Knell.</i></b> Destroy a trinket as you deal Sneak Attack damage on your turn to use Wails from the Grave at once without spending a use.</p>
+			<p class="indent"><b><i>Life Essence.</i></b> While you have a trinket, you have Advantage on Constitution saves and Death Saving Throws.</p>
+			<p class="indent"><b><i>Spirit Query.</i></b> As a Magic action, destroy a trinket to cast <i>Augury</i> with no components, using Constitution as the spellcasting ability. If you know whose spirit the trinket holds, you can skip the spell and ask that spirit one question. It appears to you and gives the shortest answer it can, in a language it knew.</p>
+			<p class="indent"><b><i>Gaining Trinkets.</i></b> When a creature you can see within 30 feet dies, you can take a Reaction to gain a trinket. You can have two at most, three from Rogue level 13, and four from level 17. Gaining one past that limit destroys one you had. If you finish a Long Rest with fewer than two, you are topped up to two.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 21-23</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_AUGURY" /></div>
+		</description>
+		<sheet alt="Tokens of the Departed" usage="{{soul trinkets:max}} trinkets">
+			<description>Maximum {{soul trinkets:max}} soul trinkets; back to 2 after a Long Rest. Reaction: gain one when a creature you can see within 30 ft. dies. While you have one: Advantage on Constitution and Death Saving Throws. Destroy one to use Wails from the Grave for free, or as a Magic action to cast Augury (no components, Constitution) or ask a known spirit one question. [RHW]</description>
+		</sheet>
+		<rules>
+			<stat name="soul trinkets:max" value="2" bonus="base" level="9" />
+			<stat name="soul trinkets:max" value="3" bonus="base" level="13" />
+			<stat name="soul trinkets:max" value="4" bonus="base" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Voice of Death" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_VOICE_OF_DEATH">
+		<description>
+			<p>Once per Short or Long Rest, you can cast <i>Speak with Dead</i> with no spell slot or components, using Dexterity as the spellcasting ability. Instead of a corpse, you can target one of your soul trinkets, and the spirit tied to it answers.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 21-23</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD" /></div>
+		</description>
+		<sheet alt="Voice of Death" usage="1/Short Rest">
+			<description>Cast Speak with Dead without a slot or components (Dexterity). You can target a soul trinket instead of a corpse. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 13: Ghost Walk" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_GHOST_WALK">
+		<description>
+			<p>As a Bonus Action, you turn spectral for 10 minutes or until you stop (no action). You can do this once per Long Rest, or again by destroying a soul trinket (no action).</p>
+			<p class="indent"><b><i>Flight.</i></b> You have a Fly Speed of 10 feet and can hover.</p>
+			<p class="indent"><b><i>Hazy Form.</i></b> Attack rolls against you have Disadvantage.</p>
+			<p class="indent"><b><i>Incorporeal Movement.</i></b> You can pass through creatures and objects as though they were Difficult Terrain, though ending your turn inside one costs you 1d10 Force damage.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 21-23</i></p>
+		</description>
+		<sheet alt="Ghost Walk" action="Bonus Action" usage="1/Long Rest or soul trinket">
+			<description>For 10 minutes: Fly 10 ft. (hover); attack rolls against you have Disadvantage. Move through creatures and objects as Difficult Terrain (1d10 Force damage if you end your turn inside one). [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Death’s Friend" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ROGUE_PHANTOM_DEATHS_FRIEND">
+		<description>
+			<p><b><i>Death’s Lament.</i></b> Wails from the Grave can deal its Necrotic damage to the first creature as well as the second.</p>
+			<p class="indent"><b><i>Draw of Death.</i></b> If you have no soul trinkets when you roll Initiative, you gain one.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 21-23</i></p>
+		</description>
+		<sheet alt="Death’s Friend">
+			<description>Death’s Lament. Wails from the Grave can deal its Necrotic damage to the first creature as well as the second.
+Draw of Death. If you have no soul trinkets when you roll Initiative, you gain one. [RHW]</description>
+		</sheet>
+	</element>
+</elements>

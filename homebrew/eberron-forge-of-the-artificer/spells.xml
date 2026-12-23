@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Homunculus Servant" type="Spell" source="Eberron: Forge of the Artificer" id="ID_EFA_SPELL_HOMUNCULUS_SERVANT">
+		<supports>Artificer</supports>
+		<description>
+			<p>You call up a special homunculus in a free space in range, choosing how it looks (a clockwork bird, say, or a winged vial). It uses the Homunculus Servant stat block and replaces any homunculus you already have from this spell.</p>
+			<p class="indent"><b><i>Combat.</i></b> It is an ally that shares your Initiative, acts right after you, and follows your commands at no action cost. Without orders, it Dodges and keeps out of danger.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The stat block uses the slot’s level as the spell’s level.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+			<div class="reference"><div element="ID_EFA_INFORMATION_HOMUNCULUS_SERVANT_STATBLOCK" /></div>
+		</description>
+		<setters>
+			<set name="keywords">summon, homunculus, construct, upcasting</set>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">1 hour or Ritual</set>
+			<set name="isRitual">true</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a gem worth 100+ GP</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+		<rules>
+			<select type="Companion" name="Homunculus Servant" supports="ID_EFA_COMPANION_HOMUNCULUS_2|ID_EFA_COMPANION_HOMUNCULUS_3|ID_EFA_COMPANION_HOMUNCULUS_4|ID_EFA_COMPANION_HOMUNCULUS_5" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Homunculus Servant" type="Information" source="Eberron: Forge of the Artificer" id="ID_EFA_INFORMATION_HOMUNCULUS_SERVANT_STATBLOCK">
+		<description>
+			<p><em>Tiny Construct, Neutral</em></p><ul class="unstyled mb"><li><strong>AC</strong> 13</li><li><strong>HP</strong> 5 + 5 per spell level (Hit Dice: one d4 per spell level)</li><li><strong>Speed</strong> 20 ft., Fly 30 ft.</li></ul><table style="text-align:center"><tr><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr><tr><td><b>STR</b></td><td>4</td><td>−3</td><td>−3</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr><tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>10</td><td>+0</td><td>+0</td><td><b>CHA</b></td><td>7</td><td>−2</td><td>−2</td></tr></table><ul class="unstyled mb"><li><strong>Immunities</strong> Poison; Exhaustion, Poisoned</li><li><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 10</li><li><strong>Languages</strong> Telepathy 1 mile (with you only)</li><li><strong>CR</strong> None (PB equals your Proficiency Bonus)</li></ul><h4>Traits</h4><p><b><i>Evasion.</i></b> When an effect allows a Dexterity save for half damage, it takes none on a success and half on a failure. This doesn’t work while it is Incapacitated.</p><p><b><i>Magic Bond.</i></b> It adds the spell’s level to its ability checks and saves.</p><h4>Actions</h4><p><b><i>Force Strike.</i></b> <i>Melee or Ranged Attack Roll:</i> your spell attack modifier, reach 5 ft. or range 30 ft. <i>Hit:</i> 1d6 + the spell’s level Force damage.</p><h4>Reactions</h4><p><b><i>Channel Magic.</i></b> When you cast a spell with a range of touch while it is within 120 feet of you, it delivers the spell by touch.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+	</element>
+
+	<element name="Homunculus Servant (Level 2 Spell)" type="Companion" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_HOMUNCULUS_2">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">13</set>
+			<set name="hp">15</set>
+			<set name="speed">20 ft., Fly 30 ft.</set>
+			<set name="strength">4</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 10</set>
+			<set name="languages">Telepathy 1 mile (with you only)</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_EFA_COMPANION_TRAIT_HOMUNCULUS_2_EVASION,ID_EFA_COMPANION_TRAIT_HOMUNCULUS_2_MAGIC_BOND</set>
+			<set name="actions">ID_EFA_COMPANION_ACTION_HOMUNCULUS_2_FORCE_STRIKE</set>
+			<set name="reactions">ID_EFA_COMPANION_REACTION_HOMUNCULUS_2_CHANNEL_MAGIC</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:hp:max" value="15" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:fly" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_2_EVASION" />
+			<grant type="Companion Trait" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_2_MAGIC_BOND" />
+		</rules>
+	</element>
+
+	<element name="Evasion" type="Companion Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_2_EVASION">
+		<compendium display="false" />
+		<description>
+			<p>When an effect allows a Dexterity save for half damage, it takes none on a success and half on a failure. This doesn’t work while it is Incapacitated.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>When an effect allows a Dexterity save for half damage, it takes none on a success and half on a failure. This doesn’t work while it is Incapacitated. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Bond" type="Companion Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_2_MAGIC_BOND">
+		<compendium display="false" />
+		<description>
+			<p>It adds 2 to its ability checks and saves.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>It adds 2 to its ability checks and saves. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Force Strike" type="Companion Action" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_ACTION_HOMUNCULUS_2_FORCE_STRIKE">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee or Ranged Attack Roll:</i> your spell attack modifier, reach 5 ft. or range 30 ft. <i>Hit:</i> 1d6 + 2 Force damage.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>Melee or Ranged Attack Roll: your spell attack modifier, reach 5 ft. or range 30 ft. Hit: 1d6 + 2 Force damage. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Magic" type="Companion Reaction" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_REACTION_HOMUNCULUS_2_CHANNEL_MAGIC">
+		<compendium display="false" />
+		<description>
+			<p>When you cast a touch spell while it is within 120 feet of you, it delivers the spell by touch.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>When you cast a touch spell while it is within 120 feet of you, it delivers the spell by touch. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Homunculus Servant (Level 3 Spell)" type="Companion" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_HOMUNCULUS_3">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">13</set>
+			<set name="hp">20</set>
+			<set name="speed">20 ft., Fly 30 ft.</set>
+			<set name="strength">4</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 10</set>
+			<set name="languages">Telepathy 1 mile (with you only)</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_EFA_COMPANION_TRAIT_HOMUNCULUS_3_EVASION,ID_EFA_COMPANION_TRAIT_HOMUNCULUS_3_MAGIC_BOND</set>
+			<set name="actions">ID_EFA_COMPANION_ACTION_HOMUNCULUS_3_FORCE_STRIKE</set>
+			<set name="reactions">ID_EFA_COMPANION_REACTION_HOMUNCULUS_3_CHANNEL_MAGIC</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:hp:max" value="20" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:fly" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_3_EVASION" />
+			<grant type="Companion Trait" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_3_MAGIC_BOND" />
+		</rules>
+	</element>
+
+	<element name="Evasion" type="Companion Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_3_EVASION">
+		<compendium display="false" />
+		<description>
+			<p>When an effect allows a Dexterity save for half damage, it takes none on a success and half on a failure. This doesn’t work while it is Incapacitated.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>When an effect allows a Dexterity save for half damage, it takes none on a success and half on a failure. This doesn’t work while it is Incapacitated. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Bond" type="Companion Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_3_MAGIC_BOND">
+		<compendium display="false" />
+		<description>
+			<p>It adds 3 to its ability checks and saves.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>It adds 3 to its ability checks and saves. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Force Strike" type="Companion Action" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_ACTION_HOMUNCULUS_3_FORCE_STRIKE">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee or Ranged Attack Roll:</i> your spell attack modifier, reach 5 ft. or range 30 ft. <i>Hit:</i> 1d6 + 3 Force damage.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>Melee or Ranged Attack Roll: your spell attack modifier, reach 5 ft. or range 30 ft. Hit: 1d6 + 3 Force damage. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Magic" type="Companion Reaction" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_REACTION_HOMUNCULUS_3_CHANNEL_MAGIC">
+		<compendium display="false" />
+		<description>
+			<p>When you cast a touch spell while it is within 120 feet of you, it delivers the spell by touch.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>When you cast a touch spell while it is within 120 feet of you, it delivers the spell by touch. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Homunculus Servant (Level 4 Spell)" type="Companion" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_HOMUNCULUS_4">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">13</set>
+			<set name="hp">25</set>
+			<set name="speed">20 ft., Fly 30 ft.</set>
+			<set name="strength">4</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 10</set>
+			<set name="languages">Telepathy 1 mile (with you only)</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_EFA_COMPANION_TRAIT_HOMUNCULUS_4_EVASION,ID_EFA_COMPANION_TRAIT_HOMUNCULUS_4_MAGIC_BOND</set>
+			<set name="actions">ID_EFA_COMPANION_ACTION_HOMUNCULUS_4_FORCE_STRIKE</set>
+			<set name="reactions">ID_EFA_COMPANION_REACTION_HOMUNCULUS_4_CHANNEL_MAGIC</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:hp:max" value="25" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:fly" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_4_EVASION" />
+			<grant type="Companion Trait" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_4_MAGIC_BOND" />
+		</rules>
+	</element>
+
+	<element name="Evasion" type="Companion Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_4_EVASION">
+		<compendium display="false" />
+		<description>
+			<p>When an effect allows a Dexterity save for half damage, it takes none on a success and half on a failure. This doesn’t work while it is Incapacitated.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>When an effect allows a Dexterity save for half damage, it takes none on a success and half on a failure. This doesn’t work while it is Incapacitated. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Bond" type="Companion Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_4_MAGIC_BOND">
+		<compendium display="false" />
+		<description>
+			<p>It adds 4 to its ability checks and saves.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>It adds 4 to its ability checks and saves. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Force Strike" type="Companion Action" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_ACTION_HOMUNCULUS_4_FORCE_STRIKE">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee or Ranged Attack Roll:</i> your spell attack modifier, reach 5 ft. or range 30 ft. <i>Hit:</i> 1d6 + 4 Force damage.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>Melee or Ranged Attack Roll: your spell attack modifier, reach 5 ft. or range 30 ft. Hit: 1d6 + 4 Force damage. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Magic" type="Companion Reaction" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_REACTION_HOMUNCULUS_4_CHANNEL_MAGIC">
+		<compendium display="false" />
+		<description>
+			<p>When you cast a touch spell while it is within 120 feet of you, it delivers the spell by touch.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>When you cast a touch spell while it is within 120 feet of you, it delivers the spell by touch. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Homunculus Servant (Level 5 Spell)" type="Companion" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_HOMUNCULUS_5">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">13</set>
+			<set name="hp">30</set>
+			<set name="speed">20 ft., Fly 30 ft.</set>
+			<set name="strength">4</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 10</set>
+			<set name="languages">Telepathy 1 mile (with you only)</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_EFA_COMPANION_TRAIT_HOMUNCULUS_5_EVASION,ID_EFA_COMPANION_TRAIT_HOMUNCULUS_5_MAGIC_BOND</set>
+			<set name="actions">ID_EFA_COMPANION_ACTION_HOMUNCULUS_5_FORCE_STRIKE</set>
+			<set name="reactions">ID_EFA_COMPANION_REACTION_HOMUNCULUS_5_CHANNEL_MAGIC</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:hp:max" value="30" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:fly" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_5_EVASION" />
+			<grant type="Companion Trait" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_5_MAGIC_BOND" />
+		</rules>
+	</element>
+
+	<element name="Evasion" type="Companion Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_5_EVASION">
+		<compendium display="false" />
+		<description>
+			<p>When an effect allows a Dexterity save for half damage, it takes none on a success and half on a failure. This doesn’t work while it is Incapacitated.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>When an effect allows a Dexterity save for half damage, it takes none on a success and half on a failure. This doesn’t work while it is Incapacitated. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Bond" type="Companion Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_TRAIT_HOMUNCULUS_5_MAGIC_BOND">
+		<compendium display="false" />
+		<description>
+			<p>It adds 5 to its ability checks and saves.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>It adds 5 to its ability checks and saves. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Force Strike" type="Companion Action" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_ACTION_HOMUNCULUS_5_FORCE_STRIKE">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee or Ranged Attack Roll:</i> your spell attack modifier, reach 5 ft. or range 30 ft. <i>Hit:</i> 1d6 + 5 Force damage.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>Melee or Ranged Attack Roll: your spell attack modifier, reach 5 ft. or range 30 ft. Hit: 1d6 + 5 Force damage. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Channel Magic" type="Companion Reaction" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_REACTION_HOMUNCULUS_5_CHANNEL_MAGIC">
+		<compendium display="false" />
+		<description>
+			<p>When you cast a touch spell while it is within 120 feet of you, it delivers the spell by touch.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 21</i></p>
+		</description>
+		<sheet>
+			<description>When you cast a touch spell while it is within 120 feet of you, it delivers the spell by touch. [EFA]</description>
+		</sheet>
+	</element>
+</elements>

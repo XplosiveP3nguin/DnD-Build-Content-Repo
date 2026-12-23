@@ -1,0 +1,478 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Origin Feats</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Arcane Artist" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ARCANE_ARTIST">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Cantrip.</i></b> You learn <i>Minor Illusion</i> (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Inspiring Magic.</i></b> When you cast an Illusion spell, an ally within 30 feet who can see you gains Heroic Inspiration. You can do this once per Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 31)</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When you cast an Illusion spell, give Heroic Inspiration to an ally within 30 ft. who can see you. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Arcane Artist)" supports="ID_ARCU_FEAT_FEATURE_ARCANE_ARTIST_INTELLIGENCE|ID_ARCU_FEAT_FEATURE_ARCANE_ARTIST_WISDOM|ID_ARCU_FEAT_FEATURE_ARCANE_ARTIST_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_ARTIST_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 23)</i></p>
+		</description>
+		<sheet alt="Arcane Artist: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_ARTIST_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 23)</i></p>
+		</description>
+		<sheet alt="Arcane Artist: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_ARTIST_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 23)</i></p>
+		</description>
+		<sheet alt="Arcane Artist: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Eloquence" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ARCANE_ELOQUENCE">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Cantrip.</i></b> You learn <i>Vicious Mockery</i> (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Smooth Talker.</i></b> Add 1d4 to your Charisma (Deception, Intimidation, or Persuasion) checks.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Charisma (Deception, Intimidation, or Persuasion) checks. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Arcane Eloquence)" supports="ID_ARCU_FEAT_FEATURE_ARCANE_ELOQUENCE_INTELLIGENCE|ID_ARCU_FEAT_FEATURE_ARCANE_ELOQUENCE_WISDOM|ID_ARCU_FEAT_FEATURE_ARCANE_ELOQUENCE_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VICIOUS_MOCKERY" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_ELOQUENCE_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 31)</i></p>
+		</description>
+		<sheet alt="Arcane Eloquence: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_ELOQUENCE_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 31)</i></p>
+		</description>
+		<sheet alt="Arcane Eloquence: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_ELOQUENCE_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 31)</i></p>
+		</description>
+		<sheet alt="Arcane Eloquence: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Infiltrator" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ARCANE_INFILTRATOR">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Cantrip.</i></b> You learn <i>Friends</i> (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Cunning Diversion.</i></b> You can Dodge as a Bonus Action a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Take the Dodge action. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Arcane Infiltrator)" supports="ID_ARCU_FEAT_FEATURE_ARCANE_INFILTRATOR_INTELLIGENCE|ID_ARCU_FEAT_FEATURE_ARCANE_INFILTRATOR_WISDOM|ID_ARCU_FEAT_FEATURE_ARCANE_INFILTRATOR_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FRIENDS" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_INFILTRATOR_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Infiltrator: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_INFILTRATOR_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Infiltrator: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_INFILTRATOR_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Infiltrator: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Omens" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ARCANE_OMENS">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Cantrip.</i></b> You learn <i>Guidance</i> (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Helpful Premonition.</i></b> When you or a creature you can see within 30 feet fails a save, you can take a Reaction to add 1d4 to the total, which might turn it into a success. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>When you or a creature you can see within 30 ft. fails a save, add 1d4 to it. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Arcane Omens)" supports="ID_ARCU_FEAT_FEATURE_ARCANE_OMENS_INTELLIGENCE|ID_ARCU_FEAT_FEATURE_ARCANE_OMENS_WISDOM|ID_ARCU_FEAT_FEATURE_ARCANE_OMENS_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDANCE" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_OMENS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Omens: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_OMENS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Omens: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_OMENS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Omens: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Overload" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ARCANE_OVERLOAD">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Cantrip.</i></b> You learn <i>Fire Bolt</i> (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Power Surge.</i></b> Once per Long Rest when an Evocation spell of yours deals damage, you can add your Proficiency Bonus to one of its damage rolls.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When you deal damage with an Evocation spell, add {{proficiency}} to one damage roll. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Arcane Overload)" supports="ID_ARCU_FEAT_FEATURE_ARCANE_OVERLOAD_INTELLIGENCE|ID_ARCU_FEAT_FEATURE_ARCANE_OVERLOAD_WISDOM|ID_ARCU_FEAT_FEATURE_ARCANE_OVERLOAD_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_BOLT" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_OVERLOAD_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Overload: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_OVERLOAD_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Overload: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_OVERLOAD_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Overload: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Safeguard" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ARCANE_SAFEGUARD">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Cantrip.</i></b> You learn <i>Resistance</i> (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent">You can cast it as a Bonus Action a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Sheltering Aid.</i></b> When you Help an ally with an ability check, the ally gains Temporary Hit Points equal to your Proficiency Bonus.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Cast Resistance as a Bonus Action. When you Help an ally’s ability check, the ally gains {{proficiency}} Temporary HP. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Arcane Safeguard)" supports="ID_ARCU_FEAT_FEATURE_ARCANE_SAFEGUARD_INTELLIGENCE|ID_ARCU_FEAT_FEATURE_ARCANE_SAFEGUARD_WISDOM|ID_ARCU_FEAT_FEATURE_ARCANE_SAFEGUARD_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RESISTANCE" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_SAFEGUARD_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Safeguard: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_SAFEGUARD_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Safeguard: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_SAFEGUARD_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Safeguard: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Undertaker" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_ARCANE_UNDERTAKER">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Cantrip.</i></b> You learn a Necromancy cantrip from the Cleric or Wizard list (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Knowledge from the Dead.</i></b> Add 1d4 to your Intelligence (History) and Wisdom (Medicine) checks.</p>
+			<p class="indent"><b><i>Understanding of Death.</i></b> Once per Long Rest when you take the Help action to stabilize a creature at 0 Hit Points, you gain Heroic Inspiration.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Intelligence (History) and Wisdom (Medicine) checks. Once per Long Rest, gain Heroic Inspiration when you Help stabilize a creature at 0 HP. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Arcane Undertaker)" supports="ID_ARCU_FEAT_FEATURE_ARCANE_UNDERTAKER_INTELLIGENCE|ID_ARCU_FEAT_FEATURE_ARCANE_UNDERTAKER_WISDOM|ID_ARCU_FEAT_FEATURE_ARCANE_UNDERTAKER_CHARISMA" />
+			<select type="Spell" name="Cantrip (Arcane Undertaker)" supports="0,Necromancy,(Cleric||Wizard)" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_UNDERTAKER_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Undertaker: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_UNDERTAKER_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Undertaker: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_ARCANE_UNDERTAKER_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Arcane Undertaker: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Familiar Friend" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_FAMILIAR_FRIEND">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Faithful Companion.</i></b> <i>Find Familiar</i> is always prepared (choose Intelligence, Wisdom, or Charisma as the spellcasting ability). Once per Long Rest you can cast it with no slot or Material components, and you can also cast it with any slots you have.</p>
+			<p class="indent"><b><i>Fortified Familiar.</i></b> Your familiar from this spell has extra current and maximum Hit Points equal to twice your character level.</p>
+			<p class="indent"><b><i>Helpful Friend.</i></b> When you make a check with a skill you’re proficient in while your familiar is within 5 feet, you can give yourself Advantage. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Gain Advantage on a check with a proficient skill while your familiar is within 5 ft. Your familiar has extra HP equal to twice your level. Cast Find Familiar once per Long Rest without a slot or materials. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Familiar Friend)" supports="ID_ARCU_FEAT_FEATURE_FAMILIAR_FRIEND_INTELLIGENCE|ID_ARCU_FEAT_FEATURE_FAMILIAR_FRIEND_WISDOM|ID_ARCU_FEAT_FEATURE_FAMILIAR_FRIEND_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_FAMILIAR_FRIEND_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Familiar Friend: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_FAMILIAR_FRIEND_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Familiar Friend: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_FAMILIAR_FRIEND_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet alt="Familiar Friend: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Portal Jumper" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_PORTAL_JUMPER">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Otherworldly Resilience.</i></b> You have Resistance to Necrotic, Psychic, or Radiant damage (your choice when you take this feat).</p>
+			<p class="indent"><b><i>Portal Step.</i></b> Once per turn, you can spend 15 feet of movement to teleport up to 15 feet to a free space you can see. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 33)</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Once per turn, spend 15 ft. of movement to teleport up to 15 ft. to a free space you can see. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Damage Resistance (Portal Jumper)" supports="ID_ARCU_FEAT_FEATURE_PORTAL_JUMPER_NECROTIC|ID_ARCU_FEAT_FEATURE_PORTAL_JUMPER_PSYCHIC|ID_ARCU_FEAT_FEATURE_PORTAL_JUMPER_RADIANT" />
+		</rules>
+	</element>
+
+	<element name="Necrotic" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_PORTAL_JUMPER_NECROTIC">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Necrotic damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Psychic" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_PORTAL_JUMPER_PSYCHIC">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Psychic damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Radiant" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_PORTAL_JUMPER_RADIANT">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Radiant damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 32)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+		</rules>
+	</element>
+
+	<element name="Transmuted Anatomy" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_TRANSMUTED_ANATOMY">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Lengthened Stride.</i></b> Your Speed increases by 5 feet.</p>
+			<p class="indent"><b><i>Resilient Anatomy.</i></b> You have Advantage on saves against being shape-shifted against your will. When you fail a Constitution save, you can also take a Reaction to add 1d4 to it, which might turn it into a success. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 33)</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>When you fail a Constitution save, add 1d4 to it. You also have Advantage on saves against being shape-shifted against your will. [ARCU]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed" value="5" bonus="transmuted anatomy" alt="Transmuted Anatomy" />
+		</rules>
+	</element>
+</elements>

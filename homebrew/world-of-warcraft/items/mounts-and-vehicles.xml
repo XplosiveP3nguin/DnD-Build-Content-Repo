@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Mounts and Vehicles</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Mechanostrider" type="Information" source="World of Warcraft" id="ID_DWOW_INFORMATION_MECHANOSTRIDER_STATBLOCK">
+		<description>
+			<p><em>Large Construct, Unaligned</em></p><ul class="unstyled mb"><li><strong>AC</strong> 13; Initiative +2 (12)</li><li><strong>HP</strong> 34 (4d10 + 12)</li><li><strong>Speed</strong> 60 ft.</li></ul><table style="text-align:center"><tr><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr><tr><td><b>STR</b></td><td>14</td><td>+2</td><td>+2</td><td><b>DEX</b></td><td>15</td><td>+2</td><td>+2</td><td><b>CON</b></td><td>16</td><td>+3</td><td>+3</td></tr><tr><td><b>INT</b></td><td>2</td><td>−4</td><td>−4</td><td><b>WIS</b></td><td>9</td><td>−1</td><td>−1</td><td><b>CHA</b></td><td>6</td><td>−2</td><td>−2</td></tr></table><ul class="unstyled mb"><li><strong>Immunities</strong> Poison; Exhaustion, Poisoned</li><li><strong>Senses</strong> Passive Perception 9</li><li><strong>Languages</strong> None</li><li><strong>CR</strong> 1/2 (XP 100; PB +2)</li></ul><h4>Actions</h4><p><b><i>Peck.</i></b> <i>Melee Attack Roll:</i> +4, reach 5 ft. <i>Hit:</i> 7 (2d4 + 2) Piercing damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+	</element>
+
+	<element name="Pandarian Dragon Turtle" type="Information" source="World of Warcraft" id="ID_DWOW_INFORMATION_PANDARIAN_DRAGON_TURTLE_STATBLOCK">
+		<description>
+			<p><em>Large Beast, Unaligned</em></p><ul class="unstyled mb"><li><strong>AC</strong> 17; Initiative +1 (11)</li><li><strong>HP</strong> 30 (4d10 + 8)</li><li><strong>Speed</strong> 30 ft., Swim 60 ft.</li></ul><table style="text-align:center"><tr><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr><tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CON</b></td><td>15</td><td>+2</td><td>+2</td></tr><tr><td><b>INT</b></td><td>2</td><td>−4</td><td>−4</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>9</td><td>−1</td><td>−1</td></tr></table><ul class="unstyled mb"><li><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 11</li><li><strong>Languages</strong> None</li><li><strong>CR</strong> 1/2 (XP 100; PB +2)</li></ul><h4>Traits</h4><p><b><i>Amphibious.</i></b> It can breathe air and water.</p><h4>Actions</h4><p><b><i>Bite.</i></b> <i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 7 (1d8 + 3) Piercing damage, and a Large or smaller target is Grappled (escape DC 13).</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+	</element>
+
+	<element name="Dire Wolf" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_DIRE_WOLF">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Dire Wolf (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with Orgrimmar</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 510 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">750</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Elekk" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_ELEKK">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Giant Goat (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with the Exodar</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 510 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+			<div class="reference"><div element="ID_WOTC_MM25_INFORMATION_GIANT_GOAT_STATBLOCK" /></div>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Giant Goat" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_GIANT_GOAT">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Giant Goat (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with Ironforge</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 510 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+			<div class="reference"><div element="ID_WOTC_MM25_INFORMATION_GIANT_GOAT_STATBLOCK" /></div>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Giant Hyena" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_GIANT_HYENA">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Giant Hyena (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with the Steamwheedle Cartel</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 480 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">750</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Giant Seahorse" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_GIANT_SEAHORSE">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Giant Seahorse (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> None</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 450 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">1000</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Gryphon" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_GRYPHON">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Griffon (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 25+ with the Alliance</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 540 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+			<div class="reference"><div element="ID_WOTC_MM25_INFORMATION_GRIFFON_STATBLOCK" /></div>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">2000</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Hawkstrider" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_HAWKSTRIDER">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Axe Beak (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with Silvermoon City</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 420 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">150</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Kodo" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_KODO">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Giant Lizard (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with Thunder Bluff</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 450 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Mechanostrider" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_MECHANOSTRIDER">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Mechanostrider</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with Gnomeregan</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 420 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+			<div class="reference"><div element="ID_DWOW_INFORMATION_MECHANOSTRIDER_STATBLOCK" /></div>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">450</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Nightsaber" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_NIGHTSABER">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Tiger (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with Darnassus</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 510 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">750</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Pandarian Dragon Turtle" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_PANDARIAN_DRAGON_TURTLE">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Pandarian Dragon Turtle</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with the Huojin or the Tushui</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 480 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+			<div class="reference"><div element="ID_DWOW_INFORMATION_PANDARIAN_DRAGON_TURTLE_STATBLOCK" /></div>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">500</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Raptor" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_RAPTOR">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Allosaurus (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with the Darkspear Tribe</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 570 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">1000</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Talbuk" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_TALBUK">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Elk (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> None</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 480 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">150</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Warhorse Skeleton" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_WARHORSE_SKELETON">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Warhorse Skeleton (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with Undercity</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 540 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">500</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Wind Rider" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_WIND_RIDER">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Giant Bat (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 25+ with the Horde</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 450 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">2000</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Zhevra" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_MOUNT_ZHEVRA">
+		<description>
+			<p><i>Mount</i></p>
+			<p class="indent"><b><i>Stat Block:</i></b> Elk (<i>Monster Manual</i>)</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> None</p>
+			<p class="indent"><b><i>Carrying Capacity:</i></b> 480 lb.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 104</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Mount</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+	</element>
+
+	<element name="Flying Machine" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_VEHICLE_FLYING_MACHINE">
+		<description>
+			<p>A small gyrocopter with a top rotor, two side engines, and skis to land on. It isn’t sold; a character with expert engineering must build it from 2,000 GP of resources.</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> None</p>
+			<p class="indent"><b><i>Speed:</i></b> 4 mph</p>
+			<p class="indent"><b><i>Crew:</i></b> 1</p>
+			<p class="indent"><b><i>Passengers:</i></b> 0</p>
+			<p class="indent"><b><i>Cargo:</i></b> 300 lb.</p>
+			<p class="indent"><b><i>AC:</i></b> 19</p>
+			<p class="indent"><b><i>HP:</i></b> 27</p>
+			<p class="indent">Work out distance from the vehicle’s speed; you don’t choose a travel pace. It burns 10 pounds of Fuel (1 GP) per 8 hours of travel.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 103, 105</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Vehicle</set>
+		</setters>
+	</element>
+
+	<element name="Goblin Trike" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_VEHICLE_GOBLIN_TRIKE">
+		<description>
+			<p>A three-wheeled motor vehicle trimmed in fine wood.</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with any goblin cartel</p>
+			<p class="indent"><b><i>Speed:</i></b> 3 mph</p>
+			<p class="indent"><b><i>Crew:</i></b> 1</p>
+			<p class="indent"><b><i>Passengers:</i></b> 0</p>
+			<p class="indent"><b><i>Cargo:</i></b> 600 lb.</p>
+			<p class="indent"><b><i>AC:</i></b> 19</p>
+			<p class="indent"><b><i>HP:</i></b> 27</p>
+			<p class="indent">Work out distance from the vehicle’s speed; you don’t choose a travel pace. It burns 10 pounds of Fuel (1 GP) per 8 hours of travel.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 103, 105</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Vehicle</set>
+		</setters>
+	</element>
+
+	<element name="Mechano-Hog" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_VEHICLE_MECHANO_HOG">
+		<description>
+			<p>The Horde’s powerful motorcycle, with an optional sidecar.</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with the Horde</p>
+			<p class="indent"><b><i>Speed:</i></b> 4 mph</p>
+			<p class="indent"><b><i>Crew:</i></b> 1</p>
+			<p class="indent"><b><i>Passengers:</i></b> 1</p>
+			<p class="indent"><b><i>Cargo:</i></b> 800 lb.</p>
+			<p class="indent"><b><i>AC:</i></b> 19</p>
+			<p class="indent"><b><i>HP:</i></b> 27</p>
+			<p class="indent">Work out distance from the vehicle’s speed; you don’t choose a travel pace. It burns 10 pounds of Fuel (1 GP) per 8 hours of travel.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 103, 105</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Vehicle</set>
+		</setters>
+	</element>
+
+	<element name="Mekgineer’s Chopper" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_VEHICLE_MEKGINEERS_CHOPPER">
+		<description>
+			<p>The Alliance’s powerful motorcycle, with an optional sidecar.</p>
+			<p class="indent"><b><i>Prerequisite:</i></b> Renown 10+ with the Alliance</p>
+			<p class="indent"><b><i>Speed:</i></b> 4 mph</p>
+			<p class="indent"><b><i>Crew:</i></b> 1</p>
+			<p class="indent"><b><i>Passengers:</i></b> 1</p>
+			<p class="indent"><b><i>Cargo:</i></b> 800 lb.</p>
+			<p class="indent"><b><i>AC:</i></b> 19</p>
+			<p class="indent"><b><i>HP:</i></b> 27</p>
+			<p class="indent">Work out distance from the vehicle’s speed; you don’t choose a travel pace. It burns 10 pounds of Fuel (1 GP) per 8 hours of travel.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 103, 105</i></p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="weight" lb="0">—</set>
+			<set name="type">Vehicle</set>
+		</setters>
+	</element>
+
+	<element name="Fuel" type="Item" source="World of Warcraft" id="ID_DWOW_ITEM_FUEL">
+		<description>
+			<p>Enough to run a powered vehicle for 8 hours. Characters with the alchemy profession can craft it.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 103</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">1</set>
+			<set name="weight" lb="10">10 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+</elements>

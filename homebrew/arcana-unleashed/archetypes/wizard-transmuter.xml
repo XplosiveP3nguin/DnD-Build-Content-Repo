@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Transmuter</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Transmuter" type="Archetype" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_WIZARD_TRANSMUTER">
+		<supports>Wizard Subclass</supports>
+		<description>
+			<p class="flavor">Transform Energy and Matter</p>
+			<p>For a Transmuter, nothing about the world is fixed. Some tinker and play tricks; others want the means to make worlds, or unmake them.</p>
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_TRANSMUTATION_SAVANT" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_TRANSMUTERS_STONE" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_WONDROUS_ALTERATION" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_EMPOWERED_TRANSMUTATION" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_POTENT_STONE" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_SHAPE_SHIFTER" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_MASTER_TRANSMUTER" />
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 23)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_TRANSMUTATION_SAVANT" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_TRANSMUTERS_STONE" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_WONDROUS_ALTERATION" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_EMPOWERED_TRANSMUTATION" level="6" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_POTENT_STONE" level="10" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_SHAPE_SHIFTER" level="10" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_MASTER_TRANSMUTER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Transmutation Savant" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_TRANSMUTATION_SAVANT">
+		<description>
+			<p>Add two Transmutation spells from the Wizard list (level 2 or lower) to your spellbook at no cost. Each time a new level of Wizard spell slot opens up, add one more Transmutation Wizard spell of a level you can cast, also free.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Transmutation Spell (Transmutation Savant)" supports="$(spellcasting:slots),Transmutation,Wizard" number="2" level="3" spellcasting="Wizard" />
+			<select type="Spell" name="Transmutation Spell (Transmutation Savant)" supports="$(spellcasting:slots),Transmutation,Wizard" level="5" spellcasting="Wizard" />
+			<select type="Spell" name="Transmutation Spell (Transmutation Savant)" supports="$(spellcasting:slots),Transmutation,Wizard" level="7" spellcasting="Wizard" />
+			<select type="Spell" name="Transmutation Spell (Transmutation Savant)" supports="$(spellcasting:slots),Transmutation,Wizard" level="9" spellcasting="Wizard" />
+			<select type="Spell" name="Transmutation Spell (Transmutation Savant)" supports="$(spellcasting:slots),Transmutation,Wizard" level="11" spellcasting="Wizard" />
+			<select type="Spell" name="Transmutation Spell (Transmutation Savant)" supports="$(spellcasting:slots),Transmutation,Wizard" level="13" spellcasting="Wizard" />
+			<select type="Spell" name="Transmutation Spell (Transmutation Savant)" supports="$(spellcasting:slots),Transmutation,Wizard" level="15" spellcasting="Wizard" />
+			<select type="Spell" name="Transmutation Spell (Transmutation Savant)" supports="$(spellcasting:slots),Transmutation,Wizard" level="17" spellcasting="Wizard" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Transmuter’s Stone" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_TRANSMUTERS_STONE">
+		<description>
+			<p>Finishing a Long Rest lets you make a Tiny magic stone that lasts until you use this feature again. It works as a Spellcasting Focus for your Wizard spells. Whoever has it is proficient in Constitution saves and gains one benefit you choose. You can switch the benefit when you cast a Transmutation spell with a slot.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> Darkvision 60 feet, or +60 feet to existing Darkvision.</p>
+			<p class="indent"><b><i>Resistance.</i></b> Resistance to Acid, Cold, Fire, Lightning, Poison, or Thunder damage.</p>
+			<p class="indent"><b><i>Speed.</i></b> Speed increases by 10 feet.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet alt="Transmuter’s Stone">
+			<description>On a Long Rest, create a stone that grants its bearer proficiency in Constitution saves plus the chosen benefit. Change the benefit when you cast a Transmutation spell with a slot. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Transmuter’s Stone (leave empty if someone else carries it)" supports="ARCU Transmuter Stone" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Wondrous Alteration" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_WONDROUS_ALTERATION">
+		<description>
+			<p><i>Alter Self</i> is always prepared, and you can cast it once per Long Rest without a slot. Each of its options improves for you.</p>
+			<p class="indent"><b><i>Aquatic Adaptation.</i></b> Underwater, you can Dash as a Bonus Action.</p>
+			<p class="indent"><b><i>Change Appearance.</i></b> You have Advantage on Charisma (Deception) checks.</p>
+			<p class="indent"><b><i>Natural Weapons.</i></b> The growth deals 2d6 damage, and you have Advantage on Constitution saves to keep Concentration.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet alt="Wondrous Alteration" usage="1/Long Rest">
+			<description>Alter Self is always prepared, and you can cast it once per Long Rest without a slot. Each of its options improves for you.
+Aquatic Adaptation. Underwater, you can Dash as a Bonus Action.
+Change Appearance. You have Advantage on Charisma (Deception) checks.
+Natural Weapons. The growth deals 2d6 damage, and you have Advantage on Constitution saves to keep Concentration. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ALTER_SELF" level="3" spellcasting="Wizard" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Empowered Transmutation" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_EMPOWERED_TRANSMUTATION">
+		<description>
+			<p>When you use a slot on a Transmutation spell that involves no attack roll or saving throw (such as <i>Fly</i> or <i>Magic Weapon</i>), you can treat it as one level higher.</p>
+			<p class="indent">You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet alt="Empowered Transmutation" usage="{{empowered transmutation:uses}}/Long Rest">
+			<description>When you use a slot on a Transmutation spell that involves no attack roll or saving throw (such as Fly or Magic Weapon), you can treat it as one level higher.
+You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest. [ARCU]</description>
+		</sheet>
+		<rules>
+			<stat name="empowered transmutation:uses" value="1" bonus="base" />
+			<stat name="empowered transmutation:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Potent Stone" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_POTENT_STONE">
+		<description>
+			<p>Your Transmuter’s Stone can hold two benefits. Only Resistance can be taken twice, with a different damage type each time. Casting a Transmutation spell with a slot lets you change one or both. Two new benefits are available.</p>
+			<p class="indent"><b><i>Mighty Build.</i></b> Advantage on Strength saves, and the bearer counts as one size larger for carrying capacity.</p>
+			<p class="indent"><b><i>Tremorsense.</i></b> Tremorsense 30 feet.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 25)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Second Transmuter’s Stone Benefit" supports="ARCU Transmuter Stone" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Shape-Shifter" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_SHAPE_SHIFTER">
+		<description>
+			<p><i>Polymorph</i> is always prepared, and you can cast it once per Long Rest without a slot.</p>
+			<p class="indent">Once per Long Rest when you target yourself with it, you can improve it. You then keep your memories, ability to communicate, Intelligence, Wisdom, and Charisma scores, proficiencies, class features, and feats. While transformed you can cast Transmutation spells, except those with a costly or consumed Material component.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 25)</i></p>
+		</description>
+		<sheet alt="Shape-Shifter" usage="1/Long Rest">
+			<description>Polymorph is always prepared, and you can cast it once per Long Rest without a slot.
+Once per Long Rest when you target yourself with it, you can improve it. You then keep your memories, ability to communicate, Intelligence, Wisdom, and Charisma scores, proficiencies, class features, and feats. While transformed you can cast Transmutation spells, except those with a costly or consumed Material component. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_POLYMORPH" level="10" spellcasting="Wizard" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Master Transmuter" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_TRANSMUTER_MASTER_TRANSMUTER">
+		<description>
+			<p>While carrying your Transmuter’s Stone, you can take a Magic action to drain it for one effect. The stone then crumbles unless you also spend a level 7+ slot.</p>
+			<p class="indent"><b><i>Major Transformation.</i></b> After 10 minutes of handling, turn a nonmagical object (up to a 10-foot Cube or eight connected 5-foot Cubes) into another of similar size and mass and equal or lower value.</p>
+			<p class="indent"><b><i>Panacea.</i></b> A creature you touch regains half its Hit Point maximum (round down) and is freed of magical contagions, curses (including Attunement to a cursed item), and the Poisoned and Petrified conditions.</p>
+			<p class="indent"><b><i>Restore Life.</i></b> Cast <i>Raise Dead</i> without a slot, using the stone as its Material components.</p>
+			<p class="indent"><b><i>Restore Youth.</i></b> A willing creature you touch loses all Exhaustion and looks 3d10 years younger for good, no younger than a young adult.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 25)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_RAISE_DEAD" /></div>
+		</description>
+		<sheet alt="Master Transmuter" action="Magic Action">
+			<description>While carrying your Transmuter’s Stone, you can take a Magic action to drain it for one effect. The stone then crumbles unless you also spend a level 7+ slot.
+Major Transformation. After 10 minutes of handling, turn a nonmagical object (up to a 10-foot Cube or eight connected 5-foot Cubes) into another of similar size and mass and equal or lower value.
+Panacea. A creature you touch regains half its Hit Point maximum (round down) and is freed of magical contagions, curses (including Attunement to a cursed item), and the Poisoned and Petrified conditions.
+Restore Life. Cast Raise Dead without a slot, using the stone as its Material components.
+Restore Youth. A willing creature you touch loses all Exhaustion and looks 3d10 years younger for good, no younger than a young adult. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Darkvision" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_TRANSMUTERS_STONE_DARKVISION">
+		<supports>ARCU Transmuter Stone</supports>
+		<compendium display="false" />
+		<description>
+			<p>The bearer has Darkvision out to 60 feet, or adds 60 feet to Darkvision it already has.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet alt="Transmuter’s Stone: Darkvision">
+			<description>The bearer has Darkvision out to 60 feet, or adds 60 feet to Darkvision it already has. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+			<grant type="Vision" id="ID_VISION_LESSER_DARKVISION" />
+			<stat name="darkvision:range" value="60" bonus="transmuters stone" />
+		</rules>
+	</element>
+
+	<element name="Resistance (Acid)" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_TRANSMUTERS_STONE_RESISTANCE_ACID">
+		<supports>ARCU Transmuter Stone</supports>
+		<compendium display="false" />
+		<description>
+			<p>The bearer has Resistance to Acid damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet alt="Transmuter’s Stone: Resistance (Acid)">
+			<description>The bearer has Resistance to Acid damage. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Resistance (Cold)" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_TRANSMUTERS_STONE_RESISTANCE_COLD">
+		<supports>ARCU Transmuter Stone</supports>
+		<compendium display="false" />
+		<description>
+			<p>The bearer has Resistance to Cold damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet alt="Transmuter’s Stone: Resistance (Cold)">
+			<description>The bearer has Resistance to Cold damage. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Resistance (Fire)" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_TRANSMUTERS_STONE_RESISTANCE_FIRE">
+		<supports>ARCU Transmuter Stone</supports>
+		<compendium display="false" />
+		<description>
+			<p>The bearer has Resistance to Fire damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet alt="Transmuter’s Stone: Resistance (Fire)">
+			<description>The bearer has Resistance to Fire damage. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Resistance (Lightning)" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_TRANSMUTERS_STONE_RESISTANCE_LIGHTNING">
+		<supports>ARCU Transmuter Stone</supports>
+		<compendium display="false" />
+		<description>
+			<p>The bearer has Resistance to Lightning damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet alt="Transmuter’s Stone: Resistance (Lightning)">
+			<description>The bearer has Resistance to Lightning damage. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Resistance (Poison)" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_TRANSMUTERS_STONE_RESISTANCE_POISON">
+		<supports>ARCU Transmuter Stone</supports>
+		<compendium display="false" />
+		<description>
+			<p>The bearer has Resistance to Poison damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet alt="Transmuter’s Stone: Resistance (Poison)">
+			<description>The bearer has Resistance to Poison damage. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Resistance (Thunder)" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_TRANSMUTERS_STONE_RESISTANCE_THUNDER">
+		<supports>ARCU Transmuter Stone</supports>
+		<compendium display="false" />
+		<description>
+			<p>The bearer has Resistance to Thunder damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet alt="Transmuter’s Stone: Resistance (Thunder)">
+			<description>The bearer has Resistance to Thunder damage. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Speed" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_TRANSMUTERS_STONE_SPEED">
+		<supports>ARCU Transmuter Stone</supports>
+		<compendium display="false" />
+		<description>
+			<p>The bearer’s Speed increases by 10 feet.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 24)</i></p>
+		</description>
+		<sheet alt="Transmuter’s Stone: Speed">
+			<description>The bearer’s Speed increases by 10 feet. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+			<stat name="speed" value="10" />
+		</rules>
+	</element>
+
+	<element name="Mighty Build" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_TRANSMUTERS_STONE_MIGHTY_BUILD">
+		<supports>ARCU Transmuter Stone</supports>
+		<compendium display="false" />
+		<requirements>[level:wizard:10]</requirements>
+		<description>
+			<p>The bearer has Advantage on Strength saves and counts as one size larger for carrying capacity.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 25)</i></p>
+		</description>
+		<sheet alt="Transmuter’s Stone: Mighty Build">
+			<description>The bearer has Advantage on Strength saves and counts as one size larger for carrying capacity. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+		</rules>
+	</element>
+
+	<element name="Tremorsense" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_TRANSMUTERS_STONE_TREMORSENSE">
+		<supports>ARCU Transmuter Stone</supports>
+		<compendium display="false" />
+		<requirements>[level:wizard:10]</requirements>
+		<description>
+			<p>The bearer has Tremorsense out to 30 feet.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 25)</i></p>
+		</description>
+		<sheet alt="Transmuter’s Stone: Tremorsense">
+			<description>The bearer has Tremorsense out to 30 feet. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" />
+			<grant type="Vision" id="ID_VISION_TREMORSENSE" />
+			<stat name="tremorsense:range" value="30" bonus="base" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Changeling</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Changeling" type="Race" source="Eberron: Forge of the Artificer" id="ID_EFA_RACE_CHANGELING">
+		<description>
+			<p>Changelings carry the shifting magic of the Feywild and can wear any face they like. Many build whole personas, each with a past and beliefs, and some personas are shared or handed down through families. Their true form is pale and nearly featureless.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Fey</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you pick this species</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<div element="ID_EFA_RACIAL_TRAIT_CHANGELING_CHANGELING_INSTINCTS" />
+			<div element="ID_EFA_RACIAL_TRAIT_CHANGELING_SHAPE_SHIFTER" />
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 34</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_CHANGELING" />
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Changeling)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Changeling)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Changeling)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Changeling)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_CHANGELING_CHANGELING_INSTINCTS" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_CHANGELING_SHAPE_SHIFTER" />
+		</rules>
+	</element>
+
+	<element name="Changeling Instincts" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_CHANGELING_CHANGELING_INSTINCTS">
+		<description>
+			<p>You are proficient in two of these skills: Deception, Insight, Intimidation, Performance, and Persuasion.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 34</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Changeling Instincts)" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" number="2" />
+		</rules>
+	</element>
+
+	<element name="Shape-Shifter" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_CHANGELING_SHAPE_SHIFTER">
+		<description>
+			<p>As an action, you can change your looks and voice, including coloring, hair, sex, height, and weight, and switch between Medium and Small. You can pass as another playable species, but your statistics stay the same. You can’t copy someone you’ve never seen, your limbs must keep the same basic layout, and your clothes and gear don’t change. The form lasts until you use an action to change back, and while in it you have Advantage on Charisma checks.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 34</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Change your appearance, voice, and size (Medium or Small) until you use an action to revert. Statistics, clothes and gear don’t change. While shape-shifted, you have Advantage on Charisma checks. [EFA]</description>
+		</sheet>
+	</element>
+</elements>

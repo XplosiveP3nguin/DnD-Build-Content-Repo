@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Backgrounds</name>
+		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Haunted One" type="Background" source="Ravenloft: The Horror Within" id="ID_RHW_BACKGROUND_HAUNTED_ONE">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Constitution, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Survivor or a Dark Gift feat of your choice</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Arcana and Survival</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Gaming Set</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Gaming Set (same as above), Crowbar, Holy Water (1 flask), Mirror, Oil (2 flasks), Signal Whistle, Tinderbox, Traveler’s Clothes, 5 Torches, Waterskin, 14 GP; or (B) 50 GP</p>
+			<p class="indent">Something happened that you can’t put down, however far you run. No blade or spell will settle it, so you carry it with you and keep going.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 26</i></p>
+			<div class="reference"><div element="ID_RHW_FEAT_SURVIVOR" /></div>
+		</description>
+		<setters>
+			<set name="short">Constitution, Wisdom, Charisma, Survivor or a Dark Gift feat of your choice, Arcana and Survival Skills, and One kind of Gaming Set</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_WIS_CHA" />
+			<select type="Feat" name="Feat (Haunted One)" supports="ID_RHW_FEAT_SURVIVOR|ID_RHW_FEAT_ABERRANT_ANATOMY|ID_RHW_FEAT_ECHOING_SOUL|ID_RHW_FEAT_GATHERED_WHISPERS|ID_RHW_FEAT_LIVING_SHADOW|ID_RHW_FEAT_MIST_WALKER|ID_RHW_FEAT_SECOND_SKIN|ID_RHW_FEAT_SYMBIOTIC_BEING|ID_RHW_FEAT_TOUCH_OF_DEATH|ID_RHW_FEAT_WATCHERS" default="ID_RHW_FEAT_SURVIVOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Gaming Set (Haunted One)" supports="Gaming Set" />
+		</rules>
+	</element>
+
+	<element name="Investigator" type="Background" source="Ravenloft: The Horror Within" id="ID_RHW_BACKGROUND_INVESTIGATOR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Intelligence, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Sharp Eye or a Dark Gift feat of your choice</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Insight and Investigation</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Disguise Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Disguise Kit, Manacles, Shovel, Traveler’s Clothes, 3 Vials, 16 GP; or (B) 50 GP</p>
+			<p class="indent">Secrets offend you. A strange event or a stubborn sense of justice set you digging, and you will chase petty crooks and cosmic plots with equal zeal.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 26</i></p>
+			<div class="reference"><div element="ID_RHW_FEAT_SHARP_EYE" /></div>
+		</description>
+		<setters>
+			<set name="short">Intelligence, Wisdom, Charisma, Sharp Eye or a Dark Gift feat of your choice, Insight and Investigation Skills, and Disguise Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_INT_WIS_CHA" />
+			<select type="Feat" name="Feat (Investigator)" supports="ID_RHW_FEAT_SHARP_EYE|ID_RHW_FEAT_ABERRANT_ANATOMY|ID_RHW_FEAT_ECHOING_SOUL|ID_RHW_FEAT_GATHERED_WHISPERS|ID_RHW_FEAT_LIVING_SHADOW|ID_RHW_FEAT_MIST_WALKER|ID_RHW_FEAT_SECOND_SKIN|ID_RHW_FEAT_SYMBIOTIC_BEING|ID_RHW_FEAT_TOUCH_OF_DEATH|ID_RHW_FEAT_WATCHERS" default="ID_RHW_FEAT_SHARP_EYE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INVESTIGATION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_DISGUISE_KIT" />
+		</rules>
+	</element>
+
+	<element name="Mist Wanderer" type="Background" source="Ravenloft: The Horror Within" id="ID_RHW_BACKGROUND_MIST_WANDERER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Constitution, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> A Dark Gift feat of your choice (Mist Walker is recommended)</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Survival and Stealth</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Artisan’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Artisan’s Tools (same as above), Lamp, Oil (5 flasks), Pouch, Rope, Tinderbox, Traveler’s Clothes, 30 GP; or (B) 50 GP</p>
+			<p class="indent">The Mists took you from home, and you have crossed one Domain of Dread after another looking for the way back. Other lost travelers have become your family.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 27</i></p>
+			<div class="reference"><div element="ID_RHW_FEAT_MIST_WALKER" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Wisdom, A Dark Gift feat of your choice (Mist Walker is recommended), Survival and Stealth Skills, and One kind of Artisan’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_WIS" />
+			<select type="Feat" name="Feat (Mist Wanderer)" supports="ID_RHW_FEAT_ABERRANT_ANATOMY|ID_RHW_FEAT_ECHOING_SOUL|ID_RHW_FEAT_GATHERED_WHISPERS|ID_RHW_FEAT_LIVING_SHADOW|ID_RHW_FEAT_MIST_WALKER|ID_RHW_FEAT_SECOND_SKIN|ID_RHW_FEAT_SYMBIOTIC_BEING|ID_RHW_FEAT_TOUCH_OF_DEATH|ID_RHW_FEAT_WATCHERS" default="ID_RHW_FEAT_MIST_WALKER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Tool Proficiency (Mist Wanderer)" supports="Tool, Artisan tools" />
+		</rules>
+	</element>
+
+	<element name="Spirit Medium" type="Background" source="Ravenloft: The Horror Within" id="ID_RHW_BACKGROUND_SPIRIT_MEDIUM">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Constitution, Intelligence, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> A Dark Gift feat of your choice (Gathered Whispers is recommended)</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Insight and Religion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Gaming Set</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Gaming Set (same as above), Basket, Bell, 8 Candles, Ink, Ink Pen, Paper (5 sheets), Tinderbox, Traveler’s Clothes, 32 GP; or (B) 50 GP</p>
+			<p class="indent">The dead speak through you. Their insight is real, but so are their grudges, and every favor they do you is paid for in unquiet nights.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 27</i></p>
+			<div class="reference"><div element="ID_RHW_FEAT_GATHERED_WHISPERS" /></div>
+		</description>
+		<setters>
+			<set name="short">Constitution, Intelligence, Wisdom, A Dark Gift feat of your choice (Gathered Whispers is recommended), Insight and Religion Skills, and One kind of Gaming Set</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_INT_WIS" />
+			<select type="Feat" name="Feat (Spirit Medium)" supports="ID_RHW_FEAT_ABERRANT_ANATOMY|ID_RHW_FEAT_ECHOING_SOUL|ID_RHW_FEAT_GATHERED_WHISPERS|ID_RHW_FEAT_LIVING_SHADOW|ID_RHW_FEAT_MIST_WALKER|ID_RHW_FEAT_SECOND_SKIN|ID_RHW_FEAT_SYMBIOTIC_BEING|ID_RHW_FEAT_TOUCH_OF_DEATH|ID_RHW_FEAT_WATCHERS" default="ID_RHW_FEAT_GATHERED_WHISPERS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Gaming Set (Spirit Medium)" supports="Gaming Set" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,899 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Arcane Chatelaine" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_ARCANE_CHATELAINE">
+		<description>
+			<p>Six spectral keys hang from this ornate clasp. As a Magic action, touch one to a closed door, window, gate, container, or hatch to cast <i>Arcane Lock</i> on it. That key then vanishes, and the clasp vanishes after the sixth.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 126)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ARCANE_LOCK" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="charges">6</set>
+		</setters>
+	</element>
+
+	<element name="Arcanist’s Bestiary" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_ARCANISTS_BESTIARY">
+		<description>
+			<p>This hefty tome catalogs monsters in words, charts, and drawings.</p>
+			<p class="indent"><b><i>Charm Monster.</i></b> While holding it, you can cast <i>Charm Monster</i> (save DC 15). Targets other than Humanoids have Disadvantage on the save. It can’t be used this way again until the next dawn.</p>
+			<p class="indent"><b><i>Extensive Knowledge.</i></b> While attuned, you are proficient in Arcana, History, Nature, or Religion. You can change the choice after a Long Rest.</p>
+			<p class="indent"><b><i>Monster Primer.</i></b> While you carry it, a successful Intelligence (Arcana) check made with the Study action about an Aberration, Construct, Elemental, Fey, or Monstrosity you can see also reveals its Immunities, Resistances, and Vulnerabilities.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 126)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CHARM_MONSTER" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+		<rules>
+			<select type="Proficiency" name="Extensive Knowledge (Arcanist’s Bestiary)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_RELIGION" />
+		</rules>
+	</element>
+
+	<element name="Bellows of Strangulation" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_BELLOWS_OF_STRANGULATION">
+		<description>
+			<p>While holding this bellows, you can take a Magic action and speak a command word to spend some of its 6 charges.</p>
+			<p class="indent"><b><i>First (1 charge).</i></b> It drains the energy of a creature you can see within 60 feet, which must succeed on a DC 15 Constitution save or be Incapacitated for 1 minute. It repeats the save at the end of each of its turns, ending the effect on a success.</p>
+			<p class="indent"><b><i>Second (3 charges).</i></b> The same effect applies to creatures in a 30-foot Cone.</p>
+			<p class="indent"><b><i>Third (5 charges).</i></b> You cast <i>Cloudkill</i> (save DC 17).</p>
+			<p class="indent"><b><i>Regaining Charges.</i></b> It regains 1d6 + 1 charges daily at dawn. When you spend the last charge, roll 1d20. On a 1, it bursts in a harmless puff of wind and is gone for good.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 126)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CLOUDKILL" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="charges">6</set>
+		</setters>
+	</element>
+
+	<element name="Blood Amulet" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_BLOOD_AMULET">
+		<description>
+			<p>This amulet is shaped like a tiny beating heart stuck with spikes. It has 3 charges and regains 1d3 daily at dawn.</p>
+			<p class="indent">When you damage a creature, you can spend 1 charge to deal it an extra 2d10 Necrotic damage. It must also succeed on a DC 15 Constitution save or gain 1 Exhaustion level.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 126)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">neck</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Boon Companions’ Bands" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_BOON_COMPANIONS_BANDS">
+		<description>
+			<p>These rings come as a pair with matching engravings. While you wear one and cast a spell or use a feature that makes creatures in an area roll saves, you can shield the wearer of the other. That creature automatically succeeds on its save and takes no damage if a success would normally halve it.</p>
+			<p class="indent">Once either ring does this, neither can again until the next dawn. If one is destroyed, the other crumbles.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 127)</i></p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Conjurer’s Canopy" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_CONJURERS_CANOPY">
+		<description>
+			<p>Take a Magic action and speak a command word to plant this walking stick upright. It spreads a clear canopy of force over a 20-foot Cube for 1 hour, or until you end it as a Magic action. The canopy keeps out ordinary weather and keeps the air inside dry and pleasant, but creatures, objects, and magic pass through freely. After it fades, the stick can’t be used again for 1d12 hours.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 127)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Diamond Staff" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_DIAMOND_STAFF">
+		<description>
+			<p>Cut from one enormous crystal, this 6-foot staff is a magic Quarterstaff with a +3 bonus to attack and damage rolls. It has 20 charges.</p>
+			<p class="indent"><b><i>Adept.</i></b> While holding it, you have Advantage on Intelligence (Arcana) checks.</p>
+			<p class="indent"><b><i>Dazzling Light.</i></b> Spend 1 charge and speak a command word to shed Bright Light for 40 feet and Dim Light 40 feet beyond that, for 1 minute or until dismissed with a command word.</p>
+			<p class="indent"><b><i>Spells.</i></b> While holding it, you can cast these spells using your own spell save DC.</p>
+			<table><thead><tr><td>Spell</td><td>Charges</td></tr></thead><tr><td><i>Detect Magic</i></td><td>0</td></tr><tr><td><i>Light</i></td><td>0</td></tr><tr><td><i>Tongues (self only)</i></td><td>0</td></tr><tr><td><i>Identify</i></td><td>1</td></tr><tr><td><i>Knock</i></td><td>2</td></tr><tr><td><i>True Seeing</i></td><td>3</td></tr><tr><td><i>Legend Lore</i></td><td>5</td></tr><tr><td><i>Maze</i></td><td>8</td></tr></table>
+			<p class="indent"><b><i>Stunning Hit.</i></b> When you hit with it in melee, you can spend 2 charges. The target must succeed on a DC 17 Constitution save or be Stunned until the end of your next turn.</p>
+			<p class="indent"><b><i>Regaining Charges.</i></b> It regains 1d6 + 4 charges daily at dawn. When you spend the last charge, roll 1d20. On a 1, the staff is destroyed.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 128)</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Staff">Weapon</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement" addition="by a Sorcerer, Warlock, or Wizard">true</set>
+			<set name="enhancement">3</set>
+			<set name="cost" currency="gp">200000</set>
+			<set name="charges">20</set>
+		</setters>
+	</element>
+
+	<element name="Dictation Quill" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_DICTATION_QUILL">
+		<description>
+			<p>Take a Magic action to set the quill beside Paper or Parchment and a bottle of Ink, then speak a command word. It writes down what you say or sign next, in your language, at 25 words a minute. It stops after 1 hour, when its supplies run out, or when you give another command word (no action).</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 128)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Dispelling Ammunition" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_DISPELLING_AMMUNITION">
+		<description>
+			<p>When this ammunition damages a target, every ongoing spell of level 3 or lower on that target ends. The ammunition then loses its magic.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 128)</i></p>
+		</description>
+		<setters>
+			<set name="category">Ammunition</set>
+			<set name="type" addition="Any Ammunition">Weapon</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">20</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Dissuader" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_DISSUADER">
+		<description>
+			<p>This staff is a magic Quarterstaff with a +1 bonus to attack and damage rolls. Each property below can be used once, then not again until the next dawn.</p>
+			<p class="indent"><b><i>Calm Emotions.</i></b> Cast <i>Calm Emotions</i> (save DC 15).</p>
+			<p class="indent"><b><i>Dissuading Aura.</i></b> As a Magic action while holding it, you give off a 30-foot Emanation of unease for 1 minute. When it enters the space of a creature you can see, or such a creature enters it or ends its turn there, you can make the creature roll a DC 15 Wisdom save. On a failure, it is Frightened until the start of its next turn.</p>
+			<p class="indent"><b><i>Repel.</i></b> When a creature comes within 5 feet of you, you can take a Reaction to release a shock wave. Creatures you choose in a 30-foot Emanation must succeed on a DC 15 Strength save or be pushed up to 30 feet straight away.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 128)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CALM_EMOTIONS" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Staff">Weapon</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Dream Weaver" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_DREAM_WEAVER">
+		<description>
+			<p>Once hung on a wall, this tapestry reweaves itself to show your latest dreams. You gain these benefits within 30 feet of it while it hangs.</p>
+			<p class="indent"><b><i>Dream Wisdom.</i></b> Spend an hour of a Long Rest studying it, then roll 1d20 at the end and note the result. Once before your next Long Rest, you can use that number for one of your D20 Tests, deciding before you roll.</p>
+			<p class="indent"><b><i>Message Recorder.</i></b> If someone targets you with <i>Dream</i>, the caster’s name and likeness appear in the weave.</p>
+			<p class="indent"><b><i>Mind Wall.</i></b> While Unconscious, you have Advantage on Intelligence, Wisdom, and Charisma saves.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 128)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Elocutionist’s Lexicon" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_ELOCUTIONISTS_LEXICON">
+		<description>
+			<p>While holding this dictionary, take a Magic action to search your mind for a particular word. The book falls open to the page with exactly the word you want.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 129)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Ensorcelled Missive" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_ENSORCELLED_MISSIVE">
+		<description>
+			<p>This works as a sheet of Parchment. After writing on it, take a Magic action to fold or roll it and seal it with a spoken or signed word or short phrase. If anyone opens it without giving that password, the text looks like gibberish in an unknown script.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 129)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Evergreen Fertilizer" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_EVERGREEN_FERTILIZER">
+		<description>
+			<p>Sprinkle this sharp-smelling powder around a nonmagical plant to keep it healthy for 365 days.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 129)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Goading Ammunition" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_GOADING_AMMUNITION">
+		<description>
+			<p>When this ammunition hits and damages a creature, the creature makes a DC 13 Charisma save. On a failure, it fumes helplessly and can’t take Reactions until the start of its next turn. The ammunition loses its magic once it hits.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 129)</i></p>
+		</description>
+		<setters>
+			<set name="category">Ammunition</set>
+			<set name="type" addition="Any Ammunition">Weapon</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">20</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Grave Reaper" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_GRAVE_REAPER">
+		<description>
+			<p>This magic Sickle has a +2 bonus to attack and damage rolls and deals an extra 2d8 Necrotic damage on a hit.</p>
+			<p class="indent"><b><i>Soul Lantern.</i></b> While holding it, you can cast <i>Spirit Lantern</i> (save DC 17), and the lantern can hold up to five soul fragments. It can’t be used this way again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 129)</i></p>
+			<div class="reference"><div element="ID_ARCU_SPELL_SPIRIT_LANTERN" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Sickle">Weapon</set>
+			<set name="weapon">Sickle</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Homeward Compass" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_HOMEWARD_COMPASS">
+		<description>
+			<p>While holding this brass compass, take a Magic action to tie it to where you are. Its needle then always points back to that spot. It can hold one location at a time, and you can clear it as a Magic action. With no location set, or while on a different plane from it, the needle just spins.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Lucky Foot" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_LUCKY_FOOT">
+		<description>
+			<p>When you roll a 1 on a save or ability check, this preserved rabbit’s foot lets you reroll the die. You must use the new roll, and the foot falls to dust.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Mage Breaker" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_MAGE_BREAKER">
+		<description>
+			<p>This magic Dagger has a +1 bonus to attack and damage rolls. When you hit and damage a creature that is Concentrating, it has Disadvantage on the save to keep Concentration.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Dagger">Weapon</set>
+			<set name="weapon">Dagger</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">4002</set>
+		</setters>
+	</element>
+
+	<element name="Mage’s Manacle" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_MAGES_MANACLE">
+		<description>
+			<p>As a Magic action while wearing this bracelet, target a Large or smaller creature within 5 feet that is Grappled or Incapacitated. It must succeed on a DC 15 Dexterity save or be shackled to you by a spectral chain. While shackled, it is Restrained and moves along with you.</p>
+			<p class="indent">The chain lasts 8 hours or until you release it (no action). Only damage from <i>Disintegrate</i> can harm the manacle, and it destroys it. Once the bracelet has bound a creature, it can’t do so again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">arms</set>
+		</setters>
+	</element>
+
+	<element name="Magewright’s Gloves" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_MAGEWRIGHTS_GLOVES">
+		<description>
+			<p>While you wear these gloves, you count as two people when working out how long it takes to craft nonmagical items with Alchemist’s Supplies, Brewer’s Supplies, Calligrapher’s Supplies, Cartographer’s Tools, Glassblower’s Tools, or Jeweler’s Tools.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">hands</set>
+		</setters>
+	</element>
+
+	<element name="Martialist’s Quarterstaff" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_MARTIALISTS_QUARTERSTAFF">
+		<description>
+			<p>This magic Quarterstaff has 4 charges and regains 1d4 daily at dawn.</p>
+			<p class="indent"><b><i>Searing Smite (2 charges).</i></b> Cast <i>Searing Smite</i> (save DC 13).</p>
+			<p class="indent"><b><i>Throw (1 charge).</i></b> When you take the Attack action, the staff gains the Thrown property (range 20/60 feet) until the end of your next turn and flies back to your hand after each ranged attack.</p>
+			<p class="indent"><b><i>Trip (1 charge).</i></b> Make a melee attack with the staff with Advantage. If it hits, the target must succeed on a DC 13 Strength save or fall Prone.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SEARING_SMITE" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Quarterstaff">Weapon</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="charges">4</set>
+		</setters>
+	</element>
+
+	<element name="Namer’s Needle" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_NAMERS_NEEDLE">
+		<description>
+			<p>This magic Dagger has a +1 bonus to attack and damage rolls.</p>
+			<p class="indent"><b><i>Identify Target.</i></b> When you hit a creature with it, you can demand its name. The creature makes a DC 15 Wisdom save. On a failure, it clearly says or signs its name. On a success, it is immune to this for 24 hours. A creature that can’t speak or sign a language succeeds automatically.</p>
+			<p class="indent"><b><i>Named Target.</i></b> When you hit a creature, you can clearly say or sign its name to make the hit a Critical Hit. It can’t be used this way again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Dagger">Weapon</set>
+			<set name="weapon">Dagger</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">4002</set>
+		</setters>
+	</element>
+
+	<element name="Necklace of the Beastly Familiar (Azurite)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_NECKLACE_OF_THE_BEASTLY_FAMILIAR_AZURITE">
+		<description>
+			<p>This jeweled necklace is set with azurite and comes with a matching charm for your familiar.</p>
+			<p class="indent"><b><i>Familiar.</i></b> While wearing it, you can cast <i>Find Familiar</i>. It can’t be used this way again until the next dawn.</p>
+			<p class="indent"><b><i>Beast Transformation.</i></b> While your familiar is within 60 feet, you can take a Magic action to turn it into a Giant Octopus for 10 minutes. It uses that stat block but keeps its alignment, personality, creature type, Hit Points, and Hit Dice. Gear doesn’t resize, and anything the new form can’t use falls to the ground. The familiar gains Temporary Hit Points equal to the Beast’s Hit Points. The change ends early when those run out, and any left at the end vanish.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Necklace of the Beastly Familiar (Chrysoprase)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_NECKLACE_OF_THE_BEASTLY_FAMILIAR_CHRYSOPRASE">
+		<description>
+			<p>This jeweled necklace is set with chrysoprase and comes with a matching charm for your familiar.</p>
+			<p class="indent"><b><i>Familiar.</i></b> While wearing it, you can cast <i>Find Familiar</i>. It can’t be used this way again until the next dawn.</p>
+			<p class="indent"><b><i>Beast Transformation.</i></b> While your familiar is within 60 feet, you can take a Magic action to turn it into a Giant Scorpion for 10 minutes. It uses that stat block but keeps its alignment, personality, creature type, Hit Points, and Hit Dice. Gear doesn’t resize, and anything the new form can’t use falls to the ground. The familiar gains Temporary Hit Points equal to the Beast’s Hit Points. The change ends early when those run out, and any left at the end vanish.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Necklace of the Beastly Familiar (Zircon)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_NECKLACE_OF_THE_BEASTLY_FAMILIAR_ZIRCON">
+		<description>
+			<p>This jeweled necklace is set with zircon and comes with a matching charm for your familiar.</p>
+			<p class="indent"><b><i>Familiar.</i></b> While wearing it, you can cast <i>Find Familiar</i>. It can’t be used this way again until the next dawn.</p>
+			<p class="indent"><b><i>Beast Transformation.</i></b> While your familiar is within 60 feet, you can take a Magic action to turn it into a Hippopotamus for 10 minutes. It uses that stat block but keeps its alignment, personality, creature type, Hit Points, and Hit Dice. Gear doesn’t resize, and anything the new form can’t use falls to the ground. The familiar gains Temporary Hit Points equal to the Beast’s Hit Points. The change ends early when those run out, and any left at the end vanish.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Necklace of the Beastly Familiar (Topaz)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_NECKLACE_OF_THE_BEASTLY_FAMILIAR_TOPAZ">
+		<description>
+			<p>This jeweled necklace is set with topaz and comes with a matching charm for your familiar.</p>
+			<p class="indent"><b><i>Familiar.</i></b> While wearing it, you can cast <i>Find Familiar</i>. It can’t be used this way again until the next dawn.</p>
+			<p class="indent"><b><i>Beast Transformation.</i></b> While your familiar is within 60 feet, you can take a Magic action to turn it into a Mammoth for 10 minutes. It uses that stat block but keeps its alignment, personality, creature type, Hit Points, and Hit Dice. Gear doesn’t resize, and anything the new form can’t use falls to the ground. The familiar gains Temporary Hit Points equal to the Beast’s Hit Points. The change ends early when those run out, and any left at the end vanish.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Necklace of the Beastly Familiar (Fire Opal)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_NECKLACE_OF_THE_BEASTLY_FAMILIAR_FIRE_OPAL">
+		<description>
+			<p>This jeweled necklace is set with fire opal and comes with a matching charm for your familiar.</p>
+			<p class="indent"><b><i>Familiar.</i></b> While wearing it, you can cast <i>Find Familiar</i>. It can’t be used this way again until the next dawn.</p>
+			<p class="indent"><b><i>Beast Transformation.</i></b> While your familiar is within 60 feet, you can take a Magic action to turn it into a Tyrannosaurus Rex for 10 minutes. It uses that stat block but keeps its alignment, personality, creature type, Hit Points, and Hit Dice. Gear doesn’t resize, and anything the new form can’t use falls to the ground. The familiar gains Temporary Hit Points equal to the Beast’s Hit Points. The change ends early when those run out, and any left at the end vanish.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 130)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">200000</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Orb of Divination Detection" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_ORB_OF_DIVINATION_DETECTION">
+		<description>
+			<p>This glass orb guards against magical snooping.</p>
+			<p class="indent"><b><i>Detect Divination.</i></b> When a Divination spell targets you, the orb shines bright green for as long as the spell lasts.</p>
+			<p class="indent"><b><i>Spellcasting Focus.</i></b> It works as an Arcane Focus.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 131)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Orb of Sorcery" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_ORB_OF_SORCERY">
+		<description>
+			<p>Colored light coils inside this glass orb.</p>
+			<p class="indent"><b><i>Sorcerous Reservoir.</i></b> While holding it, take a Magic action to regain up to 2 spent Sorcery Points. It can’t be used this way again until the next dawn.</p>
+			<p class="indent"><b><i>Spellcasting Focus.</i></b> It works as a focus for your Sorcerer spells.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 131)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a Sorcerer">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Dragon’s Breath (Black)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_POTION_OF_DRAGONS_BREATH_BLACK">
+		<description>
+			<p>Drink this glittering black potion, brewed with powdered chromatic dragon scale, to gain the effect of <i>Dragon’s Breath</i> (Acid damage, save DC 13) for 1 minute without Concentration.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 131)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DRAGONS_BREATH" /></div>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Dragon’s Breath (Blue)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_POTION_OF_DRAGONS_BREATH_BLUE">
+		<description>
+			<p>Drink this glittering blue potion, brewed with powdered chromatic dragon scale, to gain the effect of <i>Dragon’s Breath</i> (Lightning damage, save DC 13) for 1 minute without Concentration.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 131)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DRAGONS_BREATH" /></div>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Dragon’s Breath (Green)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_POTION_OF_DRAGONS_BREATH_GREEN">
+		<description>
+			<p>Drink this glittering green potion, brewed with powdered chromatic dragon scale, to gain the effect of <i>Dragon’s Breath</i> (Poison damage, save DC 13) for 1 minute without Concentration.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 131)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DRAGONS_BREATH" /></div>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Dragon’s Breath (Red)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_POTION_OF_DRAGONS_BREATH_RED">
+		<description>
+			<p>Drink this glittering red potion, brewed with powdered chromatic dragon scale, to gain the effect of <i>Dragon’s Breath</i> (Fire damage, save DC 13) for 1 minute without Concentration.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 131)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DRAGONS_BREATH" /></div>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Dragon’s Breath (White)" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_POTION_OF_DRAGONS_BREATH_WHITE">
+		<description>
+			<p>Drink this glittering white potion, brewed with powdered chromatic dragon scale, to gain the effect of <i>Dragon’s Breath</i> (Cold damage, save DC 13) for 1 minute without Concentration.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 131)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DRAGONS_BREATH" /></div>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Tirelessness" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_POTION_OF_TIRELESSNESS">
+		<description>
+			<p>For 24 hours after you drink this thick, pale red potion, you need no sleep and magic can’t put you to sleep. During that time, you can finish a Long Rest in 4 hours by spending them awake in calm focus.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 132)</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Prismatic Rune" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_PRISMATIC_RUNE">
+		<description>
+			<p>This small, many-colored quartz bears a magical rune. When you finish a Long Rest, attune the rune to Acid, Cold, Fire, Lightning, or Thunder until your next Long Rest.</p>
+			<p class="indent"><b><i>Charges.</i></b> The rune has 6 charges and regains 1d6 daily at dawn. When you cast a damaging spell, you can spend 1 charge to change its damage to the rune’s type.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 132)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="charges">6</set>
+		</setters>
+	</element>
+
+	<element name="Queen Ehlissa’s Marvelous Nightingale" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_QUEEN_EHLISSAS_MARVELOUS_NIGHTINGALE">
+		<description>
+			<p>A queen of Greyhawk’s eastern Flanaess first owned this golden clockwork bird, said to have been made to comfort her after a pet songbird died. As a Magic action, you can bring it to life for 10 minutes, during which its song carries 300 feet, or turn it back. After it turns back, it can’t wake again for 1 hour.</p>
+			<p class="indent"><b><i>Ensemble Casting.</i></b> The bird has 6 charges and regains 1d6 + 1 daily at dawn. As a Bonus Action while it sings within 60 feet of you, you can have it cast one of these spells (save DC 18).</p>
+			<table><thead><tr><td>Spell</td><td>Charges</td></tr></thead><tr><td><i>Detect Evil and Good</i></td><td>0</td></tr><tr><td><i>Speak with Animals</i></td><td>0</td></tr><tr><td><i>Calm Emotions</i></td><td>1</td></tr><tr><td><i>Slow</i></td><td>2</td></tr><tr><td><i>Compulsion</i></td><td>3</td></tr><tr><td><i>Greater Restoration</i></td><td>4</td></tr><tr><td><i>Delayed Blast Fireball</i></td><td>6</td></tr><tr><td><i>Prismatic Spray</i></td><td>6</td></tr></table>
+			<p class="indent"><b><i>Aura of Truth.</i></b> While it sings, <i>Zone of Truth</i> (save DC 18) fills a 15-foot Emanation from it. While attuned, you know who saves and who doesn’t.</p>
+			<p class="indent"><b><i>Counterspell.</i></b> While it sings, you can take a Reaction to cast <i>Counterspell</i> (save DC 18) when that spell’s trigger occurs. It can’t be used this way again until the next dawn.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> It has 2 minor beneficial, 1 major beneficial, and 1 minor detrimental property (see “Artifacts” in the <i>Dungeon Master’s Guide</i>).</p>
+			<p class="indent"><b><i>Destroying It.</i></b> It is destroyed if set loose in a whirlwind in Limbo.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 132)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="charges">6</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Dedicated Focus" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_RING_OF_DEDICATED_FOCUS">
+		<description>
+			<p>When you fail a Constitution save to keep Concentration, this spiked ring lets you spend up to two Hit Dice and add their total to the save, which might turn it into a success.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 133)</i></p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Scholar’s Anchoring Bangle" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_SCHOLARS_ANCHORING_BANGLE">
+		<description>
+			<p>This weighty bracelet steadies your mind while you wear it.</p>
+			<p class="indent"><b><i>Deep Knowledge.</i></b> When you take the Study action and make an Intelligence check with a skill you’re proficient in, you can count a d20 roll of 9 or lower as a 10.</p>
+			<p class="indent"><b><i>Single-Minded Focus.</i></b> When you fail a Constitution save to keep Concentration, you can take a Reaction to succeed instead. It can’t be used this way again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 133)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">arms</set>
+		</setters>
+	</element>
+
+	<element name="Secret Keeper’s Circlet" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_SECRET_KEEPERS_CIRCLET">
+		<description>
+			<p>While wearing this circlet, take a Magic action to set a trigger, such as “when I step outside.” If it happens within 24 hours, you forget everything from the moment you set it until it occurred. Nothing short of <i>Wish</i> brings those memories back. It can’t be used this way again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 133)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Spell Component Ring" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_SPELL_COMPONENT_RING">
+		<description>
+			<p>This steel ring has a hidden chamber. As a Magic action, pick a prepared spell whose Material component has no listed cost and isn’t consumed, and store the component inside. While you wear the ring, you need no free hand for that component when you cast the spell. It holds one spell’s component at a time.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 133)</i></p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Spell Duelist’s Trophy" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_SPELL_DUELISTS_TROPHY">
+		<description>
+			<p>You wear this shriveled hand or talon on a leather cord.</p>
+			<p class="indent"><b><i>Dispelling Touch.</i></b> When you hit with a melee spell attack, you can also cast <i>Dispel Magic</i> on the creature as part of the attack. It can’t be used this way again until the next dawn.</p>
+			<p class="indent"><b><i>Helping Hand.</i></b> Spells you cast with a slot need no Somatic components.</p>
+			<p class="indent"><b><i>Mage Hand.</i></b> You can cast <i>Mage Hand</i> from the trophy.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 133)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DISPEL_MAGIC" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MAGE_HAND" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Spell-Slinger’s Puppet" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_SPELL_SLINGERS_PUPPET">
+		<description>
+			<p>While holding this ventriloquist’s doll, pull its cord as a Bonus Action to send it floating to a free space you can see within 30 feet. It hovers for 1 minute or until you end the effect as a Bonus Action, and you can use a Bonus Action to move it up to 30 feet to another such space within 30 feet of you.</p>
+			<p class="indent">While it is within 30 feet, you can speak through its mouth. This lets you cast spells with Verbal components even if you can’t talk.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 133)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Staff of the Lost" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_STAFF_OF_THE_LOST">
+		<description>
+			<p>This staff is a magic Quarterstaff with a +1 bonus to attack and damage rolls. It has 3 charges, and while holding it you can spend 1 to cast <i>Maze</i> (save DC 18) or <i>Teleport</i>. With its last charge gone, it becomes an ordinary Quarterstaff.</p>
+			<p class="indent"><b><i>Curse.</i></b> Attuning to the staff curses you: you won’t part with it and always keep it on you. While attuned, you never know which way is north and have Disadvantage on Wisdom (Survival) checks to navigate. Whenever you spend a charge, roll 1d20. On a 1, 1d4 Minotaurs of Baphomet appear in free spaces within 30 feet and attack you at once.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 134)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MAZE" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_TELEPORT" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Staff">Weapon</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Sweeping Broom" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_SWEEPING_BROOM">
+		<description>
+			<p>As a Magic action, speak the command word and pick a point on the ground you can see within 60 feet. The broom sweeps a 20-foot square centered there until you take another Magic action to stop it.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 134)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Thespian’s Playbill" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_THESPIANS_PLAYBILL">
+		<description>
+			<p>While you hold this theater program, Intelligence checks you make with the Study action gain a bonus equal to your Charisma modifier (minimum +1).</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 134)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Thief’s Thimble" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_THIEFS_THIMBLE">
+		<description>
+			<p>While you wear this thimble, it takes the damage when you set off a trap. It has 30 Hit Points. At 0 it breaks, and you take whatever is left over.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 134)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Tramontane Armor" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_TRAMONTANE_ARMOR">
+		<description>
+			<p>This armor grants a +1 bonus to AC and looks like the robe of a scholar or priest.</p>
+			<p class="indent"><b><i>Mountain Walker.</i></b> Difficult Terrain made of deep snow, ice, rubble, or undergrowth costs you no extra movement.</p>
+			<p class="indent"><b><i>Grasping Tendrils.</i></b> As a Magic action, activate the armor for 1 minute, or until you use another Magic action to stop. Its hems stretch into ribbonlike tendrils. While it is active, you can use a Bonus Action to make creatures of your choice in a 20-foot Emanation roll a DC 15 Strength save. On a failure, a creature is Grappled (escape DC 15) and pulled up to 20 feet straight toward you. Once activated, the armor can’t be activated again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 134)</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Any Light or Medium">Armor</set>
+			<set name="armor">ID_INTERNAL_ARMOR_GROUP_LIGHT|ID_INTERNAL_ARMOR_GROUP_MEDIUM</set>
+			<set name="slot">body</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="name-format">Tramontane {{parent}}</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
+		</rules>
+	</element>
+
+	<element name="Traveler’s Pearl" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_TRAVELERS_PEARL">
+		<description>
+			<p>While holding this pearl, speak its command word to cast <i>Teleport</i>. It can’t be used this way again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 134)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_TELEPORT" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Universal Pantograph" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_UNIVERSAL_PANTOGRAPH">
+		<description>
+			<p>This silver-bound oak box, 2 feet on a side, is carved with puppets and laughing children. Close the lid on a nonmagical item, and an exact copy appears beside the box.</p>
+			<p class="indent"><b><i>Clone.</i></b> As a Magic action, you can enlarge the box so a Medium creature can crouch inside, or return it to normal size, which harmlessly pushes out anything that no longer fits. With a creature inside, close the lid and sprinkle on diamond dust worth 100+ GP, which is consumed, to cast <i>Clone</i> on it. After the casting, the creature is harmlessly ejected. The lid stays shut for 120 days while the duplicate grows, then the finished clone is ejected and the box shrinks back. The clone needs no vessel and stays inert indefinitely.</p>
+			<p class="indent"><b><i>Destroying It.</i></b> When not holding a clone, the box is destroyed by 999 years in a Feywild bog.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 134)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CLONE" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+		</setters>
+	</element>
+
+	<element name="Wand of Freshness" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_WAND_OF_FRESHNESS">
+		<description>
+			<p>This wand has 4 charges and regains 1d4 + 1 daily at dawn. While holding it, you can spend 1 charge to cast <i>Purify Food and Drink</i>.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 135)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PURIFY_FOOD_AND_DRINK" /></div>
+		</description>
+		<setters>
+			<set name="category">Wands</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">onehand</set>
+			<set name="charges">4</set>
+		</setters>
+	</element>
+
+	<element name="Wand of Slumber" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_WAND_OF_SLUMBER">
+		<description>
+			<p>This wand has 7 charges. While holding it, you can cast these spells.</p>
+			<table><thead><tr><td>Spell</td><td>Charges</td></tr></thead><tr><td><i>Sleep (save DC 15)</i></td><td>1</td></tr><tr><td><i>Catnap</i></td><td>3</td></tr></table>
+			<p class="indent"><b><i>Regaining Charges.</i></b> It regains 1d6 + 1 charges daily at dawn. When you spend the last charge, roll 1d20. On a 1, the wand crumbles into sand.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 136)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SLEEP" /></div>
+			<div class="reference"><div element="ID_ARCU_SPELL_CATNAP" /></div>
+		</description>
+		<setters>
+			<set name="category">Wands</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">onehand</set>
+			<set name="charges">7</set>
+		</setters>
+	</element>
+
+	<element name="Wand of Teeth" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_WAND_OF_TEETH">
+		<description>
+			<p>This wand has 10 charges. While holding it, take a Magic action and spend up to 3 charges to spray spectral teeth in a 30-foot Cone. Creatures there make a DC 15 Dexterity save. On a failure, a creature takes 1d8 Piercing damage per charge spent and is Poisoned until the start of your next turn. On a success, it takes half damage only.</p>
+			<p class="indent"><b><i>Regaining Charges.</i></b> It regains 1d10 charges daily at dawn. When you spend the last charge, roll 1d20. On a 1, the wand bursts into harmless splinters.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 136)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wands</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">onehand</set>
+			<set name="charges">10</set>
+		</setters>
+	</element>
+
+	<element name="Workshop Wrecker" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_WORKSHOP_WRECKER">
+		<description>
+			<p>Take a Magic action to set off this 3-inch metal ball, which ricochets around for 1 minute and can’t be caught. You can stop it early with a command word from within 30 feet (no action). It can’t be used this way again until the next dawn.</p>
+			<p class="indent">When you activate it and at the start of each of your turns while it is active, creatures in the area make a Dexterity save, taking Bludgeoning damage on a failure. Unattended nonmagical objects take the damage too.</p>
+			<table><thead><tr><td>Area</td><td>Save DC</td><td>Damage</td></tr></thead><tr><td>15-foot Cube</td><td>18</td><td>6d6 + 5</td></tr><tr><td>30-foot Cube</td><td>17</td><td>4d6 + 4</td></tr><tr><td>50-foot Cube</td><td>15</td><td>2d6 + 2</td></tr><tr><td>100-foot Cube</td><td>14</td><td>1d6 + 1</td></tr></table>
+			<p class="indent">In a larger enclosed area the damage is negligible. In the open, the ball flies off in a random direction at 300 feet per round.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 136)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+</elements>

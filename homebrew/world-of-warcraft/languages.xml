@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Languages</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Darnassian" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_DARNASSIAN">
+		<supports>Standard, DWOW Alliance Language</supports>
+		<description>
+			<p>Night elves speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 69</i></p>
+		</description>
+	</element>
+
+	<element name="Draenei" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_DRAENEI">
+		<supports>Standard, DWOW Alliance Language</supports>
+		<description>
+			<p>Draenei speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 69</i></p>
+		</description>
+	</element>
+
+	<element name="Dwarven" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_DWARVEN">
+		<supports>Standard, DWOW Alliance Language</supports>
+		<description>
+			<p>Azeroth’s dwarves speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 69</i></p>
+		</description>
+	</element>
+
+	<element name="Hara’ni" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_HARANI">
+		<supports>Standard, DWOW Alliance Language, DWOW Horde Language</supports>
+		<description>
+			<p>Haranir speak this language. It is on both the Alliance and Horde tables.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 69-70</i></p>
+		</description>
+	</element>
+
+	<element name="Pandaren" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_PANDAREN">
+		<supports>Standard, DWOW Alliance Language, DWOW Horde Language</supports>
+		<description>
+			<p>Pandaren speak this language. It is on both the Alliance and Horde tables.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 69-70</i></p>
+		</description>
+	</element>
+
+	<element name="Thalassian" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_THALASSIAN">
+		<supports>Standard, DWOW Alliance Language, DWOW Horde Language</supports>
+		<description>
+			<p>High elves gave rise to this language. It is on both the Alliance and Horde tables.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 69-70</i></p>
+		</description>
+	</element>
+
+	<element name="Orcish" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_ORCISH">
+		<supports>Standard, DWOW Horde Language</supports>
+		<description>
+			<p>The orcs’ language is the common tongue of the Horde.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Orcish Sign Language" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_ORCISH_SIGN_LANGUAGE">
+		<supports>Standard, DWOW Horde Language</supports>
+		<description>
+			<p>Orcs created this signed language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Forsaken" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_FORSAKEN">
+		<supports>Standard, DWOW Horde Language</supports>
+		<description>
+			<p>Forsaken speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Shalassian" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_SHALASSIAN">
+		<supports>Standard, DWOW Horde Language</supports>
+		<description>
+			<p>Nightborne speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Taur-ahe" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_TAUR_AHE">
+		<supports>Standard, DWOW Horde Language</supports>
+		<description>
+			<p>Tauren speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Vulpera" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_VULPERA">
+		<supports>Standard, DWOW Horde Language</supports>
+		<description>
+			<p>Vulpera speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Zandali" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_ZANDALI">
+		<supports>Standard, DWOW Horde Language</supports>
+		<description>
+			<p>Trolls speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Cyphers of the First Ones" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_CYPHERS_OF_THE_FIRST_ONES">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>These fragments, left by the makers of the cosmos, look like mathematics and baffle nearly all mortals.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Eredun" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_EREDUN">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>Demons of the Burning Legion speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Furbolg" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_FURBOLG">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>Furbolgs speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Kalimag" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_KALIMAG">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>Elementals speak this language. It matches Primordial in other D&amp;D settings.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Nathrezim" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_NATHREZIM">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>Nathrezim speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Nazja" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_NAZJA">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>Naga speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Nerglish" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_NERGLISH">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>Murlocs speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Nerubian" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_NERUBIAN">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>Nerubians speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Ogre" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_OGRE">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>Ogres speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Qiraji" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_QIRAJI">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>Qiraji speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Shath’Yar" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_SHATHYAR">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>The Old Gods’ language matches Deep Speech in other D&amp;D settings.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Titan" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_TITAN">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>Titans speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+
+	<element name="Vrykul" type="Language" source="World of Warcraft" id="ID_DWOW_LANGUAGE_VRYKUL">
+		<supports>Exotic, DWOW Rare Language</supports>
+		<description>
+			<p>Vrykul speak this language.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 70</i></p>
+		</description>
+	</element>
+</elements>

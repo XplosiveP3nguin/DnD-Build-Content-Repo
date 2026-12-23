@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warrior of the Mystic Arts</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Warrior of the Mystic Arts" type="Archetype" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS">
+		<supports>Monk Subclass</supports>
+		<description>
+			<p class="flavor">Weave Martial and Mystic Arts</p>
+			<p>These Monks fold Sorcerer spells into their training, letting mystical focus feed both fist and incantation.</p>
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_SPELLCASTING" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_MYSTIC_FIGHTING_STYLE" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_MYSTIC_FOCUS" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_FOCUSED_STRIKE" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_IMPROVED_MYSTIC_FIGHTING_STYLE" />
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_SPELLCASTING" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_MYSTIC_FIGHTING_STYLE" level="6" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_MYSTIC_FOCUS" level="6" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_FOCUSED_STRIKE" level="11" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_IMPROVED_MYSTIC_FIGHTING_STYLE" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spellcasting" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_SPELLCASTING">
+		<description>
+			<p>You can cast Sorcerer spells with Wisdom as your spellcasting ability, and you can use an Arcane Focus.</p>
+			<p class="indent"><b><i>Cantrips.</i></b> You know two Sorcerer cantrips (<i>Blade Ward</i> and <i>Thunderclap</i> are good picks) and learn a third at Monk level 10. You can swap one whenever you gain a Monk level.</p>
+			<p class="indent"><b><i>Prepared Spells.</i></b> You start with three level 1 Sorcerer spells (try <i>Jump</i>, <i>Magic Missile</i>, and <i>Shield</i>). The table shows how many you prepare as you level; each must be of a level you have slots for. You can swap one whenever you gain a Monk level. A Long Rest restores all slots.</p>
+			<p class="indent"><b><i>Multiclassing.</i></b> Count one third of your Monk levels (round down) toward your multiclass spell slots.</p>
+			<table><thead><tr><td>Monk Level</td><td>Prepared</td><td>1st</td><td>2nd</td><td>3rd</td><td>4th</td></tr></thead><tr><td>3</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td></tr><tr><td>4</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr><tr><td>5</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr><tr><td>6</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr><tr><td>7</td><td>5</td><td>4</td><td>2</td><td>—</td><td>—</td></tr><tr><td>8</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td></tr><tr><td>9</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td></tr><tr><td>10</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td></tr><tr><td>11</td><td>8</td><td>4</td><td>3</td><td>—</td><td>—</td></tr><tr><td>12</td><td>8</td><td>4</td><td>3</td><td>—</td><td>—</td></tr><tr><td>13</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td></tr><tr><td>14</td><td>10</td><td>4</td><td>3</td><td>2</td><td>—</td></tr><tr><td>15</td><td>10</td><td>4</td><td>3</td><td>2</td><td>—</td></tr><tr><td>16</td><td>11</td><td>4</td><td>3</td><td>3</td><td>—</td></tr><tr><td>17</td><td>11</td><td>4</td><td>3</td><td>3</td><td>—</td></tr><tr><td>18</td><td>11</td><td>4</td><td>3</td><td>3</td><td>—</td></tr><tr><td>19</td><td>12</td><td>4</td><td>3</td><td>3</td><td>1</td></tr><tr><td>20</td><td>13</td><td>4</td><td>3</td><td>3</td><td>1</td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Spellcasting">
+			<description>You can replace one prepared spell and one cantrip whenever you gain a Monk level. [ARCU]</description>
+		</sheet>
+		<spellcasting name="Warrior of the Mystic Arts" ability="Wisdom" allowReplace="true"><list>Sorcerer</list></spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_THIRD" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
+			<stat name="warrior of the mystic arts:spellcasting:slots:1" value="2" level="3" />
+			<stat name="warrior of the mystic arts:spellcasting:slots:1" value="1" level="4" />
+			<stat name="warrior of the mystic arts:spellcasting:slots:1" value="1" level="7" />
+			<stat name="warrior of the mystic arts:spellcasting:slots:2" value="2" level="7" />
+			<stat name="warrior of the mystic arts:spellcasting:slots:2" value="1" level="10" />
+			<stat name="warrior of the mystic arts:spellcasting:slots:3" value="2" level="13" />
+			<stat name="warrior of the mystic arts:spellcasting:slots:3" value="1" level="16" />
+			<stat name="warrior of the mystic arts:spellcasting:slots:4" value="1" level="19" />
+			<select type="Spell" name="Cantrip (Warrior of the Mystic Arts)" supports="Sorcerer, 0" level="3" number="2" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Cantrip (Warrior of the Mystic Arts)" supports="Sorcerer, 0" level="10" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Spell (Warrior of the Mystic Arts)" supports="$(spellcasting:list), $(spellcasting:slots)" level="3" number="3" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Spell (Warrior of the Mystic Arts)" supports="$(spellcasting:list), $(spellcasting:slots)" level="4" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Spell (Warrior of the Mystic Arts)" supports="$(spellcasting:list), $(spellcasting:slots)" level="7" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Spell (Warrior of the Mystic Arts)" supports="$(spellcasting:list), $(spellcasting:slots)" level="8" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Spell (Warrior of the Mystic Arts)" supports="$(spellcasting:list), $(spellcasting:slots)" level="10" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Spell (Warrior of the Mystic Arts)" supports="$(spellcasting:list), $(spellcasting:slots)" level="11" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Spell (Warrior of the Mystic Arts)" supports="$(spellcasting:list), $(spellcasting:slots)" level="13" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Spell (Warrior of the Mystic Arts)" supports="$(spellcasting:list), $(spellcasting:slots)" level="14" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Spell (Warrior of the Mystic Arts)" supports="$(spellcasting:list), $(spellcasting:slots)" level="16" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Spell (Warrior of the Mystic Arts)" supports="$(spellcasting:list), $(spellcasting:slots)" level="19" spellcasting="Warrior of the Mystic Arts" />
+			<select type="Spell" name="Spell (Warrior of the Mystic Arts)" supports="$(spellcasting:list), $(spellcasting:slots)" level="20" spellcasting="Warrior of the Mystic Arts" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Mystic Fighting Style" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_MYSTIC_FIGHTING_STYLE">
+		<description>
+			<p>When you take the Attack action on your turn, you can swap one of its Unarmed Strikes for a Sorcerer cantrip of yours that normally takes an action to cast.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 16)</i></p>
+		</description>
+		<sheet alt="Mystic Fighting Style">
+			<description>When you take the Attack action on your turn, you can swap one of its Unarmed Strikes for a Sorcerer cantrip of yours that normally takes an action to cast. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Mystic Focus" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_MYSTIC_FOCUS">
+		<description>
+			<p><b><i>Slots to Focus.</i></b> Expend a spell slot (no action) to regain spent Focus Points equal to its level.</p>
+			<p class="indent"><b><i>Focus to Slots.</i></b> When you finish a Short Rest or use Uncanny Metabolism, you can turn unspent Focus Points into one spent spell slot of level 4 or lower.</p>
+			<table><thead><tr><td>Slot Level</td><td>Focus Points</td><td>Min. Monk Level</td></tr></thead><tr><td>1</td><td>2</td><td>6</td></tr><tr><td>2</td><td>3</td><td>7</td></tr><tr><td>3</td><td>5</td><td>13</td></tr><tr><td>4</td><td>6</td><td>19</td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 16)</i></p>
+		</description>
+		<sheet alt="Mystic Focus">
+			<description>No action: expend a spell slot to regain Focus Points equal to its level. On a Short Rest or Uncanny Metabolism: recover one slot for Focus Points (1st: 2, 2nd: 3, 3rd: 5, 4th: 6). [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Focused Strike" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_FOCUSED_STRIKE">
+		<description>
+			<p>A creature you target with Stunning Strike has Disadvantage on saves against your spells until the start of your next turn, whether or not it was stunned.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 17)</i></p>
+		</description>
+		<sheet alt="Focused Strike">
+			<description>A creature you target with Stunning Strike has Disadvantage on saves against your spells until the start of your next turn, whether or not it was stunned. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Improved Mystic Fighting Style" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_THE_MYSTIC_ARTS_IMPROVED_MYSTIC_FIGHTING_STYLE">
+		<description>
+			<p>When you use Flurry of Blows, you can swap two of its Unarmed Strikes for one of your level 1 or 2 Sorcerer spells that normally takes an action. It is cast as part of the same Bonus Action.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 17)</i></p>
+		</description>
+		<sheet alt="Improved Mystic Fighting Style">
+			<description>When you use Flurry of Blows, you can swap two of its Unarmed Strikes for one of your level 1 or 2 Sorcerer spells that normally takes an action. It is cast as part of the same Bonus Action. [ARCU]</description>
+		</sheet>
+	</element>
+</elements>

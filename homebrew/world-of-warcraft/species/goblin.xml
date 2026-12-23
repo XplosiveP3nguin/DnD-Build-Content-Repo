@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Goblin</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Goblin" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_GOBLIN">
+		<description>
+			<p>Goblins threw off troll masters with engineering, alchemy, and explosives, and built trade empires in place of kingdoms. Each cartel wants a bigger share of the profits.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Small (about 4 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> 3 with the Bilgewater Cartel (Horde) or the Steamwheedle Cartel if you belong to it; none for the Blackwater Cartel or the Venture Company</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_GOBLIN_FEY_ANCESTRY" />
+			<div element="ID_DWOW_RACIAL_TRAIT_GOBLIN_FURY_OF_THE_SMALL" />
+			<div element="ID_DWOW_RACIAL_TRAIT_GOBLIN_NIMBLE_ESCAPE" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 82</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_GOBLIN" />
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Goblin)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_SMALL" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Goblin)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_DWOW_LANGUAGE_ORCISH" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Goblin)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Goblin)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_GOBLIN_FEY_ANCESTRY" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_GOBLIN_FURY_OF_THE_SMALL" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_GOBLIN_NIMBLE_ESCAPE" />
+		</rules>
+	</element>
+
+	<element name="Fey Ancestry" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_GOBLIN_FEY_ANCESTRY">
+		<description>
+			<p>You have Advantage on saves to avoid or end the Charmed condition.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 82</i></p>
+		</description>
+		<sheet>
+			<description>You have Advantage on saves to avoid or end the Charmed condition. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Fury of the Small" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_GOBLIN_FURY_OF_THE_SMALL">
+		<description>
+			<p>When you damage a creature larger than you with an attack or a spell, you can deal extra damage of the same type equal to your Proficiency Bonus. You can do this once per turn, and a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 82</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Once per turn when you damage a larger creature with an attack or spell, deal {{proficiency}} extra damage of the same type. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Nimble Escape" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_GOBLIN_NIMBLE_ESCAPE">
+		<description>
+			<p>On each of your turns, you can Disengage or Hide as a Bonus Action.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 82</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Take the Disengage or Hide action. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

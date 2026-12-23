@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Harkon’s Bite" type="Magic Item" source="Ravenloft: The Horror Within" id="ID_RHW_MAGIC_ITEM_HARKONS_BITE">
+		<description>
+			<p>While you wear this plain cord with its dire wolf tooth, you have a +1 bonus to ability checks and saving throws.</p>
+			<p class="indent"><b><i>Curse.</i></b> Attuning to the necklace curses you, and nothing lifts the curse while Harkon Lukas lives. On the night of each full moon, a cursed wearer turns into a Werewolf that serves Harkon and is run by the DM.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 2, p. 126</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a Humanoid">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">neck</set>
+		</setters>
+		<rules>
+			<stat name="initiative" value="1" />
+			<stat name="acrobatics:misc" value="1" />
+			<stat name="animal handling:misc" value="1" />
+			<stat name="arcana:misc" value="1" />
+			<stat name="athletics:misc" value="1" />
+			<stat name="deception:misc" value="1" />
+			<stat name="history:misc" value="1" />
+			<stat name="insight:misc" value="1" />
+			<stat name="intimidation:misc" value="1" />
+			<stat name="investigation:misc" value="1" />
+			<stat name="medicine:misc" value="1" />
+			<stat name="nature:misc" value="1" />
+			<stat name="perception:misc" value="1" />
+			<stat name="performance:misc" value="1" />
+			<stat name="persuasion:misc" value="1" />
+			<stat name="religion:misc" value="1" />
+			<stat name="sleight of hand:misc" value="1" />
+			<stat name="stealth:misc" value="1" />
+			<stat name="survival:misc" value="1" />
+			<stat name="strength:save:misc" value="1" />
+			<stat name="dexterity:save:misc" value="1" />
+			<stat name="constitution:save:misc" value="1" />
+			<stat name="intelligence:save:misc" value="1" />
+			<stat name="wisdom:save:misc" value="1" />
+			<stat name="charisma:save:misc" value="1" />
+		</rules>
+	</element>
+
+	<element name="Ebonbane" type="Magic Item" source="Ravenloft: The Horror Within" id="ID_RHW_MAGIC_ITEM_EBONBANE">
+		<description>
+			<p>This living sword rules the Shadowlands as its Darklord, and in Shadowborn Manor it fights as a creature with its own stat block.</p>
+			<p class="indent"><b><i>Magic Weapon.</i></b> The sword has a +3 bonus to attack and damage rolls and deals an extra 3d6 Necrotic damage to a Celestial or Humanoid it hits. While holding it, you have Advantage on saves against spells and other magical effects.</p>
+			<p class="indent"><b><i>Bound to the Shadowlands.</i></b> If you enter a space outside the Shadowlands, your Attunement ends at once and the sword teleports somewhere in Shadowborn Manor.</p>
+			<p class="indent"><b><i>Insatiable Rage.</i></b> If it goes 3 days without killing a Celestial or a Humanoid, you make a DC 17 Charisma save at the next dawn. On a success, you take 8d8 Force damage. On a failure, the sword dominates you as if by <i>Dominate Monster</i> and demands the blood of a Celestial or Humanoid, until it gets it.</p>
+			<p class="indent"><b><i>Sentience.</i></b> It is Chaotic Evil with Intelligence 17, Wisdom 14, and Charisma 19. It hears and has Truesight out to 120 feet, speaks Common, and talks telepathically with its wielder, whose languages it understands while you are attuned.</p>
+			<p class="indent"><b><i>Personality.</i></b> Made to murder a paladin named Kateri Shadowborn, it still loathes noble knights and savors despair. It tolerates a wielder who helps it, but only as a servant.</p>
+			<p class="indent"><b><i>Destroying It.</i></b> Only a weapon forged from the Four Keys can destroy it, by reducing it to 0 Hit Points.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 2, p. 152</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DOMINATE_MONSTER" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Longsword">Weapon</set>
+			<set name="weapon">Longsword</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+</elements>

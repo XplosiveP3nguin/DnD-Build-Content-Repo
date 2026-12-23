@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Tauren</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Tauren" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_TAUREN">
+		<description>
+			<p>Tauren roamed the plains for generations, hunting and honoring the Earth Mother, until the orcs helped them win a homeland in Mulgore. The Highmountain tauren have mooselike antlers, and the taunka endure the frozen north.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 8–9 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> 3 with Thunder Bluff (Horde)</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_TAUREN_HORNS" />
+			<div element="ID_DWOW_RACIAL_TRAIT_TAUREN_GORING_RUSH" />
+			<div element="ID_DWOW_RACIAL_TRAIT_TAUREN_HAMMERING_HORNS" />
+			<div element="ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 89-90</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Tauren)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Tauren)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_DWOW_LANGUAGE_ORCISH" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Tauren)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Tauren)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_TAUREN_HORNS" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_TAUREN_GORING_RUSH" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_TAUREN_HAMMERING_HORNS" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE" />
+		</rules>
+	</element>
+
+	<element name="Horns" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TAUREN_HORNS">
+		<description>
+			<p>When your Unarmed Strike hits and deals damage, you can deal 1d6 + your Strength modifier Piercing damage with your horns instead of its normal damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 89-90</i></p>
+		</description>
+		<sheet>
+			<description>Your Unarmed Strikes can deal 1d6+{{strength:modifier}} Piercing damage instead of their normal damage. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Goring Rush" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TAUREN_GORING_RUSH">
+		<description>
+			<p>Right after you Dash and move 20 feet or more on your turn, you can make one Unarmed Strike as a Bonus Action.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 89-90</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Right after you Dash and move 20 feet or more on your turn, you can make one Unarmed Strike as a Bonus Action. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Hammering Horns" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TAUREN_HAMMERING_HORNS">
+		<description>
+			<p>A melee hit from the Attack action on your turn lets you follow up at once with a Bonus Action, Shoving the target with an Unarmed Strike if it is within 5 feet. If you push it this way, you can push it up to 10 feet instead of 5.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 89-90</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>A melee hit from the Attack action on your turn lets you follow up at once with a Bonus Action, Shoving the target with an Unarmed Strike if it is within 5 feet. If you push it this way, you can push it up to 10 feet instead of 5. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Tauren Lineage" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE">
+		<description>
+			<p>Choose a lineage: Mulgore Tauren, Highmountain Tauren, or Taunka. If it calls for a save, the DC is 8 + your Strength, Constitution, or Wisdom modifier (choose when you pick the lineage) + your Proficiency Bonus.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 89-90</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Tauren Lineage" supports="DWOW Tauren Lineage" />
+		</rules>
+	</element>
+
+	<element name="Strength" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_DC_STRENGTH">
+		<compendium display="false" />
+		<description>
+			<p>Strength sets the save DC of your Tauren Lineage.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 90</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="tauren lineage:dc" value="8" bonus="base" />
+			<stat name="tauren lineage:dc" value="proficiency" bonus="proficiency" />
+			<stat name="tauren lineage:dc" value="strength:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Constitution" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_DC_CONSTITUTION">
+		<compendium display="false" />
+		<description>
+			<p>Constitution sets the save DC of your Tauren Lineage.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 90</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="tauren lineage:dc" value="8" bonus="base" />
+			<stat name="tauren lineage:dc" value="proficiency" bonus="proficiency" />
+			<stat name="tauren lineage:dc" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_DC_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom sets the save DC of your Tauren Lineage.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 90</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="tauren lineage:dc" value="8" bonus="base" />
+			<stat name="tauren lineage:dc" value="proficiency" bonus="proficiency" />
+			<stat name="tauren lineage:dc" value="wisdom:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Mulgore Tauren" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_MULGORE">
+		<supports>DWOW Tauren Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you take the Attack action on your turn, you can swap one attack for a war stomp. You can’t do this while Prone, flying, climbing, or swimming. Creatures you choose in a 5-foot Emanation from you must succeed on a Constitution save or be Stunned until the current turn ends.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 90</i></p>
+		</description>
+		<sheet alt="War Stomp">
+			<description>Replace one attack of the Attack action: creatures you choose in a 5-ft. Emanation make a DC {{tauren lineage:dc}} Con save or are Stunned until the end of the current turn. Not while Prone, flying, climbing, or swimming. [DWOW]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Save DC Ability (Tauren Lineage)" supports="ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_DC_STRENGTH|ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_DC_CONSTITUTION|ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_DC_WISDOM" />
+		</rules>
+	</element>
+
+	<element name="Highmountain Tauren" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_HIGHMOUNTAIN">
+		<supports>DWOW Tauren Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>As an action, you can charge up to your Speed, provoking no Opportunity Attacks and passing through other creatures’ spaces. Each Medium or smaller creature whose space you enter must succeed on a Strength save or fall Prone and take damage equal to your Proficiency Bonus + your Strength modifier, no more than once per turn.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 90</i></p>
+		</description>
+		<sheet action="Action">
+			<description>Move up to your Speed through creatures’ spaces without provoking Opportunity Attacks. Each Medium or smaller creature you enter: DC {{tauren lineage:dc}} Str save or {{proficiency}}+{{strength:modifier}} damage and Prone (once per turn). [DWOW]</description>
+		</sheet>
+		<rules>
+			<select type="Racial Trait" name="Save DC Ability (Tauren Lineage)" supports="ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_DC_STRENGTH|ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_DC_CONSTITUTION|ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_DC_WISDOM" />
+		</rules>
+	</element>
+
+	<element name="Taunka" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TAUREN_TAUREN_LINEAGE_TAUNKA">
+		<supports>DWOW Tauren Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>Thick, shaggy hide gives you a +1 bonus to AC and Resistance to Cold damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 90</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="ac:misc" value="1" alt="Taunka" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+</elements>

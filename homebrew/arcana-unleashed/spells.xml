@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Battle Familiar" type="Information" source="Arcana Unleashed" id="ID_ARCU_INFORMATION_BATTLE_FAMILIAR_STATBLOCK">
+		<description>
+			<p><em>Medium Celestial, Fey, or Fiend (your choice), Neutral</em></p><ul class="unstyled mb"><li><strong>AC</strong> 11 + the spell’s level (+2 for a Brute)</li><li><strong>HP</strong> 30 (Brute) or 20 (Flyer or Stalker) + 5 per spell level above 2</li><li><strong>Speed</strong> 40 ft., Swim 30 ft.; Flyer also has Fly 30 ft. (hover)</li></ul><table style="text-align:center"><tr><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr><tr><td><b>STR</b></td><td>16</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>16</td><td>+3</td><td>+3</td><td><b>CON</b></td><td>12</td><td>+1</td><td>+1</td></tr><tr><td><b>INT</b></td><td>8</td><td>−1</td><td>−1</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr></table><ul class="unstyled mb"><li><strong>Immunities</strong> Charmed, Frightened</li><li><strong>Senses</strong> Passive Perception 11</li><li><strong>Languages</strong> Understands the languages you know</li><li><strong>CR</strong> None (PB equals your Proficiency Bonus)</li></ul><h4>Traits</h4><p><b><i>Flyby (Flyer).</i></b> Flying out of an enemy’s reach doesn’t provoke Opportunity Attacks.</p><p><b><i>Talented.</i></b> It adds half the spell’s level (round down) to its ability checks and saves.</p><h4>Actions</h4><p><b><i>Multiattack.</i></b> It makes Rend attacks equal to half the spell’s level (round down). One can be swapped for Prowl, if it has that.</p><p><b><i>Rend.</i></b> <i>Melee Attack Roll:</i> your spell attack modifier, reach 5 ft. <i>Hit:</i> 1d8 + 3 + the spell’s level Force damage.</p><p><b><i>Prowl (Stalker).</i></b> It moves up to half its Speed without provoking Opportunity Attacks, then can Hide.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 44)</i></p>
+		</description>
+	</element>
+
+	<element name="Dinosaur Spirit" type="Information" source="Arcana Unleashed" id="ID_ARCU_INFORMATION_DINOSAUR_SPIRIT_STATBLOCK">
+		<description>
+			<p><em>Huge Beast (Dinosaur), Neutral</em></p><ul class="unstyled mb"><li><strong>AC</strong> 11 + the spell’s level (+2 for an Ankylosaur)</li><li><strong>HP</strong> 60 + 10 per spell level above 6</li><li><strong>Speed</strong> 40 ft.</li></ul><table style="text-align:center"><tr><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr><tr><td><b>STR</b></td><td>21</td><td>+5</td><td>+5</td><td><b>DEX</b></td><td>11</td><td>+0</td><td>+0</td><td><b>CON</b></td><td>15</td><td>+2</td><td>+2</td></tr><tr><td><b>INT</b></td><td>4</td><td>−3</td><td>−3</td><td><b>WIS</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>9</td><td>−1</td><td>−1</td></tr></table><ul class="unstyled mb"><li><strong>Senses</strong> Passive Perception 11</li><li><strong>Languages</strong> Understands the languages you know</li><li><strong>CR</strong> None (PB equals your Proficiency Bonus)</li></ul><h4>Traits</h4><p><b><i>Siege Monster (Ankylosaur).</i></b> It deals double damage to objects and structures.</p><p><b><i>Tough.</i></b> It adds half the spell’s level (round down) to its Strength and Constitution saves.</p><h4>Actions</h4><p><b><i>Multiattack.</i></b> It attacks a number of times equal to half the spell’s level (round down).</p><p><b><i>Bite (Tyrannosaur).</i></b> <i>Melee Attack Roll:</i> your spell attack modifier, reach 10 ft. <i>Hit:</i> 2d10 + 5 + the spell’s level Piercing damage. A Large or smaller creature is also Grappled (escape DC equals your spell save DC) and Restrained until the grapple ends.</p><p><b><i>Gore (Triceratops).</i></b> <i>Melee Attack Roll:</i> your spell attack modifier, reach 5 ft. <i>Hit:</i> 1d10 + 5 + the spell’s level Piercing damage. If the spirit first moved 20+ feet straight at a Huge or smaller target, it deals an extra 1d10 Piercing damage and knocks the target Prone.</p><p><b><i>Slam.</i></b> <i>Melee Attack Roll:</i> your spell attack modifier, reach 10 ft. <i>Hit:</i> 1d10 + 5 + the spell’s level Bludgeoning damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 53)</i></p>
+		</description>
+	</element>
+
+	<element name="Plant Spirit" type="Information" source="Arcana Unleashed" id="ID_ARCU_INFORMATION_PLANT_SPIRIT_STATBLOCK">
+		<description>
+			<p><em>Large Plant, Neutral</em></p><ul class="unstyled mb"><li><strong>AC</strong> 11 + the spell’s level (+2 for a Tree)</li><li><strong>HP</strong> 50 + 10 per spell level above 5</li><li><strong>Speed</strong> 40 ft.; Vine also has Climb 40 ft.</li></ul><table style="text-align:center"><tr><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr><tr><td><b>STR</b></td><td>17</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CON</b></td><td>14</td><td>+2</td><td>+2</td></tr><tr><td><b>INT</b></td><td>10</td><td>+0</td><td>+0</td><td><b>WIS</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CHA</b></td><td>10</td><td>+0</td><td>+0</td></tr></table><ul class="unstyled mb"><li><strong>Vulnerabilities</strong> Fire (Tree); Slashing (Fungus or Vine)</li><li><strong>Senses</strong> Passive Perception 11</li><li><strong>Languages</strong> Understands the languages you know</li><li><strong>CR</strong> None (PB equals your Proficiency Bonus)</li></ul><h4>Traits</h4><p><b><i>Siege Monster (Tree).</i></b> It deals double damage to objects and structures.</p><h4>Actions</h4><p><b><i>Multiattack.</i></b> It attacks a number of times equal to half the spell’s level (round down).</p><p><b><i>Slam (Tree or Vine).</i></b> <i>Melee Attack Roll:</i> your spell attack modifier, reach 5 ft. <i>Hit:</i> 1d10 + 3 + the spell’s level Bludgeoning damage.</p><p><b><i>Spore Spray (Fungus).</i></b> <i>Melee or Ranged Attack Roll:</i> your spell attack modifier, reach 5 ft. or range 30 ft. <i>Hit:</i> 1d4 + the spell’s level Poison damage, and the target is Poisoned until the end of its next turn. If it was already Poisoned, it takes an extra 3d4 Poison damage instead.</p><h4>Bonus Actions</h4><p><b><i>Twist Away (Vine).</i></b> It takes the Dash or Disengage action.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 54)</i></p>
+		</description>
+	</element>
+
+	<element name="Aura of Evasion" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_AURA_OF_EVASION">
+		<supports>Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>You give off a 30-foot Emanation of quickness. While in it, you and your allies have Advantage on Dexterity saves, and an effect that would deal half damage on a successful Dexterity save deals none on a success and half on a failure. Incapacitated creatures gain nothing from it.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 44)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">7</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Battle Familiar" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_BATTLE_FAMILIAR">
+		<supports>Druid, Warlock, Wizard</supports>
+		<description>
+			<p>You conjure a magically empowered familiar in a free space in range. It looks like an animal of your choice, counts as a Celestial, Fey, or Fiend, and uses the Battle Familiar stat block in its Brute, Flyer, or Stalker form.</p>
+			<p class="indent"><b><i>Combat.</i></b> It is your ally, with its own Initiative and turns.</p>
+			<p class="indent"><b><i>Disappearing.</i></b> It goes away at 0 Hit Points, when the spell ends, or if you die, leaving behind anything it carried. On a later casting, you can call back the same one or a new one.</p>
+			<p class="indent"><b><i>One at a Time.</i></b> A new battle familiar replaces the old. If you already have a familiar from <i>Find Familiar</i>, the spell empowers that one instead. It can attack, and it uses the Battle Familiar stat block while keeping its creature type, alignment, Hit Points, Hit Dice, and benefits from <i>Find Familiar</i>. It gains Temporary Hit Points equal to the battle familiar’s Hit Points. The spell ends early if those run out, and any left at the end vanish.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The stat block uses the slot’s level as the spell’s level.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 44)</i></p>
+			<div class="reference"><div element="ID_ARCU_INFORMATION_BATTLE_FAMILIAR_STATBLOCK" /></div>
+		</description>
+		<setters>
+			<set name="keywords">summon, familiar, upcasting</set>
+			<set name="level">2</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">10 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a diamond worth 25+ GP</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Catnap" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_CATNAP">
+		<supports>Artificer, Bard, Sorcerer, Wizard</supports>
+		<description>
+			<p>Up to three willing creatures you can see in range fall Unconscious for the duration. A sleeper wakes if it takes damage or if someone spends an action to rouse it. One that sleeps the whole time gains the benefits of a Short Rest and can’t benefit from this spell again until it finishes a Long Rest.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> One more willing creature per slot level above 3.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 45)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">3</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pinch of sand</set>
+			<set name="duration">10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Detonate" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_DETONATE">
+		<supports>Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You plant an explosive spark inside a creature you can see in range. It makes a Constitution save, taking 10d10 Fire damage on a failure or half on a success.</p>
+			<p class="indent">It then explodes. Every other creature in a 60-foot Emanation from it makes a Dexterity save, with Disadvantage if the spell dropped the target to 0 Hit Points, and takes 10d10 Fire damage on a failure or half on a success. Unattended nonmagical objects in the area take the damage too, and flammable ones catch fire.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 46)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">9</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">500 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a piece of tinder</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Disruptive Tune" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_DISRUPTIVE_TUNE">
+		<supports>Bard, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A jarring melody sounds in a 20-foot-radius Sphere centered on a point in range. Creatures there make a Constitution save. On a failure, a creature loses Concentration and has Disadvantage on Constitution saves to keep Concentration for the duration.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 46)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">2</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Distorted Distance" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_DISTORTED_DISTANCE">
+		<supports>Artificer, Bard, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Space seems to warp in a 60-foot-radius Sphere centered on a point in range. For each creature you can see there when the spell begins, and whenever one enters or ends its turn there, you can choose one effect. A creature can be affected only once per turn.</p>
+			<p class="indent"><b><i>Dizzying Elongation.</i></b> It makes an Intelligence save. On a failure, it takes 2d10 Psychic damage and treats the Sphere as Difficult Terrain until the end of its turn.</p>
+			<p class="indent"><b><i>Shortened Space.</i></b> Its Speed increases by 20 feet until the end of its next turn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 46)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">illusion</set>
+			<set name="level">4</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Dueling Ground" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_DUELING_GROUND">
+		<supports>Artificer, Bard, Cleric, Druid, Paladin, Ranger, Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>A glowing ring of runes marks out a 15-foot-radius Sphere centered on a point you touch on the ground. Choose two willing creatures inside as the duelists. The spell ends if anyone else enters.</p>
+			<p class="indent">A duelist who drops to 0 Hit Points in the ring becomes Stable and is teleported to the nearest free space outside. An effect that would kill a duelist outright without dealing damage instead leaves it at 0 Hit Points, Unconscious, Stable, and teleported out in the same way. When one duelist is left, runes flash around their head like a crown.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> One more willing duelist per slot level above 2.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 46)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">duel, stable, teleport, upcasting</set>
+			<set name="level">2</set>
+			<set name="school">Abjuration</set>
+			<set name="time">10 minutes or Ritual</set>
+			<set name="isRitual">true</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a silk flag worth 100+ GP</set>
+			<set name="duration">1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Enervation" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_ENERVATION">
+		<supports>Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw, Healing Spell</supports>
+		<description>
+			<p>A strand of darkness reaches for a creature you can see in range, which makes a Dexterity save. On a success, it takes half of 6d8 Necrotic damage and the spell ends. On a failure, it takes the full 6d8, and on each of your later turns you can use a Bonus Action to deal 2d8 more automatically. The spell ends if the target is ever out of range or behind Total Cover from you.</p>
+			<p class="indent">Each time the spell deals damage, you regain half that amount in Hit Points.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The first damage roll grows by 1d8 per slot level above 5.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 47)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Entrancing Mirrors" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_ENTRANCING_MIRRORS">
+		<supports>Bard, Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Phantom mirrors surround up to three creatures you can see in range. Each makes an Intelligence save. On a failure, it takes 7d6 Psychic damage and is Stunned, though it can still move at half Speed. On a success, it takes half damage only.</p>
+			<p class="indent">A Stunned target repeats the save at the end of each of its turns, ending the spell on itself on a success.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 47)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">illusion</set>
+			<set name="level">8</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a mirror shard</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Festering Blast" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_FESTERING_BLAST">
+		<supports>Druid, Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Foul vapor bursts from you in a Line 60 feet long and 10 feet wide. Creatures in it make a Constitution save. On a failure, a creature takes 4d10 Necrotic damage and is Poisoned for the duration.</p>
+			<p class="indent">While Poisoned this way, it takes 2d10 Poison damage at the start of each of its turns and repeats the save at the end of each, ending the spell on itself on a success.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The first damage roll grows by 1d10 per slot level above 4.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 49)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">4</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Fractured Awareness" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_FRACTURED_AWARENESS">
+		<supports>Bard, Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Clashing visions of the future flood a creature you can see in range. It makes an Intelligence save. On a failure, it takes 12d10 Psychic damage and has Disadvantage on D20 Tests for the duration. On a success, it takes half damage and the spell ends.</p>
+			<p class="indent">It repeats the save at the end of each of its turns, ending the spell on a success.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 49)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">divination</set>
+			<set name="level">7</set>
+			<set name="school">Divination</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Grave Ground" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_GRAVE_GROUND">
+		<supports>Cleric, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Bony hands claw up from the ground across as many as four connected 10-foot squares in range. The area is Difficult Terrain for your enemies.</p>
+			<p class="indent">Each enemy there when the hands appear makes a Strength save. On a failure, it takes 6d6 Necrotic damage and subtracts 1d6 from its damage rolls until the end of its next turn. An enemy also makes this save, at most once per turn, when it enters the area or ends its turn there.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d6 per slot level above 5.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 49)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a handful of grave dirt</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Hindsight" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_HINDSIGHT">
+		<supports>Wizard</supports>
+		<description>
+			<p>You watch the past replay itself. Everything that took place in range over the last 10 years rushes by at about one day per second, and you can slow, pause, rewind, or speed up the visions as you like.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 49)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">divination</set>
+			<set name="level">9</set>
+			<set name="school">Divination</set>
+			<set name="time">10 minutes</set>
+			<set name="range">500 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a tiny hourglass worth 500+ GP, which the spell consumes</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Illusory Dragon" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_ILLUSORY_DRAGON">
+		<supports>Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You weave Shadowfell stuff into a Huge dragon of shadow in a free space you can see in range. It is solid enough to fill its space, and it is immune to all damage and conditions.</p>
+			<p class="indent">When it appears, each enemy that can see it makes a Wisdom save. On a failure, the creature drops what it is holding and is Frightened for the duration. If it ends its turn without line of sight to the dragon, it repeats the save, ending the condition on a success.</p>
+			<p class="indent">As a Bonus Action, you can move the dragon up to 60 feet and have it breathe once along the way in a 60-foot Cone. Creatures there make an Intelligence save, taking 6d6 damage on a failure or half on a success. Pick the damage type when you cast the spell: Acid, Cold, Fire, Lightning, Necrotic, or Poison.</p>
+			<p class="indent">A Study action and a successful Intelligence (Investigation) check against your spell save DC exposes the illusion. That creature sees through it and has Advantage on saves against its breath and to end the Frightened condition.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 50)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">illusion</set>
+			<set name="level">8</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Inflict Doubt" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_INFLICT_DOUBT">
+		<supports>Bard, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see in range must succeed on a Wisdom save or be gripped by self-doubt, with Disadvantage on D20 Tests for the duration. It repeats the save at the end of each of its turns, ending the spell on a success.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 51)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enchantment</set>
+			<set name="level">3</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Invulnerability" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_INVULNERABILITY">
+		<supports>Wizard</supports>
+		<description>
+			<p>You are immune to all damage for the duration.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 51)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">9</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a piece of adamantine worth 500+ GP, which the spell consumes</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Iron Body" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_IRON_BODY">
+		<supports>Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>You turn a willing creature you touch into living metal. For the duration, its Exhaustion can’t rise. It resists Bludgeoning, Fire, Piercing, and Slashing damage, and it is immune to Poison damage and to the Paralyzed, Petrified, and Poisoned conditions, any of which end on it when you cast the spell.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 51)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">8</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">diamond dust worth 250+ GP, which the spell consumes</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Lightning Ring" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_LIGHTNING_RING">
+		<supports>Druid, Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Electricity crackles through a 10-foot Emanation around you. Whenever the Emanation enters a creature’s space, or a creature enters it or ends its turn there, you can make that creature roll a Constitution save. On a failure, it takes 3d6 Lightning and 3d6 Thunder damage and is Deafened for 1 minute. On a success, it takes half damage only.</p>
+			<p class="indent">While the spell lasts, you can take a Magic action to loose a Line 60 feet long and 5 feet wide. Creatures in it make a Dexterity save, taking 6d6 Lightning damage on a failure or half on a success.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 51)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">8</set>
+			<set name="school">Evocation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a bit of fur and a glass ring</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Moment of Prescience" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_MOMENT_OF_PRESCIENCE">
+		<supports>Wizard</supports>
+		<description>
+			<p>A flash of foresight changes the outcome. Your failed D20 Test counts as a roll of 20, or the attack against you counts as a roll of 1.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 52)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">divination</set>
+			<set name="level">8</set>
+			<set name="school">Divination</set>
+			<set name="time">Reaction, which you take when you fail a D20 Test or a creature hits you with an attack roll</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Mordenkainen’s Lucubration" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_MORDENKAINENS_LUCUBRATION">
+		<supports>Wizard</supports>
+		<description>
+			<p>You regain up to two spent spell slots, each of level 2 or lower.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> You can regain slots of up to level 3 with a level 6–7 slot, or up to level 4 with a level 8+ slot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 52)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">5</set>
+			<set name="school">Divination</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Negative Energy Flood" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_NEGATIVE_ENERGY_FLOOD">
+		<supports>Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You drown a creature you can see in range in negative energy. Unless it is Undead, it makes a Constitution save, taking 3d10 + 25 Necrotic damage on a failure or half on a success. A Humanoid this kills rises at the start of your next turn as a Zombie. It follows your spoken orders for 24 hours, then acts on its own instincts.</p>
+			<p class="indent">An Undead target gains 3d10 Temporary Hit Points instead.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d10 per slot level above 5.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 52)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a broken bone and a square of black silk</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Power Word Pain" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_POWER_WORD_PAIN">
+		<supports>Bard, Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>One word racks a creature you can see in range with agony. It takes 6d8 Force damage, and if it has 100 Hit Points or fewer, it is also Charmed for the duration.</p>
+			<p class="indent">While Charmed, its Speed can’t exceed 10 feet and it has Disadvantage on D20 Tests other than Constitution saves. To cast a spell, it must first succeed on a Constitution save. On a failure, the spell fizzles and its action, Bonus Action, or Reaction is wasted, though any slot is not spent.</p>
+			<p class="indent">It makes a Constitution save at the end of each of its turns, ending the spell on a success.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 52)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enchantment</set>
+			<set name="level">7</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Reweave Fate" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_REWEAVE_FATE">
+		<supports>Bard, Cleric, Warlock, Wizard</supports>
+		<description>
+			<p>You tug on one strand of destiny. The creature rerolls the failed D20 Test with Advantage and must use the new result. If it succeeds, it also gains 6d10 Temporary Hit Points.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 53)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">divination</set>
+			<set name="level">7</set>
+			<set name="school">Divination</set>
+			<set name="time">Reaction, which you take when a creature you can see within 60 feet of you fails a D20 Test</set>
+			<set name="range">60 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Spirit Lantern" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_SPIRIT_LANTERN">
+		<supports>Artificer, Cleric, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A ghostly black lantern floats above you, shedding Dim Light in a 60-foot radius. Each enemy that dies in that light leaves a soul fragment in the lantern, which holds as many as your spellcasting ability modifier. Fragments vanish when the spell ends.</p>
+			<p class="indent">As a Bonus Action, you can spend a fragment on a creature you can see within 60 feet.</p>
+			<p class="indent"><b><i>Drain Life.</i></b> It makes a Constitution save, taking 4d8 + your spellcasting ability modifier Necrotic damage on a failure or half on a success.</p>
+			<p class="indent"><b><i>Repair Undead.</i></b> If it is Undead, it regains 4d8 + your spellcasting ability modifier Hit Points.</p>
+			<p class="indent"><b><i>Ward Ally.</i></b> Other creatures have Disadvantage on attack rolls against it until the start of your next turn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 53)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">necromancy</set>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a black lantern</set>
+			<set name="duration">10 minutes</set>
+		</setters>
+	</element>
+
+	<element name="Summon Dinosaur" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_SUMMON_DINOSAUR">
+		<supports>Druid</supports>
+		<description>
+			<p>You summon an ancient dinosaur’s spirit, choosing Ankylosaur, Triceratops, or Tyrannosaur. It uses the Dinosaur Spirit stat block.</p>
+			<p class="indent">The spirit appears in a free space you can see in range and vanishes at 0 Hit Points or when the spell ends. It is an ally that acts right after you on your Initiative and follows spoken commands at no action cost. Without orders, it Dodges and keeps out of danger.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The stat block uses the slot’s level as the spell’s level.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 53)</i></p>
+			<div class="reference"><div element="ID_ARCU_INFORMATION_DINOSAUR_SPIRIT_STATBLOCK" /></div>
+		</description>
+		<setters>
+			<set name="keywords">summon, upcasting</set>
+			<set name="level">6</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a polished scale worth 600+ GP</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Summon Plant" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_SUMMON_PLANT">
+		<supports>Druid, Ranger</supports>
+		<description>
+			<p>You summon the spirit of a living plant, choosing Fungus, Tree, or Vine. It uses the Plant Spirit stat block.</p>
+			<p class="indent">The spirit appears in a free space you can see in range and vanishes at 0 Hit Points or when the spell ends. It is an ally that acts right after you on your Initiative and follows spoken commands at no action cost. Without orders, it Dodges and keeps out of danger.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The stat block uses the slot’s level as the spell’s level.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 54)</i></p>
+			<div class="reference"><div element="ID_ARCU_INFORMATION_PLANT_SPIRIT_STATBLOCK" /></div>
+		</description>
+		<setters>
+			<set name="keywords">summon, upcasting</set>
+			<set name="level">5</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">herbs worth 500+ GP</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Transfix" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_TRANSFIX">
+		<supports>Bard, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You take on an unearthly allure. A creature you can see within 60 feet must succeed on a Charisma save or be Charmed for the duration.</p>
+			<p class="indent">While Charmed, it is Incapacitated. On its turn it heads straight for you until it is within 5 feet, and if it ends its turn there it takes 4d8 Psychic damage. It doesn’t avoid Opportunity Attacks on the way, but it repeats the save before stepping into harmful terrain, ending the spell on itself on a success.</p>
+			<p class="indent">On later turns, you can take a Magic action to target another creature, though never one that has already saved against this casting.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d8 per slot level above 7.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 56)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">7</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Uncertain Footing" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_UNCERTAIN_FOOTING">
+		<supports>Artificer, Bard, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>Up to three creatures you can see in range perceive false hazards underfoot. Each makes an Intelligence save. On a failure, its Speed is halved and it can’t Dash. It repeats the save at the end of each of its turns, ending the spell on itself on a success.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 56)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">illusion</set>
+			<set name="level">2</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a distorted lens</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Vision of Elapsing Eons" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_VISION_OF_ELAPSING_EONS">
+		<supports>Bard, Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A creature you can see in range believes ages are passing as it and the world around it rot away. It must succeed on an Intelligence save or take 10d12 Psychic damage and be Paralyzed for the duration.</p>
+			<p class="indent">It repeats the save at the end of each of its turns, gaining 1 Exhaustion level on a failure or ending the spell on a success. The spell also ends if someone within 5 feet takes an action to shake it out of the illusion.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 56)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">illusion</set>
+			<set name="level">9</set>
+			<set name="school">Illusion</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Wail of the Banshee" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_WAIL_OF_THE_BANSHEE">
+		<supports>Sorcerer, Warlock, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You loose a deadly scream at up to ten creatures in range. Those with 50 Hit Points or fewer die. The rest make a Constitution save, taking 12d10 Psychic damage and being Deafened for 1 hour on a failure, or half damage only on a success. Creatures that can’t hear you are unaffected.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 56)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">necromancy</set>
+			<set name="level">9</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Waves of Exhaustion" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_WAVES_OF_EXHAUSTION">
+		<supports>Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>Flickering gray light clings to you. For the duration, you can take a Magic action to send it out in a 60-foot Cone. Creatures there must succeed on a Constitution save or gain 1 Exhaustion level. This spell can’t take a creature past 4 levels, and the levels it gives go away when it ends.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 57)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">necromancy</set>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a piece of dried meat</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Wither and Bloom" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_WITHER_AND_BLOOM">
+		<supports>Druid, Sorcerer, Wizard, Damaging Spell, Spell Saving Throw, Healing Spell</supports>
+		<description>
+			<p>Life and death swirl in a 10-foot-radius Sphere centered on a point in range. Creatures of your choice there make a Constitution save, taking 3d6 Necrotic damage on a failure or half on a success. Ordinary plants there wither.</p>
+			<p class="indent">One creature of your choice in the area can also spend a Hit Die and regain the roll + your spellcasting ability modifier in Hit Points.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d6, and one more Hit Die can be spent, per slot level above 2. Your modifier is added to the healing only once.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 57)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">2</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a withered vine twisted into a loop</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Zone of Amicability" type="Spell" source="Arcana Unleashed" id="ID_ARCU_SPELL_ZONE_OF_AMICABILITY">
+		<supports>Bard, Warlock</supports>
+		<description>
+			<p>A friendly aura fills a 60-foot Emanation around you. When you make an ability check to influence a creature in it, you can count a d20 roll of 9 or lower as a 10.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 2 (PDF p. 57)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enchantment</set>
+			<set name="level">4</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">10 minutes</set>
+		</setters>
+	</element>
+</elements>

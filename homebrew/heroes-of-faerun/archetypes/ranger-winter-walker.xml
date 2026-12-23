@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Winter Walker</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Winter Walker" type="Archetype" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_RANGER_WINTER_WALKER">
+		<supports>Ranger Subclass</supports>
+		<description>
+			<p class="flavor">Withstand the Horrors of Frigid Wastelands</p>
+			<p>Shaped by places like Icewind Dale, these Rangers hunt what hunts in the snow. The cold has seeped into their magic, and people wonder whether it is a gift or a curse.</p>
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_FRIGID_EXPLORER" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_HUNTERS_RIME" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_WINTER_WALKER_SPELLS" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_FORTIFYING_SOUL" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_CHILLING_RETRIBUTION" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_FROZEN_HAUNT" />
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 21-22</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_FRIGID_EXPLORER" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_HUNTERS_RIME" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_WINTER_WALKER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_FORTIFYING_SOUL" level="7" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_CHILLING_RETRIBUTION" level="11" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_FROZEN_HAUNT" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Frigid Explorer" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_FRIGID_EXPLORER">
+		<description>
+			<p><b><i>Biting Cold.</i></b> Your weapon attacks, Ranger spells, and Ranger features ignore Resistance to Cold damage.</p>
+			<p class="indent"><b><i>Frost Resistance.</i></b> You have Resistance to Cold damage.</p>
+			<p class="indent"><b><i>Polar Strikes.</i></b> Once per turn when you hit a creature with a weapon attack roll, you can deal it 1d4 more Cold damage, or 1d6 from Ranger level 11.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 21-22</i></p>
+		</description>
+		<sheet alt="Frigid Explorer" usage="1/Turn">
+			<description>When you hit with a weapon, deal 1d{{polar strikes:die}} extra Cold damage. Your weapon attacks, Ranger spells and features ignore Resistance to Cold. [FRHF]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+			<stat name="polar strikes:die" value="4" bonus="base" />
+			<stat name="polar strikes:die" value="6" bonus="base" level="11" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hunter’s Rime" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_HUNTERS_RIME">
+		<description>
+			<p>When you cast <i>Hunter’s Mark</i>, you gain 1d10 + your Ranger level Temporary Hit Points. A creature marked by it can’t Disengage.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 21-22</i></p>
+		</description>
+		<sheet alt="Hunter’s Rime">
+			<description>When you cast Hunter’s Mark, gain 1d10+{{level:ranger}} Temporary HP. The marked creature can’t take the Disengage action. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Winter Walker Spells" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_WINTER_WALKER_SPELLS">
+		<description>
+			<p>These spells are always prepared for you once you reach the listed Ranger level.</p>
+			<table><thead><tr><td>Ranger Level</td><td>Prepared Spells</td></tr></thead><tr><td>3</td><td><i>Ice Knife</i></td></tr><tr><td>5</td><td><i>Hold Person</i></td></tr><tr><td>9</td><td><i>Remove Curse</i></td></tr><tr><td>13</td><td><i>Ice Storm</i></td></tr><tr><td>17</td><td><i>Cone of Cold</i></td></tr></table>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 21-22</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ICE_KNIFE" level="3" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" level="5" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REMOVE_CURSE" level="9" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ICE_STORM" level="13" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONE_OF_COLD" level="17" spellcasting="Ranger" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Fortifying Soul" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_FORTIFYING_SOUL">
+		<description>
+			<p>As a Magic action once per Long Rest, choose creatures you can see, up to your Wisdom modifier (minimum one). Each regains 1d10 + your Ranger level Hit Points and has Advantage on saves to avoid or end the Frightened condition for 1 hour.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 21-22</i></p>
+		</description>
+		<sheet alt="Fortifying Soul" action="Magic Action" usage="1/Long Rest">
+			<description>Up to {{fortifying soul:targets}} creatures you can see regain 1d10+{{level:ranger}} HP and have Advantage on saves against Frightened for 1 hour. [FRHF]</description>
+		</sheet>
+		<rules>
+			<stat name="fortifying soul:targets" value="1" bonus="base" />
+			<stat name="fortifying soul:targets" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Chilling Retribution" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_CHILLING_RETRIBUTION">
+		<description>
+			<p>When a creature hits you with an attack roll, you can take a Reaction to make it roll a Wisdom save against your spell save DC. On a failure, it is Stunned with a Speed of 0 until the end of your next turn.</p>
+			<p class="indent">You can do this a number of times equal to your Wisdom modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 21-22</i></p>
+		</description>
+		<sheet alt="Chilling Retribution" action="Reaction" usage="{{chilling retribution:uses}}/Long Rest">
+			<description>When a creature hits you with an attack roll, you can take a Reaction to make it roll a Wisdom save against your spell save DC. On a failure, it is Stunned with a Speed of 0 until the end of your next turn.
+You can do this a number of times equal to your Wisdom modifier (minimum once) per Long Rest. [FRHF]</description>
+		</sheet>
+		<rules>
+			<stat name="chilling retribution:uses" value="1" bonus="base" />
+			<stat name="chilling retribution:uses" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Frozen Haunt" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_FROZEN_HAUNT">
+		<description>
+			<p>When you cast <i>Hunter’s Mark</i>, you can take on a ghostly, snow-wreathed form until the spell ends. This recharges on a Long Rest, or when you spend a level 4+ spell slot (no action).</p>
+			<p class="indent"><b><i>Frozen Soul.</i></b> You are immune to Cold damage. When you take the form and at the start of each of your later turns, creatures of your choice in a 15-foot Emanation around you take 2d4 Cold damage.</p>
+			<p class="indent"><b><i>Partially Incorporeal.</i></b> You are immune to the Grappled, Prone, and Restrained conditions. You can move through creatures and objects as though they were Difficult Terrain, but you take 1d10 Force damage if you end your turn inside one. If the form ends while you are inside one, you are pushed to the nearest free space.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 21-22</i></p>
+		</description>
+		<sheet alt="Frozen Haunt" usage="1/Long Rest">
+			<description>When you cast Hunter’s Mark, you can take on a ghostly, snow-wreathed form until the spell ends. This recharges on a Long Rest, or when you spend a level 4+ spell slot (no action).
+Frozen Soul. You are immune to Cold damage. When you take the form and at the start of each of your later turns, creatures of your choice in a 15-foot Emanation around you take 2d4 Cold damage.
+Partially Incorporeal. You are immune to the Grappled, Prone, and Restrained conditions. You can move through creatures and objects as though they were Difficult Terrain, but you take 1d10 Force damage if you end your turn inside one. If the form ends while you are inside one, you are pushed to the nearest free space. [FRHF]</description>
+		</sheet>
+	</element>
+</elements>

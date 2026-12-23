@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Artificer</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Artificer" type="Class" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_ARTIFICER">
+		<description>
+			<p class="flavor">Masters of Invention</p>
+			<p>Artificers treat magic as a system to be taken apart, understood, and put to work. Their spells flow through tools, and their inventions carry powers others can only wonder at.</p>
+			<p class="indent"><b><i>Primary Ability:</i></b> Intelligence</p>
+			<p class="indent"><b><i>Hit Point Die:</i></b> D8 per Artificer level</p>
+			<p class="indent"><b><i>Saving Throws:</i></b> Constitution and Intelligence</p>
+			<p class="indent"><b><i>Skills:</i></b> Choose 2 from Arcana, History, Investigation, Medicine, Nature, Perception, and Sleight of Hand</p>
+			<p class="indent"><b><i>Weapons:</i></b> Simple weapons</p>
+			<p class="indent"><b><i>Tools:</i></b> Thieves’ Tools, Tinker’s Tools, and one kind of Artisan’s Tools</p>
+			<p class="indent"><b><i>Armor Training:</i></b> Light and Medium armor and Shields</p>
+			<p class="indent"><b><i>Starting Equipment:</i></b> Choose A or B: (A) Studded Leather Armor, Dagger, Thieves’ Tools, Tinker’s Tools, Dungeoneer’s Pack, 16 GP; or (B) 150 GP</p>
+			<p class="indent"><b><i>Multiclassing:</i></b> You gain the Hit Point Die, Tinker’s Tools, one skill from the list above, training with Light and Medium armor and Shields, and the level 1 features. Count half your Artificer levels (round up) toward multiclass spell slots.</p>
+			<table><thead><tr><td>Level</td><td>Features</td><td>Plans</td><td>Items</td><td>Cantrips</td><td>Prepared</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr></thead><tr><td>1</td><td>Spellcasting, Tinker’s Magic</td><td>—</td><td>—</td><td>2</td><td>2</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>2</td><td>Replicate Magic Item</td><td>4</td><td>2</td><td>2</td><td>3</td><td>2</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>3</td><td>Artificer Subclass</td><td>4</td><td>2</td><td>2</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>4</td><td>Ability Score Improvement</td><td>4</td><td>2</td><td>2</td><td>5</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td></tr><tr><td>5</td><td>Subclass feature</td><td>4</td><td>2</td><td>2</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td></tr><tr><td>6</td><td>Magic Item Tinker</td><td>5</td><td>3</td><td>2</td><td>6</td><td>4</td><td>2</td><td>—</td><td>—</td><td>—</td></tr><tr><td>7</td><td>Flash of Genius</td><td>5</td><td>3</td><td>2</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr><tr><td>8</td><td>Ability Score Improvement</td><td>5</td><td>3</td><td>2</td><td>7</td><td>4</td><td>3</td><td>—</td><td>—</td><td>—</td></tr><tr><td>9</td><td>Subclass feature</td><td>5</td><td>3</td><td>2</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td></tr><tr><td>10</td><td>Magic Item Adept</td><td>6</td><td>4</td><td>3</td><td>9</td><td>4</td><td>3</td><td>2</td><td>—</td><td>—</td></tr><tr><td>11</td><td>Spell-Storing Item</td><td>6</td><td>4</td><td>3</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr><tr><td>12</td><td>Ability Score Improvement</td><td>6</td><td>4</td><td>3</td><td>10</td><td>4</td><td>3</td><td>3</td><td>—</td><td>—</td></tr><tr><td>13</td><td>—</td><td>6</td><td>4</td><td>3</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td></tr><tr><td>14</td><td>Advanced Artifice</td><td>7</td><td>5</td><td>4</td><td>11</td><td>4</td><td>3</td><td>3</td><td>1</td><td>—</td></tr><tr><td>15</td><td>Subclass feature</td><td>7</td><td>5</td><td>4</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr><tr><td>16</td><td>Ability Score Improvement</td><td>7</td><td>5</td><td>4</td><td>12</td><td>4</td><td>3</td><td>3</td><td>2</td><td>—</td></tr><tr><td>17</td><td>—</td><td>7</td><td>5</td><td>4</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td></tr><tr><td>18</td><td>Magic Item Master</td><td>8</td><td>6</td><td>4</td><td>14</td><td>4</td><td>3</td><td>3</td><td>3</td><td>1</td></tr><tr><td>19</td><td>Epic Boon</td><td>8</td><td>6</td><td>4</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td></tr><tr><td>20</td><td>Soul of Artifice</td><td>8</td><td>6</td><td>4</td><td>15</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td></tr></table>
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_SPELLCASTING" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_TINKERS_MAGIC" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_REPLICATE_MAGIC_ITEM" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_ARTIFICER_SUBCLASS" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_ABILITY_SCORE_IMPROVEMENT" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_MAGIC_ITEM_TINKER" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_FLASH_OF_GENIUS" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_MAGIC_ITEM_ADEPT" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_SPELL_STORING_ITEM" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_ADVANCED_ARTIFICE" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_MAGIC_ITEM_MASTER" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_EPIC_BOON" />
+			<div element="ID_EFA_CLASS_FEATURE_ARTIFICER_SOUL_OF_ARTIFICE" />
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 7</i></p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="short">A Master of Magical Invention</set>
+			<set name="hd">d8</set>
+		</setters>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_LIGHT_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_MEDIUM_ARMOR" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_SHIELDS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_WEAPONS" requirements="!ID_EFA_MULTICLASS_ARTIFICER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_CONSTITUTION" requirements="!ID_EFA_MULTICLASS_ARTIFICER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE" requirements="!ID_EFA_MULTICLASS_ARTIFICER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_TINKERS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" requirements="!ID_EFA_MULTICLASS_ARTIFICER" />
+			<select type="Proficiency" name="Artisan’s Tools (Artificer)" supports="Tool, Artisan tools" requirements="!ID_EFA_MULTICLASS_ARTIFICER" />
+			<select type="Proficiency" name="Skill Proficiency (Artificer)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_SLEIGHTOFHAND" number="2" requirements="!ID_EFA_MULTICLASS_ARTIFICER" />
+			<select type="Proficiency" name="Skill Proficiency (Artificer Multiclass)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_SLEIGHTOFHAND" requirements="ID_EFA_MULTICLASS_ARTIFICER" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_SPELLCASTING" level="1" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_TINKERS_MAGIC" level="1" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_REPLICATE_MAGIC_ITEM" level="2" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_ARTIFICER_SUBCLASS" level="3" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_ABILITY_SCORE_IMPROVEMENT" level="4" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_MAGIC_ITEM_TINKER" level="6" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_FLASH_OF_GENIUS" level="7" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_MAGIC_ITEM_ADEPT" level="10" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_SPELL_STORING_ITEM" level="11" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_ADVANCED_ARTIFICE" level="14" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_MAGIC_ITEM_MASTER" level="18" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_EPIC_BOON" level="19" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_SOUL_OF_ARTIFICE" level="20" />
+		</rules>
+		<multiclass id="ID_EFA_MULTICLASS_ARTIFICER"><prerequisite>Intelligence 13</prerequisite><requirements>([int:13],!())||ID_INTERNAL_GRANTS_MULTICLASS_UNLOCKER</requirements><setters><set name="multiclass proficiencies">Tinker’s Tools, one Artificer skill, Light armor, Medium armor, Shields</set></setters><rules><grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS" /></rules></multiclass>
+	</element>
+
+	<element name="Level 1: Spellcasting" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_SPELLCASTING">
+		<description>
+			<p>You cast Artificer spells through your tools, with Intelligence as your spellcasting ability.</p>
+			<p class="indent"><b><i>Tools Required.</i></b> Your focus is Thieves’ Tools, Tinker’s Tools, or another kind of Artisan’s Tools you’re proficient with. You must hold it for every Artificer spell, so all of them have an M component.</p>
+			<p class="indent"><b><i>Cantrips.</i></b> You know two (try <i>Acid Splash</i> and <i>Prestidigitation</i>) and learn one more at Artificer levels 10 and 14. After a Long Rest, you can swap one.</p>
+			<p class="indent"><b><i>Prepared Spells.</i></b> You start with two level 1 Artificer spells (try <i>Cure Wounds</i> and <i>Grease</i>), and the class table shows how many you prepare as you level. Each must be of a level you have slots for. After a Long Rest, you can change any of them. Spells that other Artificer features always prepare don’t count against the number. A Long Rest restores all slots.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 7</i></p>
+		</description>
+		<sheet alt="Spellcasting">
+			<description>Hold Thieves’ Tools, Tinker’s Tools or other proficient Artisan’s Tools to cast; every Artificer spell has an M component. After a Long Rest, change any prepared spells and swap one cantrip. [EFA]</description>
+		</sheet>
+		<spellcasting name="Artificer" ability="Intelligence" allowReplace="true"><list>Artificer</list></spellcasting>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANT_MULTICLASS_SPELLCASTING_SLOTS_HALF_UP" requirements="ID_INTERNAL_GRANT_MULTICLASS" />
+			<grant type="Class Feature" id="ID_EFA_CLASS_FEATURE_ARTIFICER_SPELL_LIST" />
+			<stat name="artificer:spellcasting:slots:1" value="2" level="1" />
+			<stat name="artificer:spellcasting:slots:1" value="1" level="3" />
+			<stat name="artificer:spellcasting:slots:1" value="1" level="5" />
+			<stat name="artificer:spellcasting:slots:2" value="2" level="5" />
+			<stat name="artificer:spellcasting:slots:2" value="1" level="7" />
+			<stat name="artificer:spellcasting:slots:3" value="2" level="9" />
+			<stat name="artificer:spellcasting:slots:3" value="1" level="11" />
+			<stat name="artificer:spellcasting:slots:4" value="1" level="13" />
+			<stat name="artificer:spellcasting:slots:4" value="1" level="15" />
+			<stat name="artificer:spellcasting:slots:4" value="1" level="17" />
+			<stat name="artificer:spellcasting:slots:5" value="1" level="17" />
+			<stat name="artificer:spellcasting:slots:5" value="1" level="19" />
+			<select type="Spell" name="Cantrip (Artificer)" supports="$(spellcasting:list), 0" level="1" number="2" spellcasting="Artificer" />
+			<select type="Spell" name="Cantrip (Artificer)" supports="$(spellcasting:list), 0" level="10" spellcasting="Artificer" />
+			<select type="Spell" name="Cantrip (Artificer)" supports="$(spellcasting:list), 0" level="14" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="1" number="2" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="2" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="3" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="4" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="5" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="7" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="9" number="2" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="11" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="13" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="15" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="17" number="2" spellcasting="Artificer" />
+			<select type="Spell" name="Spell (Artificer)" supports="$(spellcasting:list),$(spellcasting:slots)" level="19" spellcasting="Artificer" />
+		</rules>
+	</element>
+
+	<element name="Artificer Spell List Additions" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_SPELL_LIST">
+		<compendium display="false" />
+		<description>
+			<p>These spells also belong to the Artificer list in this book: <i>Elementalism</i>, <i>True Strike</i>, <i>Arcane Vigor</i>, <i>Dragon’s Breath</i>, <i>Circle of Power</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 11</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Artificer" extend="true"><extend>ID_WOTC_PHB24_SPELL_ELEMENTALISM</extend><extend>ID_WOTC_PHB24_SPELL_TRUE_STRIKE</extend><extend>ID_WOTC_PHB24_SPELL_ARCANE_VIGOR</extend><extend>ID_WOTC_PHB24_SPELL_DRAGONS_BREATH</extend><extend>ID_WOTC_PHB24_SPELL_CIRCLE_OF_POWER</extend></spellcasting>
+	</element>
+
+	<element name="Level 1: Tinker’s Magic" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_TINKERS_MAGIC">
+		<description>
+			<p>You know <i>Mending</i>. As a Magic action while holding Tinker’s Tools, you can make one of these items in a free space within 5 feet: Ball Bearings, Basket, Bedroll, Bell, Blanket, Block and Tackle, Glass Bottle, Bucket, Caltrops, Candle, Crowbar, Flask, Grappling Hook, Hunting Trap, Jug, Lamp, Manacles, Net, Oil, Paper, Parchment, Pole, Pouch, Rope, Sack, Shovel, Iron Spikes, String, Tinderbox, Torch, or Vial. It vanishes when you finish a Long Rest.</p>
+			<p class="indent">You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 8</i></p>
+		</description>
+		<sheet alt="Tinker’s Magic" action="Magic Action" usage="{{tinkers magic:uses}}/Long Rest">
+			<description>While holding Tinker’s Tools, create a simple item (such as a Rope, Torch, Crowbar, Net or Caltrops) within 5 ft. It vanishes when you finish a Long Rest. [EFA]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MENDING" spellcasting="Artificer" />
+			<stat name="tinkers magic:uses" value="1" bonus="base" />
+			<stat name="tinkers magic:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 2: Replicate Magic Item" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_REPLICATE_MAGIC_ITEM">
+		<description>
+			<p>You know arcane plans for making magic items.</p>
+			<p class="indent"><b><i>Plans Known.</i></b> You start with four level 2+ plans (<i>Bag of Holding</i>, <i>Cap of Water Breathing</i>, <i>Sending Stones</i>, and <i>Wand of the War Mage</i> are good picks) and learn one more at Artificer levels 6, 10, 14, and 18. Whenever you gain an Artificer level, you can swap one plan for another you qualify for.</p>
+			<p class="indent"><b><i>Creating Items.</i></b> After a Long Rest, with Tinker’s Tools in hand, you can make one or two different items from your plans, and you can attune to each at once. You can have two of these items at a time, rising to three at level 6, four at level 10, five at level 14, and six at level 18. Each needs its own plan. Going over the limit makes the oldest vanish.</p>
+			<p class="indent"><b><i>Duration.</i></b> The items work normally, but they vanish 1d4 days after you die, or at once if you swap out the plan. The contents of a vanished container appear harmlessly around its space.</p>
+			<p class="indent"><b><i>Spellcasting Focus.</i></b> A Wand or Weapon made this way can be your spellcasting focus instead of Artisan’s Tools.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 8</i></p>
+		</description>
+		<sheet alt="Replicate Magic Item" usage="{{replicate magic item:items}} items">
+			<description>After a Long Rest with Tinker’s Tools in hand, create 1 or 2 different magic items from your plans, attuning to them at once if you like. Maximum {{replicate magic item:items}} at a time; the oldest vanishes if you exceed it. Wands and Weapons made this way work as a spellcasting focus. Swap one plan whenever you gain an Artificer level. [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="replicate magic item:items" value="2" bonus="base" level="2" />
+			<stat name="replicate magic item:items" value="3" bonus="base" level="6" />
+			<stat name="replicate magic item:items" value="4" bonus="base" level="10" />
+			<stat name="replicate magic item:items" value="5" bonus="base" level="14" />
+			<stat name="replicate magic item:items" value="6" bonus="base" level="18" />
+			<select type="Class Feature" name="Magic Item Plan (2)" supports="EFA Magic Item Plan" number="4" level="2" />
+			<select type="Class Feature" name="Magic Item Plan (6)" supports="EFA Magic Item Plan" level="6" />
+			<select type="Class Feature" name="Magic Item Plan (10)" supports="EFA Magic Item Plan" level="10" />
+			<select type="Class Feature" name="Magic Item Plan (14)" supports="EFA Magic Item Plan" level="14" />
+			<select type="Class Feature" name="Magic Item Plan (18)" supports="EFA Magic Item Plan" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Artificer Subclass" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_ARTIFICER_SUBCLASS">
+		<description>
+			<p>You choose a subclass: Alchemist, Armorer, Artillerist, Battle Smith, or Cartographer. It gives you features at Artificer levels 3, 5, 9, and 15.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype" name="Artificer Subclass" supports="Artificer Subclass" />
+		</rules>
+	</element>
+
+	<element name="Level 4: Ability Score Improvement" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_ABILITY_SCORE_IMPROVEMENT">
+		<description>
+			<p>You gain the Ability Score Improvement feat or another feat you qualify for. You do so again at Artificer levels 8, 12, and 16.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Ability Score Improvement (Artificer 4)" />
+			<select type="Feat" name="Ability Score Improvement (Artificer 8)" level="8" />
+			<select type="Feat" name="Ability Score Improvement (Artificer 12)" level="12" />
+			<select type="Feat" name="Ability Score Improvement (Artificer 16)" level="16" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Magic Item Tinker" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_MAGIC_ITEM_TINKER">
+		<description>
+			<p>You can do more with items you made with Replicate Magic Item, as long as they are within 5 feet and you touch them.</p>
+			<p class="indent"><b><i>Charge.</i></b> As a Bonus Action, spend a level 1+ slot to restore charges equal to its level.</p>
+			<p class="indent"><b><i>Drain.</i></b> As a Bonus Action once per Long Rest, make an item vanish to gain a spell slot: level 1 from a Common item, or level 2 from an Uncommon or Rare one. An unspent slot fades when you finish a Long Rest.</p>
+			<p class="indent"><b><i>Transmute.</i></b> As a Magic action once per Long Rest, turn an item into a different one that you have a plan for.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+		</description>
+		<sheet alt="Magic Item Tinker">
+			<description>You can do more with items you made with Replicate Magic Item, as long as they are within 5 feet and you touch them.
+Charge. As a Bonus Action, spend a level 1+ slot to restore charges equal to its level.
+Drain. As a Bonus Action once per Long Rest, make an item vanish to gain a spell slot: level 1 from a Common item, or level 2 from an Uncommon or Rare one. An unspent slot fades when you finish a Long Rest.
+Transmute. As a Magic action once per Long Rest, turn an item into a different one that you have a plan for. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Flash of Genius" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_FLASH_OF_GENIUS">
+		<description>
+			<p>When you or a creature you can see within 30 feet fails an ability check or saving throw, you can take a Reaction to add your Intelligence modifier (minimum +1), which might turn it into a success.</p>
+			<p class="indent">You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+		</description>
+		<sheet alt="Flash of Genius" action="Reaction" usage="{{flash of genius:uses}}/Long Rest">
+			<description>When you or a creature you can see within 30 ft. fails an ability check or save, add {{flash of genius:uses}} to the roll. [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="flash of genius:uses" value="1" bonus="base" />
+			<stat name="flash of genius:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Magic Item Adept" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_MAGIC_ITEM_ADEPT">
+		<description>
+			<p>You can be attuned to as many as four magic items.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="attunement:max" value="4" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Spell-Storing Item" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_SPELL_STORING_ITEM">
+		<description>
+			<p>After a Long Rest, you can touch a Simple or Martial weapon, or an item you can use as a spellcasting focus, and store a level 1, 2, or 3 Artificer spell in it. The spell must take an action to cast and not consume a Material component, but it needn’t be prepared.</p>
+			<p class="indent">A creature holding the item can take a Magic action to produce the spell, using your spellcasting modifier and its own Concentration if needed. That item can’t be used this way again until the start of that creature’s next turn. The spell stays until it has been used a number of times equal to twice your Intelligence modifier (minimum twice), or until you store another.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 11</i></p>
+		</description>
+		<sheet alt="Spell-Storing Item" usage="{{spell-storing item:uses}} uses">
+			<description>After a Long Rest, store a level 1-3 Artificer spell (action casting time, no consumed component) in a weapon or focus. A holder can take a Magic action to produce it with your spellcasting modifier. [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="spell-storing item:mod" value="1" bonus="base" />
+			<stat name="spell-storing item:mod" value="intelligence:modifier" bonus="base" />
+			<stat name="spell-storing item:uses" value="spell-storing item:mod" />
+			<stat name="spell-storing item:uses" value="spell-storing item:mod" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Advanced Artifice" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_ADVANCED_ARTIFICE">
+		<description>
+			<p><b><i>Magic Item Savant.</i></b> You can be attuned to as many as five magic items.</p>
+			<p class="indent"><b><i>Refreshed Genius.</i></b> A Short Rest restores one use of Flash of Genius.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 11</i></p>
+		</description>
+		<sheet alt="Advanced Artifice">
+			<description>A Short Rest restores one use of Flash of Genius. [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="attunement:max" value="5" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 18: Magic Item Master" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_MAGIC_ITEM_MASTER">
+		<description>
+			<p>You can be attuned to as many as six magic items.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 11</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="attunement:max" value="6" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 19: Epic Boon" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_EPIC_BOON">
+		<description>
+			<p>You gain an Epic Boon feat or another feat you qualify for. Boon of Energy Resistance suits this class.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 11</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat" name="Epic Boon (Artificer 19)" />
+		</rules>
+	</element>
+
+	<element name="Level 20: Soul of Artifice" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_SOUL_OF_ARTIFICE">
+		<description>
+			<p><b><i>Cheat Death.</i></b> If you would drop to 0 Hit Points without being killed outright, you can destroy any number of Uncommon or Rare items made with Replicate Magic Item. Your Hit Points become 20 for each one.</p>
+			<p class="indent"><b><i>Magical Guidance.</i></b> While you are attuned to at least one magic item, a Short Rest restores all uses of Flash of Genius.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 11</i></p>
+		</description>
+		<sheet alt="Soul of Artifice">
+			<description>Cheat Death. If you would drop to 0 Hit Points without being killed outright, you can destroy any number of Uncommon or Rare items made with Replicate Magic Item. Your Hit Points become 20 for each one.
+Magical Guidance. While you are attuned to at least one magic item, a Short Rest restores all uses of Flash of Genius. [EFA]</description>
+		</sheet>
+	</element>
+</elements>

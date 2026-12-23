@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Armorer</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Armorer" type="Archetype" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_ARTIFICER_ARMORER">
+		<supports>Artificer Subclass</supports>
+		<description>
+			<p class="flavor">Craft Magic Armor to Enhance Your Abilities</p>
+			<p>Armorers wear their work like a second skin, tuning it to channel spells, strike hard, and shrug off harm.</p>
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_TOOLS_OF_THE_TRADE" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARMORER_SPELLS" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARCANE_ARMOR" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARMOR_MODEL" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_EXTRA_ATTACK" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_IMPROVED_ARMORER" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_PERFECTED_ARMOR" />
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 14-16</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_TOOLS_OF_THE_TRADE" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARMORER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARCANE_ARMOR" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARMOR_MODEL" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_EXTRA_ATTACK" level="5" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_IMPROVED_ARMORER" level="9" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_PERFECTED_ARMOR" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Tools of the Trade" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_TOOLS_OF_THE_TRADE">
+		<description>
+			<p><b><i>Armor Training.</i></b> You have training with Heavy armor.</p>
+			<p class="indent"><b><i>Tool Proficiency.</i></b> You are proficient with Smith’s Tools. For any you already had, pick another kind of Artisan’s Tools.</p>
+			<p class="indent"><b><i>Armor Crafting.</i></b> You craft magic and nonmagical armor in half the time.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 14-16</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_SMITHS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_ARMOR_PROFICIENCY_HEAVY_ARMOR" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Armorer Spells" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARMORER_SPELLS">
+		<description>
+			<p>These spells are always prepared for you once you reach the listed Artificer level.</p>
+			<table><thead><tr><td>Artificer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Magic Missile, Thunderwave</i></td></tr><tr><td>5</td><td><i>Mirror Image, Shatter</i></td></tr><tr><td>9</td><td><i>Hypnotic Pattern, Lightning Bolt</i></td></tr><tr><td>13</td><td><i>Fire Shield, Greater Invisibility</i></td></tr><tr><td>17</td><td><i>Passwall, Wall of Force</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 14-16</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_MISSILE" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_THUNDERWAVE" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIRROR_IMAGE" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHATTER" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HYPNOTIC_PATTERN" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LIGHTNING_BOLT" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_SHIELD" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASSWALL" level="17" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FORCE" level="17" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Arcane Armor" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARCANE_ARMOR">
+		<description>
+			<p>As a Magic action with Smith’s Tools in hand, turn the armor you are wearing into Arcane Armor until you put on another suit or die. While you wear it, it has no Strength requirement for you, you can put it on or take it off as a Utilize action, it can’t be removed against your will, and it works as your Artificer spellcasting focus.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 14-16</i></p>
+		</description>
+		<sheet alt="Arcane Armor" action="Magic Action">
+			<description>As a Magic action with Smith’s Tools in hand, turn the armor you are wearing into Arcane Armor until you put on another suit or die. While you wear it, it has no Strength requirement for you, you can put it on or take it off as a Utilize action, it can’t be removed against your will, and it works as your Artificer spellcasting focus. [EFA]</description>
+		</sheet>
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_ARMOR_IGNORE_STRENGTH_REQUIREMENT" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Armor Model" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_ARMOR_MODEL">
+		<description>
+			<p>Give your Arcane Armor the Dreadnaught, Guardian, or Infiltrator model. Each has its own weapon, and you can use Intelligence for that weapon’s attack and damage rolls. With Smith’s Tools in hand, you can change the model after a Short or Long Rest.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 14-16</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Armor Model" supports="EFA Armor Model" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Extra Attack" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_EXTRA_ATTACK">
+		<description>
+			<p>You can attack twice whenever you take the Attack action on your turn.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 14-16</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="extra attack:count" value="2" bonus="extra attack" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Improved Armorer" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_IMPROVED_ARMORER">
+		<description>
+			<p><b><i>Armor Replication.</i></b> You learn one more Replicate Magic Item plan, which must be for armor, and you can make one more item with that feature, which must also be armor. You can swap the plan only for another armor plan.</p>
+			<p class="indent"><b><i>Improved Arsenal.</i></b> Your armor model’s weapon has a +1 bonus to attack and damage rolls.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 14-16</i></p>
+		</description>
+		<sheet alt="Improved Armorer">
+			<description>You can create one additional Armor item with Replicate Magic Item. Your armor model’s weapon has +1 to attack and damage rolls. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Class Feature" name="Armor Plan (Improved Armorer)" supports="EFA Armor Plan" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Perfected Armor" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_PERFECTED_ARMOR">
+		<description>
+			<p>Your armor model improves.</p>
+			<p class="indent"><b><i>Dreadnaught.</i></b> Force Demolisher deals 2d6. Giant Stature adds 10 feet of reach, lets you become Large or Huge, and gives you Advantage on Strength checks and saves.</p>
+			<p class="indent"><b><i>Guardian.</i></b> Thunder Pulse deals 1d10. When a Huge or smaller creature you can see ends its turn within 30 feet, you can take a Reaction to make it roll a Strength save against your spell save DC. On a failure, you pull it up to 25 feet straight toward you, and if it ends up within 5 feet you can make a melee weapon attack against it. You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
+			<p class="indent"><b><i>Infiltrator.</i></b> Lightning Launcher deals 2d6. Creatures it damages glow until the start of your next turn, shedding Dim Light for 5 feet, and have Disadvantage on attack rolls against you. As a Bonus Action, you can also gain a Fly Speed equal to twice your Speed until the turn ends, a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 14-16</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Dreadnaught" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_MODEL_DREADNAUGHT">
+		<supports>EFA Armor Model</supports>
+		<description>
+			<p><b><i>Force Demolisher.</i></b> A Simple Melee weapon with Reach that deals 1d10 Force damage. When it hits a creature smaller than you, you can push it up to 10 feet straight away or pull it up to 10 feet closer.</p>
+			<p class="indent"><b><i>Giant Stature.</i></b> As a Bonus Action, your armor grows for 1 minute. Your reach increases by 5 feet, and you become Large if you were smaller and there is room. You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 15-16</i></p>
+		</description>
+		<sheet alt="Armor Model: Dreadnaught">
+			<description>Force Demolisher: Reach, 1d10+{{intelligence:modifier}} Force; push or pull a smaller creature 10 ft. Giant Stature (Bonus Action, {{giant stature:uses}}/Long Rest): 1 min, +5 ft. reach, become Large. [EFA]</description>
+			<description level="15">Force Demolisher: Reach, 2d6+{{intelligence:modifier}} Force; push or pull a smaller creature 10 ft. Giant Stature (Bonus Action, {{giant stature:uses}}/Long Rest): 1 min, +10 ft. reach, become Large or Huge, Advantage on Strength checks and saves. [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="giant stature:uses" value="1" bonus="base" />
+			<stat name="giant stature:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Guardian" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_MODEL_GUARDIAN">
+		<supports>EFA Armor Model</supports>
+		<description>
+			<p><b><i>Thunder Pulse.</i></b> A Simple Melee weapon that deals 1d8 Thunder damage. A creature it hits has Disadvantage on attack rolls against anyone but you until the start of your next turn.</p>
+			<p class="indent"><b><i>Defensive Field.</i></b> While Bloodied, you can take a Bonus Action to gain Temporary Hit Points equal to your Artificer level. They go away if you take the armor off.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 15-16</i></p>
+		</description>
+		<sheet alt="Armor Model: Guardian">
+			<description>Thunder Pulse: 1d8+{{intelligence:modifier}} Thunder; target has Disadvantage on attacks against others until your next turn. Defensive Field: Bonus Action while Bloodied, gain {{level:artificer}} Temporary HP. [EFA]</description>
+			<description level="15">Thunder Pulse: 1d10+{{intelligence:modifier}} Thunder; target has Disadvantage on attacks against others until your next turn. Defensive Field: Bonus Action while Bloodied, gain {{level:artificer}} Temporary HP. Reaction ({{guardian pull:uses}}/Long Rest): a Huge or smaller creature ending its turn within 30 ft. makes a Strength save or is pulled 25 ft.; if it ends within 5 ft., make a melee weapon attack. [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="guardian pull:uses" value="1" bonus="base" />
+			<stat name="guardian pull:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Infiltrator" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_MODEL_INFILTRATOR">
+		<supports>EFA Armor Model</supports>
+		<description>
+			<p><b><i>Lightning Launcher.</i></b> A Simple Ranged weapon (range 90/300 feet) that deals 1d6 Lightning damage. Once on each of your turns when it hits a creature, you can deal 1d6 more.</p>
+			<p class="indent"><b><i>Powered Steps.</i></b> Your Speed increases by 5 feet.</p>
+			<p class="indent"><b><i>Dampening Field.</i></b> You have Advantage on Dexterity (Stealth) checks, which cancels out any Disadvantage from the armor.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 15-16</i></p>
+		</description>
+		<sheet alt="Armor Model: Infiltrator">
+			<description>Lightning Launcher: range 90/300, 1d6+{{intelligence:modifier}} Lightning, +1d6 once per turn. Advantage on Stealth checks. [EFA]</description>
+			<description level="15">Lightning Launcher: range 90/300, 2d6+{{intelligence:modifier}} Lightning, +1d6 once per turn; a damaged creature sheds Dim Light 5 ft. and has Disadvantage on attacks against you until your next turn. Bonus Action ({{infiltrator flight:uses}}/Long Rest): Fly Speed of twice your Speed this turn. Advantage on Stealth checks. [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed" value="5" bonus="powered steps" alt="Powered Steps" />
+			<stat name="infiltrator flight:uses" value="1" bonus="base" />
+			<stat name="infiltrator flight:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Draenei</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Draenei" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_DRAENEI">
+		<description>
+			<p>The eredar of Argus split when Sargeras came calling. Those who followed the prophet Velen into exile became the draenei, and most who stayed became demons.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (over 7 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> 3 with the Exodar (Alliance) for the Draenei and Lightforged lineages; none for the others</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE" />
+			<div element="ID_DWOW_RACIAL_TRAIT_DRAENEI_HEROIC_PRESENCE" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Draenei)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Draenei)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Draenei)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Draenei)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_HEROIC_PRESENCE" />
+		</rules>
+	</element>
+
+	<element name="Eredar Lineage" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE">
+		<description>
+			<p>Choose a lineage, which gives you its level 1 benefit now and a spell at character levels 3 and 5. The spells are always prepared, and you can cast each once per Long Rest without a slot or with any suitable slots. They use Intelligence, Wisdom, or Charisma (choose when you pick the lineage).</p>
+			<table><thead><tr><td>Lineage</td><td>Level 1</td><td>Level 3</td><td>Level 5</td></tr></thead><tr><td>Draenei</td><td>Necrotic Resistance, <i>Spare the Dying</i></td><td><i>Healing Word</i></td><td><i>Prayer of Healing</i></td></tr><tr><td>Krokul</td><td>Poison Resistance, <i>Poison Spray</i></td><td><i>Ray of Sickness</i></td><td><i>Hold Person</i></td></tr><tr><td>Lightforged</td><td>Radiant Resistance, <i>Sacred Flame</i></td><td><i>Guiding Bolt</i></td><td><i>Aid</i></td></tr><tr><td>Man’ari</td><td>Fire Resistance, <i>Fire Bolt</i></td><td><i>Hellish Rebuke</i></td><td><i>Darkness</i></td></tr></table>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Eredar Lineage" supports="DWOW Eredar Lineage" />
+		</rules>
+	</element>
+
+	<element name="Heroic Presence" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_HEROIC_PRESENCE">
+		<description>
+			<p>When you cast one of your Eredar Lineage spells while you lack Heroic Inspiration, you gain it. You can do this once per Short or Long Rest.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you cast a spell from your Eredar Lineage, gain Heroic Inspiration if you don’t have it. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Draenei" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_DRAENEI">
+		<supports>DWOW Eredar Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>Led by Velen and guided by the naaru, your people fled the Burning Legion and embraced the Light.</p>
+			<p class="indent"><b><i>Level 1.</i></b> You have Resistance to Necrotic damage, and you know <i>Spare the Dying</i>.</p>
+			<p class="indent"><b><i>Level 3.</i></b> You always have <i>Healing Word</i> prepared.</p>
+			<p class="indent"><b><i>Level 5.</i></b> You always have <i>Prayer of Healing</i> prepared.</p>
+			<p class="indent">You can cast each of these two spells once per Long Rest without a slot, or with any suitable slots you have.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<select type="Racial Trait" name="Spellcasting Ability (Eredar Lineage)" supports="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_DRAENEI_INTELLIGENCE|ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_DRAENEI_WISDOM|ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_DRAENEI_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_DRAENEI_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Draenei)">
+			<description>You know Spare the Dying. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Spare the Dying. Cast Healing Word once per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Spare the Dying. Cast Healing Word and Prayer of Healing once each per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEALING_WORD" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PRAYER_OF_HEALING" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_DRAENEI_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Draenei)">
+			<description>You know Spare the Dying. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Spare the Dying. Cast Healing Word once per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Spare the Dying. Cast Healing Word and Prayer of Healing once each per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEALING_WORD" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PRAYER_OF_HEALING" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_DRAENEI_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Draenei)">
+			<description>You know Spare the Dying. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Spare the Dying. Cast Healing Word once per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Spare the Dying. Cast Healing Word and Prayer of Healing once each per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEALING_WORD" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PRAYER_OF_HEALING" level="5" />
+		</rules>
+	</element>
+
+	<element name="Krokul" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_KROKUL">
+		<supports>DWOW Eredar Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>Fel energy twisted your people, the “Broken,” whom neither the naaru nor the Legion claimed.</p>
+			<p class="indent"><b><i>Level 1.</i></b> You have Resistance to Poison damage, and you know <i>Poison Spray</i>.</p>
+			<p class="indent"><b><i>Level 3.</i></b> You always have <i>Ray of Sickness</i> prepared.</p>
+			<p class="indent"><b><i>Level 5.</i></b> You always have <i>Hold Person</i> prepared.</p>
+			<p class="indent">You can cast each of these two spells once per Long Rest without a slot, or with any suitable slots you have.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+			<select type="Racial Trait" name="Spellcasting Ability (Eredar Lineage)" supports="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_KROKUL_INTELLIGENCE|ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_KROKUL_WISDOM|ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_KROKUL_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_KROKUL_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Krokul)">
+			<description>You know Poison Spray. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Poison Spray. Cast Ray of Sickness once per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Poison Spray. Cast Ray of Sickness and Hold Person once each per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_POISON_SPRAY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_SICKNESS" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_KROKUL_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Krokul)">
+			<description>You know Poison Spray. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Poison Spray. Cast Ray of Sickness once per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Poison Spray. Cast Ray of Sickness and Hold Person once each per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_POISON_SPRAY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_SICKNESS" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_KROKUL_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Krokul)">
+			<description>You know Poison Spray. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Poison Spray. Cast Ray of Sickness once per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Poison Spray. Cast Ray of Sickness and Hold Person once each per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_POISON_SPRAY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_SICKNESS" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_PERSON" level="5" />
+		</rules>
+	</element>
+
+	<element name="Lightforged" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_LIGHTFORGED">
+		<supports>DWOW Eredar Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>A ritual filled your kin with the Holy Light, leaving golden eyes and glowing tattoos.</p>
+			<p class="indent"><b><i>Level 1.</i></b> You have Resistance to Radiant damage, and you know <i>Sacred Flame</i>.</p>
+			<p class="indent"><b><i>Level 3.</i></b> You always have <i>Guiding Bolt</i> prepared.</p>
+			<p class="indent"><b><i>Level 5.</i></b> You always have <i>Aid</i> prepared.</p>
+			<p class="indent">You can cast each of these two spells once per Long Rest without a slot, or with any suitable slots you have.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_RADIANT" />
+			<select type="Racial Trait" name="Spellcasting Ability (Eredar Lineage)" supports="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_LIGHTFORGED_INTELLIGENCE|ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_LIGHTFORGED_WISDOM|ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_LIGHTFORGED_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_LIGHTFORGED_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Lightforged)">
+			<description>You know Sacred Flame. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Sacred Flame. Cast Guiding Bolt once per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Sacred Flame. Cast Guiding Bolt and Aid once each per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SACRED_FLAME" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDING_BOLT" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AID" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_LIGHTFORGED_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Lightforged)">
+			<description>You know Sacred Flame. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Sacred Flame. Cast Guiding Bolt once per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Sacred Flame. Cast Guiding Bolt and Aid once each per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SACRED_FLAME" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDING_BOLT" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AID" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_LIGHTFORGED_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Lightforged)">
+			<description>You know Sacred Flame. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Sacred Flame. Cast Guiding Bolt once per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Sacred Flame. Cast Guiding Bolt and Aid once each per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SACRED_FLAME" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDING_BOLT" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AID" level="5" />
+		</rules>
+	</element>
+
+	<element name="Man’ari" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_MANARI">
+		<supports>DWOW Eredar Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your people became demons of the Legion, but some, called Penitents, now try to make amends.</p>
+			<p class="indent"><b><i>Level 1.</i></b> You have Resistance to Fire damage, and you know <i>Fire Bolt</i>.</p>
+			<p class="indent"><b><i>Level 3.</i></b> You always have <i>Hellish Rebuke</i> prepared.</p>
+			<p class="indent"><b><i>Level 5.</i></b> You always have <i>Darkness</i> prepared.</p>
+			<p class="indent">You can cast each of these two spells once per Long Rest without a slot, or with any suitable slots you have.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+			<select type="Racial Trait" name="Spellcasting Ability (Eredar Lineage)" supports="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_MANARI_INTELLIGENCE|ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_MANARI_WISDOM|ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_MANARI_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_MANARI_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Man’ari)">
+			<description>You know Fire Bolt. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Fire Bolt. Cast Hellish Rebuke once per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Fire Bolt. Cast Hellish Rebuke and Darkness once each per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_BOLT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HELLISH_REBUKE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_MANARI_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Man’ari)">
+			<description>You know Fire Bolt. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Fire Bolt. Cast Hellish Rebuke once per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Fire Bolt. Cast Hellish Rebuke and Darkness once each per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_BOLT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HELLISH_REBUKE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRAENEI_EREDAR_LINEAGE_MANARI_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 72-73</i></p>
+		</description>
+		<sheet alt="Eredar Lineage (Man’ari)">
+			<description>You know Fire Bolt. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Fire Bolt. Cast Hellish Rebuke once per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Fire Bolt. Cast Hellish Rebuke and Darkness once each per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_BOLT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HELLISH_REBUKE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DARKNESS" level="5" />
+		</rules>
+	</element>
+</elements>

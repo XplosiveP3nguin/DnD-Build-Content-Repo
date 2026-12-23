@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Eldritch Invocations</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Call of the Void" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_ELDRITCH_INVOCATION_CALL_OF_THE_VOID">
+		<supports>PHB24 Eldritch Invocation</supports>
+		<requirements>[level:warlock:5],ID_DWOW_CLASS_FEATURE_ELDRITCH_INVOCATION_PACT_OF_THE_LEGION</requirements>
+		<prerequisite>Level 5+ Warlock, Pact of the Legion Invocation</prerequisite>
+		<description>
+			<p><i>Prerequisite: Level 5+ Warlock, Pact of the Legion Invocation</i></p>
+			<p class="indent">Your Pact of the Legion familiar can be a Voidwalker instead of a Fel Imp. You also gain these benefits.</p>
+			<p class="indent"><b><i>Quick Attack.</i></b> You can command the familiar to take the Attack action as a Bonus Action.</p>
+			<p class="indent"><b><i>Your Spell Attack.</i></b> The familiar attacks with your spell attack bonus.</p>
+			<p class="indent"><b><i>Shadow Shield.</i></b> When your Voidwalker familiar takes damage, you can take a Reaction to give it Resistance against that damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 65</i></p>
+		</description>
+		<sheet>
+			<description>Your Pact of the Legion familiar can be a Voidwalker. Bonus Action: command the familiar to take the Attack action. It uses your spell attack bonus. Reaction: give your Voidwalker Resistance against damage it takes. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Curse of Corruption" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_ELDRITCH_INVOCATION_CURSE_OF_CORRUPTION">
+		<supports>PHB24 Eldritch Invocation</supports>
+		<requirements>[level:warlock:2]</requirements>
+		<prerequisite>Level 2+ Warlock</prerequisite>
+		<description>
+			<p><i>Prerequisite: Level 2+ Warlock</i></p>
+			<p class="indent">An enemy that starts its turn cursed by one of your Warlock spells (<i>Hex</i>, for instance) must succeed on a Charisma save or take Necrotic damage equal to your Charisma modifier.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 65</i></p>
+		</description>
+		<sheet>
+			<description>An enemy that starts its turn cursed by your Warlock spell (such as Hex) must succeed on a Charisma save or take {{charisma:modifier}} Necrotic damage. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Expendable Minions" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_ELDRITCH_INVOCATION_EXPENDABLE_MINIONS">
+		<supports>PHB24 Eldritch Invocation</supports>
+		<requirements>[level:warlock:9]</requirements>
+		<prerequisite>Level 9+ Warlock</prerequisite>
+		<description>
+			<p><i>Prerequisite: Level 9+ Warlock</i></p>
+			<p class="indent">The death of your familiar, or of a creature you summoned and control, restores Hit Points equal to your Warlock level + your Charisma modifier to you or to someone else within 60 feet of you.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 65</i></p>
+		</description>
+		<sheet>
+			<description>When your familiar or a summoned creature you control dies, you or a creature within 60 ft. regains {{level:warlock}}+{{charisma:modifier}} HP. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Health Funnel" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_ELDRITCH_INVOCATION_HEALTH_FUNNEL">
+		<supports>PHB24 Eldritch Invocation</supports>
+		<requirements>[level:warlock:2]</requirements>
+		<prerequisite>Level 2+ Warlock</prerequisite>
+		<description>
+			<p><i>Prerequisite: Level 2+ Warlock</i></p>
+			<p class="indent">As a Bonus Action, spend and roll any number of your Hit Dice, adding your Charisma modifier to each. Your familiar, or another Fiend you command, gains the total as Temporary Hit Points.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 65</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Spend any number of Hit Dice, adding {{charisma:modifier}} to each. Your familiar or another Fiend you command gains the total as Temporary HP. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Legion Summoning" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_ELDRITCH_INVOCATION_LEGION_SUMMONING">
+		<supports>PHB24 Eldritch Invocation</supports>
+		<requirements>[level:warlock:9],ID_DWOW_CLASS_FEATURE_ELDRITCH_INVOCATION_PACT_OF_THE_LEGION</requirements>
+		<prerequisite>Level 9+ Warlock, Pact of the Legion Invocation</prerequisite>
+		<description>
+			<p><i>Prerequisite: Level 9+ Warlock, Pact of the Legion Invocation</i></p>
+			<p class="indent">Once per Long Rest, you can cast <i>Planar Binding</i> without a slot. Doing so summons a Felguard, a Felhunter, an Incubus, or a Succubus, which becomes the spell’s target.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 65</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PLANAR_BINDING" /></div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast Planar Binding without a slot, summoning a Felguard, Felhunter, Incubus, or Succubus as its target. [DWOW]</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Legion Summoning" supports="ID_DWOW_COMPANION_FELGUARD|ID_DWOW_COMPANION_FELHOUND" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Master Demonologist" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_ELDRITCH_INVOCATION_MASTER_DEMONOLOGIST">
+		<supports>PHB24 Eldritch Invocation</supports>
+		<requirements>[level:warlock:5]</requirements>
+		<prerequisite>Level 5+ Warlock</prerequisite>
+		<description>
+			<p><i>Prerequisite: Level 5+ Warlock</i></p>
+			<p class="indent">Fiends you command also deal your <i>Hex</i> spell’s extra damage to its target, just as you do.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 65</i></p>
+		</description>
+		<sheet>
+			<description>Fiends you command also deal extra damage to the target of your Hex, as if they were you. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pact of the Legion" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_ELDRITCH_INVOCATION_PACT_OF_THE_LEGION">
+		<supports>PHB24 Eldritch Invocation</supports>
+		<description>
+			<p>You learn <i>Find Familiar</i> and can cast it as a Magic action without a slot. The familiar it summons is a Fel Imp.</p>
+			<p class="indent">When you take the Attack action, you can give up one attack to let your familiar make one attack with its Reaction.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 65</i></p>
+		</description>
+		<sheet>
+			<description>Cast Find Familiar as a Magic action without a slot to summon a Fel Imp. When you take the Attack action, you can give up one attack to let your familiar attack once with its Reaction. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" />
+			<select type="Companion" name="Pact of the Legion Familiar" supports="ID_DWOW_COMPANION_FEL_IMP|ID_DWOW_COMPANION_VOIDWALKER" default="ID_DWOW_COMPANION_FEL_IMP" />
+		</rules>
+	</element>
+</elements>

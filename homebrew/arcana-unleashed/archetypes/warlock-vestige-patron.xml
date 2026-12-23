@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Vestige Patron</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Vestige Patron" type="Archetype" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_WARLOCK_VESTIGE_PATRON">
+		<supports>Warlock Subclass</supports>
+		<description>
+			<p class="flavor">Wield the Remnants of a Dying God’s Power</p>
+			<p>Your patron is a vestige: a god that lost its worshipers and is fading away. Kind, cruel, or incomprehensible, it lends you what strength it has left in the hope that you will help restore it.</p>
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_COMPANION" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_SPELLS" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_POWER" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_RECOVERY" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_SEMBLANCE_OF_LIFE" />
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 18)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_COMPANION" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_POWER" level="6" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_RECOVERY" level="10" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_SEMBLANCE_OF_LIFE" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Vestige Companion" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_COMPANION">
+		<description>
+			<p>Your patron takes shape as a Celestial, Fiend, or Undead of your choice, using the Vestige Companion statistics. You decide its unmistakably supernatural look. It is Friendly to you and your allies, obeys you, and vanishes if you die.</p>
+			<p class="indent"><b><i>In Combat.</i></b> It acts during your turn, moving and using its Reaction freely, but it only Dodges unless you spend a Bonus Action to command something else. When you take the Attack action, you can also give up one attack to have it use Vestige’s Strike. If you are Incapacitated, it acts on its own without that limit.</p>
+			<p class="indent"><b><i>Disappearing.</i></b> At 0 Hit Points it vanishes; a 1-minute ceremony brings it back at full Hit Points within 5 feet of you. You can also use a Magic action to tuck it into a pocket dimension, and another to call it back within 30 feet. It drops whatever it carries when it goes.</p>
+			<p class="indent"><b><i>Changing Form.</i></b> After a Long Rest, you can give it a new appearance and creature type.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 18)</i></p>
+		</description>
+		<sheet alt="Vestige Companion">
+			<description>Commanding the vestige to do anything but Dodge takes a Bonus Action, or give up one attack of your Attack action for its Strike. Magic action: dismiss it, or recall it within 30 ft. If it drops to 0 HP, a 1-minute ceremony restores it at full HP. Change its form on a Long Rest. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Vestige Companion" supports="ID_ARCU_COMPANION_VESTIGE_CELESTIAL|ID_ARCU_COMPANION_VESTIGE_FIEND|ID_ARCU_COMPANION_VESTIGE_UNDEAD" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Vestige Spells" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_SPELLS">
+		<description>
+			<p>Pick the Life, Light, Trickery, or War Domain. That Cleric domain’s spells count as Warlock spells for you and are always prepared once your Warlock level matches the Cleric level in its table.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Domain (Vestige Spells)" supports="ID_ARCU_ARCHETYPE_FEATURE_VESTIGE_SPELLS_LIFE|ID_ARCU_ARCHETYPE_FEATURE_VESTIGE_SPELLS_LIGHT|ID_ARCU_ARCHETYPE_FEATURE_VESTIGE_SPELLS_TRICKERY|ID_ARCU_ARCHETYPE_FEATURE_VESTIGE_SPELLS_WAR" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Vestige Power" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_POWER">
+		<description>
+			<p>The vestige regains Divine Power whenever you finish a Short or Long Rest or use Magical Cunning. While you are within 30 feet of it, you share its damage Resistance (Fire, Necrotic, or Radiant, according to its form).</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet alt="Vestige Power">
+			<description>The vestige regains Divine Power whenever you finish a Short or Long Rest or use Magical Cunning. While you are within 30 feet of it, you share its damage Resistance (Fire, Necrotic, or Radiant, according to its form). [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Vestige Recovery" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_VESTIGE_RECOVERY">
+		<description>
+			<p>When the vestige would drop to 0 Hit Points, you can take a Reaction and spend a Pact Magic slot to set it to full Hit Points instead. It then teleports to a free space you can see within 30 feet of it.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet alt="Vestige Recovery" action="Reaction" usage="1/Long Rest">
+			<description>When the vestige would drop to 0 Hit Points, you can take a Reaction and spend a Pact Magic slot to set it to full Hit Points instead. It then teleports to a free space you can see within 30 feet of it. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Semblance of Life" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WARLOCK_VESTIGE_PATRON_SEMBLANCE_OF_LIFE">
+		<description>
+			<p>As a Magic action while the vestige is within 90 feet, you can turn it for 1 hour into a Celestial Spirit, Fiendish Spirit, or Undead Spirit matching its type (see <i>Summon Celestial</i>, <i>Summon Fiend</i>, and <i>Summon Undead</i>). Use a spell level of half your Warlock level, rounded down (maximum 9). It keeps its personality, Divine Power, Hit Points, and Hit Dice, and it gains Temporary Hit Points equal to the spirit’s Hit Points. The change ends early once those are gone, and any left over vanish at the end.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUMMON_CELESTIAL" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUMMON_FIEND" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUMMON_UNDEAD" /></div>
+		</description>
+		<sheet alt="Semblance of Life" action="Magic Action" usage="1/Long Rest">
+			<description>As a Magic action while the vestige is within 90 feet, you can turn it for 1 hour into a Celestial Spirit, Fiendish Spirit, or Undead Spirit matching its type (see Summon Celestial, Summon Fiend, and Summon Undead). Use a spell level of half your Warlock level, rounded down (maximum 9). It keeps its personality, Divine Power, Hit Points, and Hit Dice, and it gains Temporary Hit Points equal to the spirit’s Hit Points. The change ends early once those are gone, and any left over vanish at the end. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Pact Bond" type="Companion Trait" source="Arcana Unleashed" id="ID_ARCU_COMPANION_TRAIT_VESTIGE_PACT_BOND">
+		<compendium display="false" />
+		<description>
+			<p>The vestige adds your Proficiency Bonus to every ability check and saving throw it makes.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet>
+			<description>The vestige adds your Proficiency Bonus to every ability check and saving throw it makes. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Vestige Companion (Celestial)" type="Companion" source="Arcana Unleashed" id="ID_ARCU_COMPANION_VESTIGE_CELESTIAL">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 18)</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Celestial</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">13 + your Charisma modifier</set>
+			<set name="hp">4 + four times your Warlock level (Hit Dice: one d6 per Warlock level)</set>
+			<set name="speed">5 ft., Fly 30 ft. (hover)</set>
+			<set name="strength">1</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">16</set>
+			<set name="resistances">Radiant</set>
+			<set name="conditionImmunities">Charmed, Frightened, Prone</set>
+			<set name="senses">Passive Perception 12</set>
+			<set name="languages">Speaks the languages you know</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_ARCU_COMPANION_TRAIT_VESTIGE_PACT_BOND</set>
+			<set name="actions">ID_ARCU_COMPANION_ACTION_VESTIGE_STRIKE_CELESTIAL,ID_ARCU_COMPANION_ACTION_VESTIGE_HEALING_TOUCH</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:ac" value="charisma:modifier" bonus="ability" />
+			<stat name="companion:hp:max" value="4" bonus="base" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:speed" value="5" bonus="base" />
+			<stat name="companion:speed:fly" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_ARCU_COMPANION_TRAIT_VESTIGE_PACT_BOND" />
+		</rules>
+	</element>
+
+	<element name="Vestige’s Strike" type="Companion Action" source="Arcana Unleashed" id="ID_ARCU_COMPANION_ACTION_VESTIGE_STRIKE_CELESTIAL">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee or Ranged Attack Roll:</i> your spell attack modifier, reach 5 ft. or range 60 ft. <i>Hit:</i> 1d6 + 3 + your Charisma modifier Radiant damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet>
+			<description>Melee or Ranged Attack Roll: your spell attack modifier, reach 5 ft. or range 60 ft. Hit: 1d6 + 3 + your Charisma modifier Radiant damage. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Divine Power: Healing Touch (Bonus Action)" type="Companion Action" source="Arcana Unleashed" id="ID_ARCU_COMPANION_ACTION_VESTIGE_HEALING_TOUCH">
+		<compendium display="false" />
+		<description>
+			<p><b><i>1/Day.</i></b> The vestige touches another creature. It regains 2d8 + your Charisma modifier Hit Points and is freed of one condition: Blinded, Deafened, or Poisoned.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet>
+			<description>1/Day. The vestige touches another creature. It regains 2d8 + your Charisma modifier Hit Points and is freed of one condition: Blinded, Deafened, or Poisoned. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Vestige Companion (Fiend)" type="Companion" source="Arcana Unleashed" id="ID_ARCU_COMPANION_VESTIGE_FIEND">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 18)</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Fiend</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">13 + your Charisma modifier</set>
+			<set name="hp">4 + four times your Warlock level (Hit Dice: one d6 per Warlock level)</set>
+			<set name="speed">5 ft., Fly 30 ft. (hover)</set>
+			<set name="strength">1</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">16</set>
+			<set name="resistances">Fire</set>
+			<set name="conditionImmunities">Charmed, Frightened, Prone</set>
+			<set name="senses">Passive Perception 12</set>
+			<set name="languages">Speaks the languages you know</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_ARCU_COMPANION_TRAIT_VESTIGE_PACT_BOND</set>
+			<set name="actions">ID_ARCU_COMPANION_ACTION_VESTIGE_STRIKE_FIEND,ID_ARCU_COMPANION_ACTION_VESTIGE_FIENDISH_SWAP</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:ac" value="charisma:modifier" bonus="ability" />
+			<stat name="companion:hp:max" value="4" bonus="base" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:speed" value="5" bonus="base" />
+			<stat name="companion:speed:fly" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_ARCU_COMPANION_TRAIT_VESTIGE_PACT_BOND" />
+		</rules>
+	</element>
+
+	<element name="Vestige’s Strike" type="Companion Action" source="Arcana Unleashed" id="ID_ARCU_COMPANION_ACTION_VESTIGE_STRIKE_FIEND">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee or Ranged Attack Roll:</i> your spell attack modifier, reach 5 ft. or range 60 ft. <i>Hit:</i> 1d6 + 3 + your Charisma modifier Fire damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet>
+			<description>Melee or Ranged Attack Roll: your spell attack modifier, reach 5 ft. or range 60 ft. Hit: 1d6 + 3 + your Charisma modifier Fire damage. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Divine Power: Fiendish Swap (Bonus Action)" type="Companion Action" source="Arcana Unleashed" id="ID_ARCU_COMPANION_ACTION_VESTIGE_FIENDISH_SWAP">
+		<compendium display="false" />
+		<description>
+			<p><b><i>1/Day.</i></b> If you and the vestige are within 60 feet of each other, you both teleport and trade places.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet>
+			<description>1/Day. If you and the vestige are within 60 feet of each other, you both teleport and trade places. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Vestige Companion (Undead)" type="Companion" source="Arcana Unleashed" id="ID_ARCU_COMPANION_VESTIGE_UNDEAD">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 18)</i></p>
+		</description>
+		<setters>
+			<set name="size">Small</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">13 + your Charisma modifier</set>
+			<set name="hp">4 + four times your Warlock level (Hit Dice: one d6 per Warlock level)</set>
+			<set name="speed">5 ft., Fly 30 ft. (hover)</set>
+			<set name="strength">1</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">15</set>
+			<set name="wisdom">15</set>
+			<set name="charisma">16</set>
+			<set name="resistances">Necrotic</set>
+			<set name="conditionImmunities">Charmed, Frightened, Prone</set>
+			<set name="senses">Passive Perception 12</set>
+			<set name="languages">Speaks the languages you know</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_ARCU_COMPANION_TRAIT_VESTIGE_PACT_BOND</set>
+			<set name="actions">ID_ARCU_COMPANION_ACTION_VESTIGE_STRIKE_UNDEAD,ID_ARCU_COMPANION_ACTION_VESTIGE_CURSED_INVOCATION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:ac" value="charisma:modifier" bonus="ability" />
+			<stat name="companion:hp:max" value="4" bonus="base" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:hp:max" value="level:warlock" />
+			<stat name="companion:speed" value="5" bonus="base" />
+			<stat name="companion:speed:fly" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_ARCU_COMPANION_TRAIT_VESTIGE_PACT_BOND" />
+		</rules>
+	</element>
+
+	<element name="Vestige’s Strike" type="Companion Action" source="Arcana Unleashed" id="ID_ARCU_COMPANION_ACTION_VESTIGE_STRIKE_UNDEAD">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee or Ranged Attack Roll:</i> your spell attack modifier, reach 5 ft. or range 60 ft. <i>Hit:</i> 1d6 + 3 + your Charisma modifier Necrotic damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet>
+			<description>Melee or Ranged Attack Roll: your spell attack modifier, reach 5 ft. or range 60 ft. Hit: 1d6 + 3 + your Charisma modifier Necrotic damage. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Divine Power: Cursed Invocation (Bonus Action)" type="Companion Action" source="Arcana Unleashed" id="ID_ARCU_COMPANION_ACTION_VESTIGE_CURSED_INVOCATION">
+		<compendium display="false" />
+		<description>
+			<p><b><i>1/Day.</i></b> A creature you can see within 30 feet of the vestige is cursed for 1 minute. It has Disadvantage on attack rolls against you and the vestige.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet>
+			<description>1/Day. A creature you can see within 30 feet of the vestige is cursed for 1 minute. It has Disadvantage on attack rolls against you and the vestige. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Life Domain" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_VESTIGE_SPELLS_LIFE">
+		<compendium display="false" />
+		<description>
+			<p>The Life Domain’s spells are Warlock spells for you, always prepared from the matching Warlock level.</p>
+			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Aid, Bless, Cure Wounds, Lesser Restoration</i></td></tr><tr><td>5</td><td><i>Mass Healing Word, Revivify</i></td></tr><tr><td>7</td><td><i>Aura of Life, Death Ward</i></td></tr><tr><td>9</td><td><i>Greater Restoration, Mass Cure Wounds</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AID" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLESS" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CURE_WOUNDS" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MASS_HEALING_WORD" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REVIVIFY" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AURA_OF_LIFE" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GREATER_RESTORATION" level="9" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MASS_CURE_WOUNDS" level="9" spellcasting="Warlock" />
+		</rules>
+	</element>
+
+	<element name="Light Domain" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_VESTIGE_SPELLS_LIGHT">
+		<compendium display="false" />
+		<description>
+			<p>The Light Domain’s spells are Warlock spells for you, always prepared from the matching Warlock level.</p>
+			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Burning Hands, Faerie Fire, Scorching Ray, See Invisibility</i></td></tr><tr><td>5</td><td><i>Daylight, Fireball</i></td></tr><tr><td>7</td><td><i>Arcane Eye, Wall of Fire</i></td></tr><tr><td>9</td><td><i>Flame Strike, Scrying</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BURNING_HANDS" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCORCHING_RAY" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DAYLIGHT" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIREBALL" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_EYE" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FIRE" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLAME_STRIKE" level="9" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCRYING" level="9" spellcasting="Warlock" />
+		</rules>
+	</element>
+
+	<element name="Trickery Domain" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_VESTIGE_SPELLS_TRICKERY">
+		<compendium display="false" />
+		<description>
+			<p>The Trickery Domain’s spells are Warlock spells for you, always prepared from the matching Warlock level.</p>
+			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Charm Person, Disguise Self, Invisibility, Pass without Trace</i></td></tr><tr><td>5</td><td><i>Hypnotic Pattern, Nondetection</i></td></tr><tr><td>7</td><td><i>Confusion, Dimension Door</i></td></tr><tr><td>9</td><td><i>Dominate Person, Modify Memory</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHARM_PERSON" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PASS_WITHOUT_TRACE" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HYPNOTIC_PATTERN" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_NONDETECTION" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONFUSION" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DIMENSION_DOOR" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DOMINATE_PERSON" level="9" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MODIFY_MEMORY" level="9" spellcasting="Warlock" />
+		</rules>
+	</element>
+
+	<element name="War Domain" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_VESTIGE_SPELLS_WAR">
+		<compendium display="false" />
+		<description>
+			<p>The War Domain’s spells are Warlock spells for you, always prepared from the matching Warlock level.</p>
+			<table><thead><tr><td>Warlock Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Guiding Bolt, Magic Weapon, Shield of Faith, Spiritual Weapon</i></td></tr><tr><td>5</td><td><i>Crusader’s Mantle, Spirit Guardians</i></td></tr><tr><td>7</td><td><i>Fire Shield, Freedom of Movement</i></td></tr><tr><td>9</td><td><i>Hold Monster, Steel Wind Strike</i></td></tr></table>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDING_BOLT" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_WEAPON" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHIELD_OF_FAITH" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIRITUAL_WEAPON" level="3" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CRUSADERS_MANTLE" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIRIT_GUARDIANS" level="5" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_SHIELD" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT" level="7" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HOLD_MONSTER" level="9" spellcasting="Warlock" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STEEL_WIND_STRIKE" level="9" spellcasting="Warlock" />
+		</rules>
+	</element>
+</elements>

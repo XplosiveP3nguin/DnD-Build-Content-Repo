@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Troll</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Troll" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_TROLL">
+		<description>
+			<p>Trolls are among Azeroth’s oldest peoples, devoted to spirits and Wild Gods they call loa. Their great empires have mostly fallen, though Zandalar still stands.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 7 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> 3 with the Darkspear Tribe (Horde) for Darkspear and Zandalari trolls; none for Amani trolls</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_TROLL_BLOODIED_FRENZY" />
+			<div element="ID_DWOW_RACIAL_TRAIT_TROLL_TROLL_HEALING" />
+			<div element="ID_DWOW_RACIAL_TRAIT_TROLL_TROLL_LINEAGE" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 91</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Troll)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Troll)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_DWOW_LANGUAGE_ORCISH" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Troll)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Troll)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_TROLL_BLOODIED_FRENZY" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_TROLL_TROLL_HEALING" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_TROLL_TROLL_LINEAGE" />
+		</rules>
+	</element>
+
+	<element name="Bloodied Frenzy" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TROLL_BLOODIED_FRENZY">
+		<description>
+			<p>You have Advantage on attack rolls while you are Bloodied.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 91</i></p>
+		</description>
+		<sheet>
+			<description>You have Advantage on attack rolls while you are Bloodied. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Troll Healing" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TROLL_TROLL_HEALING">
+		<description>
+			<p>When you spend Hit Point Dice after a Short Rest, treat each die as if it rolled its maximum, then add your Constitution modifier as normal.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 91</i></p>
+		</description>
+		<sheet>
+			<description>Hit Point Dice you spend after a Short Rest restore their maximum + your Constitution modifier. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Troll Lineage" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TROLL_TROLL_LINEAGE">
+		<description>
+			<p>Choose a lineage.</p>
+			<p class="indent"><b><i>Amani Troll.</i></b> When you spend Heroic Inspiration, you regain 1 spent Hit Point Die.</p>
+			<p class="indent"><b><i>Darkspear Troll.</i></b> When you Dash, Difficult Terrain made of ice, rubble, snow, or undergrowth costs you no extra movement until your turn ends.</p>
+			<p class="indent"><b><i>Zandalari Troll.</i></b> Rolling a 1 on the d20 for a D20 Test earns you Heroic Inspiration once the current turn is over.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 91</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Troll Lineage" supports="DWOW Troll Lineage" />
+		</rules>
+	</element>
+
+	<element name="Amani Troll" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TROLL_TROLL_LINEAGE_AMANI_TROLL">
+		<supports>DWOW Troll Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you spend Heroic Inspiration, you regain 1 spent Hit Point Die.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 91</i></p>
+		</description>
+		<sheet alt="Troll Lineage: Amani Troll">
+			<description>When you spend Heroic Inspiration, you regain 1 spent Hit Point Die. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Darkspear Troll" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TROLL_TROLL_LINEAGE_DARKSPEAR_TROLL">
+		<supports>DWOW Troll Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>When you Dash, Difficult Terrain made of ice, rubble, snow, or undergrowth costs you no extra movement until your turn ends.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 91</i></p>
+		</description>
+		<sheet alt="Troll Lineage: Darkspear Troll">
+			<description>When you Dash, Difficult Terrain made of ice, rubble, snow, or undergrowth costs you no extra movement until your turn ends. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Zandalari Troll" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TROLL_TROLL_LINEAGE_ZANDALARI_TROLL">
+		<supports>DWOW Troll Lineage</supports>
+		<compendium display="false" />
+		<description>
+			<p>Rolling a 1 on the d20 for a D20 Test earns you Heroic Inspiration once the current turn is over.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 91</i></p>
+		</description>
+		<sheet alt="Troll Lineage: Zandalari Troll">
+			<description>Rolling a 1 on the d20 for a D20 Test earns you Heroic Inspiration once the current turn is over. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

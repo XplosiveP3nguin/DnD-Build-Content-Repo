@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warforged</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Warforged" type="Race" source="Eberron: Forge of the Artificer" id="ID_EFA_RACE_WARFORGED">
+		<description>
+			<p>Built for the Last War, warforged unexpectedly woke to thought, pain, and feeling. Cord-like fibers move their frames of steel, wood, or stone beneath plated shells, which many alter to show who they are.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Construct</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 6–8 feet tall) or Small (about 3–4 feet tall), chosen when you pick this species</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<div element="ID_EFA_RACIAL_TRAIT_WARFORGED_CONSTRUCT_RESILIENCE" />
+			<div element="ID_EFA_RACIAL_TRAIT_WARFORGED_INTEGRATED_PROTECTION" />
+			<div element="ID_EFA_RACIAL_TRAIT_WARFORGED_SENTRYS_REST" />
+			<div element="ID_EFA_RACIAL_TRAIT_WARFORGED_SPECIALIZED_DESIGN" />
+			<div element="ID_EFA_RACIAL_TRAIT_WARFORGED_TIRELESS" />
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 38</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_WARFORGED" />
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Warforged)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Warforged)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Warforged)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Warforged)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_WARFORGED_CONSTRUCT_RESILIENCE" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_WARFORGED_INTEGRATED_PROTECTION" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_WARFORGED_SENTRYS_REST" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_WARFORGED_SPECIALIZED_DESIGN" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_WARFORGED_TIRELESS" />
+		</rules>
+	</element>
+
+	<element name="Construct Resilience" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_WARFORGED_CONSTRUCT_RESILIENCE">
+		<description>
+			<p>You have Resistance to Poison damage and Advantage on saves to avoid or end the Poisoned condition.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 38</i></p>
+		</description>
+		<sheet>
+			<description>You have Advantage on saves to avoid or end the Poisoned condition. [EFA]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Integrated Protection" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_WARFORGED_INTEGRATED_PROTECTION">
+		<description>
+			<p>You have a +1 bonus to AC, and armor you wear can’t be removed against your will while you live.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 38</i></p>
+		</description>
+		<sheet>
+			<description>Your armor can’t be removed against your will while you’re alive. [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="ac:misc" value="1" alt="Integrated Protection" />
+		</rules>
+	</element>
+
+	<element name="Sentry’s Rest" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_WARFORGED_SENTRYS_REST">
+		<description>
+			<p>You don’t sleep, and magic can’t put you to sleep. You can finish a Long Rest in 6 hours by staying motionless, seeming inert but fully aware.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 38</i></p>
+		</description>
+		<sheet>
+			<description>You don’t sleep, and magic can’t put you to sleep. You can finish a Long Rest in 6 hours by staying motionless, seeming inert but fully aware. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Specialized Design" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_WARFORGED_SPECIALIZED_DESIGN">
+		<description>
+			<p>You are proficient in one skill and one tool.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 38</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Specialized Design)" supports="Skill" />
+			<select type="Proficiency" name="Tool Proficiency (Specialized Design)" supports="Tool" />
+		</rules>
+	</element>
+
+	<element name="Tireless" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_WARFORGED_TIRELESS">
+		<description>
+			<p>Dehydration, malnutrition, and suffocation don’t give you Exhaustion.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 38</i></p>
+		</description>
+		<sheet>
+			<description>Dehydration, malnutrition, and suffocation don’t give you Exhaustion. [EFA]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Deities</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Shaundakul" type="Deity" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_DEITY_SHAUNDAKUL">
+		<description>
+			<p>God of travel, home plane Ysgard. Known as the Rider of the Winds and the Helping Hand, he is honored by guides, explorers, Rangers, and travelers.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 3, p. 121</i></p>
+		</description>
+		<sheet>
+			<description>Faerûnian god of travel [FRHF]</description>
+		</sheet>
+		<setters>
+			<set name="setting">Forgotten Realms</set>
+			<set name="symbol">A humanlike figure walking on the wind</set>
+		</setters>
+	</element>
+</elements>

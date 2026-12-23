@@ -1,3 +1,15 @@
+# DnD-Build-Content-Repo
+
+Rules content for the D&D character app: everything from [AuroraLegacy/elements](https://github.com/AuroraLegacy/elements), plus our own books. For personal use, so keep this repository private.
+
+- `core`, `supplements`, `unearthed-arcana`, `collaborations`: from the Aurora Legacy project, with its full history.
+- `homebrew`: our own content, one folder per book. New books go here, so that they never clash with Aurora's files.
+
+To bring in later changes from Aurora Legacy, merge the `master` branch of `https://github.com/AuroraLegacy/elements.git`.
+
+Everything below is Aurora Legacy's own readme.
+
+---
 # Aurora Builder
 Visit the [website](http://www.aurorabuilder.com "Aurora Website") for more information about the Aurora character builder app.
 

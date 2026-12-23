@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Haranir</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Haranir" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_HARANIR">
+		<description>
+			<p>Haranir live in hidden forests underground, where the World Trees’ roots meet, and guard them in secret. They look a little like both night elves and trolls, with small tusks, batlike ears, and patches of fur or quills.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 120 feet.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 7–8 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> None</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_HARANIR_GIFT_OF_THE_WORLD_TREES" />
+			<div element="ID_DWOW_RACIAL_TRAIT_HARANIR_HARANIR_MAGIC" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 83</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Haranir)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Haranir)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Haranir)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Haranir)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_HARANIR_GIFT_OF_THE_WORLD_TREES" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_HARANIR_HARANIR_MAGIC" />
+		</rules>
+	</element>
+
+	<element name="Gift of the World Trees" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_HARANIR_GIFT_OF_THE_WORLD_TREES">
+		<description>
+			<p>You are proficient in Nature and Survival.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 83</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+		</rules>
+	</element>
+
+	<element name="Haranir Magic" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_HARANIR_HARANIR_MAGIC">
+		<description>
+			<p>You know <i>Druidcraft</i> and <i>Thorn Whip</i>. From character level 3, <i>Entangle</i> is always prepared for you, and from level 5 <i>Spike Growth</i> is too. You can cast each of those once per Long Rest without a slot, or with any suitable slots. Intelligence, Wisdom, or Charisma is your spellcasting ability for them (choose when you pick this species).</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 83</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Spellcasting Ability (Haranir Magic)" supports="ID_DWOW_RACIAL_TRAIT_HARANIR_HARANIR_MAGIC_INTELLIGENCE|ID_DWOW_RACIAL_TRAIT_HARANIR_HARANIR_MAGIC_WISDOM|ID_DWOW_RACIAL_TRAIT_HARANIR_HARANIR_MAGIC_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_HARANIR_HARANIR_MAGIC_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 83</i></p>
+		</description>
+		<sheet alt="Haranir Magic">
+			<description>You know Druidcraft and Thorn Whip. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Druidcraft and Thorn Whip. Cast Entangle once per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Druidcraft and Thorn Whip. Cast Entangle and Spike Growth once each per Long Rest without a slot, or with your slots. Intelligence is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DRUIDCRAFT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_THORN_WHIP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENTANGLE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIKE_GROWTH" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_HARANIR_HARANIR_MAGIC_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 83</i></p>
+		</description>
+		<sheet alt="Haranir Magic">
+			<description>You know Druidcraft and Thorn Whip. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Druidcraft and Thorn Whip. Cast Entangle once per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Druidcraft and Thorn Whip. Cast Entangle and Spike Growth once each per Long Rest without a slot, or with your slots. Wisdom is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DRUIDCRAFT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_THORN_WHIP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENTANGLE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIKE_GROWTH" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_HARANIR_HARANIR_MAGIC_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this trait.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 83</i></p>
+		</description>
+		<sheet alt="Haranir Magic">
+			<description>You know Druidcraft and Thorn Whip. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="3">You know Druidcraft and Thorn Whip. Cast Entangle once per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+			<description level="5">You know Druidcraft and Thorn Whip. Cast Entangle and Spike Growth once each per Long Rest without a slot, or with your slots. Charisma is your spellcasting ability for this trait. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DRUIDCRAFT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_THORN_WHIP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENTANGLE" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIKE_GROWTH" level="5" />
+		</rules>
+	</element>
+</elements>

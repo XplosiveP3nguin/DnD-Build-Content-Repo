@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dark Gift Feats</name>
+		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Aberrant Anatomy" type="Feat" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_ABERRANT_ANATOMY">
+		<supports>Dark Gift, Origin</supports>
+		<prerequisite>Ravenloft Campaign</prerequisite>
+		<description>
+			<p class="flavor">Dark Gift Feat (Prerequisite: Ravenloft Campaign)</p>
+			<p>Contact with something alien has rewritten your body.</p>
+			<p class="indent"><b><i>Breathless.</i></b> You can go 1 hour on a held breath.</p>
+			<p class="indent"><b><i>Extrasensory Perception.</i></b> You are proficient in Perception and have Expertise in it. You also have Blindsight out to 15 feet.</p>
+			<p class="indent"><b><i>Warping Flesh.</i></b> Right after you roll a 1 on the d20 for a D20 Test, your flesh rebels. Make a Constitution save (DC 13 + your Proficiency Bonus) or be Stunned until your next turn ends.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 32</i></p>
+		</description>
+		<sheet>
+			<description>You can hold your breath for 1 hour. When you roll a 1 on the d20 for a D20 Test, make a DC {{dark gift:dc}} Constitution save or be Stunned until the end of your next turn. [RHW]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<grant type="Proficiency" id="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_PERCEPTION" />
+			<grant type="Vision" id="ID_VISION_BLINDSIGHT" />
+			<stat name="blindsight:range" value="15" bonus="base" />
+			<stat name="dark gift:dc" value="13" bonus="base" />
+			<stat name="dark gift:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Echoing Soul" type="Feat" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_ECHOING_SOUL">
+		<supports>Dark Gift, Origin</supports>
+		<prerequisite>Ravenloft Campaign</prerequisite>
+		<description>
+			<p class="flavor">Dark Gift Feat (Prerequisite: Ravenloft Campaign)</p>
+			<p>Another life, past or parallel, bleeds into your own.</p>
+			<p class="indent"><b><i>Channeled Prowess.</i></b> You are proficient in two skills of your choice. You also have Expertise in one skill you are proficient in, and can move it to another after a Long Rest.</p>
+			<p class="indent"><b><i>Inherent Tongues.</i></b> You know one more language from the <i>Player’s Handbook</i> tables.</p>
+			<p class="indent"><b><i>Intrusive Echoes.</i></b> Right after you roll a 1 on the d20 for a D20 Test, foreign memories crowd in. Make a Constitution save (DC 13 + your Proficiency Bonus) or be Incapacitated, with half Speed, until your next turn ends.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 33</i></p>
+		</description>
+		<sheet>
+			<description>After a Long Rest, you can change this feat’s Expertise. When you roll a 1 on the d20 for a D20 Test, make a DC {{dark gift:dc}} Constitution save or be Incapacitated with half Speed until the end of your next turn. [RHW]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Echoing Soul)" supports="Skill" number="2" />
+			<select type="Proficiency" name="Expertise (Echoing Soul)" supports="Skill Expertise" />
+			<select type="Language" name="Language (Echoing Soul)" supports="Standard||Exotic" />
+			<stat name="dark gift:dc" value="13" bonus="base" />
+			<stat name="dark gift:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Gathered Whispers" type="Feat" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_GATHERED_WHISPERS">
+		<supports>Dark Gift, Origin</supports>
+		<prerequisite>Ravenloft Campaign</prerequisite>
+		<description>
+			<p class="flavor">Dark Gift Feat (Prerequisite: Ravenloft Campaign)</p>
+			<p>A crowd of unseen spirits mutters in your ear.</p>
+			<p class="indent"><b><i>Spirit Whispers.</i></b> You know <i>Message</i> and can cast it without Material components. <i>Augury</i> is always prepared, and you can cast it once per Long Rest with no slot or components, or with any slots you have. Choose Intelligence, Wisdom, or Charisma as the spellcasting ability when you take this feat.</p>
+			<p class="indent"><b><i>Unearthly Scream.</i></b> When an attack roll hits you, you can take a Reaction to let the spirits shriek, adding your Proficiency Bonus to your AC against that attack, which might make it miss. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Voices from Beyond.</i></b> Right after you roll a 1 on the d20 for a D20 Test, the voices swell. Make a Wisdom save (DC 13 + your Proficiency Bonus) or be Deafened until your next turn ends, with Disadvantage on attack rolls and ability checks for as long as you are Deafened.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 33</i></p>
+		</description>
+		<sheet>
+			<description>Reaction ({{proficiency}}/Long Rest): when an attack roll hits you, add {{proficiency}} to your AC against it. Cast Augury once per Long Rest without a slot or components. When you roll a 1 on the d20 for a D20 Test, make a DC {{dark gift:dc}} Wisdom save or be Deafened until the end of your next turn, with Disadvantage on ability checks and attack rolls. [RHW]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Gathered Whispers)" supports="ID_RHW_FEAT_FEATURE_GATHERED_WHISPERS_INTELLIGENCE|ID_RHW_FEAT_FEATURE_GATHERED_WHISPERS_WISDOM|ID_RHW_FEAT_FEATURE_GATHERED_WHISPERS_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MESSAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AUGURY" />
+			<stat name="dark gift:dc" value="13" bonus="base" />
+			<stat name="dark gift:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_GATHERED_WHISPERS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 33</i></p>
+		</description>
+		<sheet alt="Gathered Whispers: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_GATHERED_WHISPERS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 33</i></p>
+		</description>
+		<sheet alt="Gathered Whispers: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_GATHERED_WHISPERS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 33</i></p>
+		</description>
+		<sheet alt="Gathered Whispers: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Living Shadow" type="Feat" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_LIVING_SHADOW">
+		<supports>Dark Gift, Origin</supports>
+		<prerequisite>Ravenloft Campaign</prerequisite>
+		<description>
+			<p class="flavor">Dark Gift Feat (Prerequisite: Ravenloft Campaign)</p>
+			<p>Your shadow moves on its own, and not always as you would like.</p>
+			<p class="indent"><b><i>Grasping Shadow.</i></b> You know <i>Mage Hand</i> and need no components to cast it. Choose Intelligence, Wisdom, or Charisma as the spellcasting ability when you take this feat.</p>
+			<p class="indent"><b><i>Lengthened Strike.</i></b> When you make a melee attack roll during the Attack or Magic action on your turn, you can add 10 feet to your reach for that attack. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Ominous Will.</i></b> Right after you roll a 1 on the d20 for a D20 Test, your shadow tries to take over. Make a Wisdom save (DC 13 + your Proficiency Bonus) or be Incapacitated until your next turn starts, then roll on the table to see how that turn goes.</p>
+			<table><thead><tr><td>1d8</td><td>Behavior</td></tr></thead><tr><td>1</td><td>You spend all your movement going in a random direction (1d4: 1 north, 2 east, 3 south, 4 west) and take no action or Bonus Action.</td></tr><tr><td>2–6</td><td>You stay put, take no Bonus Action, and use the Attack action for one melee attack on a random creature in reach. With no one in reach, you do nothing.</td></tr><tr><td>7–8</td><td>You fall Prone and your turn is over.</td></tr></table>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 33-34</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>When you make a melee attack roll as part of the Attack or Magic action on your turn, increase your reach by 10 ft. for it. When you roll a 1 on the d20 for a D20 Test, make a DC {{dark gift:dc}} Wisdom save or be Incapacitated until the start of your next turn, then roll 1d8 for that turn: 1, move in a random direction only; 2–6, one melee attack on a random creature in reach; 7–8, fall Prone and end your turn. [RHW]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Living Shadow)" supports="ID_RHW_FEAT_FEATURE_LIVING_SHADOW_INTELLIGENCE|ID_RHW_FEAT_FEATURE_LIVING_SHADOW_WISDOM|ID_RHW_FEAT_FEATURE_LIVING_SHADOW_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_HAND" />
+			<stat name="dark gift:dc" value="13" bonus="base" />
+			<stat name="dark gift:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_LIVING_SHADOW_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 33-34</i></p>
+		</description>
+		<sheet alt="Living Shadow: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_LIVING_SHADOW_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 33-34</i></p>
+		</description>
+		<sheet alt="Living Shadow: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_LIVING_SHADOW_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 33-34</i></p>
+		</description>
+		<sheet alt="Living Shadow: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Mist Walker" type="Feat" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_MIST_WALKER">
+		<supports>Dark Gift, Origin</supports>
+		<prerequisite>Ravenloft Campaign</prerequisite>
+		<description>
+			<p class="flavor">Dark Gift Feat (Prerequisite: Ravenloft Campaign)</p>
+			<p>The Mists let you pass, but they feed on you if you linger.</p>
+			<p class="indent"><b><i>Domain Traveler.</i></b> When you enter the Mists aiming for a Domain of Dread, you count as having a Mist talisman for it. You must know the domain’s name but need never have been there. Borders shut by a Darklord still stop you.</p>
+			<p class="indent"><b><i>Mist Walk.</i></b> Taking damage, or failing a save against the Grappled or Restrained condition (avoiding or ending it), lets you use a Reaction to teleport to a free space you can see within 15 feet. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Poisoned Roots.</i></b> After each Long Rest, the area within 10 miles of you starts to sap your vitality. When you finish a Short Rest in that area, you must succeed on a Constitution save (DC 13 + your Proficiency Bonus) or gain nothing from the rest.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 34</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Reaction: when you take damage or fail a save against being Grappled or Restrained, teleport up to 15 ft. You count as having a Mist talisman for any domain you can name. When you finish a Short Rest within 10 miles of your last Long Rest, make a DC {{dark gift:dc}} Constitution save or gain no benefit. [RHW]</description>
+		</sheet>
+		<rules>
+			<stat name="dark gift:dc" value="13" bonus="base" />
+			<stat name="dark gift:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Second Skin" type="Feat" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_SECOND_SKIN">
+		<supports>Dark Gift, Origin</supports>
+		<prerequisite>Ravenloft Campaign</prerequisite>
+		<description>
+			<p class="flavor">Dark Gift Feat (Prerequisite: Ravenloft Campaign)</p>
+			<p>Under your face waits another: beast, avenger, or bad dream.</p>
+			<p class="indent"><b><i>Alternate Form.</i></b> <i>Alter Self</i> is always prepared. Once per Long Rest you can cast it with no slot or components, and that casting needs no Concentration. You can also cast it with suitable slots. Choose Intelligence, Wisdom, or Charisma as the spellcasting ability when you take this feat.</p>
+			<p class="indent"><b><i>Involuntary Change.</i></b> Roll on the table when you take this feat to learn what sets off your change. After you meet that catalyst, make a Charisma save (DC 13 + your Proficiency Bonus) as your next turn starts. On a failure, you use Alternate Form to cast <i>Alter Self</i> at once. If you have already spent that use, you are Stunned until the start of your following turn.</p>
+			<table><thead><tr><td>1d6</td><td>Catalyst</td></tr></thead><tr><td>1</td><td>You see the moon in one particular phase</td></tr><tr><td>2</td><td>You catch the scent of one kind of flower</td></tr><tr><td>3</td><td>You hear a temple’s bells</td></tr><tr><td>4</td><td>You hear one specific tune</td></tr><tr><td>5</td><td>Your bare skin touches pure silver</td></tr><tr><td>6</td><td>You see a person who looks like someone in particular</td></tr></table>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 34</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast Alter Self once per Long Rest without a slot, components, or Concentration. After you meet your catalyst, make a DC {{dark gift:dc}} Charisma save at the start of your next turn or cast Alter Self this way (if already used, you are Stunned until the start of your next turn). [RHW]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Second Skin)" supports="ID_RHW_FEAT_FEATURE_SECOND_SKIN_INTELLIGENCE|ID_RHW_FEAT_FEATURE_SECOND_SKIN_WISDOM|ID_RHW_FEAT_FEATURE_SECOND_SKIN_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ALTER_SELF" />
+			<stat name="dark gift:dc" value="13" bonus="base" />
+			<stat name="dark gift:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_SECOND_SKIN_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 34</i></p>
+		</description>
+		<sheet alt="Second Skin: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_SECOND_SKIN_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 34</i></p>
+		</description>
+		<sheet alt="Second Skin: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_SECOND_SKIN_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 34</i></p>
+		</description>
+		<sheet alt="Second Skin: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Symbiotic Being" type="Feat" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_SYMBIOTIC_BEING">
+		<supports>Dark Gift, Origin</supports>
+		<prerequisite>Ravenloft Campaign</prerequisite>
+		<description>
+			<p class="flavor">Dark Gift Feat (Prerequisite: Ravenloft Campaign)</p>
+			<p>You share your body with a passenger that has plans of its own.</p>
+			<p class="indent"><b><i>Entwined Existence.</i></b> Nothing can target your symbiote. It dies when you die and revives when you do.</p>
+			<p class="indent"><b><i>Second Mind.</i></b> You are proficient in Arcana, Deception, History, Insight, Intimidation, Investigation, Nature, Perception, Persuasion, or Religion. You also know one more language from the <i>Player’s Handbook</i> tables.</p>
+			<p class="indent"><b><i>Sustained Symbiosis.</i></b> On a failed save, a Reaction lets you spend and roll a Hit Die and add it to the save, perhaps making it succeed. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Symbiotic Agenda.</i></b> Right after you roll a 1 on the d20 for a D20 Test, the symbiote grabs for control. Make a Charisma save (DC 13 + your Proficiency Bonus) or be Charmed for 1d12 hours. While Charmed, you must try to obey the symbiote and advance its goals, as the DM decides. You repeat the save whenever you take damage, ending the effect on a success. The DM can also call for this save when you work against the symbiote.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 34-35</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Reaction: when you fail a save, spend a Hit Die and add the roll to it. When you roll a 1 on the d20 for a D20 Test, make a DC {{dark gift:dc}} Charisma save or be Charmed for 1d12 hours and serve your symbiote’s goals; repeat the save whenever you take damage. [RHW]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Symbiotic Being)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_RELIGION|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_PERSUASION" />
+			<select type="Language" name="Language (Symbiotic Being)" supports="Standard||Exotic" />
+			<stat name="dark gift:dc" value="13" bonus="base" />
+			<stat name="dark gift:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Touch of Death" type="Feat" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_TOUCH_OF_DEATH">
+		<supports>Dark Gift, Origin</supports>
+		<prerequisite>Ravenloft Campaign</prerequisite>
+		<description>
+			<p class="flavor">Dark Gift Feat (Prerequisite: Ravenloft Campaign)</p>
+			<p>Death sits close under your skin and leaps out easily.</p>
+			<p class="indent"><b><i>Death Touch.</i></b> You know <i>Chill Touch</i> and need no components to cast it. The Necrotic damage you deal with it ignores Resistance. Choose Intelligence, Wisdom, or Charisma as the spellcasting ability when you take this feat.</p>
+			<p class="indent"><b><i>Pull of the Grave.</i></b> You have Disadvantage on Death Saving Throws.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 35</i></p>
+		</description>
+		<sheet>
+			<description>Cast Chill Touch without components; its Necrotic damage ignores Resistance. You have Disadvantage on Death Saving Throws. [RHW]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Touch of Death)" supports="ID_RHW_FEAT_FEATURE_TOUCH_OF_DEATH_INTELLIGENCE|ID_RHW_FEAT_FEATURE_TOUCH_OF_DEATH_WISDOM|ID_RHW_FEAT_FEATURE_TOUCH_OF_DEATH_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHILL_TOUCH" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_TOUCH_OF_DEATH_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 35</i></p>
+		</description>
+		<sheet alt="Touch of Death: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_TOUCH_OF_DEATH_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 35</i></p>
+		</description>
+		<sheet alt="Touch of Death: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_FEATURE_TOUCH_OF_DEATH_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 35</i></p>
+		</description>
+		<sheet alt="Touch of Death: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Watchers" type="Feat" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_WATCHERS">
+		<supports>Dark Gift, Origin</supports>
+		<prerequisite>Ravenloft Campaign</prerequisite>
+		<description>
+			<p class="flavor">Dark Gift Feat (Prerequisite: Ravenloft Campaign)</p>
+			<p>Vermin and stranger things follow you, always staring.</p>
+			<p class="indent"><b><i>Borrowed Eyes.</i></b> <i>Beast Sense</i> and <i>Speak with Animals</i> are always prepared. You can cast each once per Long Rest without a slot, or with suitable slots you have.</p>
+			<p class="indent"><b><i>Heightened Suspicion.</i></b> When you take the Search action, add 1d4 to any ability check it involves.</p>
+			<p class="indent"><b><i>Incessant Watchers.</i></b> You have Disadvantage on saves against <i>Scrying</i>. Also, right after you roll a 1 on the d20 for a D20 Test, make a Wisdom save (DC 13 + your Proficiency Bonus) or suffer Disadvantage on D20 Tests for 1 minute. You repeat the save as each of your turns ends, stopping the effect on a success.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 35</i></p>
+		</description>
+		<sheet>
+			<description>Cast Beast Sense and Speak with Animals once each per Long Rest without a slot. Add 1d4 to checks made with the Search action. Disadvantage on saves against Scrying. When you roll a 1 on the d20 for a D20 Test, make a DC {{dark gift:dc}} Wisdom save or have Disadvantage on D20 Tests for 1 minute (repeat at the end of each of your turns). [RHW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BEAST_SENSE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" />
+			<stat name="dark gift:dc" value="13" bonus="base" />
+			<stat name="dark gift:dc" value="proficiency" bonus="proficiency" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Elements</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of the Elements" type="Archetype" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_BARBARIAN_PATH_OF_THE_ELEMENTS">
+		<supports>Barbarian Subclass</supports>
+		<description>
+			<p class="flavor">Wield the Fury of the Elements</p>
+			<p>Your Rage calls up fire, frost, and lightning. Shaman of this path also take the Totems option (equip <i>Barbarian, LV03: Totems (Shaman)</i>).</p>
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_RAGING_ELEMENTS" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_ECHO_OF_THE_ELEMENTS" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_PRIMORDIAL_BOND" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_ELEMENTAL_OVERLOAD" />
+			<p><i>Source: World of Warcraft, Chapter 1, p. 60-61</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_RAGING_ELEMENTS" level="3" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_ECHO_OF_THE_ELEMENTS" level="6" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_PRIMORDIAL_BOND" level="10" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_ELEMENTAL_OVERLOAD" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Raging Elements" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_RAGING_ELEMENTS">
+		<description>
+			<p>When you activate your Rage, you can use one option below as part of the same Bonus Action. While the Rage lasts, you can take a Bonus Action to use the same option or another. Saves are against DC 8 + your Constitution modifier + your Proficiency Bonus.</p>
+			<p class="indent"><b><i>Icefury.</i></b> Hurl ice at a creature within 30 feet, making a melee spell attack (target within 5 feet) or a ranged spell attack with Constitution as your spellcasting ability. A hit deals Cold damage equal to a roll of d8s numbering your Rage Damage bonus. The next time the target takes Fire damage before your next turn ends, it takes 1d10 more.</p>
+			<p class="indent"><b><i>Lava Burst.</i></b> Hurl lava at a creature you can see within 30 feet, which makes a Dexterity save. On a failure, it takes Fire damage equal to a roll of d4s numbering your Rage Damage bonus, and the next time it takes Lightning damage before your next turn ends, it takes 1d8 more. On a success, it only takes half the damage.</p>
+			<p class="indent"><b><i>Lightning Bolt.</i></b> Hurl lightning at another creature you can see within 30 feet, which makes a Dexterity save. On a failure, it takes Lightning damage equal to a roll of d6s numbering your Rage Damage bonus, and the next time it takes Cold damage before your next turn ends, it takes 1d6 more. On a success, it only takes half the damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 60-61</i></p>
+		</description>
+		<sheet alt="Raging Elements" action="Bonus Action">
+			<description>When you Rage, and as a Bonus Action while Raging, target a creature within 30 ft. Icefury: spell attack +{{raging elements:attack}}, {{barbarian rage:damage}}d8 Cold; next Fire damage +1d10. Lava Burst: DC {{raging elements:dc}} Dex save, {{barbarian rage:damage}}d4 Fire; next Lightning damage +1d8; half on a success. Lightning Bolt: DC {{raging elements:dc}} Dex save, {{barbarian rage:damage}}d6 Lightning; next Cold damage +1d6; half on a success. [DWOW]</description>
+			<description level="14">When you Rage, and as a Bonus Action while Raging, target a creature within 30 ft. Icefury: spell attack +{{raging elements:attack}}, {{barbarian rage:damage}}d8 Cold; next Fire damage +1d10; hit or miss, the target’s next damage roll is reduced by half the roll. Lava Burst: DC {{raging elements:dc}} Dex save, {{barbarian rage:damage}}d4 Fire; next Lightning damage +1d8; half on a success; the target and enemies within 10 ft. start burning. Lightning Bolt: DC {{raging elements:dc}} Dex save, {{barbarian rage:damage}}d6 Lightning; next Cold damage +1d6; half on a success; it leaps to a second target within 30 ft. (same save and damage). [DWOW]</description>
+		</sheet>
+		<rules>
+			<stat name="raging elements:dc" value="8" bonus="base" />
+			<stat name="raging elements:dc" value="proficiency" bonus="proficiency" />
+			<stat name="raging elements:dc" value="constitution:modifier" bonus="ability" />
+			<stat name="raging elements:attack" value="proficiency" bonus="proficiency" />
+			<stat name="raging elements:attack" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Echo of the Elements" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_ECHO_OF_THE_ELEMENTS">
+		<description>
+			<p>You know <i>Elementalism</i>. You can also spend a use of Rage to cast <i>Daylight</i>, <i>Water Walk</i>, or <i>Wind Wall</i>. These spells use Wisdom.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 60-61</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DAYLIGHT" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_WATER_WALK" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_WIND_WALL" /></div>
+		</description>
+		<sheet alt="Echo of the Elements">
+			<description>Spend a use of Rage to cast Daylight, Water Walk, or Wind Wall (Wisdom). [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ELEMENTALISM" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Primordial Bond" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_PRIMORDIAL_BOND">
+		<description>
+			<p>While your Rage is active, you resist Cold, Fire, and Lightning damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 60-61</i></p>
+		</description>
+		<sheet alt="Primordial Bond">
+			<description>While your Rage is active, you resist Cold, Fire, and Lightning damage. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Elemental Overload" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_ELEMENTS_ELEMENTAL_OVERLOAD">
+		<description>
+			<p>Each Raging Elements option gains an effect.</p>
+			<p class="indent"><b><i>Icefury.</i></b> Hit or miss, the target subtracts half the number rolled (round down) from the next damage roll it makes before your next turn starts.</p>
+			<p class="indent"><b><i>Lava Burst.</i></b> Whether or not the save fails, the target and each enemy within 10 feet of it start burning.</p>
+			<p class="indent"><b><i>Lightning Bolt.</i></b> Whether or not the save fails, lightning jumps to a second target you choose that you can see within 30 feet of the first. It makes a Dexterity save, taking the rolled total as Lightning damage on a failure or half as much on a success.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 60-61</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+</elements>

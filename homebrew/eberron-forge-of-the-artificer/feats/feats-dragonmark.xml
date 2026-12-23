@@ -1,0 +1,839 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dragonmark Feats</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Aberrant Dragonmark" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_ABERRANT_DRAGONMARK">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_ABERRANT_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Aberrant Fortitude.</i></b> Once per Long Rest when you fail a Constitution save, you can take a Reaction to add 1d4 to it, which might turn it into a success.</p>
+			<p class="indent"><b><i>Aberrant Magic.</i></b> You know a Sorcerer cantrip, and a level 1 Sorcerer spell of your choice is always prepared. You can cast that spell once per Short or Long Rest without a slot, or with any slots you have. Constitution is the spellcasting ability.</p>
+			<p class="indent"><b><i>Aberrant Surge.</i></b> When you cast that level 1 spell, you can spend and roll a Hit Die. On an even number, you gain that many Temporary Hit Points. On an odd number, another creature within 30 feet takes that much Force damage, or you do if there is no one else.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39</i></p>
+		</description>
+		<sheet>
+			<description>1/Long Rest Reaction: add 1d4 to a failed Constitution save. Cast this feat’s level 1 spell once per Short or Long Rest without a slot (Constitution). When you cast it, you can spend a Hit Die: even, gain that many Temporary HP; odd, another creature within 30 ft. (or you, if none) takes that much Force damage. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Cantrip (Aberrant Dragonmark)" supports="0,Sorcerer" />
+			<select type="Spell" name="Level 1 Spell (Aberrant Dragonmark)" supports="1,Sorcerer" />
+		</rules>
+	</element>
+
+	<element name="Mark of Detection" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_DETECTION">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_HOUSE_MEDANI_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Deductive Intuition.</i></b> Add 1d4 to Intelligence (Investigation) and Wisdom (Insight) checks.</p>
+			<p class="indent"><b><i>Magical Detection.</i></b> <i>Detect Magic</i> and <i>Detect Poison and Disease</i> are always prepared. From character level 3, <i>See Invisibility</i> is always prepared too. You can cast each of these spells once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Detect Evil and Good, Identify</i></td></tr><tr><td>2</td><td><i>Detect Thoughts, Find Traps</i></td></tr><tr><td>3</td><td><i>Clairvoyance, Nondetection</i></td></tr><tr><td>4</td><td><i>Arcane Eye, Divination</i></td></tr><tr><td>5</td><td><i>Legend Lore</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Intelligence (Investigation) and Wisdom (Insight) checks. Cast Detect Magic, Detect Poison and Disease, See Invisibility once each per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Detection)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_DETECTION_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_DETECTION_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_DETECTION_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_MAGIC" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_POISON_AND_DISEASE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" requirements="[character:3]" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_DETECTION_SPELLS_OF_THE_MARK" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_DETECTION_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39</i></p>
+		</description>
+		<sheet alt="Mark of Detection: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_DETECTION_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39</i></p>
+		</description>
+		<sheet alt="Mark of Detection: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_DETECTION_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39</i></p>
+		</description>
+		<sheet alt="Mark of Detection: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Detection)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_DETECTION_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Detect Evil and Good, Identify</i></td></tr><tr><td>2</td><td><i>Detect Thoughts, Find Traps</i></td></tr><tr><td>3</td><td><i>Clairvoyance, Nondetection</i></td></tr><tr><td>4</td><td><i>Arcane Eye, Divination</i></td></tr><tr><td>5</td><td><i>Legend Lore</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD</extend><extend>ID_WOTC_PHB24_SPELL_IDENTIFY</extend><extend>ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS</extend><extend>ID_WOTC_PHB24_SPELL_FIND_TRAPS</extend><extend>ID_WOTC_PHB24_SPELL_CLAIRVOYANCE</extend><extend>ID_WOTC_PHB24_SPELL_NONDETECTION</extend><extend>ID_WOTC_PHB24_SPELL_ARCANE_EYE</extend><extend>ID_WOTC_PHB24_SPELL_DIVINATION</extend><extend>ID_WOTC_PHB24_SPELL_LEGEND_LORE</extend></spellcasting>
+	</element>
+
+	<element name="Mark of Finding" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_FINDING">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_HOUSE_THARASHK_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Hunter’s Intuition.</i></b> Add 1d4 to Wisdom (Perception or Survival) checks.</p>
+			<p class="indent"><b><i>Finder’s Magic.</i></b> <i>Hunter’s Mark</i> is always prepared. From character level 3, <i>Locate Object</i> is always prepared too. You can cast each of these spells once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Faerie Fire, Longstrider</i></td></tr><tr><td>2</td><td><i>Locate Animals or Plants, Mind Spike</i></td></tr><tr><td>3</td><td><i>Clairvoyance, Speak with Plants</i></td></tr><tr><td>4</td><td><i>Divination, Locate Creature</i></td></tr><tr><td>5</td><td><i>Commune with Nature</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Wisdom (Perception or Survival) checks. Cast Hunter’s Mark, Locate Object once each per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Finding)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_FINDING_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_FINDING_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_FINDING_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HUNTERS_MARK" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_OBJECT" requirements="[character:3]" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_FINDING_SPELLS_OF_THE_MARK" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_FINDING_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39</i></p>
+		</description>
+		<sheet alt="Mark of Finding: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_FINDING_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39</i></p>
+		</description>
+		<sheet alt="Mark of Finding: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_FINDING_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39</i></p>
+		</description>
+		<sheet alt="Mark of Finding: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Finding)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_FINDING_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Faerie Fire, Longstrider</i></td></tr><tr><td>2</td><td><i>Locate Animals or Plants, Mind Spike</i></td></tr><tr><td>3</td><td><i>Clairvoyance, Speak with Plants</i></td></tr><tr><td>4</td><td><i>Divination, Locate Creature</i></td></tr><tr><td>5</td><td><i>Commune with Nature</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_FAERIE_FIRE</extend><extend>ID_WOTC_PHB24_SPELL_LONGSTRIDER</extend><extend>ID_WOTC_PHB24_SPELL_LOCATE_ANIMALS_OR_PLANTS</extend><extend>ID_WOTC_PHB24_SPELL_MIND_SPIKE</extend><extend>ID_WOTC_PHB24_SPELL_CLAIRVOYANCE</extend><extend>ID_WOTC_PHB24_SPELL_SPEAK_WITH_PLANTS</extend><extend>ID_WOTC_PHB24_SPELL_DIVINATION</extend><extend>ID_WOTC_PHB24_SPELL_LOCATE_CREATURE</extend><extend>ID_WOTC_PHB24_SPELL_COMMUNE_WITH_NATURE</extend></spellcasting>
+	</element>
+
+	<element name="Mark of Handling" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_HANDLING">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_HOUSE_VADALIS_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Monstrous Connections.</i></b> From character level 3, your <i>Animal Friendship</i> and <i>Speak with Animals</i> also work on Monstrosities with an Intelligence of 3 or lower.</p>
+			<p class="indent"><b><i>Wild Intuition.</i></b> Add 1d4 to Intelligence (Nature) and Wisdom (Animal Handling) checks.</p>
+			<p class="indent"><b><i>Primal Connection.</i></b> <i>Animal Friendship</i> and <i>Speak with Animals</i> are always prepared. You can cast each of these spells once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Command, Find Familiar</i></td></tr><tr><td>2</td><td><i>Beast Sense, Calm Emotions</i></td></tr><tr><td>3</td><td><i>Beacon of Hope, Conjure Animals</i></td></tr><tr><td>4</td><td><i>Aura of Life, Dominate Beast</i></td></tr><tr><td>5</td><td><i>Awaken</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39-40</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Intelligence (Nature) and Wisdom (Animal Handling) checks. From level 3, Animal Friendship and Speak with Animals also work on Monstrosities with Intelligence 3 or lower. Cast Animal Friendship, Speak with Animals once each per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Handling)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_HANDLING_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_HANDLING_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_HANDLING_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMAL_FRIENDSHIP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_HANDLING_SPELLS_OF_THE_MARK" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HANDLING_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39-40</i></p>
+		</description>
+		<sheet alt="Mark of Handling: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HANDLING_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39-40</i></p>
+		</description>
+		<sheet alt="Mark of Handling: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HANDLING_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39-40</i></p>
+		</description>
+		<sheet alt="Mark of Handling: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Handling)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HANDLING_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Command, Find Familiar</i></td></tr><tr><td>2</td><td><i>Beast Sense, Calm Emotions</i></td></tr><tr><td>3</td><td><i>Beacon of Hope, Conjure Animals</i></td></tr><tr><td>4</td><td><i>Aura of Life, Dominate Beast</i></td></tr><tr><td>5</td><td><i>Awaken</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 39-40</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_COMMAND</extend><extend>ID_WOTC_PHB24_SPELL_FIND_FAMILIAR</extend><extend>ID_WOTC_PHB24_SPELL_BEAST_SENSE</extend><extend>ID_WOTC_PHB24_SPELL_CALM_EMOTIONS</extend><extend>ID_WOTC_PHB24_SPELL_BEACON_OF_HOPE</extend><extend>ID_WOTC_PHB24_SPELL_CONJURE_ANIMALS</extend><extend>ID_WOTC_PHB24_SPELL_AURA_OF_LIFE</extend><extend>ID_WOTC_PHB24_SPELL_DOMINATE_BEAST</extend><extend>ID_WOTC_PHB24_SPELL_AWAKEN</extend></spellcasting>
+	</element>
+
+	<element name="Mark of Healing" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_HEALING">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_HOUSE_JORASCO_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Medical Intuition.</i></b> Add 1d4 to Wisdom (Medicine) checks and checks with a Herbalism Kit.</p>
+			<p class="indent"><b><i>Healing Touch.</i></b> <i>Cure Wounds</i> is always prepared. From character level 3, <i>Lesser Restoration</i> is always prepared too. You can cast each of these spells once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>False Life, Healing Word</i></td></tr><tr><td>2</td><td><i>Arcane Vigor, Prayer of Healing</i></td></tr><tr><td>3</td><td><i>Aura of Vitality, Mass Healing Word</i></td></tr><tr><td>4</td><td><i>Aura of Life, Aura of Purity</i></td></tr><tr><td>5</td><td><i>Greater Restoration</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Wisdom (Medicine) checks and checks with a Herbalism Kit. Cast Cure Wounds, Lesser Restoration once each per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Healing)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_HEALING_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_HEALING_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_HEALING_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CURE_WOUNDS" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LESSER_RESTORATION" requirements="[character:3]" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_HEALING_SPELLS_OF_THE_MARK" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HEALING_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40</i></p>
+		</description>
+		<sheet alt="Mark of Healing: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HEALING_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40</i></p>
+		</description>
+		<sheet alt="Mark of Healing: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HEALING_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40</i></p>
+		</description>
+		<sheet alt="Mark of Healing: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Healing)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HEALING_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>False Life, Healing Word</i></td></tr><tr><td>2</td><td><i>Arcane Vigor, Prayer of Healing</i></td></tr><tr><td>3</td><td><i>Aura of Vitality, Mass Healing Word</i></td></tr><tr><td>4</td><td><i>Aura of Life, Aura of Purity</i></td></tr><tr><td>5</td><td><i>Greater Restoration</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_FALSE_LIFE</extend><extend>ID_WOTC_PHB24_SPELL_HEALING_WORD</extend><extend>ID_WOTC_PHB24_SPELL_ARCANE_VIGOR</extend><extend>ID_WOTC_PHB24_SPELL_PRAYER_OF_HEALING</extend><extend>ID_WOTC_PHB24_SPELL_AURA_OF_VITALITY</extend><extend>ID_WOTC_PHB24_SPELL_MASS_HEALING_WORD</extend><extend>ID_WOTC_PHB24_SPELL_AURA_OF_LIFE</extend><extend>ID_WOTC_PHB24_SPELL_AURA_OF_PURITY</extend><extend>ID_WOTC_PHB24_SPELL_GREATER_RESTORATION</extend></spellcasting>
+	</element>
+
+	<element name="Mark of Hospitality" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_HOSPITALITY">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_HOUSE_GHALLANDA_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Ever Hospitable.</i></b> Add 1d4 to Charisma (Persuasion) checks and checks with Brewer’s Supplies or Cook’s Utensils.</p>
+			<p class="indent"><b><i>Innkeeper’s Magic.</i></b> <i>Purify Food and Drink</i> and <i>Unseen Servant</i> are always prepared. From character level 3, <i>Calm Emotions</i> is always prepared too. You can cast each of these spells once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Goodberry, Sleep</i></td></tr><tr><td>2</td><td><i>Aid, Enhance Ability</i></td></tr><tr><td>3</td><td><i>Create Food and Water, Leomund’s Tiny Hut</i></td></tr><tr><td>4</td><td><i>Aura of Purity, Mordenkainen’s Private Sanctum</i></td></tr><tr><td>5</td><td><i>Hallow</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Charisma (Persuasion) checks and checks with Brewer’s Supplies or Cook’s Utensils. Cast Purify Food and Drink, Unseen Servant, Calm Emotions once each per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Hospitality)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_HOSPITALITY_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_HOSPITALITY_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_HOSPITALITY_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PURIFY_FOOD_AND_DRINK" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_UNSEEN_SERVANT" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CALM_EMOTIONS" requirements="[character:3]" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_HOSPITALITY_SPELLS_OF_THE_MARK" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HOSPITALITY_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40</i></p>
+		</description>
+		<sheet alt="Mark of Hospitality: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HOSPITALITY_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40</i></p>
+		</description>
+		<sheet alt="Mark of Hospitality: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HOSPITALITY_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40</i></p>
+		</description>
+		<sheet alt="Mark of Hospitality: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Hospitality)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_HOSPITALITY_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Goodberry, Sleep</i></td></tr><tr><td>2</td><td><i>Aid, Enhance Ability</i></td></tr><tr><td>3</td><td><i>Create Food and Water, Leomund’s Tiny Hut</i></td></tr><tr><td>4</td><td><i>Aura of Purity, Mordenkainen’s Private Sanctum</i></td></tr><tr><td>5</td><td><i>Hallow</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_GOODBERRY</extend><extend>ID_WOTC_PHB24_SPELL_SLEEP</extend><extend>ID_WOTC_PHB24_SPELL_AID</extend><extend>ID_WOTC_PHB24_SPELL_ENHANCE_ABILITY</extend><extend>ID_WOTC_PHB24_SPELL_CREATE_FOOD_AND_WATER</extend><extend>ID_WOTC_PHB24_SPELL_LEOMUNDS_TINY_HUT</extend><extend>ID_WOTC_PHB24_SPELL_AURA_OF_PURITY</extend><extend>ID_WOTC_PHB24_SPELL_MORDENKAINENS_PRIVATE_SANCTUM</extend><extend>ID_WOTC_PHB24_SPELL_HALLOW</extend></spellcasting>
+	</element>
+
+	<element name="Mark of Making" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_MAKING">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_HOUSE_CANNITH_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Artisan’s Intuition.</i></b> Add 1d4 to Intelligence (Arcana) checks and checks with Artisan’s Tools.</p>
+			<p class="indent"><b><i>Spellsmith.</i></b> You know <i>Mending</i>. <i>Magic Weapon</i> is always prepared. You can cast it once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Identify, Tenser’s Floating Disk</i></td></tr><tr><td>2</td><td><i>Continual Flame, Spiritual Weapon</i></td></tr><tr><td>3</td><td><i>Conjure Barrage, Elemental Weapon</i></td></tr><tr><td>4</td><td><i>Fabricate, Stone Shape</i></td></tr><tr><td>5</td><td><i>Creation</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40-41</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Intelligence (Arcana) checks and checks with Artisan’s Tools. Cast Magic Weapon once per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Making)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_MAKING_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_MAKING_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_MAKING_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MENDING" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_WEAPON" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_MAKING_SPELLS_OF_THE_MARK" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_MAKING_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40-41</i></p>
+		</description>
+		<sheet alt="Mark of Making: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_MAKING_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40-41</i></p>
+		</description>
+		<sheet alt="Mark of Making: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_MAKING_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40-41</i></p>
+		</description>
+		<sheet alt="Mark of Making: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Making)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_MAKING_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Identify, Tenser’s Floating Disk</i></td></tr><tr><td>2</td><td><i>Continual Flame, Spiritual Weapon</i></td></tr><tr><td>3</td><td><i>Conjure Barrage, Elemental Weapon</i></td></tr><tr><td>4</td><td><i>Fabricate, Stone Shape</i></td></tr><tr><td>5</td><td><i>Creation</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 40-41</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_IDENTIFY</extend><extend>ID_WOTC_PHB24_SPELL_TENSERS_FLOATING_DISK</extend><extend>ID_WOTC_PHB24_SPELL_CONTINUAL_FLAME</extend><extend>ID_WOTC_PHB24_SPELL_SPIRITUAL_WEAPON</extend><extend>ID_WOTC_PHB24_SPELL_CONJURE_BARRAGE</extend><extend>ID_WOTC_PHB24_SPELL_ELEMENTAL_WEAPON</extend><extend>ID_WOTC_PHB24_SPELL_FABRICATE</extend><extend>ID_WOTC_PHB24_SPELL_STONE_SHAPE</extend><extend>ID_WOTC_PHB24_SPELL_CREATION</extend></spellcasting>
+	</element>
+
+	<element name="Mark of Passage" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_PASSAGE">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_HOUSE_ORIEN_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Courier’s Speed.</i></b> Your Speed increases by 5 feet.</p>
+			<p class="indent"><b><i>Intuitive Motion.</i></b> Add 1d4 to Strength (Athletics) and Dexterity (Acrobatics) checks.</p>
+			<p class="indent"><b><i>Magical Passage.</i></b> <i>Misty Step</i> is always prepared. You can cast it once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Expeditious Retreat, Jump</i></td></tr><tr><td>2</td><td><i>Find Steed, Pass without Trace</i></td></tr><tr><td>3</td><td><i>Blink, Phantom Steed</i></td></tr><tr><td>4</td><td><i>Dimension Door, Freedom of Movement</i></td></tr><tr><td>5</td><td><i>Teleportation Circle</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Strength (Athletics) and Dexterity (Acrobatics) checks. Cast Misty Step once per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Passage)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_PASSAGE_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_PASSAGE_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_PASSAGE_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISTY_STEP" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_PASSAGE_SPELLS_OF_THE_MARK" />
+			<stat name="innate speed" value="5" bonus="couriers speed" alt="Courier’s Speed" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_PASSAGE_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41</i></p>
+		</description>
+		<sheet alt="Mark of Passage: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_PASSAGE_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41</i></p>
+		</description>
+		<sheet alt="Mark of Passage: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_PASSAGE_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41</i></p>
+		</description>
+		<sheet alt="Mark of Passage: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Passage)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_PASSAGE_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Expeditious Retreat, Jump</i></td></tr><tr><td>2</td><td><i>Find Steed, Pass without Trace</i></td></tr><tr><td>3</td><td><i>Blink, Phantom Steed</i></td></tr><tr><td>4</td><td><i>Dimension Door, Freedom of Movement</i></td></tr><tr><td>5</td><td><i>Teleportation Circle</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_EXPEDITIOUS_RETREAT</extend><extend>ID_WOTC_PHB24_SPELL_JUMP</extend><extend>ID_WOTC_PHB24_SPELL_FIND_STEED</extend><extend>ID_WOTC_PHB24_SPELL_PASS_WITHOUT_TRACE</extend><extend>ID_WOTC_PHB24_SPELL_BLINK</extend><extend>ID_WOTC_PHB24_SPELL_PHANTOM_STEED</extend><extend>ID_WOTC_PHB24_SPELL_DIMENSION_DOOR</extend><extend>ID_WOTC_PHB24_SPELL_FREEDOM_OF_MOVEMENT</extend><extend>ID_WOTC_PHB24_SPELL_TELEPORTATION_CIRCLE</extend></spellcasting>
+	</element>
+
+	<element name="Mark of Scribing" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_SCRIBING">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_HOUSE_SIVIS_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Gifted Scribe.</i></b> Add 1d4 to Intelligence (History) checks and checks with Calligrapher’s Supplies.</p>
+			<p class="indent"><b><i>Scribe’s Insight.</i></b> You know <i>Message</i>. <i>Comprehend Languages</i> is always prepared. From character level 3, <i>Magic Mouth</i> is always prepared too. You can cast each of these spells once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Command, Illusory Script</i></td></tr><tr><td>2</td><td><i>Animal Messenger, Silence</i></td></tr><tr><td>3</td><td><i>Sending, Tongues</i></td></tr><tr><td>4</td><td><i>Arcane Eye, Confusion</i></td></tr><tr><td>5</td><td><i>Dream</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Intelligence (History) checks and checks with Calligrapher’s Supplies. Cast Comprehend Languages, Magic Mouth once each per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Scribing)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_SCRIBING_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_SCRIBING_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_SCRIBING_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MESSAGE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMPREHEND_LANGUAGES" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_MOUTH" requirements="[character:3]" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_SCRIBING_SPELLS_OF_THE_MARK" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SCRIBING_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41</i></p>
+		</description>
+		<sheet alt="Mark of Scribing: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SCRIBING_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41</i></p>
+		</description>
+		<sheet alt="Mark of Scribing: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SCRIBING_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41</i></p>
+		</description>
+		<sheet alt="Mark of Scribing: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Scribing)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SCRIBING_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Command, Illusory Script</i></td></tr><tr><td>2</td><td><i>Animal Messenger, Silence</i></td></tr><tr><td>3</td><td><i>Sending, Tongues</i></td></tr><tr><td>4</td><td><i>Arcane Eye, Confusion</i></td></tr><tr><td>5</td><td><i>Dream</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_COMMAND</extend><extend>ID_WOTC_PHB24_SPELL_ILLUSORY_SCRIPT</extend><extend>ID_WOTC_PHB24_SPELL_ANIMAL_MESSENGER</extend><extend>ID_WOTC_PHB24_SPELL_SILENCE</extend><extend>ID_WOTC_PHB24_SPELL_SENDING</extend><extend>ID_WOTC_PHB24_SPELL_TONGUES</extend><extend>ID_WOTC_PHB24_SPELL_ARCANE_EYE</extend><extend>ID_WOTC_PHB24_SPELL_CONFUSION</extend><extend>ID_WOTC_PHB24_SPELL_DREAM</extend></spellcasting>
+	</element>
+
+	<element name="Mark of Sentinel" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_SENTINEL">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_HOUSE_DENEITH_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Vigilant Guardian.</i></b> When an attack hits a creature you can see within 5 feet, you can take a Reaction to trade places with it and take the hit yourself. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Sentinel’s Intuition.</i></b> Add 1d4 to Wisdom (Insight or Perception) checks.</p>
+			<p class="indent"><b><i>Guardian’s Shield.</i></b> <i>Shield</i> is always prepared. You can cast it once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Compelled Duel, Shield of Faith</i></td></tr><tr><td>2</td><td><i>Warding Bond, Zone of Truth</i></td></tr><tr><td>3</td><td><i>Counterspell, Protection from Energy</i></td></tr><tr><td>4</td><td><i>Death Ward, Guardian of Faith</i></td></tr><tr><td>5</td><td><i>Bigby’s Hand</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41-42</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Add 1d4 to Wisdom (Insight or Perception) checks. Reaction: when an attack hits a creature you can see within 5 ft., swap places and take the hit. Cast Shield once per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Sentinel)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_SENTINEL_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_SENTINEL_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_SENTINEL_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHIELD" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_SENTINEL_SPELLS_OF_THE_MARK" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SENTINEL_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41-42</i></p>
+		</description>
+		<sheet alt="Mark of Sentinel: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SENTINEL_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41-42</i></p>
+		</description>
+		<sheet alt="Mark of Sentinel: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SENTINEL_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41-42</i></p>
+		</description>
+		<sheet alt="Mark of Sentinel: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Sentinel)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SENTINEL_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Compelled Duel, Shield of Faith</i></td></tr><tr><td>2</td><td><i>Warding Bond, Zone of Truth</i></td></tr><tr><td>3</td><td><i>Counterspell, Protection from Energy</i></td></tr><tr><td>4</td><td><i>Death Ward, Guardian of Faith</i></td></tr><tr><td>5</td><td><i>Bigby’s Hand</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 41-42</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_COMPELLED_DUEL</extend><extend>ID_WOTC_PHB24_SPELL_SHIELD_OF_FAITH</extend><extend>ID_WOTC_PHB24_SPELL_WARDING_BOND</extend><extend>ID_WOTC_PHB24_SPELL_ZONE_OF_TRUTH</extend><extend>ID_WOTC_PHB24_SPELL_COUNTERSPELL</extend><extend>ID_WOTC_PHB24_SPELL_PROTECTION_FROM_ENERGY</extend><extend>ID_WOTC_PHB24_SPELL_DEATH_WARD</extend><extend>ID_WOTC_PHB24_SPELL_GUARDIAN_OF_FAITH</extend><extend>ID_WOTC_PHB24_SPELL_BIGBYS_HAND</extend></spellcasting>
+	</element>
+
+	<element name="Mark of Shadow" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_SHADOW">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_STORM||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_HOUSE_PHIARLAN_HEIR||ID_EFA_BACKGROUND_HOUSE_THURANNI_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Cunning Intuition.</i></b> Add 1d4 to Dexterity (Stealth) and Charisma (Performance) checks.</p>
+			<p class="indent"><b><i>Shape Shadows.</i></b> You know <i>Minor Illusion</i>. <i>Invisibility</i> is always prepared. You can cast it once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Disguise Self, Silent Image</i></td></tr><tr><td>2</td><td><i>Darkness, Pass without Trace</i></td></tr><tr><td>3</td><td><i>Clairvoyance, Major Image</i></td></tr><tr><td>4</td><td><i>Greater Invisibility, Hallucinatory Terrain</i></td></tr><tr><td>5</td><td><i>Mislead</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Dexterity (Stealth) and Charisma (Performance) checks. Cast Invisibility once per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Shadow)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_SHADOW_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_SHADOW_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_SHADOW_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_INVISIBILITY" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_SHADOW_SPELLS_OF_THE_MARK" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SHADOW_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42</i></p>
+		</description>
+		<sheet alt="Mark of Shadow: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SHADOW_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42</i></p>
+		</description>
+		<sheet alt="Mark of Shadow: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SHADOW_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42</i></p>
+		</description>
+		<sheet alt="Mark of Shadow: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Shadow)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_SHADOW_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Disguise Self, Silent Image</i></td></tr><tr><td>2</td><td><i>Darkness, Pass without Trace</i></td></tr><tr><td>3</td><td><i>Clairvoyance, Major Image</i></td></tr><tr><td>4</td><td><i>Greater Invisibility, Hallucinatory Terrain</i></td></tr><tr><td>5</td><td><i>Mislead</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_DISGUISE_SELF</extend><extend>ID_WOTC_PHB24_SPELL_SILENT_IMAGE</extend><extend>ID_WOTC_PHB24_SPELL_DARKNESS</extend><extend>ID_WOTC_PHB24_SPELL_PASS_WITHOUT_TRACE</extend><extend>ID_WOTC_PHB24_SPELL_CLAIRVOYANCE</extend><extend>ID_WOTC_PHB24_SPELL_MAJOR_IMAGE</extend><extend>ID_WOTC_PHB24_SPELL_GREATER_INVISIBILITY</extend><extend>ID_WOTC_PHB24_SPELL_HALLUCINATORY_TERRAIN</extend><extend>ID_WOTC_PHB24_SPELL_MISLEAD</extend></spellcasting>
+	</element>
+
+	<element name="Mark of Storm" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_STORM">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_WARDING))||ID_EFA_BACKGROUND_HOUSE_LYRANDAR_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Storm’s Boon.</i></b> You have Resistance to Lightning damage.</p>
+			<p class="indent"><b><i>Windwright’s Intuition.</i></b> Add 1d4 to Dexterity (Acrobatics) checks and checks with Navigator’s Tools.</p>
+			<p class="indent"><b><i>Storm Magic.</i></b> You know <i>Thunderclap</i>. From character level 3, <i>Gust of Wind</i> is always prepared too. You can cast it once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Feather Fall, Fog Cloud</i></td></tr><tr><td>2</td><td><i>Levitate, Shatter</i></td></tr><tr><td>3</td><td><i>Sleet Storm, Wind Wall</i></td></tr><tr><td>4</td><td><i>Conjure Minor Elementals, Control Water</i></td></tr><tr><td>5</td><td><i>Conjure Elemental</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Dexterity (Acrobatics) checks and checks with Navigator’s Tools. Cast Gust of Wind once per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Storm)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_STORM_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_STORM_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_STORM_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_THUNDERCLAP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUST_OF_WIND" requirements="[character:3]" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_STORM_SPELLS_OF_THE_MARK" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_STORM_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42</i></p>
+		</description>
+		<sheet alt="Mark of Storm: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_STORM_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42</i></p>
+		</description>
+		<sheet alt="Mark of Storm: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_STORM_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42</i></p>
+		</description>
+		<sheet alt="Mark of Storm: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Storm)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_STORM_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Feather Fall, Fog Cloud</i></td></tr><tr><td>2</td><td><i>Levitate, Shatter</i></td></tr><tr><td>3</td><td><i>Sleet Storm, Wind Wall</i></td></tr><tr><td>4</td><td><i>Conjure Minor Elementals, Control Water</i></td></tr><tr><td>5</td><td><i>Conjure Elemental</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_FEATHER_FALL</extend><extend>ID_WOTC_PHB24_SPELL_FOG_CLOUD</extend><extend>ID_WOTC_PHB24_SPELL_LEVITATE</extend><extend>ID_WOTC_PHB24_SPELL_SHATTER</extend><extend>ID_WOTC_PHB24_SPELL_SLEET_STORM</extend><extend>ID_WOTC_PHB24_SPELL_WIND_WALL</extend><extend>ID_WOTC_PHB24_SPELL_CONJURE_MINOR_ELEMENTALS</extend><extend>ID_WOTC_PHB24_SPELL_CONTROL_WATER</extend><extend>ID_WOTC_PHB24_SPELL_CONJURE_ELEMENTAL</extend></spellcasting>
+	</element>
+
+	<element name="Mark of Warding" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_MARK_OF_WARDING">
+		<supports>Dragonmark</supports>
+		<requirements>(([character:4],!(ID_EFA_FEAT_ABERRANT_DRAGONMARK||ID_EFA_FEAT_MARK_OF_DETECTION||ID_EFA_FEAT_MARK_OF_FINDING||ID_EFA_FEAT_MARK_OF_HANDLING||ID_EFA_FEAT_MARK_OF_HEALING||ID_EFA_FEAT_MARK_OF_HOSPITALITY||ID_EFA_FEAT_MARK_OF_MAKING||ID_EFA_FEAT_MARK_OF_PASSAGE||ID_EFA_FEAT_MARK_OF_SCRIBING||ID_EFA_FEAT_MARK_OF_SENTINEL||ID_EFA_FEAT_MARK_OF_SHADOW||ID_EFA_FEAT_MARK_OF_STORM))||ID_EFA_BACKGROUND_HOUSE_KUNDARAK_HEIR)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Eberron Campaign, Can’t Have Another Dragonmark Feat</prerequisite>
+		<description>
+			<p class="flavor">Dragonmark Feat (Prerequisite: Eberron Campaign, Can’t Have Another Dragonmark Feat)</p>
+			<p><b><i>Warder’s Intuition.</i></b> Add 1d4 to Intelligence (Investigation) checks and checks with Thieves’ Tools.</p>
+			<p class="indent"><b><i>Wards and Seals.</i></b> <i>Alarm</i> and <i>Mage Armor</i> are always prepared. From character level 3, <i>Arcane Lock</i> is always prepared too. You can cast each of these spells once per Long Rest without a slot, or with any suitable slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<p class="indent"><b><i>Spells of the Mark.</i></b> If you have Spellcasting or Pact Magic, these spells join that feature’s spell list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Armor of Agathys, Sanctuary</i></td></tr><tr><td>2</td><td><i>Knock, Nystul’s Magic Aura</i></td></tr><tr><td>3</td><td><i>Glyph of Warding, Magic Circle</i></td></tr><tr><td>4</td><td><i>Leomund’s Secret Chest, Mordenkainen’s Faithful Hound</i></td></tr><tr><td>5</td><td><i>Antilife Shell</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42-43</i></p>
+		</description>
+		<sheet>
+			<description>Add 1d4 to Intelligence (Investigation) checks and checks with Thieves’ Tools. Cast Alarm, Mage Armor, Arcane Lock once each per Long Rest without a slot. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Mark of Warding)" supports="ID_EFA_FEAT_FEATURE_MARK_OF_WARDING_INTELLIGENCE|ID_EFA_FEAT_FEATURE_MARK_OF_WARDING_WISDOM|ID_EFA_FEAT_FEATURE_MARK_OF_WARDING_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ALARM" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGE_ARMOR" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_LOCK" requirements="[character:3]" />
+			<grant type="Feat Feature" id="ID_EFA_FEAT_FEATURE_MARK_OF_WARDING_SPELLS_OF_THE_MARK" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_WARDING_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42-43</i></p>
+		</description>
+		<sheet alt="Mark of Warding: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_WARDING_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42-43</i></p>
+		</description>
+		<sheet alt="Mark of Warding: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_WARDING_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42-43</i></p>
+		</description>
+		<sheet alt="Mark of Warding: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Spells of the Mark (Warding)" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_MARK_OF_WARDING_SPELLS_OF_THE_MARK">
+		<compendium display="false" />
+		<description>
+			<p>These spells join your spellcasting class’s list.</p>
+			<table><thead><tr><td>Spell Level</td><td>Spells</td></tr></thead><tr><td>1</td><td><i>Armor of Agathys, Sanctuary</i></td></tr><tr><td>2</td><td><i>Knock, Nystul’s Magic Aura</i></td></tr><tr><td>3</td><td><i>Glyph of Warding, Magic Circle</i></td></tr><tr><td>4</td><td><i>Leomund’s Secret Chest, Mordenkainen’s Faithful Hound</i></td></tr><tr><td>5</td><td><i>Antilife Shell</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 42-43</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting all="true" extend="true"><extend>ID_WOTC_PHB24_SPELL_ARMOR_OF_AGATHYS</extend><extend>ID_WOTC_PHB24_SPELL_SANCTUARY</extend><extend>ID_WOTC_PHB24_SPELL_KNOCK</extend><extend>ID_WOTC_PHB24_SPELL_NYSTULS_MAGIC_AURA</extend><extend>ID_WOTC_PHB24_SPELL_GLYPH_OF_WARDING</extend><extend>ID_WOTC_PHB24_SPELL_MAGIC_CIRCLE</extend><extend>ID_WOTC_PHB24_SPELL_LEOMUNDS_SECRET_CHEST</extend><extend>ID_WOTC_PHB24_SPELL_MORDENKAINENS_FAITHFUL_HOUND</extend><extend>ID_WOTC_PHB24_SPELL_ANTILIFE_SHELL</extend></spellcasting>
+	</element>
+</elements>

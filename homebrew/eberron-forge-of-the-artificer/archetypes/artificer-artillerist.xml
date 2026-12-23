@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Artillerist</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Artillerist" type="Archetype" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_ARTIFICER_ARTILLERIST">
+		<supports>Artificer Subclass</supports>
+		<description>
+			<p class="flavor">Wield Destructive Power from Afar</p>
+			<p>Artillerists use magic to fill a battlefield with energy, projectiles, and explosions.</p>
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_TOOLS_OF_THE_TRADE" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_ARTILLERIST_SPELLS" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_ELDRITCH_CANNON" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_ARCANE_FIREARM" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_EXPLOSIVE_CANNON" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_FORTIFIED_POSITION" />
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_TOOLS_OF_THE_TRADE" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_ARTILLERIST_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_ELDRITCH_CANNON" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_ARCANE_FIREARM" level="5" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_EXPLOSIVE_CANNON" level="9" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_FORTIFIED_POSITION" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Tools of the Trade" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_TOOLS_OF_THE_TRADE">
+		<description>
+			<p><b><i>Ranged Weaponry.</i></b> You are proficient with Martial Ranged weapons.</p>
+			<p class="indent"><b><i>Tool Proficiency.</i></b> You are proficient with Woodcarver’s Tools. For any you already had, pick another kind of Artisan’s Tools.</p>
+			<p class="indent"><b><i>Wand Crafting.</i></b> You craft magic Wands in half the time.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_WOODCARVERS_TOOLS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_RANGED_WEAPONS" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Artillerist Spells" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_ARTILLERIST_SPELLS">
+		<description>
+			<p>These spells are always prepared for you once you reach the listed Artificer level.</p>
+			<table><thead><tr><td>Artificer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Shield, Thunderwave</i></td></tr><tr><td>5</td><td><i>Scorching Ray, Shatter</i></td></tr><tr><td>9</td><td><i>Fireball, Wind Wall</i></td></tr><tr><td>13</td><td><i>Ice Storm, Wall of Fire</i></td></tr><tr><td>17</td><td><i>Cone of Cold, Wall of Force</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHIELD" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_THUNDERWAVE" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCORCHING_RAY" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SHATTER" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIREBALL" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WIND_WALL" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ICE_STORM" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FIRE" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONE_OF_COLD" level="17" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WALL_OF_FORCE" level="17" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Eldritch Cannon" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_ELDRITCH_CANNON">
+		<description>
+			<p>As a Magic action with Smith’s Tools or Woodcarver’s Tools, create a Small or Tiny cannon in a free space on a level surface within 5 feet. You decide its look, including whether you carry it or it moves on legs or wheels. It lasts 1 hour, until it drops to 0 Hit Points, or until you dismiss it as a Magic action.</p>
+			<p class="indent">You can do this once per Long Rest, or again by spending a spell slot, and you can have only one cannon at a time.</p>
+			<p class="indent"><b><i>Statistics.</i></b> AC 18; Hit Points equal to 5 times your Artificer level (<i>Mending</i> restores 2d6); immune to Poison and Psychic damage.</p>
+			<p class="indent"><b><i>Activating It.</i></b> As a Bonus Action while within 60 feet of the cannon, choose an option below. It can also move up to 15 feet before or after.</p>
+			<p class="indent"><b><i>Flamethrower.</i></b> Creatures in a 15-foot Cone make a Dexterity save against your spell save DC, taking 2d8 Fire damage on a failure or half on a success. Unattended flammable objects there ignite.</p>
+			<p class="indent"><b><i>Force Ballista.</i></b> Make a ranged spell attack from the cannon against a target within 120 feet. A hit deals 2d8 Force damage and pushes a creature up to 5 feet away.</p>
+			<p class="indent"><b><i>Protector.</i></b> The cannon and creatures of your choice within 10 feet of it gain 1d8 + your Intelligence modifier (minimum +1) Temporary Hit Points.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet alt="Eldritch Cannon" action="Magic Action" usage="1/Long Rest or spell slot">
+			<description>Cannon: AC 18, 5 x {{level:artificer}} HP, immune to Poison and Psychic, lasts 1 hour. Bonus Action within 60 ft., moves up to 15 ft.: Flamethrower (15-ft. Cone, Dex save, {{eldritch cannon:dice}}d8 Fire, half on success), Force Ballista (ranged spell attack, 120 ft., {{eldritch cannon:dice}}d8 Force, push 5 ft.), or Protector (10 ft., {{eldritch cannon:thp}}d8+{{eldritch cannon:mod}} Temporary HP). [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="eldritch cannon:dice" value="2" bonus="base" />
+			<stat name="eldritch cannon:dice" value="3" bonus="base" level="9" />
+			<stat name="eldritch cannon:thp" value="1" bonus="base" />
+			<stat name="eldritch cannon:thp" value="2" bonus="base" level="9" />
+			<stat name="eldritch cannon:mod" value="1" bonus="base" />
+			<stat name="eldritch cannon:mod" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Arcane Firearm" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_ARCANE_FIREARM">
+		<description>
+			<p>After a Long Rest, you can use Woodcarver’s Tools to carve sigils into a Rod, Staff, Wand, or Martial Ranged weapon, making it your Arcane Firearm until you carve another. It works as your Artificer spellcasting focus, and when you cast an Artificer spell through it, you add 1d8 to one of the spell’s damage rolls.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet alt="Arcane Firearm">
+			<description>After a Long Rest, you can use Woodcarver’s Tools to carve sigils into a Rod, Staff, Wand, or Martial Ranged weapon, making it your Arcane Firearm until you carve another. It works as your Artificer spellcasting focus, and when you cast an Artificer spell through it, you add 1d8 to one of the spell’s damage rolls. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 9: Explosive Cannon" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_EXPLOSIVE_CANNON">
+		<description>
+			<p><b><i>Detonate.</i></b> When your cannon takes damage while you are within 60 feet, you can take a Reaction to blow it up. Creatures within 20 feet of it make a Dexterity save against your spell save DC, taking 3d10 Force damage on a failure or half on a success.</p>
+			<p class="indent"><b><i>Firepower.</i></b> The cannon’s damage rolls and Protector’s Temporary Hit Points increase by 1d8.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet alt="Explosive Cannon" action="Reaction">
+			<description>When your cannon takes damage while you are within 60 ft., destroy it: creatures within 20 ft. make a Dex save, 3d10 Force or half. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Fortified Position" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_FORTIFIED_POSITION">
+		<description>
+			<p><b><i>Double Firepower.</i></b> You can have two cannons at once, creating both with the same Magic action (spending a second slot if you paid for the first with one) and activating both with one Bonus Action, using the same option or different ones.</p>
+			<p class="indent"><b><i>Shimmering Field Projection.</i></b> You and your allies have Half Cover while within 10 feet of a cannon.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet alt="Fortified Position">
+			<description>Double Firepower. You can have two cannons at once, creating both with the same Magic action (spending a second slot if you paid for the first with one) and activating both with one Bonus Action, using the same option or different ones.
+Shimmering Field Projection. You and your allies have Half Cover while within 10 feet of a cannon. [EFA]</description>
+		</sheet>
+	</element>
+</elements>

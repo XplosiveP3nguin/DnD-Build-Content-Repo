@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Demon Hunter</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Demon Hunter" type="Archetype" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_RANGER_DEMON_HUNTER">
+		<supports>Ranger Subclass</supports>
+		<description>
+			<p class="flavor">Embrace the Magic of Demons to Fight Fire with Fire</p>
+			<p>You have taken the Burning Legion’s own magic into yourself so that you can destroy it, on Azeroth and beyond. This is a Hero Class, usually open only to characters who start at level 3 or higher, and in the setting its members are elves. It alters some core Ranger features.</p>
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SPELLCASTING_FOCUS" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_DEFT_EXPLORER_AND_FIGHTING_STYLE" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_DEMON_HUNTER_SPELLS" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SOUL_FRAGMENTS" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SPECTRAL_SIGHT" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_TORMENT" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_ILLIDARI_KNOWLEDGE" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SOUL_SHATTER" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_IMPROVED_SPECTRAL_SIGHT" />
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SPELLCASTING_FOCUS" level="1" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_DEFT_EXPLORER_AND_FIGHTING_STYLE" level="2" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_DEMON_HUNTER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SOUL_FRAGMENTS" level="3" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SPECTRAL_SIGHT" level="3" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_TORMENT" level="7" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_ILLIDARI_KNOWLEDGE" level="11" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SOUL_SHATTER" level="15" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_IMPROVED_SPECTRAL_SIGHT" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 1: Spellcasting Focus" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SPELLCASTING_FOCUS">
+		<description>
+			<p>Your Spellcasting Focus for Ranger spells is an Arcane Focus. A Druidic Focus doesn’t work for you.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet alt="Spellcasting Focus">
+			<description>You use an Arcane Focus, not a Druidic Focus, for your Ranger spells. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 2: Deft Explorer and Fighting Style" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_DEFT_EXPLORER_AND_FIGHTING_STYLE">
+		<description>
+			<p><b><i>Deft Explorer.</i></b> Pick that feature’s languages from this book’s tables. Eredun and Nathrezim fit well.</p>
+			<p class="indent"><b><i>Fighting Style.</i></b> Besides a Fighting Style feat or Druidic Warrior, you can choose Void Warrior.</p>
+			<p class="indent"><b><i>Void Warrior.</i></b> You learn two Warlock cantrips (<i>Chill Touch</i> and <i>Mind Sliver</i> suit you well). They count as Ranger spells and use Wisdom, and you can swap one each time you gain a Ranger level.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 3: Demon Hunter Spells" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_DEMON_HUNTER_SPELLS">
+		<description>
+			<p>From the listed Ranger levels, you always have the spells in the All column prepared, plus those in one other column you pick.</p>
+			<table><thead><tr><td>Ranger Level</td><td>All</td><td>Devourer</td><td>Havoc</td><td>Vengeance</td></tr></thead><tr><td>3</td><td><i>Throw Glaive</i></td><td><i>Consume Soul</i></td><td><i>Fel Rush</i></td><td><i>Infernal Strike</i></td></tr><tr><td>5</td><td><i>Sigil of Flame</i></td><td><i>Misty Step</i></td><td><i>Eye Beam</i></td><td><i>Fiery Brand</i></td></tr><tr><td>9</td><td><i>Metamorphosis</i></td><td><i>Soul Reap</i></td><td><i>Blink</i></td><td><i>Demon Spikes</i></td></tr><tr><td>13</td><td><i>Chaos Nova</i></td><td><i>Collapsing Star</i></td><td><i>Fire Shield</i></td><td><i>Banishment</i></td></tr><tr><td>17</td><td><i>Destructive Wave</i></td><td><i>Steel Wind Strike</i></td><td><i>Conjure Volley</i></td><td><i>Sigil of Chains</i></td></tr></table>
+			<p class="indent">The Demon Hunter spells in this book are Ranger spells for this subclass only, so you can also prepare them normally.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Ranger" extend="true"><extend>ID_DWOW_SPELL_CHAOS_NOVA</extend><extend>ID_DWOW_SPELL_COLLAPSING_STAR</extend><extend>ID_DWOW_SPELL_CONSUME_SOUL</extend><extend>ID_DWOW_SPELL_DEMON_SPIKES</extend><extend>ID_DWOW_SPELL_EYE_BEAM</extend><extend>ID_DWOW_SPELL_FEL_RUSH</extend><extend>ID_DWOW_SPELL_FIERY_BRAND</extend><extend>ID_DWOW_SPELL_INFERNAL_STRIKE</extend><extend>ID_DWOW_SPELL_METAMORPHOSIS</extend><extend>ID_DWOW_SPELL_SIGIL_OF_CHAINS</extend><extend>ID_DWOW_SPELL_SIGIL_OF_FLAME</extend><extend>ID_DWOW_SPELL_SOUL_REAP</extend><extend>ID_DWOW_SPELL_THROW_GLAIVE</extend></spellcasting>
+		<rules>
+			<grant type="Spell" id="ID_DWOW_SPELL_THROW_GLAIVE" level="3" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_DWOW_SPELL_SIGIL_OF_FLAME" level="5" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_DWOW_SPELL_METAMORPHOSIS" level="9" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_DWOW_SPELL_CHAOS_NOVA" level="13" spellcasting="Ranger" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DESTRUCTIVE_WAVE" level="17" spellcasting="Ranger" prepared="true" />
+			<select type="Archetype Feature" name="Specialization Spells (Demon Hunter)" supports="DWOW Demon Hunter Spells" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Soul Fragments" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SOUL_FRAGMENTS">
+		<description>
+			<p>After each Long Rest, you have soul fragments equal to your Wisdom modifier (minimum one), rising to your Wisdom modifier + 1 at Ranger level 13 and + 2 at level 17. Each is a Tiny crystal that crumbles when you finish another Long Rest. If you get more than 30 feet from one, it teleports onto you. Saves against their effects use your Ranger spell save DC.</p>
+			<p class="indent"><b><i>Double Jump.</i></b> Spend one to cast <i>Feather Fall</i> or <i>Jump</i> without a slot.</p>
+			<p class="indent"><b><i>Soul Cleave.</i></b> Once on each of your turns when you take the Attack action, you can spend one and replace an attack with a burst of soul energy. Creatures in a 10-foot Emanation from you must succeed on a Dexterity save or take 1d12 + your Wisdom modifier Psychic damage, and you regain Hit Points equal to your Wisdom modifier.</p>
+			<p class="indent"><b><i>Regaining Fragments.</i></b> When an enemy you can see dies within 30 feet of you, you can take a Reaction to regain one spent fragment.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FEATHER_FALL" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_JUMP" /></div>
+		</description>
+		<sheet alt="Soul Fragments" usage="{{soul fragments:count}}/Long Rest">
+			<description>Spend 1 to cast Feather Fall or Jump without a slot. Soul Cleave (once per turn, spend 1): replace an attack with a 10-ft. Emanation, Dex save or 1d12+{{wisdom:modifier}} Psychic, and regain {{wisdom:modifier}} HP. Reaction when an enemy you can see within 30 ft. dies: regain 1. [DWOW]</description>
+			<description level="11">Spend 1 to cast Feather Fall or Jump without a slot. Bonus Action, spend 1: cast Throw Glaive without a slot. Spend 2: cast Counterspell in response to its trigger. Soul Cleave (once per turn, spend 1): replace an attack with a 10-ft. Emanation, Dex save or 1d12+{{wisdom:modifier}} Psychic, and regain {{wisdom:modifier}} HP. Reaction when an enemy you can see within 30 ft. dies: regain 1. [DWOW]</description>
+			<description level="15">Spend 1 to cast Feather Fall or Jump without a slot. Bonus Action, spend 1: cast Throw Glaive without a slot. Spend 2: cast Counterspell in response to its trigger. Soul Cleave (once per turn, spend 1): replace an attack with a 10-ft. Emanation, Dex save or 2d12+{{wisdom:modifier}} Psychic, and regain {{wisdom:modifier}} HP. Reaction when an enemy you can see within 30 ft. dies: regain 1. If you have none when you roll Initiative, regain 1. [DWOW]</description>
+		</sheet>
+		<rules>
+			<stat name="soul fragments:wisdom" value="1" bonus="base" />
+			<stat name="soul fragments:wisdom" value="wisdom:modifier" bonus="base" />
+			<stat name="soul fragments:count" value="soul fragments:wisdom" />
+			<stat name="soul fragments:count" value="1" level="13" />
+			<stat name="soul fragments:count" value="1" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spectral Sight" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SPECTRAL_SIGHT">
+		<description>
+			<p>You have Blindsight out to 10 feet.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_BLINDSIGHT" />
+			<stat name="blindsight:range" value="10" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Torment" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_TORMENT">
+		<description>
+			<p>A creature under your <i>Hunter’s Mark</i> has Disadvantage on attack rolls against anyone but you.</p>
+			<p class="indent">Once per turn when you hit it with a weapon or Ranger spell attack roll, you can also add one effect.</p>
+			<p class="indent"><b><i>Aura of Pain.</i></b> It subtracts 1d4 from its next save before your next turn ends.</p>
+			<p class="indent"><b><i>Chaos Strike.</i></b> It takes 1d8 more Fire damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet alt="Torment">
+			<description>A creature under your Hunter’s Mark has Disadvantage on attack rolls against anyone but you.
+Once per turn when you hit it with a weapon or Ranger spell attack roll, you can also add one effect.
+Aura of Pain. It subtracts 1d4 from its next save before your next turn ends.
+Chaos Strike. It takes 1d8 more Fire damage. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 11: Illidari Knowledge" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_ILLIDARI_KNOWLEDGE">
+		<description>
+			<p>Soul fragments have two more uses.</p>
+			<p class="indent"><b><i>Disrupt.</i></b> Spend two to cast <i>Counterspell</i> in response to its trigger, using your spellcasting ability.</p>
+			<p class="indent"><b><i>Warglaive Mastery.</i></b> As a Bonus Action, spend one to cast <i>Throw Glaive</i> without a slot.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_COUNTERSPELL" /></div>
+			<div class="reference"><div element="ID_DWOW_SPELL_THROW_GLAIVE" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 15: Soul Shatter" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SOUL_SHATTER">
+		<description>
+			<p>Soul Cleave deals 2d12 + your Wisdom modifier damage. Also, if you have no soul fragments when you roll Initiative, you regain one.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 18: Improved Spectral Sight" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_IMPROVED_SPECTRAL_SIGHT">
+		<description>
+			<p><i>This feature replaces Feral Senses.</i></p>
+			<p class="indent">You have Truesight out to 30 feet.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_RANGER_FERAL_SENSES" />
+			<grant type="Vision" id="ID_VISION_TRUESIGHT" />
+			<stat name="truesight:range" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Devourer Spells" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SPELLS_DEVOURER">
+		<supports>DWOW Demon Hunter Spells</supports>
+		<compendium display="false" />
+		<description>
+			<p>You always have these spells prepared from the listed Ranger levels.</p>
+			<table><thead><tr><td>Ranger Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Consume Soul</i></td></tr><tr><td>5</td><td><i>Misty Step</i></td></tr><tr><td>9</td><td><i>Soul Reap</i></td></tr><tr><td>13</td><td><i>Collapsing Star</i></td></tr><tr><td>17</td><td><i>Steel Wind Strike</i></td></tr></table>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_DWOW_SPELL_CONSUME_SOUL" spellcasting="Ranger" prepared="true" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MISTY_STEP" spellcasting="Ranger" prepared="true" level="5" />
+			<grant type="Spell" id="ID_DWOW_SPELL_SOUL_REAP" spellcasting="Ranger" prepared="true" level="9" />
+			<grant type="Spell" id="ID_DWOW_SPELL_COLLAPSING_STAR" spellcasting="Ranger" prepared="true" level="13" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STEEL_WIND_STRIKE" spellcasting="Ranger" prepared="true" level="17" />
+		</rules>
+	</element>
+
+	<element name="Havoc Spells" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SPELLS_HAVOC">
+		<supports>DWOW Demon Hunter Spells</supports>
+		<compendium display="false" />
+		<description>
+			<p>You always have these spells prepared from the listed Ranger levels.</p>
+			<table><thead><tr><td>Ranger Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Fel Rush</i></td></tr><tr><td>5</td><td><i>Eye Beam</i></td></tr><tr><td>9</td><td><i>Blink</i></td></tr><tr><td>13</td><td><i>Fire Shield</i></td></tr><tr><td>17</td><td><i>Conjure Volley</i></td></tr></table>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_DWOW_SPELL_FEL_RUSH" spellcasting="Ranger" prepared="true" level="3" />
+			<grant type="Spell" id="ID_DWOW_SPELL_EYE_BEAM" spellcasting="Ranger" prepared="true" level="5" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLINK" spellcasting="Ranger" prepared="true" level="9" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIRE_SHIELD" spellcasting="Ranger" prepared="true" level="13" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONJURE_VOLLEY" spellcasting="Ranger" prepared="true" level="17" />
+		</rules>
+	</element>
+
+	<element name="Vengeance Spells" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SPELLS_VENGEANCE">
+		<supports>DWOW Demon Hunter Spells</supports>
+		<compendium display="false" />
+		<description>
+			<p>You always have these spells prepared from the listed Ranger levels.</p>
+			<table><thead><tr><td>Ranger Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Infernal Strike</i></td></tr><tr><td>5</td><td><i>Fiery Brand</i></td></tr><tr><td>9</td><td><i>Demon Spikes</i></td></tr><tr><td>13</td><td><i>Banishment</i></td></tr><tr><td>17</td><td><i>Sigil of Chains</i></td></tr></table>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_DWOW_SPELL_INFERNAL_STRIKE" spellcasting="Ranger" prepared="true" level="3" />
+			<grant type="Spell" id="ID_DWOW_SPELL_FIERY_BRAND" spellcasting="Ranger" prepared="true" level="5" />
+			<grant type="Spell" id="ID_DWOW_SPELL_DEMON_SPIKES" spellcasting="Ranger" prepared="true" level="9" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANISHMENT" spellcasting="Ranger" prepared="true" level="13" />
+			<grant type="Spell" id="ID_DWOW_SPELL_SIGIL_OF_CHAINS" spellcasting="Ranger" prepared="true" level="17" />
+		</rules>
+	</element>
+
+	<element name="Void Warrior" type="Feat" source="World of Warcraft" id="ID_DWOW_FEAT_VOID_WARRIOR">
+		<supports>PHB24 Druidic Warrior Fighting Style</supports>
+		<requirements>ID_DWOW_ARCHETYPE_RANGER_DEMON_HUNTER||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Demon Hunter Ranger, Fighting Style Feature</prerequisite>
+		<description>
+			<p>You learn two Warlock cantrips (<i>Chill Touch</i> and <i>Mind Sliver</i> suit you well). They count as Ranger spells for you and use Wisdom. Each time you gain a Ranger level, you can swap one for another Warlock cantrip.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18</i></p>
+		</description>
+		<sheet>
+			<description>Whenever you gain a Ranger level, you can replace one of the chosen cantrips with another Warlock cantrip. [DWOW]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Void Warrior" supports="0, Warlock" number="2" spellcasting="Ranger" />
+		</rules>
+	</element>
+</elements>

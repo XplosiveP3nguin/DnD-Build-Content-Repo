@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Khoravar</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Khoravar" type="Race" source="Eberron: Forge of the Artificer" id="ID_EFA_RACE_KHORAVAR">
+		<description>
+			<p>Khoravar, “children of Khorvaire” in Elvish, descend from humans and elves and have built communities of their own. Many see themselves as go-betweens for other peoples, while others are drawn to the Feywild of their distant kin.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 4–6 feet tall) or Small (about 2–4 feet tall), chosen when you pick this species</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<div element="ID_EFA_RACIAL_TRAIT_KHORAVAR_FEY_ANCESTRY" />
+			<div element="ID_EFA_RACIAL_TRAIT_KHORAVAR_FEY_GIFT" />
+			<div element="ID_EFA_RACIAL_TRAIT_KHORAVAR_LETHARGY_RESILIENCE" />
+			<div element="ID_EFA_RACIAL_TRAIT_KHORAVAR_SKILL_VERSATILITY" />
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 36</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Khoravar)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Khoravar)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Khoravar)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Khoravar)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_KHORAVAR_FEY_ANCESTRY" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_KHORAVAR_FEY_GIFT" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_KHORAVAR_LETHARGY_RESILIENCE" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_KHORAVAR_SKILL_VERSATILITY" />
+		</rules>
+	</element>
+
+	<element name="Fey Ancestry" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_KHORAVAR_FEY_ANCESTRY">
+		<description>
+			<p>You have Advantage on saves to avoid or end the Charmed condition.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 36</i></p>
+		</description>
+		<sheet>
+			<description>You have Advantage on saves to avoid or end the Charmed condition. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Fey Gift" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_KHORAVAR_FEY_GIFT">
+		<description>
+			<p>You know <i>Friends</i>. After a Long Rest, you can swap that cantrip for another from the Cleric, Druid, or Wizard list.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 36</i></p>
+		</description>
+		<sheet>
+			<description>After a Long Rest, swap this trait’s cantrip for another from the Cleric, Druid, or Wizard list. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Cantrip (Fey Gift)" supports="0,(Cleric||Druid||Wizard)" default="ID_WOTC_PHB24_SPELL_FRIENDS" />
+		</rules>
+	</element>
+
+	<element name="Lethargy Resilience" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_KHORAVAR_LETHARGY_RESILIENCE">
+		<description>
+			<p>When you fail a save to avoid or end the Unconscious condition, you can succeed instead. You can’t do so again until you finish 1d4 Long Rests.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 36</i></p>
+		</description>
+		<sheet>
+			<description>When you fail a save to avoid or end the Unconscious condition, you can succeed instead. You can’t do so again until you finish 1d4 Long Rests. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Skill Versatility" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_KHORAVAR_SKILL_VERSATILITY">
+		<description>
+			<p>You are proficient in one skill or tool. After a Long Rest, you can swap it for another.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 36</i></p>
+		</description>
+		<sheet>
+			<description>After a Long Rest, change this trait’s skill or tool proficiency. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill or Tool Proficiency (Skill Versatility)" supports="Skill||Tool" />
+		</rules>
+	</element>
+</elements>

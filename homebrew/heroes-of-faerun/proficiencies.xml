@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Instrument Proficiencies</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Tool Proficiency (Bandore)" type="Proficiency" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_PROFICIENCY_TOOL_PROFICIENCY_BANDORE">
+		<supports>Tool, Musical Instrument</supports>
+		<description>
+			<p>You are proficient with the bandore, a kind of Musical Instrument.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 135</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Tool Proficiency (Cittern)" type="Proficiency" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_PROFICIENCY_TOOL_PROFICIENCY_CITTERN">
+		<supports>Tool, Musical Instrument</supports>
+		<description>
+			<p>You are proficient with the cittern, a kind of Musical Instrument.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 4, p. 135</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+</elements>

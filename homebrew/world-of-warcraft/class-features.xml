@@ -1,0 +1,924 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Class Options</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Cat Form" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_DRUID_CIRCLE_FORM_CAT">
+		<description>
+			<p>You can take this form when you use Wild Shape. It requires Circle Forms.</p>
+			<p class="indent"><b><i>Size:</i></b> Medium; your creature type and alignment don’t change</p>
+			<p class="indent"><b><i>AC:</i></b> 13 + your Wisdom modifier</p>
+			<p class="indent"><b><i>Temporary Hit Points:</i></b> 3 × your Druid level</p>
+			<p class="indent"><b><i>Speed:</i></b> 40 ft.</p>
+			<p class="indent"><b><i>Ability Scores:</i></b> Strength and Dexterity equal your Wisdom score; the rest don’t change</p>
+			<p class="indent"><b><i>Skills:</i></b> Proficiency in Stealth</p>
+			<p class="indent"><b><i>Senses:</i></b> Darkvision 60 ft.</p>
+			<p class="indent"><b><i>Languages and Proficiency Bonus:</i></b> Unchanged</p>
+			<p class="indent"><b><i>Multiattack.</i></b> You make one Pounce attack and use Prowl.</p>
+			<p class="indent"><b><i>Pounce.</i></b> <i>Melee Attack Roll:</i> your spell attack modifier, reach 5 ft. <i>Hit:</i> 1d10 + your Wisdom modifier Slashing damage (2d10 at Druid level 5, 3d10 at level 11, 4d10 at level 17). If you had Advantage, the target also takes 1d6 Slashing damage (2d6 at level 6, 3d6 at level 9, 4d6 at level 12, 5d6 at level 15, 6d6 at level 18) and falls Prone if it is Large or smaller.</p>
+			<p class="indent"><b><i>Primal Wrath.</i></b> Spend a level 1+ spell slot. <i>Dexterity Saving Throw:</i> your spell save DC, creatures you choose in a 5-foot Emanation from you. <i>Failure:</i> 2d6 Slashing damage per slot level + your Wisdom modifier.</p>
+			<p class="indent"><b><i>Prowl.</i></b> You move up to half your Speed without provoking Opportunity Attacks, then can take the Hide action.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 24</i></p>
+		</description>
+		<sheet>
+			<description>AC {{circle forms:ac}}, {{wild shape:thp}} Temporary HP, Speed 40 ft., Str and Dex equal your Wis, Stealth proficiency, Darkvision 60 ft. Multiattack: one Pounce, then Prowl (move half Speed without Opportunity Attacks, then Hide). Pounce: spell attack, reach 5 ft., {{cat form:pounce}}d10+{{wisdom:modifier}} Slashing; with Advantage +{{cat form:advantage}}d6 and a Large or smaller target falls Prone. Primal Wrath: spend a slot, 5-ft. Emanation, Dex save or 2d6 Slashing per slot level +{{wisdom:modifier}}. [DWOW]</description>
+		</sheet>
+		<rules>
+			<stat name="cat form:pounce" value="1" bonus="base" />
+			<stat name="cat form:pounce" value="2" bonus="base" requirements="[level:druid:5]" />
+			<stat name="cat form:pounce" value="3" bonus="base" requirements="[level:druid:11]" />
+			<stat name="cat form:pounce" value="4" bonus="base" requirements="[level:druid:17]" />
+			<stat name="cat form:advantage" value="1" bonus="base" />
+			<stat name="cat form:advantage" value="2" bonus="base" requirements="[level:druid:6]" />
+			<stat name="cat form:advantage" value="3" bonus="base" requirements="[level:druid:9]" />
+			<stat name="cat form:advantage" value="4" bonus="base" requirements="[level:druid:12]" />
+			<stat name="cat form:advantage" value="5" bonus="base" requirements="[level:druid:15]" />
+			<stat name="cat form:advantage" value="6" bonus="base" requirements="[level:druid:18]" />
+		</rules>
+	</element>
+
+	<element name="Bear Form" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_DRUID_CIRCLE_FORM_BEAR">
+		<description>
+			<p>You can take this form when you use Wild Shape. It requires Circle Forms.</p>
+			<p class="indent"><b><i>Size:</i></b> Large; your creature type and alignment don’t change</p>
+			<p class="indent"><b><i>AC:</i></b> 15 + your Wisdom modifier</p>
+			<p class="indent"><b><i>Temporary Hit Points:</i></b> 3 × your Druid level</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 ft.</p>
+			<p class="indent"><b><i>Ability Scores:</i></b> Strength and Dexterity equal your Wisdom score; the rest don’t change</p>
+			<p class="indent"><b><i>Senses:</i></b> Darkvision 60 ft.</p>
+			<p class="indent"><b><i>Languages and Proficiency Bonus:</i></b> Unchanged</p>
+			<p class="indent"><b><i>Multiattack.</i></b> You make two Mangle attacks.</p>
+			<p class="indent"><b><i>Mangle.</i></b> <i>Melee Attack Roll:</i> your spell attack modifier, reach 5 ft. <i>Hit:</i> 1d8 + your Wisdom modifier Slashing damage (2d8 at Druid level 5, 3d8 at level 11, 4d8 at level 17).</p>
+			<p class="indent"><b><i>Frenzied Regeneration (Bonus Action).</i></b> Spend a level 1+ spell slot to gain Temporary Hit Points equal to 5 × the slot’s level.</p>
+			<p class="indent"><b><i>Growl (Reaction).</i></b> When a creature you can see attacks someone other than you who is within 5 feet of you, that attack roll has Disadvantage. So does every other attack roll against that target until your next turn starts, as long as you stay within 5 feet of it.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 24</i></p>
+		</description>
+		<sheet>
+			<description>AC {{bear form:ac}}, {{wild shape:thp}} Temporary HP, Large, Speed 30 ft., Str and Dex equal your Wis, Darkvision 60 ft. Multiattack: two Mangles (spell attack, reach 5 ft., {{bear form:mangle}}d8+{{wisdom:modifier}} Slashing). Bonus Action: spend a slot for 5 x its level Temporary HP. Reaction: impose Disadvantage on attacks against a target within 5 ft. until your next turn. [DWOW]</description>
+		</sheet>
+		<rules>
+			<stat name="bear form:mangle" value="1" bonus="base" />
+			<stat name="bear form:mangle" value="2" bonus="base" requirements="[level:druid:5]" />
+			<stat name="bear form:mangle" value="3" bonus="base" requirements="[level:druid:11]" />
+			<stat name="bear form:mangle" value="4" bonus="base" requirements="[level:druid:17]" />
+			<stat name="bear form:ac" value="15" bonus="base" />
+			<stat name="bear form:ac" value="wisdom:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Augmentation Spells" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_SORCERER_DRACONIC_SORCERY_EVOKER_SPELLS_AUGMENTATION">
+		<supports>DWOW Evoker Spells</supports>
+		<compendium display="false" />
+		<description>
+			<p>You always have these spells prepared from the listed Sorcerer levels.</p>
+			<table><thead><tr><td>Sorcerer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Ebon Might, Eruption</i></td></tr><tr><td>5</td><td><i>Blistering Scales</i></td></tr><tr><td>7</td><td><i>Upheaval</i></td></tr><tr><td>9</td><td><i>Breath of Eons</i></td></tr></table>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 29</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_DWOW_SPELL_EBON_MIGHT" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:3]" />
+			<grant type="Spell" id="ID_DWOW_SPELL_ERUPTION" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:3]" />
+			<grant type="Spell" id="ID_DWOW_SPELL_BLISTERING_SCALES" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:5]" />
+			<grant type="Spell" id="ID_DWOW_SPELL_UPHEAVAL" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:7]" />
+			<grant type="Spell" id="ID_DWOW_SPELL_BREATH_OF_EONS" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:9]" />
+		</rules>
+	</element>
+
+	<element name="Devastation Spells" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_SORCERER_DRACONIC_SORCERY_EVOKER_SPELLS_DEVASTATION">
+		<supports>DWOW Evoker Spells</supports>
+		<compendium display="false" />
+		<description>
+			<p>You always have these spells prepared from the listed Sorcerer levels.</p>
+			<table><thead><tr><td>Sorcerer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Azure Strike, Scorching Ray</i></td></tr><tr><td>5</td><td><i>Fireball</i></td></tr><tr><td>7</td><td><i>Emberstorm</i></td></tr><tr><td>9</td><td><i>Shattering Star</i></td></tr></table>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 29</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_DWOW_SPELL_AZURE_STRIKE" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:3]" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCORCHING_RAY" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:3]" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIREBALL" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:5]" />
+			<grant type="Spell" id="ID_DWOW_SPELL_EMBERSTORM" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:7]" />
+			<grant type="Spell" id="ID_DWOW_SPELL_SHATTERING_STAR" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:9]" />
+		</rules>
+	</element>
+
+	<element name="Preservation Spells" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_SORCERER_DRACONIC_SORCERY_EVOKER_SPELLS_PRESERVATION">
+		<supports>DWOW Evoker Spells</supports>
+		<compendium display="false" />
+		<description>
+			<p>You always have these spells prepared from the listed Sorcerer levels.</p>
+			<table><thead><tr><td>Sorcerer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Dream Breath, Living Flame</i></td></tr><tr><td>5</td><td><i>Emerald Blossom</i></td></tr><tr><td>7</td><td><i>Time Dilation</i></td></tr><tr><td>9</td><td><i>Dream Flight</i></td></tr></table>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 29</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_DWOW_SPELL_DREAM_BREATH" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:3]" />
+			<grant type="Spell" id="ID_DWOW_SPELL_LIVING_FLAME" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:3]" />
+			<grant type="Spell" id="ID_DWOW_SPELL_EMERALD_BLOSSOM" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:5]" />
+			<grant type="Spell" id="ID_DWOW_SPELL_TIME_DILATION" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:7]" />
+			<grant type="Spell" id="ID_DWOW_SPELL_DREAM_FLIGHT" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:9]" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Evoker Spells" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_SORCERER_DRACONIC_SORCERY_EVOKER_SPELLS">
+		<description>
+			<p><i>This feature replaces Draconic Spells in the Draconic Sorcery subclass.</i></p>
+			<p class="indent">From the listed Sorcerer levels, you always have the spells in the All column prepared, plus those in one other column you pick.</p>
+			<table><thead><tr><td>Sorcerer Level</td><td>All</td><td>Augmentation</td><td>Devastation</td><td>Preservation</td></tr></thead><tr><td>3</td><td><i>Chromatic Orb, Dragon’s Breath</i></td><td><i>Ebon Might, Eruption</i></td><td><i>Azure Strike, Scorching Ray</i></td><td><i>Dream Breath, Living Flame</i></td></tr><tr><td>5</td><td><i>Fly</i></td><td><i>Blistering Scales</i></td><td><i>Fireball</i></td><td><i>Emerald Blossom</i></td></tr><tr><td>7</td><td><i>Arcane Eye</i></td><td><i>Upheaval</i></td><td><i>Emberstorm</i></td><td><i>Time Dilation</i></td></tr><tr><td>9</td><td><i>Summon Dragon</i></td><td><i>Breath of Eons</i></td><td><i>Shattering Star</i></td><td><i>Dream Flight</i></td></tr></table>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 29</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHROMATIC_ORB" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:3]" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DRAGONS_BREATH" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:3]" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FLY" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:5]" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_EYE" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:7]" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SUMMON_DRAGON" spellcasting="Sorcerer" prepared="true" requirements="[level:sorcerer:9]" />
+			<select type="Archetype Feature" name="Specialization Spells (Evoker)" supports="DWOW Evoker Spells" />
+		</rules>
+	</element>
+
+	<element name="Pet Specialization: Cunning" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_SPECIALIZATION_CUNNING">
+		<supports>DWOW Pet Specialization</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Speed and each of your primal beast’s speeds increase by 10 feet. Once per Long Rest, the beast can use its action to cast <i>Freedom of Movement</i> without components on itself and on you, if you are in range.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 35</i></p>
+		</description>
+		<sheet>
+			<description>Your primal beast’s speeds increase by 10 ft. too. 1/Long Rest, it can use its action to cast Freedom of Movement on itself and you. [DWOW]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed" value="10" bonus="pet specialization" alt="Pet Specialization" />
+		</rules>
+	</element>
+
+	<element name="Pet Specialization: Ferocity" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_SPECIALIZATION_FEROCITY">
+		<supports>DWOW Pet Specialization</supports>
+		<compendium display="false" />
+		<description>
+			<p>When your primal beast hits with Beast’s Strike while Bloodied, you and it each regain Hit Points equal to your Wisdom modifier. Once per Long Rest, the beast can use its action to cast <i>Haste</i> without components on itself and on you, if you are in range.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 35</i></p>
+		</description>
+		<sheet>
+			<description>When your Bloodied primal beast hits with Beast’s Strike, you and it each regain {{wisdom:modifier}} HP. 1/Long Rest, it can use its action to cast Haste on itself and you. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Specialization: Tenacity" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_SPECIALIZATION_TENACITY">
+		<supports>DWOW Pet Specialization</supports>
+		<compendium display="false" />
+		<description>
+			<p>Your Hit Point maximum rises by 6, and by 1 more each time you gain a Ranger level. Your primal beast’s Hit Point maximum rises by your Ranger level. Once per Long Rest, the beast can use its action to cast <i>Stoneskin</i> without components on itself and on you, if you are in range.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 35</i></p>
+		</description>
+		<sheet>
+			<description>Your primal beast’s HP maximum increases by {{level:ranger}}. 1/Long Rest, it can use its action to cast Stoneskin on itself and you. [DWOW]</description>
+		</sheet>
+		<rules>
+			<stat name="hp" value="level:ranger" bonus="pet specialization" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Pet Specialization" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_SPECIALIZATION">
+		<description>
+			<p><i>This feature replaces Roving.</i></p>
+			<p class="indent">While your Primal Companion beast is within 60 feet of you, you gain the benefit of its pet family’s specialization.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 35</i></p>
+			<div class="reference"><div element="ID_DWOW_CLASS_FEATURE_RANGER_PET_SPECIALIZATION_CUNNING" /></div>
+			<div class="reference"><div element="ID_DWOW_CLASS_FEATURE_RANGER_PET_SPECIALIZATION_FEROCITY" /></div>
+			<div class="reference"><div element="ID_DWOW_CLASS_FEATURE_RANGER_PET_SPECIALIZATION_TENACITY" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Pet Specialization" supports="DWOW Pet Specialization" />
+		</rules>
+	</element>
+
+	<element name="Pet Family: Basilisk" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_BASILISK">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Slow</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Cunning. Mastery: Slow. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Bat" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_BAT">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sky</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Vex</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sky. Specialization: Ferocity. Mastery: Vex. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Bear" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_BEAR">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Push</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Push. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Beetle" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_BEETLE">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Sap</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Sap. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Bird of Prey" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_BIRD_OF_PREY">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sky</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Slow</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sky. Specialization: Cunning. Mastery: Slow. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Blood Beast (stirge)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_BLOOD_BEAST_STIRGE">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sky</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Slow</p>
+			<p class="indent">This is an unusual family. You need a special ability to tame it, usually learned from a magical tome.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sky. Specialization: Tenacity. Mastery: Slow. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Boar" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_BOAR">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Sap</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Cunning. Mastery: Sap. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Camel" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_CAMEL">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Push</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Cunning. Mastery: Push. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Carrion Bird" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_CARRION_BIRD">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sky</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Cleave</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sky. Specialization: Ferocity. Mastery: Cleave. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Cat" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_CAT">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Graze</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Ferocity. Mastery: Graze. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Courser (horses)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_COURSER_HORSES">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Graze</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Ferocity. Mastery: Graze. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Crab" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_CRAB">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Slow</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Slow. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Crocolisk" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_CROCOLISK">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Slow</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Ferocity. Mastery: Slow. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Direhorn (triceratops)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_DIREHORN_TRICERATOPS">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Cleave</p>
+			<p class="indent">This is an unusual family. You need a special ability to tame it, usually learned from a magical tome.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Cleave. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Dolphin" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_DOLPHIN">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sea</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Vex</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sea. Specialization: Tenacity. Mastery: Vex. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Dragonhawk" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_DRAGONHAWK">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sky</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Graze</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sky. Specialization: Tenacity. Mastery: Graze. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Feathermane (gryphon)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_FEATHERMANE_GRYPHON">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sky</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Graze</p>
+			<p class="indent">This is an unusual family. You need a special ability to tame it, usually learned from a magical tome.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sky. Specialization: Tenacity. Mastery: Graze. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Fox" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_FOX">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Graze</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Cunning. Mastery: Graze. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Frenzy (piranha-like fish)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_FRENZY_PIRANHA_LIKE_FISH">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sea</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Cleave</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sea. Specialization: Ferocity. Mastery: Cleave. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Gorilla" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_GORILLA">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Push</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Ferocity. Mastery: Push. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Gruffhorn (goats)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_GRUFFHORN_GOATS">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Push</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Cunning. Mastery: Push. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Hopper (frogs, toads)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_HOPPER_FROGS_TOADS">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Graze</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Graze. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Hound" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_HOUND">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Slow</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Cunning. Mastery: Slow. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Hydra" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_HYDRA">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Cleave</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Cleave. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Hyena" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_HYENA">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Cleave</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Cunning. Mastery: Cleave. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Lizard" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_LIZARD">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Cleave</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Cleave. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Mammoth" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_MAMMOTH">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Slow</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Slow. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Mechanized Animal" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_MECHANIZED_ANIMAL">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Sap</p>
+			<p class="indent">This is an unusual family. You need a special ability to tame it, usually learned from a magical tome.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Cunning. Mastery: Sap. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Monkey" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_MONKEY">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Graze</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Cunning. Mastery: Graze. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Moth" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_MOTH">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sky</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Vex</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sky. Specialization: Cunning. Mastery: Vex. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Oxen" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_OXEN">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Push</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Push. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Raptor (allosaurus)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_RAPTOR_ALLOSAURUS">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Cleave</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Cunning. Mastery: Cleave. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Ray" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_RAY">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sky</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Vex</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sky. Specialization: Ferocity. Mastery: Vex. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Riverbeast (hippo)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_RIVERBEAST_HIPPO">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Cleave</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Cleave. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Rodent" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_RODENT">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Cleave</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Cunning. Mastery: Cleave. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Scalehide (ankylosaurus)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_SCALEHIDE_ANKYLOSAURUS">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Sap</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Ferocity. Mastery: Sap. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Scorpid" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_SCORPID">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Cleave</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Ferocity. Mastery: Cleave. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Serpent" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_SERPENT">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land or Beast of the Sea</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Graze</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land or Beast of the Sea. Specialization: Cunning. Mastery: Graze. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Shark" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_SHARK">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sea</p>
+			<p class="indent"><b><i>Specialization:</i></b> Cunning</p>
+			<p class="indent"><b><i>Mastery:</i></b> Graze</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sea. Specialization: Cunning. Mastery: Graze. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Spider" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_SPIDER">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Slow</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Ferocity. Mastery: Slow. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Stag" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_STAG">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Vex</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Vex. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Tallstrider (flightless bird)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_TALLSTRIDER_FLIGHTLESS_BIRD">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Slow</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Ferocity. Mastery: Slow. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Threshadon (plesiosaur)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_THRESHADON_PLESIOSAUR">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sea</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Sap</p>
+			<p class="indent">This is an unusual family. You need a special ability to tame it, usually learned from a magical tome.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sea. Specialization: Tenacity. Mastery: Sap. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Turtle" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_TURTLE">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Sap</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Sap. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Wasp" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_WASP">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Sky</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Cleave</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Sky. Specialization: Ferocity. Mastery: Cleave. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Waterfowl" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_WATERFOWL">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Tenacity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Vex</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Tenacity. Mastery: Vex. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pet Family: Wolf" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_PET_FAMILY_WOLF">
+		<supports>DWOW Pet Family</supports>
+		<compendium display="false" />
+		<description>
+			<p><b><i>Stat Block:</i></b> Beast of the Land</p>
+			<p class="indent"><b><i>Specialization:</i></b> Ferocity</p>
+			<p class="indent"><b><i>Mastery:</i></b> Slow</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Stat block: Beast of the Land. Specialization: Ferocity. Mastery: Slow. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Hunter Pets" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_RANGER_HUNTER_PETS">
+		<description>
+			<p>When you summon a primal beast with Primal Companion, pick the pet family it belongs to.</p>
+			<p class="indent"><b><i>Stat Block.</i></b> The family sets which <i>Player’s Handbook</i> stat block the beast uses.</p>
+			<p class="indent"><b><i>Specialization.</i></b> This matters only if you have the Pet Specialization feature.</p>
+			<p class="indent"><b><i>Mastery.</i></b> When you gain Primal Companion and after each Long Rest, you can count your pet’s family as one of your Weapon Mastery choices. Its mastery property then applies to Beast’s Strike.</p>
+			<table><thead><tr><td>Family</td><td>Stat Block</td><td>Specialization</td><td>Mastery</td></tr></thead><tr><td>Basilisk</td><td>Land</td><td>Cunning</td><td>Slow</td></tr><tr><td>Bat</td><td>Sky</td><td>Ferocity</td><td>Vex</td></tr><tr><td>Bear</td><td>Land</td><td>Tenacity</td><td>Push</td></tr><tr><td>Beetle</td><td>Land</td><td>Tenacity</td><td>Sap</td></tr><tr><td>Bird of Prey</td><td>Sky</td><td>Cunning</td><td>Slow</td></tr><tr><td>Blood Beast (stirge) †</td><td>Sky</td><td>Tenacity</td><td>Slow</td></tr><tr><td>Boar</td><td>Land</td><td>Cunning</td><td>Sap</td></tr><tr><td>Camel</td><td>Land</td><td>Cunning</td><td>Push</td></tr><tr><td>Carrion Bird</td><td>Sky</td><td>Ferocity</td><td>Cleave</td></tr><tr><td>Cat</td><td>Land</td><td>Ferocity</td><td>Graze</td></tr><tr><td>Courser (horses)</td><td>Land</td><td>Ferocity</td><td>Graze</td></tr><tr><td>Crab</td><td>Land</td><td>Tenacity</td><td>Slow</td></tr><tr><td>Crocolisk</td><td>Land</td><td>Ferocity</td><td>Slow</td></tr><tr><td>Direhorn (triceratops) †</td><td>Land</td><td>Tenacity</td><td>Cleave</td></tr><tr><td>Dolphin</td><td>Sea</td><td>Tenacity</td><td>Vex</td></tr><tr><td>Dragonhawk</td><td>Sky</td><td>Tenacity</td><td>Graze</td></tr><tr><td>Feathermane (gryphon) †</td><td>Sky</td><td>Tenacity</td><td>Graze</td></tr><tr><td>Fox</td><td>Land</td><td>Cunning</td><td>Graze</td></tr><tr><td>Frenzy (piranha-like fish)</td><td>Sea</td><td>Ferocity</td><td>Cleave</td></tr><tr><td>Gorilla</td><td>Land</td><td>Ferocity</td><td>Push</td></tr><tr><td>Gruffhorn (goats)</td><td>Land</td><td>Cunning</td><td>Push</td></tr><tr><td>Hopper (frogs, toads)</td><td>Land</td><td>Tenacity</td><td>Graze</td></tr><tr><td>Hound</td><td>Land</td><td>Cunning</td><td>Slow</td></tr><tr><td>Hydra</td><td>Land</td><td>Tenacity</td><td>Cleave</td></tr><tr><td>Hyena</td><td>Land</td><td>Cunning</td><td>Cleave</td></tr><tr><td>Lizard</td><td>Land</td><td>Tenacity</td><td>Cleave</td></tr><tr><td>Mammoth</td><td>Land</td><td>Tenacity</td><td>Slow</td></tr><tr><td>Mechanized Animal †</td><td>Land</td><td>Cunning</td><td>Sap</td></tr><tr><td>Monkey</td><td>Land</td><td>Cunning</td><td>Graze</td></tr><tr><td>Moth</td><td>Sky</td><td>Cunning</td><td>Vex</td></tr><tr><td>Oxen</td><td>Land</td><td>Tenacity</td><td>Push</td></tr><tr><td>Raptor (allosaurus)</td><td>Land</td><td>Cunning</td><td>Cleave</td></tr><tr><td>Ray</td><td>Sky</td><td>Ferocity</td><td>Vex</td></tr><tr><td>Riverbeast (hippo)</td><td>Land</td><td>Tenacity</td><td>Cleave</td></tr><tr><td>Rodent</td><td>Land</td><td>Cunning</td><td>Cleave</td></tr><tr><td>Scalehide (ankylosaurus)</td><td>Land</td><td>Ferocity</td><td>Sap</td></tr><tr><td>Scorpid</td><td>Land</td><td>Ferocity</td><td>Cleave</td></tr><tr><td>Serpent</td><td>Land or Sea</td><td>Cunning</td><td>Graze</td></tr><tr><td>Shark</td><td>Sea</td><td>Cunning</td><td>Graze</td></tr><tr><td>Spider</td><td>Land</td><td>Ferocity</td><td>Slow</td></tr><tr><td>Stag</td><td>Land</td><td>Tenacity</td><td>Vex</td></tr><tr><td>Tallstrider (flightless bird)</td><td>Land</td><td>Ferocity</td><td>Slow</td></tr><tr><td>Threshadon (plesiosaur) †</td><td>Sea</td><td>Tenacity</td><td>Sap</td></tr><tr><td>Turtle</td><td>Land</td><td>Tenacity</td><td>Sap</td></tr><tr><td>Wasp</td><td>Sky</td><td>Ferocity</td><td>Cleave</td></tr><tr><td>Waterfowl</td><td>Land</td><td>Tenacity</td><td>Vex</td></tr><tr><td>Wolf</td><td>Land</td><td>Ferocity</td><td>Slow</td></tr></table>
+			<p class="indent">† Unusual family: you need a special ability to tame it, usually learned from a magical tome.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Class Feature" name="Pet Family" supports="DWOW Pet Family" />
+		</rules>
+	</element>
+
+	<element name="Pet Family (Beast’s Strike)" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_MASTERY_PROPERTY_PET_FAMILY">
+		<supports>Weapon Mastery</supports>
+		<compendium display="false" />
+		<requirements>ID_DWOW_CLASS_FEATURE_RANGER_HUNTER_PETS</requirements>
+		<description>
+			<p>Your pet’s family is one of your Weapon Mastery choices, so the mastery property of its Pet Family applies to its Beast’s Strike.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 36-37</i></p>
+		</description>
+		<sheet>
+			<description>Your pet family’s mastery property applies to your primal beast’s Beast’s Strike. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Mage Spell List Additions" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_WIZARD_MAGE_SPELLS">
+		<description>
+			<p>For World of Warcraft mages, these <i>Player’s Handbook</i> spells join the Wizard list: <i>Create Food and Water</i>, <i>Flame Strike</i>, <i>Heroes’ Feast</i>. This book’s new Wizard spells are on the list already.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 41</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Wizard" extend="true"><extend>ID_WOTC_PHB24_SPELL_CREATE_FOOD_AND_WATER</extend><extend>ID_WOTC_PHB24_SPELL_FLAME_STRIKE</extend><extend>ID_WOTC_PHB24_SPELL_HEROES_FEAST</extend></spellcasting>
+	</element>
+
+	<element name="Priest Spell List Additions" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_CLERIC_PRIEST_SPELLS">
+		<description>
+			<p>For World of Warcraft priests, these <i>Player’s Handbook</i> spells join the Cleric list: <i>Mind Sliver</i>, <i>Blur</i>, <i>Levitate</i>, <i>Haste</i>, <i>Summon Undead</i>, <i>Dominate Person</i>, <i>Dominate Monster</i>. This book’s new Cleric spells are on the list already.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 54</i></p>
+		</description>
+		<sheet display="false" />
+		<spellcasting name="Cleric" extend="true"><extend>ID_WOTC_PHB24_SPELL_MIND_SLIVER</extend><extend>ID_WOTC_PHB24_SPELL_BLUR</extend><extend>ID_WOTC_PHB24_SPELL_LEVITATE</extend><extend>ID_WOTC_PHB24_SPELL_HASTE</extend><extend>ID_WOTC_PHB24_SPELL_SUMMON_UNDEAD</extend><extend>ID_WOTC_PHB24_SPELL_DOMINATE_PERSON</extend><extend>ID_WOTC_PHB24_SPELL_DOMINATE_MONSTER</extend></spellcasting>
+	</element>
+
+	<element name="Level 3: Totems" type="Class Feature" source="World of Warcraft" id="ID_DWOW_CLASS_FEATURE_BARBARIAN_TOTEMS">
+		<description>
+			<p><i>This feature replaces Primal Knowledge.</i></p>
+			<p class="indent">As a Bonus Action, you call elemental spirits into a totem planted in a free space you can see within 10 feet. It is a Small object with AC 10 and 1 Hit Point, and it lasts 1 minute, until destroyed, or until you use this feature again. At the end of each of your turns, it pulses in a 30-foot Emanation with the effect of the totem you chose.</p>
+			<p class="indent"><b><i>Earthbind Totem.</i></b> Each enemy there loses 10 feet of Speed until your next turn ends.</p>
+			<p class="indent"><b><i>Primal Knowledge Totem.</i></b> Until your next turn ends, each ally there can make Acrobatics, Intimidation, Perception, Stealth, and Survival checks as Strength checks. You can plant this totem once per Long Rest, or again by spending a use of Rage (no action).</p>
+			<p class="indent"><b><i>Tremor Totem.</i></b> Each ally there is immune to the Charmed and Frightened conditions until your next turn ends. If it already had either, that condition is suppressed until its own next turn ends.</p>
+			<p class="indent"><b><i>Wind Rush Totem.</i></b> Each ally there gains 10 feet of Speed until your next turn ends.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 59</i></p>
+		</description>
+		<sheet alt="Totems" action="Bonus Action">
+			<description>Plant a totem within 10 ft. (AC 10, 1 HP, 1 minute). It pulses in a 30-ft. Emanation at the end of each of your turns, lasting until the end of your next turn. Earthbind: enemies’ Speed -10 ft. Primal Knowledge (1/Long Rest or 1 Rage): allies can use Strength for Acrobatics, Intimidation, Perception, Stealth, and Survival. Tremor: allies are immune to Charmed and Frightened. Wind Rush: allies’ Speed +10 ft. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

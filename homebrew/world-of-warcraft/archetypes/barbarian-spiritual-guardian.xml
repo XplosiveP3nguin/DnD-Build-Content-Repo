@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Path of the Spiritual Guardian</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Path of the Spiritual Guardian" type="Archetype" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN">
+		<supports>Barbarian Subclass</supports>
+		<description>
+			<p class="flavor">Call on the Spirits for Combat Aid</p>
+			<p>Spirits of beasts, ancestors, or the raw elements answer when you Rage, guiding and guarding you. Shaman of this path also take the Totems option (equip <i>Barbarian, LV03: Totems (Shaman)</i>).</p>
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_SPIRITUAL_PROTECTORS" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_SPIRIT_SHIELD" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_CONSULT_THE_SPIRITS" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_SPIRITS_FURY" />
+			<p><i>Source: World of Warcraft, Chapter 1, p. 61</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_SPIRITUAL_PROTECTORS" level="3" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_SPIRIT_SHIELD" level="6" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_CONSULT_THE_SPIRITS" level="10" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_SPIRITS_FURY" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spiritual Protectors" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_SPIRITUAL_PROTECTORS">
+		<description>
+			<p>While your Rage is active, spirits turn on any creature you hit with a weapon or Unarmed Strike. Choose one effect.</p>
+			<p class="indent"><b><i>Distract.</i></b> Until your next turn starts, the target has Disadvantage on attack rolls against anyone except you or another Barbarian with this feature.</p>
+			<p class="indent"><b><i>Hinder.</i></b> You can use the Slow mastery property on top of another mastery property you are using with that weapon.</p>
+			<p class="indent"><b><i>Strike.</i></b> The target takes 1d4 more Cold, Fire, or Lightning damage (your choice).</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 61</i></p>
+		</description>
+		<sheet alt="Spiritual Protectors">
+			<description>While your Rage is active, spirits turn on any creature you hit with a weapon or Unarmed Strike. Choose one effect.
+Distract. Until your next turn starts, the target has Disadvantage on attack rolls against anyone except you or another Barbarian with this feature.
+Hinder. You can use the Slow mastery property on top of another mastery property you are using with that weapon.
+Strike. The target takes 1d4 more Cold, Fire, or Lightning damage (your choice). [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Spirit Shield" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_SPIRIT_SHIELD">
+		<description>
+			<p>While your Rage is active and another creature you can see within 30 feet takes damage, you can take a Reaction to reduce it. Roll a number of d6s equal to your Rage Damage bonus and subtract the total.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 61</i></p>
+		</description>
+		<sheet alt="Spirit Shield" action="Reaction">
+			<description>While Raging, when another creature you can see within 30 ft. takes damage, reduce it by {{barbarian rage:damage}}d6. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Consult the Spirits" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_CONSULT_THE_SPIRITS">
+		<description>
+			<p>You can cast <i>Augury</i> or <i>Clairvoyance</i> without a slot or Material components, using Wisdom. In place of a sensor, <i>Clairvoyance</i> calls one of your guardian spirits, unseen, to the spot you choose. You can use this feature once per Short or Long Rest.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 61</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_AUGURY" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE" /></div>
+		</description>
+		<sheet alt="Consult the Spirits" usage="1/Short Rest">
+			<description>Cast Augury or Clairvoyance without a slot or Material components (Wisdom). [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Spirits’ Fury" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_SPIRITS_FURY">
+		<description>
+			<p>When you roll 18–20 on the d20 for a Melee weapon attack made as part of the Attack action, you can make one more attack roll with the same weapon as part of that action. You can’t do so again until your next turn starts.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 61</i></p>
+		</description>
+		<sheet alt="Spirits’ Fury">
+			<description>When you roll 18–20 on the d20 for a Melee weapon attack made as part of the Attack action, you can make one more attack roll with the same weapon as part of that action. You can’t do so again until your next turn starts. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

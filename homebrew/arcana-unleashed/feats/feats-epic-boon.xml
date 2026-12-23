@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Epic Boon Feats</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Boon of Erupting Spellpower" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_BOON_OF_ERUPTING_SPELLPOWER">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Spell Overload.</i></b> When you cast a damaging spell with a slot, you can count each 1 or 2 on its damage dice as a 3 and knock creatures it damages Prone. This recharges when you roll Initiative or finish a Short or Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you cast a damaging spell with a slot, treat 1s and 2s on its damage dice as 3s; creatures it damages fall Prone. Also recharges when you roll Initiative. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Erupting Spellpower)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Boon of Magic School Mastery" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_BOON_OF_MAGIC_SCHOOL_MASTERY">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Mastered School.</i></b> Choose a school of magic.</p>
+			<p class="indent"><b><i>Rote Casting.</i></b> Pick a level 1 spell of that school from your class’s list. It is always prepared, and you can cast it without a slot or components.</p>
+			<p class="indent"><b><i>Signature Arcanum.</i></b> Pick a spell of that school of level 7 or lower. It is always prepared, and you can cast it once per Long Rest without a slot.</p>
+			<p class="indent">Both can also be cast with suitable slots.</p>
+			<p class="indent"><b><i>Repeatable.</i></b> You can take this feat again, choosing a new school each time.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+		</description>
+		<sheet>
+			<description>Cast your Rote Casting spell without a slot or components. Cast your Signature Arcanum once per Long Rest without a slot. [ARCU]</description>
+		</sheet>
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Magic School Mastery)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+			<select type="Feat Feature" name="Mastered School" supports="ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_ABJURATION|ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_CONJURATION|ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_DIVINATION|ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_ENCHANTMENT|ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_EVOCATION|ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_ILLUSION|ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_NECROMANCY|ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_TRANSMUTATION" />
+		</rules>
+	</element>
+
+	<element name="Abjuration" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_ABJURATION">
+		<compendium display="false" />
+		<description>
+			<p>Choose a level 1 Abjuration spell from your class’s list to cast at will, and an Abjuration spell of level 7 or lower to cast once per Long Rest without a slot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Rote Casting (Abjuration)" supports="1,Abjuration" />
+			<select type="Spell" name="Signature Arcanum (Abjuration)" supports="Abjuration,(1||2||3||4||5||6||7)" />
+		</rules>
+	</element>
+
+	<element name="Conjuration" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_CONJURATION">
+		<compendium display="false" />
+		<description>
+			<p>Choose a level 1 Conjuration spell from your class’s list to cast at will, and a Conjuration spell of level 7 or lower to cast once per Long Rest without a slot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Rote Casting (Conjuration)" supports="1,Conjuration" />
+			<select type="Spell" name="Signature Arcanum (Conjuration)" supports="Conjuration,(1||2||3||4||5||6||7)" />
+		</rules>
+	</element>
+
+	<element name="Divination" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_DIVINATION">
+		<compendium display="false" />
+		<description>
+			<p>Choose a level 1 Divination spell from your class’s list to cast at will, and a Divination spell of level 7 or lower to cast once per Long Rest without a slot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Rote Casting (Divination)" supports="1,Divination" />
+			<select type="Spell" name="Signature Arcanum (Divination)" supports="Divination,(1||2||3||4||5||6||7)" />
+		</rules>
+	</element>
+
+	<element name="Enchantment" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_ENCHANTMENT">
+		<compendium display="false" />
+		<description>
+			<p>Choose a level 1 Enchantment spell from your class’s list to cast at will, and an Enchantment spell of level 7 or lower to cast once per Long Rest without a slot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Rote Casting (Enchantment)" supports="1,Enchantment" />
+			<select type="Spell" name="Signature Arcanum (Enchantment)" supports="Enchantment,(1||2||3||4||5||6||7)" />
+		</rules>
+	</element>
+
+	<element name="Evocation" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_EVOCATION">
+		<compendium display="false" />
+		<description>
+			<p>Choose a level 1 Evocation spell from your class’s list to cast at will, and an Evocation spell of level 7 or lower to cast once per Long Rest without a slot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Rote Casting (Evocation)" supports="1,Evocation" />
+			<select type="Spell" name="Signature Arcanum (Evocation)" supports="Evocation,(1||2||3||4||5||6||7)" />
+		</rules>
+	</element>
+
+	<element name="Illusion" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_ILLUSION">
+		<compendium display="false" />
+		<description>
+			<p>Choose a level 1 Illusion spell from your class’s list to cast at will, and an Illusion spell of level 7 or lower to cast once per Long Rest without a slot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Rote Casting (Illusion)" supports="1,Illusion" />
+			<select type="Spell" name="Signature Arcanum (Illusion)" supports="Illusion,(1||2||3||4||5||6||7)" />
+		</rules>
+	</element>
+
+	<element name="Necromancy" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_NECROMANCY">
+		<compendium display="false" />
+		<description>
+			<p>Choose a level 1 Necromancy spell from your class’s list to cast at will, and a Necromancy spell of level 7 or lower to cast once per Long Rest without a slot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Rote Casting (Necromancy)" supports="1,Necromancy" />
+			<select type="Spell" name="Signature Arcanum (Necromancy)" supports="Necromancy,(1||2||3||4||5||6||7)" />
+		</rules>
+	</element>
+
+	<element name="Transmutation" type="Feat Feature" source="Arcana Unleashed" id="ID_ARCU_FEAT_FEATURE_BOON_OF_MAGIC_SCHOOL_MASTERY_TRANSMUTATION">
+		<compendium display="false" />
+		<description>
+			<p>Choose a level 1 Transmutation spell from your class’s list to cast at will, and a Transmutation spell of level 7 or lower to cast once per Long Rest without a slot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 39)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Rote Casting (Transmutation)" supports="1,Transmutation" />
+			<select type="Spell" name="Signature Arcanum (Transmutation)" supports="Transmutation,(1||2||3||4||5||6||7)" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Iron Mind" type="Feat" source="Arcana Unleashed" id="ID_ARCU_FEAT_BOON_OF_THE_IRON_MIND">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Unshakable Focus.</i></b> Your Concentration on an effect ends only if you use something else that requires Concentration, become Petrified or Unconscious, or die.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 40)</i></p>
+		</description>
+		<sheet>
+			<description>You lose Concentration only if you start another Concentration effect, become Petrified or Unconscious, or die. [ARCU]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Iron Mind)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Boots of the Winding Path" type="Magic Item" source="Eberron: Forge of the Artificer" id="ID_EFA_MAGIC_ITEM_BOOTS_OF_THE_WINDING_PATH">
+		<description>
+			<p>While wearing these boots, you can take a Bonus Action to teleport up to 15 feet to a free space you can see, as long as you were in that space earlier this turn.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Appendix, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">feet</set>
+		</setters>
+	</element>
+
+	<element name="Dazzling Weapon" type="Magic Item" source="Eberron: Forge of the Artificer" id="ID_EFA_MAGIC_ITEM_DAZZLING_WEAPON">
+		<description>
+			<p>This magic weapon has a +1 bonus to attack and damage rolls. As a Bonus Action while holding it, you can make it shed Bright Light for 30 feet and Dim Light 30 feet beyond that, or put it out.</p>
+			<p class="indent">It has 4 charges and regains 1d4 daily at dawn. Right after an attack hits you, you can take a Reaction and spend 1 charge. The attacker must succeed on a DC 15 Constitution save or be Blinded until the end of its next turn.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Appendix, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE, ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="charges">4</set>
+			<set name="name-format">Dazzling {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Helm of Awareness" type="Magic Item" source="Eberron: Forge of the Artificer" id="ID_EFA_MAGIC_ITEM_HELM_OF_AWARENESS">
+		<description>
+			<p>While wearing this helmet, you have Advantage on Initiative rolls.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Appendix, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Manifold Tool" type="Magic Item" source="Eberron: Forge of the Artificer" id="ID_EFA_MAGIC_ITEM_MANIFOLD_TOOL">
+		<description>
+			<p>This looks like a simple tool, such as a wrench. As a Magic action, touch it to turn it into any kind of Artisan’s Tools. You are proficient with whatever it becomes.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Appendix, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">100</set>
+		</setters>
+	</element>
+
+	<element name="Mind Sharpener" type="Magic Item" source="Eberron: Forge of the Artificer" id="ID_EFA_MAGIC_ITEM_MIND_SHARPENER">
+		<description>
+			<p>This ring has 4 charges and regains 1d4 daily at dawn. When you fail a Constitution save to keep Concentration, you can take a Reaction and spend 1 charge to succeed instead.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Appendix, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">misc</set>
+			<set name="charges">4</set>
+		</setters>
+	</element>
+
+	<element name="Repeating Shot" type="Magic Item" source="Eberron: Forge of the Artificer" id="ID_EFA_MAGIC_ITEM_REPEATING_SHOT">
+		<description>
+			<p>This Ammunition weapon has a +1 bonus to attack and damage rolls on ranged attacks and ignores the Loading property. If it is empty when you make a ranged attack, it conjures one piece of magic ammunition, which vanishes after it hits or misses.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Appendix, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED, ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="name-format">Repeating {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Repulsion Shield" type="Magic Item" source="Eberron: Forge of the Artificer" id="ID_EFA_MAGIC_ITEM_REPULSION_SHIELD">
+		<description>
+			<p>This shield gives you a +1 bonus to AC beyond its normal bonus. It has 4 charges and regains 1d4 daily at dawn. When a Large or smaller creature within 5 feet hits you with a melee attack while you hold it, you can take a Reaction and spend 1 charge to push the creature up to 15 feet straight away.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Appendix, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Shield">Armor</set>
+			<set name="armor">ID_INTERNAL_ARMOR_GROUP_SHIELD</set>
+						<set name="rarity">Uncommon</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">410</set>
+			<set name="charges">4</set>
+		</setters>
+		<rules>
+			<stat name="ac:shield" value="1" bonus="enhancement" />
+		</rules>
+	</element>
+
+	<element name="Returning Weapon" type="Magic Item" source="Eberron: Forge of the Artificer" id="ID_EFA_MAGIC_ITEM_RETURNING_WEAPON">
+		<description>
+			<p>This Thrown weapon has a +1 bonus to attack and damage rolls, and it flies back to your hand right after each ranged attack you make with it.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Appendix, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Dagger, Dart, Handaxe, Javelin, Light Hammer, Spear, Trident">Weapon</set>
+			<set name="weapon">Dagger||Dart||Handaxe||Javelin||Light Hammer||Spear||Trident</set>
+			<set name="rarity">Uncommon</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="name-format">Returning {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Spell-Refueling Ring" type="Magic Item" source="Eberron: Forge of the Artificer" id="ID_EFA_MAGIC_ITEM_SPELL_REFUELING_RING">
+		<description>
+			<p>While wearing this ring, you can take a Bonus Action to regain one spent spell slot of level 3 or lower. It can’t be used this way again until the next dawn.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Appendix, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+</elements>

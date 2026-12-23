@@ -1,0 +1,605 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Ashbringer" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_ASHBRINGER">
+		<description>
+			<p>Forged from holy metal for the Mograine family, corrupted by a son’s treachery, and later cleansed.</p>
+			<p class="indent"><b><i>Magic Weapon.</i></b> It has a +3 bonus to attack and damage rolls. A hit deals an extra 1d10 Fire damage, or 3d10 against Undead.</p>
+			<p class="indent"><b><i>Changing States.</i></b> The sword is found in its True or Corrupted State. At the DM’s discretion, an act of legendary evil corrupts it and an act of legendary heroism restores it. Its state gives you one benefit.</p>
+			<p class="indent"><b><i>Steal Life (Corrupted State).</i></b> When you reduce a creature to 0 Hit Points with the sword, you gain 20 Temporary Hit Points.</p>
+			<p class="indent"><b><i>Wake of Ashes (True State).</i></b> When you reduce a creature to 0 Hit Points with the sword, you can blow its corpse into burning ash. Creatures you choose in a 10-foot Emanation from it must succeed on a DC 18 Constitution save or be Blinded until their next turn ends.</p>
+			<p class="indent"><b><i>Sentience.</i></b> Intelligence 14, Wisdom 17, Charisma 17; hearing and Darkvision out to 120 feet. It is Lawful Good (True) or Lawful Evil (Corrupted), speaks Common and Dwarven, and talks to its wielder telepathically in faint whispers. The True State wants to destroy the unholy and serve the Light; the Corrupted State wants to ruin faith and kill the righteous. It resists wielders who don’t share its aims.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> It has 1 minor beneficial property, 1 major beneficial property, 1 minor detrimental property.</p>
+			<p class="indent"><b><i>Destroying It.</i></b> It shatters only if its maker, Magni Bronzebeard, strikes it against the Great Anvil of Ironforge.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 106-107</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Greatsword">Weapon</set>
+			<set name="weapon">Greatsword</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement" addition="by a Paladin">true</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Aviana’s Feather" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_AVIANAS_FEATHER">
+		<description>
+			<p>While attuned, you can take a Magic action to grow shining golden wings, which last until you use another Magic action to end them or your Attunement ends. They give you a Fly Speed of 80 feet, and Opportunity Attacks against you have Disadvantage when you fly out of a creature’s reach. If you fall while you have them, you drop only 60 feet per round until you land. If they vanish while you are aloft, you fall.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 107</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">200000</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Crown of the Ogre King" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_CROWN_OF_THE_OGRE_KING">
+		<description>
+			<p>While wearing the crown, you can take a Magic action to let out a mighty belch, audible 300 feet away. Creatures in a 20-foot Cone must succeed on a DC 17 Strength save or be pushed up to 20 feet away and fall Prone.</p>
+			<p class="indent"><b><i>Cursed.</i></b> Attuning curses you until <i>Remove Curse</i> or similar magic is used on you; taking the crown off isn’t enough. While cursed, you are always hungry, need three times as much food a day, and have no table manners at all.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 107</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_REMOVE_CURSE" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Defias Leather" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_DEFIAS_LEATHER">
+		<description>
+			<p>The Defias Brotherhood’s elite wear this armor in memory of its stonemason founders.</p>
+			<p class="indent"><b><i>Mason’s Camouflage.</i></b> You have Advantage on Dexterity (Stealth) checks to hide behind stone objects or structures.</p>
+			<p class="indent"><b><i>Meld into Stone.</i></b> You can cast <i>Meld into Stone</i> from the armor. It can’t be used this way again until the next dawn.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 108</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MELD_INTO_STONE" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Leather Armor">Armor</set>
+			<set name="armor">Leather</set>
+			<set name="slot">body</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Doomhammer" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_DOOMHAMMER">
+		<description>
+			<p>The orc Gelnar forged this hammer in elemental lava on Draenor. It passed down through the Blackrock orcs and at last to Thrall.</p>
+			<p class="indent"><b><i>Magic Weapon.</i></b> It has a +3 bonus to attack and damage rolls, and a hit deals an extra 1d8 Lightning damage.</p>
+			<p class="indent">While holding it, you have these benefits.</p>
+			<p class="indent"><b><i>Doom Winds.</i></b> While your Rage is active, your Speed doubles, and you can take one extra Attack action (one attack only) on each of your turns.</p>
+			<p class="indent"><b><i>Lava Stride.</i></b> Lava can’t hurt you, and you can walk on it like solid ground.</p>
+			<p class="indent"><b><i>Lightning Rod.</i></b> When a creature you can see within 60 feet would take Lightning damage, you can take a Reaction to reduce it to 0.</p>
+			<p class="indent"><b><i>Storm’s Passage.</i></b> You can cast <i>Wind Walk</i> from the hammer. It can’t be used this way again until the next dawn.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> It has 2 minor beneficial properties, 1 major beneficial property, 1 minor detrimental property.</p>
+			<p class="indent"><b><i>Destroying It.</i></b> A descendant of Gelnar must throw it into the eye of a storm in Outland.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 108</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_WIND_WALK" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Warhammer">Weapon</set>
+			<set name="weapon">Warhammer</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement" addition="by a Barbarian">true</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Experimental Goblin Jetpack" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_EXPERIMENTAL_GOBLIN_JETPACK">
+		<description>
+			<p>While wearing this pack, you can take a Magic action to light its jets, which give you a Fly Speed of 60 feet for 1 hour or until you shut them off as a Magic action. If they stop while you are aloft, you fall. Once they stop, they can’t be used again for 1d12 hours.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 108</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Figurine of Wondrous Power (Jeweled Panther)" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_FIGURINE_OF_WONDROUS_POWER_JEWELED_PANTHER">
+		<description>
+			<p>This panther statuette of jade, onyx, ruby, sapphire, or sunstone follows the usual rules for a <i>Figurine of Wondrous Power</i>. It becomes a Large Panther with a Fly Speed of 30 feet for up to 12 hours, and it can be ridden. After use, it can’t be used again for 2 days.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 108</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Flask of the Titans" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_FLASK_OF_THE_TITANS">
+		<description>
+			<p>Drinking this raises your current and maximum Hit Points by 30 for 1 hour. The golden liquid shines like dawn and tastes of honey.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 109</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Frostmourne" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_FROSTMOURNE">
+		<description>
+			<p>This runed, icy blade was made to enslave Azeroth, and it cost Arthas Menethil his soul.</p>
+			<p class="indent"><b><i>Magic Weapon.</i></b> It has a +3 bonus to attack and damage rolls, and a hit deals an extra 2d12 Cold damage. A creature you reduce to 0 Hit Points with it dies, its soul trapped in the sword, and can’t be raised until <i>Frostmourne</i> is destroyed.</p>
+			<p class="indent"><b><i>Pawn of the Lich King.</i></b> While you are attuned, the Lich King can see and hear through you and speak to you telepathically at any distance, even across planes.</p>
+			<p class="indent"><b><i>Prophecy of Frostmourne.</i></b> Attuning makes you Undead and Neutral Evil. You stay that way even if your Attunement ends.</p>
+			<p class="indent"><b><i>Twisted Aura.</i></b> While attuned, a Paladin also has these benefits.</p>
+			<p class="indent"><b><i>Marshal Undead.</i></b> Undead you choose (not you) in your Aura of Protection have Advantage on attack rolls and saves.</p>
+			<p class="indent"><b><i>Numb to Cold.</i></b> Allies in your Aura of Protection are immune to Cold damage.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> It has 1 major beneficial property, 1 minor detrimental property, 1 major detrimental property.</p>
+			<p class="indent"><b><i>Destroying It.</i></b> It shatters if <i>Ashbringer</i> is used to slay its wielder. Only the Runecarver who made it can reforge the pieces.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 109</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Greatsword">Weapon</set>
+			<set name="weapon">Greatsword</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Goblin Jumper Cables" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_GOBLIN_JUMPER_CABLES">
+		<description>
+			<p>As a Magic action, you clip these cables to a dead creature and make a DC 15 Intelligence (Arcana) check using Tinker’s Tools. On a success, it returns to life with 1 Hit Point, provided it died within the last minute and not from old age. On a failure, you take 2d6 Lightning damage. It can’t be used this way again until the next dawn.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 109</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Hearthstone" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_HEARTHSTONE">
+		<description>
+			<p>Using this stone takes 1 minute and a Magic action. It teleports you to a free space within 30 feet of its set destination. At an inn (or another place the DM allows), you can take a Magic action to make that place the destination, which stays set until you change it.</p>
+			<p class="indent">One <i>Hearthstone</i> doesn’t count toward the number of magic items you can be attuned to.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 109</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Helm of Domination" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_HELM_OF_DOMINATION">
+		<description>
+			<p>With <i>Frostmourne</i>, this rune-forged helm let three Lich Kings in turn rule the Scourge.</p>
+			<p class="indent"><b><i>Attuning.</i></b> When you attune, make a DC 18 Charisma save. On a success, you take 10d6 Psychic damage. On a failure, your soul merges with the Lich King, who takes over your body, and you become an NPC run by the DM. Once attuned, you refuse to part with the helm, wear it at all times, and can’t choose to end the Attunement.</p>
+			<p class="indent">While attuned, you are Neutral Evil and have these benefits.</p>
+			<p class="indent"><b><i>Command the Scourge.</i></b> As a Magic action, make a DC 20 check with your spellcasting ability. On a success, you send a general order to all Undead of the Scourge, or a specific order to one of them. Either way, you can’t do this again until the next dawn.</p>
+			<p class="indent"><b><i>Truesight.</i></b> You have Truesight out to 120 feet.</p>
+			<p class="indent"><b><i>Spellcasting.</i></b> The helm has 8 charges and regains 1d4 + 4 daily at dawn. While wearing it, you can spend charges to cast these spells from it (save DC 18).</p>
+			<table><thead><tr><td>Spell</td><td>Charges</td></tr></thead><tr><td><i>Animate Dead</i></td><td>1</td></tr><tr><td><i>Clairvoyance</i></td><td>2</td></tr><tr><td><i>Dream</i></td><td>4</td></tr><tr><td><i>Speak with Dead</i></td><td>1</td></tr><tr><td><i>Telepathy</i></td><td>5</td></tr><tr><td><i>Word of Recall</i></td><td>5</td></tr></table>
+			<p class="indent"><b><i>Random Properties.</i></b> It has 1 major beneficial property, 1 minor detrimental property, 1 major detrimental property.</p>
+			<p class="indent"><b><i>Destroying It.</i></b> A blade forged in the Shadowlands can shatter it. Only the Runecarver who made it can reforge the pieces.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 110</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ANIMATE_DEAD" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DREAM" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SPEAK_WITH_DEAD" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_TELEPATHY" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_WORD_OF_RECALL" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="slot">head</set>
+			<set name="charges">8</set>
+		</setters>
+		<rules>
+			<grant type="Vision" id="ID_VISION_TRUESIGHT" />
+			<stat name="truesight:range" value="120" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Judgment Armor" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_JUDGMENT_ARMOR">
+		<description>
+			<p>While wearing this armor, you have the effects of <i>Detect Evil and Good</i> and <i>Protection from Evil and Good</i> without needing Concentration. If you are a Paladin, <i>Protection from Evil and Good</i> also covers creatures you choose in your Aura of Protection.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 110</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_EVIL_AND_GOOD" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Plate Armor">Armor</set>
+			<set name="armor">Plate</set>
+			<set name="slot">body</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Life-Staff of the Web Lair" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_LIFE_STAFF_OF_THE_WEB_LAIR">
+		<description>
+			<p>This staff has 8 charges.</p>
+			<p class="indent"><b><i>Arachnid’s Grace.</i></b> While attuned, you have a Climb Speed equal to your Speed and can move on walls and ceilings with your hands free. Webs don’t hinder you, and you know where every other creature touching the same web is.</p>
+			<p class="indent"><b><i>Web.</i></b> While holding the staff, you can spend 1 charge to cast <i>Web</i> from it (save DC 18).</p>
+			<p class="indent"><b><i>Vampiric Silk.</i></b> While holding it, you can take a Bonus Action and spend 1 charge to make a creature in your <i>Web</i> spell’s area roll a DC 18 Constitution save, with Disadvantage if the webs have it Restrained. It takes 4d10 Necrotic damage on a failure or half as much on a success, and you regain half the damage dealt.</p>
+			<p class="indent"><b><i>Regaining Charges.</i></b> It regains 1d6 + 2 charges daily at dawn. When you spend the last charge, roll 1d20. On a 1, the staff falls apart into harmless spiders.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 110-111</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_WEB" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Staff">Weapon</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">200000</set>
+			<set name="charges">8</set>
+		</setters>
+		<rules>
+			<stat name="innate speed:climb" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Noggenfogger Elixir" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_NOGGENFOGGER_ELIXIR">
+		<description>
+			<p>Marin Noggenfogger’s famously unreliable brew is green and oily. When you drink it, roll 1d6.</p>
+			<table><thead><tr><td>1d6</td><td>Effect</td></tr></thead><tr><td>1–2</td><td>You look like a skeleton for 1d4 hours. You needn’t breathe during that time, and not breathing doesn’t give you Exhaustion.</td></tr><tr><td>3–4</td><td>You are under the Reduce effect of <i>Enlarge/Reduce</i> for 1d4 hours, without Concentration.</td></tr><tr><td>5–6</td><td>For 10 minutes, you fall at only 60 feet per round and take no falling damage.</td></tr></table>
+			<p class="indent">Drinking more than one of these doesn’t call for a roll on the Potion Miscibility table.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 111</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ENLARGE_REDUCE" /></div>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Philosopher’s Stone" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_PHILOSOPHERS_STONE">
+		<description>
+			<p>Only the alchemist who made this reagent can truly use it. You have these benefits while you carry it.</p>
+			<p class="indent"><b><i>Spellcasting Focus.</i></b> It works as a Spellcasting Focus for your spells.</p>
+			<p class="indent"><b><i>Transmute Resources.</i></b> Spend 1 hour (during a Short Rest, if you like) with the stone and crafting resources of one kind: fish, gems, herbs, ores or stones, leather or hide, or cloth. They become resources of another kind with the same value.</p>
+			<p class="indent"><b><i>Mixology.</i></b> When a die decides the effect of a potion you drink, including the result of mixing potions, roll it twice and choose. Potions you drink last twice as long, if they have a duration.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 111</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement" addition="by Its Creator">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Mana" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_POTION_OF_MANA">
+		<description>
+			<p>Drinking this glowing blue potion restores one spent spell slot of level 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 111</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Mana (Greater)" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_POTION_OF_MANA_GREATER">
+		<description>
+			<p>Drinking this glowing blue potion restores one spent spell slot of level 1–3 (your choice).</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 111</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Mana (Superior)" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_POTION_OF_MANA_SUPERIOR">
+		<description>
+			<p>Drinking this glowing blue potion restores one spent spell slot of level 1–5 (your choice).</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 111</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Rejuvenation" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_POTION_OF_REJUVENATION">
+		<description>
+			<p>Drinking this faintly glowing magenta potion restores 3d4 + 3 Hit Points and one spent spell slot of level 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 111</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Rejuvenation (Greater)" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_POTION_OF_REJUVENATION_GREATER">
+		<description>
+			<p>Drinking this faintly glowing magenta potion restores 6d4 + 6 Hit Points and one spent spell slot of level 1–3 (your choice).</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 111</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Potion of Rejuvenation (Superior)" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_POTION_OF_REJUVENATION_SUPERIOR">
+		<description>
+			<p>Drinking this faintly glowing magenta potion restores 9d4 + 9 Hit Points and one spent spell slot of level 1–5 (your choice).</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 111</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Rod of the Sleepwalker" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_ROD_OF_THE_SLEEPWALKER">
+		<description>
+			<p>This rod lulls creatures into an obedient sleepwalk. You can cast <i>Dominate Monster</i> (save DC 17) from it, with these changes.</p>
+			<p class="indent"><b><i>Duration.</i></b> The spell lasts for Concentration, up to 8 hours.</p>
+			<p class="indent"><b><i>Immunity.</i></b> Creatures that don’t sleep, such as elves, and those immune to Exhaustion automatically succeed on the save.</p>
+			<p class="indent"><b><i>Memory.</i></b> When the spell ends, the target remembers nothing of the time it lasted.</p>
+			<p class="indent">Once used, the rod can’t cast the spell again until the next dawn.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 111</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DOMINATE_MONSTER" /></div>
+		</description>
+		<setters>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Shadowfang" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_SHADOWFANG">
+		<description>
+			<p>This magic Longsword has a +1 bonus to attack and damage rolls.</p>
+			<p class="indent"><b><i>Mark of the Worgen.</i></b> It looks ordinary by day. Under the night sky, fur and fangs sprout around the cross guard, and until dawn or until it is taken indoors, its hits deal an extra 2d6 Necrotic damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 111-112</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Longsword">Weapon</set>
+			<set name="weapon">Longsword</set>
+			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Shalamayne" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_SHALAMAYNE">
+		<description>
+			<p>Two elven blades, <i>Shalla’tor</i> and <i>Ellemayne</i>, fused into this sword when the two halves of King Varian Wrynn became one again. His son Anduin was its last known wielder.</p>
+			<p class="indent"><b><i>Magic Weapon.</i></b> It has a +3 bonus to attack and damage rolls, and a hit deals an extra 2d12 Force damage.</p>
+			<p class="indent"><b><i>Dual Mastery.</i></b> If you have Weapon Mastery and Greatsword is one of your choices, you can use Graze and Sap together while wielding it.</p>
+			<p class="indent"><b><i>Splitting and Reuniting.</i></b> While holding it, you can take a Magic action to end your Attunement and split it into <i>Shalla’tor</i> and <i>Ellemayne</i>, each a +3 Longsword with the Finesse and Light properties. A creature holding both can take a Magic action to rejoin them, attuning to <i>Shalamayne</i> at once.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> It has 2 minor beneficial properties, 1 major beneficial property.</p>
+			<p class="indent"><b><i>Destroying It.</i></b> Split it, then bury one or both blades at a World Tree’s roots in the Emerald Dream. They dissolve into the soil after a year.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Greatsword">Weapon</set>
+			<set name="weapon">Greatsword</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Shalla’tor" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_SHALLATOR">
+		<description>
+			<p>One half of the split <i>Shalamayne</i>, this Longsword has a +3 bonus to attack and damage rolls and the Finesse and Light properties. A creature holding both this and <i>Ellemayne</i> can take a Magic action to rejoin them into <i>Shalamayne</i>, attuning to it at once.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Longsword">Weapon</set>
+			<set name="weapon">Longsword</set>
+			<set name="rarity">Artifact</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Ellemayne" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_ELLEMAYNE">
+		<description>
+			<p>One half of the split <i>Shalamayne</i>, this Longsword has a +3 bonus to attack and damage rolls and the Finesse and Light properties. A creature holding both this and <i>Shalla’tor</i> can take a Magic action to rejoin them into <i>Shalamayne</i>, attuning to it at once.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Longsword">Weapon</set>
+			<set name="weapon">Longsword</set>
+			<set name="rarity">Artifact</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Staff of Light and Shadow" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_STAFF_OF_LIGHT_AND_SHADOW">
+		<description>
+			<p>This staff is either shadowy <i>Anathema</i> or holy <i>Benediction</i>. While attuned, you can change it from one to the other at dawn.</p>
+			<p class="indent"><b><i>Anathema.</i></b> While attuned, you have Resistance to Necrotic damage. When you cast a level 1–5 Necromancy spell with a slot while holding it, you can roll 1d6. If the roll is higher than the spell’s level, you keep the slot.</p>
+			<p class="indent"><b><i>Benediction.</i></b> While attuned, you have Resistance to Radiant damage. When you cast a spell that restores Hit Points while holding it, you can treat the spell as if its slot were 1 level higher.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 112</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Staff">Weapon</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement" addition="by a Cleric">true</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+	</element>
+
+	<element name="Sulfuras, Hand of Ragnaros" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_SULFURAS_HAND_OF_RAGNAROS">
+		<description>
+			<p>Ragnaros the Firelord used this elementium maul to overwhelm his rival elemental lords.</p>
+			<p class="indent"><b><i>Magic Weapon.</i></b> It has a +3 bonus to attack and damage rolls. A creature it hits takes an extra 1d10 Fire damage and starts burning, taking 1d10 Fire damage at the start of each of its turns in place of the usual burning damage.</p>
+			<p class="indent"><b><i>Ignite the Elements.</i></b> While holding it, you can take a Magic action to use one of these effects. Each can be used once, then not again until the next dawn.</p>
+			<p class="indent"><b><i>Boiling Point.</i></b> A container or body of water within 1 mile boils for 1 minute. A creature that enters the water or starts its turn there takes 2d10 Fire damage.</p>
+			<p class="indent"><b><i>Embersmoke.</i></b> You cast <i>Incendiary Cloud</i> (save DC 18) from the maul.</p>
+			<p class="indent"><b><i>Eruption.</i></b> Lava bursts up in a 10-foot-radius, 60-foot-high Cylinder centered on a spot on the ground you can see within 120 feet. Creatures there make a DC 18 Dexterity save, taking 9d10 Fire plus 9d10 Bludgeoning damage on a failure or half as much on a success.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> It has 1 minor beneficial property, 1 major beneficial property, 1 minor detrimental property, 1 major detrimental property.</p>
+			<p class="indent"><b><i>Destroying It.</i></b> Laying it on the central altar of a trapped temple to Neptulon, in tunnels deep below Vashj’ir, puts out its fire for good. It is then nonmagical and can be destroyed.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 112-113</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_INCENDIARY_CLOUD" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Maul">Weapon</set>
+			<set name="weapon">Maul</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Troll’s Blood Elixir" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_TROLLS_BLOOD_ELIXIR">
+		<description>
+			<p>You regain 2 Hit Points when you drink this thick green herbal elixir. For the next minute, you regain 2 more at the start of each of your turns if you have at least 1 Hit Point.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 113</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Troll’s Blood Elixir (Greater)" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_TROLLS_BLOOD_ELIXIR_GREATER">
+		<description>
+			<p>You regain 4 Hit Points when you drink this thick green herbal elixir. For the next minute, you regain 4 more at the start of each of your turns if you have at least 1 Hit Point.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 113</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Troll’s Blood Elixir (Superior)" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_TROLLS_BLOOD_ELIXIR_SUPERIOR">
+		<description>
+			<p>You regain 6 Hit Points when you drink this thick green herbal elixir. For the next minute, you regain 6 more at the start of each of your turns if you have at least 1 Hit Point.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 113</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Troll’s Blood Elixir (Supreme)" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_TROLLS_BLOOD_ELIXIR_SUPREME">
+		<description>
+			<p>You regain 8 Hit Points when you drink this thick green herbal elixir. For the next minute, you regain 8 more at the start of each of your turns if you have at least 1 Hit Point.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 113</i></p>
+		</description>
+		<setters>
+			<set name="category">Potions</set>
+			<set name="type">Potion</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Twin Blades of Azzinoth" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_TWIN_BLADES_OF_AZZINOTH">
+		<description>
+			<p>Illidan Stormrage took this pair of warglaives from the doomguard Azzinoth and turned them on the Legion. In Aurora, add this entry twice to have both blades.</p>
+			<p class="indent"><b><i>Magic Weapons.</i></b> Each has a +3 bonus to attack and damage rolls. A hit deals a Fiend an extra 2d8 Psychic damage, which ignores Resistance and Immunity.</p>
+			<p class="indent"><b><i>Fel Synchronization.</i></b> If you hit one creature with both blades on the same turn, it makes a DC 18 Wisdom save right after the second hit. On a failure, it is Stunned until its next turn ends.</p>
+			<p class="indent"><b><i>Flames of Azzinoth.</i></b> As a Magic action, throw one blade to a free space on the ground you can see within 30 feet. It becomes a green, fiery fiend as if you had cast <i>Summon Fiend</i> (Devil option), lasting 1 minute. When the fiend goes, the blade returns to your hand, and that blade can’t do this again for 7 days.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> It has 1 minor beneficial property, 1 major beneficial property, 1 minor detrimental property.</p>
+			<p class="indent"><b><i>Destroying Them.</i></b> Reciting the ancient poem “Gift of the Light” over the blades turns them to glittering dust. Only a few naaru still know it.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 113</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SUMMON_FIEND" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Scimitar">Weapon</set>
+			<set name="weapon">Scimitar</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
+	<element name="Vithrak, Gaze of the Deadman" type="Magic Item" source="World of Warcraft" id="ID_DWOW_MAGIC_ITEM_VITHRAK_GAZE_OF_THE_DEADMAN">
+		<description>
+			<p>This ring has 3 charges and regains 1d3 daily at dawn. While wearing it, you can take a Magic action and spend 1 charge to learn the Resistances, Vulnerabilities, and Immunities of a creature you can see within 120 feet. Your eyes turn to glassy gray husks for a moment when you do.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 113</i></p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Very Rare</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">misc</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+</elements>

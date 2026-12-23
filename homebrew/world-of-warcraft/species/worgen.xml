@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Worgen</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Worgen" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_WORGEN">
+		<description>
+			<p>Night elf druids who lost themselves to a wolf form became the first worgen, and their curse later swept the human kingdom of Gilneas. A druidic rite now lets worgen keep their minds.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (4–7 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> 3 with Gilneas (Alliance)</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_WORGEN_DARKFLIGHT" />
+			<div element="ID_DWOW_RACIAL_TRAIT_WORGEN_INSTINCTUAL_SHIFT" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 93</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Worgen)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Worgen)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Worgen)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Worgen)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_WORGEN_DARKFLIGHT" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_WORGEN_INSTINCTUAL_SHIFT" />
+		</rules>
+	</element>
+
+	<element name="Darkflight" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_WORGEN_DARKFLIGHT">
+		<description>
+			<p>As a Bonus Action, you take on a bestial shape for 1 minute, or until you change back as a Bonus Action, and gain Temporary Hit Points equal to twice your Proficiency Bonus. You can do this a number of times equal to your Proficiency Bonus per Long Rest. While in the form, you have these benefits.</p>
+			<p class="indent"><b><i>Increased Speed.</i></b> Your Speed increases by 10 feet.</p>
+			<p class="indent"><b><i>Reactive Movement.</i></b> When a creature ends its turn within 5 feet of you, you can take a Reaction to move up to 10 feet without provoking Opportunity Attacks.</p>
+			<p class="indent"><b><i>Necrotic Resistance.</i></b> You have Resistance to Necrotic damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 93</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>1 minute: gain {{darkflight:temp hp}} Temporary HP, Speed +10 ft., Resistance to Necrotic damage, and when a creature ends its turn within 5 ft. you can take a Reaction to move 10 ft. without provoking Opportunity Attacks. [DWOW]</description>
+		</sheet>
+		<rules>
+			<stat name="darkflight:temp hp" value="proficiency" />
+			<stat name="darkflight:temp hp" value="proficiency" />
+		</rules>
+	</element>
+
+	<element name="Instinctual Shift" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_WORGEN_INSTINCTUAL_SHIFT">
+		<description>
+			<p>When you roll Initiative and have a use of Darkflight left, you can use it at once (no action).</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 93</i></p>
+		</description>
+		<sheet>
+			<description>When you roll Initiative and have a use of Darkflight left, you can use it at once (no action). [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,415 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Backgrounds</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Aberrant Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_ABERRANT_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Constitution, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Aberrant Dragonmark</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> History and Intimidation</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Disguise Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Disguise Kit, Costume, Traveler’s Clothes, 16 GP; or (B) 50 GP</p>
+			<p class="indent">An aberrant mark set you apart. Perhaps you hid it, met with fear and hostility, or fell in with House Tarkanan. Either way, you learned to rely on yourself and your power.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 25</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_ABERRANT_DRAGONMARK" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Charisma, Aberrant Dragonmark Feat, History and Intimidation Skills, and Disguise Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_CHA" />
+			<grant type="Feat" id="ID_EFA_FEAT_ABERRANT_DRAGONMARK" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_DISGUISE_KIT" />
+		</rules>
+	</element>
+
+	<element name="Archaeologist" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_ARCHAEOLOGIST">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Intelligence, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Skilled</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> History and Survival</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Cartographer’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Cartographer’s Tools, Bullseye Lantern, Map, Map or Scroll Case, Shovel, Tent, Traveler’s Clothes, 17 GP; or (B) 50 GP</p>
+			<p class="indent">Lost civilizations are your life’s work. You are as happy in a library as in a distant ruin, with a scholar’s learning and a treasure hunter’s nerve.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 26</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_SKILLED" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Intelligence, Wisdom, Skilled Feat, History and Survival Skills, and Cartographer’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_INT_WIS" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_SKILLED" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CARTOGRAPHERS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="House Agent" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_AGENT">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Intelligence, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Lucky</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Investigation and Persuasion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Artisan’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Artisan’s Tools (same as above), Fine Clothes, 20 GP; or (B) 50 GP</p>
+			<p class="indent">You work for a dragonmarked house, as unmarked kin or a trusted employee. The job has left you with friends, mentors, and rivals across the houses.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 26</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_LUCKY" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Intelligence, Charisma, Lucky Feat, Investigation and Persuasion Skills, and One kind of Artisan’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_INT_CHA" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_LUCKY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INVESTIGATION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Tool Proficiency (House Agent)" supports="Tool, Artisan tools" />
+		</rules>
+	</element>
+
+	<element name="House Cannith Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_CANNITH_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Dexterity, Intelligence</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Making</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Investigation and Sleight of Hand</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Artisan’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Artisan’s Tools (same as above), Crowbar, Fine Clothes, 2 Pouches, 17 GP; or (B) 50 GP</p>
+			<p class="indent">House Cannith builds the marvels of the age, and you are expected to add to them. Its three rival barons make that harder than it should be.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 27</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_MAKING" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Dexterity, Intelligence, Mark of Making Feat, Investigation and Sleight of Hand Skills, and One kind of Artisan’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_DEX_INT" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_MAKING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INVESTIGATION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SLEIGHTOFHAND" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Tool Proficiency (House Cannith Heir)" supports="Tool, Artisan tools" />
+		</rules>
+	</element>
+
+	<element name="House Deneith Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_DENEITH_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Constitution, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Sentinel</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Insight and Perception</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Gaming Set</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Spear, Shortbow, 20 Arrows, Gaming Set (same as above), Fine Clothes, Healer’s Kit, Quiver, 1 GP; or (B) 50 GP</p>
+			<p class="indent">House Deneith raised you to fight well and only when you must. You may have served as a bodyguard, mercenary, or marshal while making your name.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 27</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_SENTINEL" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Wisdom, Mark of Sentinel Feat, Insight and Perception Skills, and One kind of Gaming Set</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_WIS" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_SENTINEL" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Gaming Set (House Deneith Heir)" supports="Gaming Set" />
+		</rules>
+	</element>
+
+	<element name="House Ghallanda Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_GHALLANDA_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Hospitality</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Insight and Persuasion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Cook’s Utensils</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Cook’s Utensils, Fine Clothes, Iron Pot, Lamp, Oil (5 flasks), Perfume, 26 GP; or (B) 50 GP</p>
+			<p class="indent">Good food, warm company, and comfort surrounded you growing up in House Ghallanda. You might charm for its own sake, or to get what you want.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 28</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_HOSPITALITY" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Wisdom, Charisma, Mark of Hospitality Feat, Insight and Persuasion Skills, and Cook’s Utensils</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_WIS_CHA" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_HOSPITALITY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_COOKS_UTENSILS" />
+		</rules>
+	</element>
+
+	<element name="House Jorasco Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_JORASCO_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Constitution, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Healing</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Medicine and Stealth</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Herbalism Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Herbalism Kit, Fine Clothes, Healer’s Kit, 25 GP; or (B) 50 GP</p>
+			<p class="indent">House Jorasco taught you to fight sickness and injury with magic and medicine, and to make sure the bill gets paid.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 28</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_HEALING" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Wisdom, Mark of Healing Feat, Medicine and Stealth Skills, and Herbalism Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_WIS" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_HEALING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_MEDICINE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
+		</rules>
+	</element>
+
+	<element name="House Kundarak Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_KUNDARAK_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Constitution, Intelligence</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Warding</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Arcana and Investigation</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Thieves’ Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Thieves’ Tools, Fine Clothes, 10 GP; or (B) 50 GP</p>
+			<p class="indent">Your family guards Khorvaire’s valuables. House Kundarak is known for honor and order, a reputation you might uphold or chafe against.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 29</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_WARDING" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Intelligence, Mark of Warding Feat, Arcana and Investigation Skills, and Thieves’ Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_INT" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_WARDING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INVESTIGATION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="House Lyrandar Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_LYRANDAR_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Dexterity, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Storm</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Acrobatics and Nature</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Navigator’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Navigator’s Tools, Fine Clothes, 10 GP; or (B) 50 GP</p>
+			<p class="indent">Wind and wave answer to House Lyrandar, and now airships do too. You may have sailed, built ships, worked the weather, or crewed one of the first flights.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 29</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_STORM" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Dexterity, Charisma, Mark of Storm Feat, Acrobatics and Nature Skills, and Navigator’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_DEX_CHA" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_STORM" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ACROBATICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_NAVIGATORS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="House Medani Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_MEDANI_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Intelligence, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Detection</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Insight and Investigation</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Disguise Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Disguise Kit, Fine Clothes, 10 GP; or (B) 50 GP</p>
+			<p class="indent">House Medani stops plots before they start. You read people and schemes by instinct and act before the threat arrives.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 30</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_DETECTION" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Intelligence, Wisdom, Mark of Detection Feat, Insight and Investigation Skills, and Disguise Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_INT_WIS" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_DETECTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INVESTIGATION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_DISGUISE_KIT" />
+		</rules>
+	</element>
+
+	<element name="House Orien Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_ORIEN_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Constitution, Intelligence</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Passage</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Acrobatics and Athletics</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Cartographer’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Cartographer’s Tools, Fine Clothes, Map, Map or Scroll Case, 18 GP; or (B) 50 GP</p>
+			<p class="indent">House Orien’s roads and rails once bound a kingdom together. You help mend what war broke by tracing lost couriers, cargo, and routes.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 30</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_PASSAGE" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Intelligence, Mark of Passage Feat, Acrobatics and Athletics Skills, and Cartographer’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_INT" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_PASSAGE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ACROBATICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CARTOGRAPHERS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="House Phiarlan Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_PHIARLAN_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Shadow</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Deception and Stealth</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Disguise Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Disguise Kit, Fine Clothes, 10 GP; or (B) 50 GP</p>
+			<p class="indent">House Phiarlan prizes secrets above gold. You gather them from the stage, or through its hidden spy network, the Serpentine Table.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 31</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_SHADOW" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Wisdom, Charisma, Mark of Shadow Feat, Deception and Stealth Skills, and Disguise Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_WIS_CHA" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_SHADOW" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_DISGUISE_KIT" />
+		</rules>
+	</element>
+
+	<element name="House Sivis Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_SIVIS_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Intelligence, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Scribing</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> History and Perception</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Calligrapher’s Supplies</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Calligrapher’s Supplies, Fine Clothes, Ink, 5 Ink Pens, Paper (30 sheets), Parchment (9 sheets), 8 GP; or (B) 50 GP</p>
+			<p class="indent">House Sivis keeps the world talking. Your family prefers quiet influence to fame, shaping events from behind the scenes.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 31</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_SCRIBING" /></div>
+		</description>
+		<setters>
+			<set name="short">Intelligence, Wisdom, Charisma, Mark of Scribing Feat, History and Perception Skills, and Calligrapher’s Supplies</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_INT_WIS_CHA" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_SCRIBING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_HISTORY" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CALLIGRAPHERS_SUPPLIES" />
+		</rules>
+	</element>
+
+	<element name="House Tharashk Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_THARASHK_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Constitution, Intelligence, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Finding</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Perception and Survival</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Gaming Set</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Gaming Set (same as above), Climber’s Kit, Fine Clothes, Hunting Trap, Manacles, 2 GP; or (B) 50 GP</p>
+			<p class="indent">House Tharashk is young and short on luxuries, but long on grit. You learned to size up any quarry, find its weakness, and win.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 32</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_FINDING" /></div>
+		</description>
+		<setters>
+			<set name="short">Constitution, Intelligence, Wisdom, Mark of Finding Feat, Perception and Survival Skills, and One kind of Gaming Set</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_INT_WIS" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_FINDING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Gaming Set (House Tharashk Heir)" supports="Gaming Set" />
+		</rules>
+	</element>
+
+	<element name="House Thuranni Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_THURANNI_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Intelligence, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Shadow</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Performance and Stealth</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Musical Instrument</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Musical Instrument (same as above), Costume, Fine Clothes, 13 GP; or (B) 50 GP</p>
+			<p class="indent">House Thuranni is new and closely watched, with spying at its heart. Even its artists are expected to keep their ears open.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 32</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_SHADOW" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Intelligence, Charisma, Mark of Shadow Feat, Performance and Stealth Skills, and One kind of Musical Instrument</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_INT_CHA" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_SHADOW" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Musical Instrument (House Thuranni Heir)" supports="Musical Instrument" />
+		</rules>
+	</element>
+
+	<element name="House Vadalis Heir" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_HOUSE_VADALIS_HEIR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Constitution, Wisdom, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Mark of Handling</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Animal Handling and Nature</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Herbalism Kit</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Herbalism Kit, Fine Clothes, Net, 29 GP; or (B) 50 GP</p>
+			<p class="indent">You grew up close to family and to nature with House Vadalis. City games of status don’t interest you, though you see through them easily enough.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 33</i></p>
+			<div class="reference"><div element="ID_EFA_FEAT_MARK_OF_HANDLING" /></div>
+		</description>
+		<setters>
+			<set name="short">Constitution, Wisdom, Charisma, Mark of Handling Feat, Animal Handling and Nature Skills, and Herbalism Kit</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_WIS_CHA" />
+			<grant type="Feat" id="ID_EFA_FEAT_MARK_OF_HANDLING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ANIMALHANDLING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_HERBALISM_KIT" />
+		</rules>
+	</element>
+
+	<element name="Inquisitive" type="Background" source="Eberron: Forge of the Artificer" id="ID_EFA_BACKGROUND_INQUISITIVE">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Constitution, Intelligence, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Alert</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Insight and Investigation</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Thieves’ Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Thieves’ Tools, Bullseye Lantern, Crowbar, Oil (10 flasks), Traveler’s Clothes, 10 GP; or (B) 50 GP</p>
+			<p class="indent">Curiosity drives you to solve crimes, find the missing, and expose corruption, whether freelance, for an agency, for a newspaper, or with the police.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 33</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_FEAT_ALERT" /></div>
+		</description>
+		<setters>
+			<set name="short">Constitution, Intelligence, Charisma, Alert Feat, Insight and Investigation Skills, and Thieves’ Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_INT_CHA" />
+			<grant type="Feat" id="ID_WOTC_PHB24_FEAT_ALERT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INVESTIGATION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_THIEVES_TOOLS" />
+		</rules>
+	</element>
+</elements>

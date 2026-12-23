@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Artificer Magic Item Plans</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Plan: Alchemy Jug" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_ALCHEMY_JUG">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Alchemy Jug</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_ALCHEMY_JUG" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Bag of Holding" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_BAG_OF_HOLDING">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Bag of Holding</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_BAG_OF_HOLDING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Cap of Water Breathing" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_CAP_OF_WATER_BREATHING">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Cap of Water Breathing</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_CAP_OF_WATER_BREATHING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Common magic item (not a Potion, Scroll, or cursed)" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_COMMON_MAGIC_ITEM_NOT_A_POTION_SCROLL_OR_CURSED">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make one common magic item (not a Potion, Scroll, or cursed) of your choice. You can learn this plan again for a different item each time.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+	</element>
+
+	<element name="Plan: Goggles of Night" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_GOGGLES_OF_NIGHT">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Goggles of Night</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_GOGGLES_OF_NIGHT" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Manifold Tool" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_MANIFOLD_TOOL">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Manifold Tool</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_EFA_MAGIC_ITEM_MANIFOLD_TOOL" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Repeating Shot" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_REPEATING_SHOT">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Repeating Shot</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_EFA_MAGIC_ITEM_REPEATING_SHOT" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Returning Weapon" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_RETURNING_WEAPON">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Returning Weapon</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_EFA_MAGIC_ITEM_RETURNING_WEAPON" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Rope of Climbing" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_ROPE_OF_CLIMBING">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Rope of Climbing</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_ROPE_OF_CLIMBING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Sending Stones" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_SENDING_STONES">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Sending Stones</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_SENDING_STONES" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Shield, +1" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_SHIELD_1">
+		<supports>EFA Magic Item Plan, EFA Armor Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Shield, +1</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_1" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Wand of Magic Detection" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_WAND_OF_MAGIC_DETECTION">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Wand of Magic Detection</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_MAGIC_DETECTION" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Wand of Secrets" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_WAND_OF_SECRETS">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Wand of Secrets</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_SECRETS" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Wand of the War Mage, +1" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_WAND_OF_THE_WAR_MAGE_1">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Wand of the War Mage, +1</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_THE_WAR_MAGE_1" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Weapon, +1" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_WEAPON_1">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Weapon, +1</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_WEAPON_1" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Wraps of Unarmed Power, +1" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_WRAPS_OF_UNARMED_POWER_1">
+		<supports>EFA Magic Item Plan</supports>
+		<description>
+			<p><b><i>Artificer Level 2+.</i></b> You can use Replicate Magic Item to make <i>Wraps of Unarmed Power, +1</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_WRAPS_OF_UNARMED_POWER_1" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Armor, +1" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_ARMOR_1">
+		<supports>EFA Magic Item Plan, EFA Armor Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Armor, +1</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_1" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Boots of Elvenkind" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_BOOTS_OF_ELVENKIND">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Boots of Elvenkind</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_BOOTS_OF_ELVENKIND" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Boots of the Winding Path" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_BOOTS_OF_THE_WINDING_PATH">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Boots of the Winding Path</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_EFA_MAGIC_ITEM_BOOTS_OF_THE_WINDING_PATH" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Cloak of Elvenkind" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_CLOAK_OF_ELVENKIND">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Cloak of Elvenkind</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_CLOAK_OF_ELVENKIND" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Cloak of the Manta Ray" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_CLOAK_OF_THE_MANTA_RAY">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Cloak of the Manta Ray</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_CLOAK_OF_THE_MANTA_RAY" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Dazzling Weapon" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_DAZZLING_WEAPON">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Dazzling Weapon</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_EFA_MAGIC_ITEM_DAZZLING_WEAPON" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Eyes of Charming" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_EYES_OF_CHARMING">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Eyes of Charming</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_EYES_OF_CHARMING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Eyes of Minute Seeing" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_EYES_OF_MINUTE_SEEING">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Eyes of Minute Seeing</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_EYES_OF_MINUTE_SEEING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Gloves of Thievery" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_GLOVES_OF_THIEVERY">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Gloves of Thievery</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_GLOVES_OF_THIEVERY" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Helm of Awareness" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_HELM_OF_AWARENESS">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Helm of Awareness</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_EFA_MAGIC_ITEM_HELM_OF_AWARENESS" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Lantern of Revealing" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_LANTERN_OF_REVEALING">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Lantern of Revealing</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_LANTERN_OF_REVEALING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Mind Sharpener" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_MIND_SHARPENER">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Mind Sharpener</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_EFA_MAGIC_ITEM_MIND_SHARPENER" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Necklace of Adaptation" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_NECKLACE_OF_ADAPTATION">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Necklace of Adaptation</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_NECKLACE_OF_ADAPTATION" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Pipes of Haunting" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_PIPES_OF_HAUNTING">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Pipes of Haunting</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_PIPES_OF_HAUNTING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Repulsion Shield" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_REPULSION_SHIELD">
+		<supports>EFA Magic Item Plan, EFA Armor Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Repulsion Shield</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_EFA_MAGIC_ITEM_REPULSION_SHIELD" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Ring of Swimming" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_RING_OF_SWIMMING">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Ring of Swimming</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_SWIMMING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Ring of Water Walking" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_RING_OF_WATER_WALKING">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Ring of Water Walking</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_WATER_WALKING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Sentinel Shield" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_SENTINEL_SHIELD">
+		<supports>EFA Magic Item Plan, EFA Armor Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Sentinel Shield</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_SENTINEL_SHIELD" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Spell-Refueling Ring" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_SPELL_REFUELING_RING">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Spell-Refueling Ring</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_EFA_MAGIC_ITEM_SPELL_REFUELING_RING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Wand of Magic Missiles" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_WAND_OF_MAGIC_MISSILES">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Wand of Magic Missiles</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_MAGIC_MISSILES" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Wand of Web" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_WAND_OF_WEB">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Wand of Web</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_WEB" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Weapon of Warning" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_WEAPON_OF_WARNING">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:6]</requirements>
+		<prerequisite>Artificer level 6</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 6+.</i></b> You can use Replicate Magic Item to make <i>Weapon of Warning</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 9</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_WEAPON_OF_WARNING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Armor of Resistance" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_ARMOR_OF_RESISTANCE">
+		<supports>EFA Magic Item Plan, EFA Armor Plan</supports>
+		<requirements>[level:artificer:10]</requirements>
+		<prerequisite>Artificer level 10</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 10+.</i></b> You can use Replicate Magic Item to make <i>Armor of Resistance</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_OF_RESISTANCE_ACID" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Dagger of Venom" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_DAGGER_OF_VENOM">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:10]</requirements>
+		<prerequisite>Artificer level 10</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 10+.</i></b> You can use Replicate Magic Item to make <i>Dagger of Venom</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_DAGGER_OF_VENOM" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Elven Chain" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_ELVEN_CHAIN">
+		<supports>EFA Magic Item Plan, EFA Armor Plan</supports>
+		<requirements>[level:artificer:10]</requirements>
+		<prerequisite>Artificer level 10</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 10+.</i></b> You can use Replicate Magic Item to make <i>Elven Chain</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_ELVEN_CHAIN_SHIRT" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Ring of Feather Falling" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_RING_OF_FEATHER_FALLING">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:10]</requirements>
+		<prerequisite>Artificer level 10</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 10+.</i></b> You can use Replicate Magic Item to make <i>Ring of Feather Falling</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_FEATHER_FALLING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Ring of Jumping" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_RING_OF_JUMPING">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:10]</requirements>
+		<prerequisite>Artificer level 10</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 10+.</i></b> You can use Replicate Magic Item to make <i>Ring of Jumping</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_JUMPING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Ring of Mind Shielding" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_RING_OF_MIND_SHIELDING">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:10]</requirements>
+		<prerequisite>Artificer level 10</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 10+.</i></b> You can use Replicate Magic Item to make <i>Ring of Mind Shielding</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_MIND_SHIELDING" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Shield, +2" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_SHIELD_2">
+		<supports>EFA Magic Item Plan, EFA Armor Plan</supports>
+		<requirements>[level:artificer:10]</requirements>
+		<prerequisite>Artificer level 10</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 10+.</i></b> You can use Replicate Magic Item to make <i>Shield, +2</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_SHIELD_2" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Uncommon Wondrous Item (not cursed)" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_UNCOMMON_WONDROUS_ITEM_NOT_CURSED">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:10]</requirements>
+		<prerequisite>Artificer level 10</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 10+.</i></b> You can use Replicate Magic Item to make one uncommon Wondrous Item (not cursed) of your choice. You can learn this plan again for a different item each time.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+	</element>
+
+	<element name="Plan: Wand of the War Mage, +2" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_WAND_OF_THE_WAR_MAGE_2">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:10]</requirements>
+		<prerequisite>Artificer level 10</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 10+.</i></b> You can use Replicate Magic Item to make <i>Wand of the War Mage, +2</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_WAND_OF_THE_WAR_MAGE_2" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Weapon, +2" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_WEAPON_2">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:10]</requirements>
+		<prerequisite>Artificer level 10</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 10+.</i></b> You can use Replicate Magic Item to make <i>Weapon, +2</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_WEAPON_2" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Wraps of Unarmed Power, +2" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_WRAPS_OF_UNARMED_POWER_2">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:10]</requirements>
+		<prerequisite>Artificer level 10</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 10+.</i></b> You can use Replicate Magic Item to make <i>Wraps of Unarmed Power, +2</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_WRAPS_OF_UNARMED_POWER_2" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Armor, +2" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_ARMOR_2">
+		<supports>EFA Magic Item Plan, EFA Armor Plan</supports>
+		<requirements>[level:artificer:14]</requirements>
+		<prerequisite>Artificer level 14</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 14+.</i></b> You can use Replicate Magic Item to make <i>Armor, +2</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_ARMOR_2" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Arrow-Catching Shield" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_ARROW_CATCHING_SHIELD">
+		<supports>EFA Magic Item Plan, EFA Armor Plan</supports>
+		<requirements>[level:artificer:14]</requirements>
+		<prerequisite>Artificer level 14</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 14+.</i></b> You can use Replicate Magic Item to make <i>Arrow-Catching Shield</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_ARROW_CATCHING_SHIELD" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Flame Tongue" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_FLAME_TONGUE">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:14]</requirements>
+		<prerequisite>Artificer level 14</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 14+.</i></b> You can use Replicate Magic Item to make <i>Flame Tongue</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_FLAME_TONGUE" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Rare Wondrous Item (not cursed)" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_RARE_WONDROUS_ITEM_NOT_CURSED">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:14]</requirements>
+		<prerequisite>Artificer level 14</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 14+.</i></b> You can use Replicate Magic Item to make one rare Wondrous Item (not cursed) of your choice. You can learn this plan again for a different item each time.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+		</description>
+		<sheet display="false" />
+		<setters>
+			<set name="allow duplicate">true</set>
+		</setters>
+	</element>
+
+	<element name="Plan: Ring of Free Action" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_RING_OF_FREE_ACTION">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:14]</requirements>
+		<prerequisite>Artificer level 14</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 14+.</i></b> You can use Replicate Magic Item to make <i>Ring of Free Action</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_FREE_ACTION" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Ring of Protection" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_RING_OF_PROTECTION">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:14]</requirements>
+		<prerequisite>Artificer level 14</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 14+.</i></b> You can use Replicate Magic Item to make <i>Ring of Protection</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_PROTECTION" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Plan: Ring of the Ram" type="Class Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_CLASS_FEATURE_ARTIFICER_PLAN_RING_OF_THE_RAM">
+		<supports>EFA Magic Item Plan</supports>
+		<requirements>[level:artificer:14]</requirements>
+		<prerequisite>Artificer level 14</prerequisite>
+		<description>
+			<p><b><i>Artificer Level 14+.</i></b> You can use Replicate Magic Item to make <i>Ring of the Ram</i>. Requires Attunement.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 10</i></p>
+			<div class="reference"><div element="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_THE_RAM" /></div>
+		</description>
+		<sheet display="false" />
+	</element>
+</elements>

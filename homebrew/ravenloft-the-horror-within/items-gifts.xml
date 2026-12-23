@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Supernatural Gifts</name>
+		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Mark of Beasts" type="Magic Item" source="Ravenloft: The Horror Within" id="ID_RHW_MAGIC_ITEM_MARK_OF_BEASTS">
+		<description>
+			<p>The Darklord picks a kind of Beast tied to them. Beasts of that kind are Friendly to you while you are in the Darklord’s domain. Once per Long Rest, you can also cast <i>Speak with Animals</i>, but only to talk with that kind of Beast.</p>
+			<p class="indent">A Darklord grants this Blessing to someone who accepts it, and can revoke it at any time. <i>Remove Curse</i> also removes it.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 3, p. 200</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Mark of the Dread Lord" type="Magic Item" source="Ravenloft: The Horror Within" id="ID_RHW_MAGIC_ITEM_MARK_OF_THE_DREAD_LORD">
+		<description>
+			<p>Once per Long Rest, you can cast <i>Fear</i> while in the same domain as the Darklord who gave you this Blessing. Shadows veil your face for as long as you have it.</p>
+			<p class="indent">A Darklord grants this Blessing to someone who accepts it, and can revoke it at any time. <i>Remove Curse</i> also removes it.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 3, p. 200</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FEAR" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Mark of Obsession" type="Magic Item" source="Ravenloft: The Horror Within" id="ID_RHW_MAGIC_ITEM_MARK_OF_OBSESSION">
+		<description>
+			<p>Right after a creature you can see within 10 feet damages you, you can take a Reaction to make it roll a DC 14 Wisdom save. On a failure, it is Frightened until your next turn ends. You can do this once per Long Rest.</p>
+			<p class="indent">The Darklord who gave you this Blessing can contact you once every 24 hours, perhaps with a magical message like <i>Sending</i> or a letter that turns up mysteriously.</p>
+			<p class="indent">A Darklord grants this Blessing to someone who accepts it, and can revoke it at any time. <i>Remove Curse</i> also removes it.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 3, p. 200</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SENDING" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Mark of Sacrifice" type="Magic Item" source="Ravenloft: The Horror Within" id="ID_RHW_MAGIC_ITEM_MARK_OF_SACRIFICE">
+		<description>
+			<p>Once per Long Rest, you can cast <i>Protection from Evil and Good</i>.</p>
+			<p class="indent">If you lose this Blessing, the Darklord who gave it learns where you are, and you have Disadvantage on Wisdom saves for 24 hours.</p>
+			<p class="indent">A Darklord grants this Blessing to someone who accepts it, and can revoke it at any time. <i>Remove Curse</i> also removes it.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 3, p. 200</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_EVIL_AND_GOOD" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Charm of the Black Rose" type="Magic Item" source="Ravenloft: The Horror Within" id="ID_RHW_MAGIC_ITEM_CHARM_OF_THE_BLACK_ROSE">
+		<description>
+			<p>Spend this Charm to gain one of these effects, after which it vanishes.</p>
+			<p class="indent"><b><i>Soth’s Regard.</i></b> For 24 hours, you have Advantage on ability checks to influence Lord Soth’s attitude.</p>
+			<p class="indent"><b><i>Whispers.</i></b> You cast <i>Dissonant Whispers</i> as a level 5 spell (save DC 17).</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 2, p. 161</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DISSONANT_WHISPERS" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Blasphemous Charm" type="Magic Item" source="Ravenloft: The Horror Within" id="ID_RHW_MAGIC_ITEM_BLASPHEMOUS_CHARM">
+		<description>
+			<p>You gain this Charm by spending a Long Rest in an Ancient Altar (a Bastion facility). As a Magic action, use it to cast <i>Hunger of Hadar</i> with no Material components. It lasts 7 days or until used, and you can have only one at a time.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 3, p. 208</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_HUNGER_OF_HADAR" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Charm of Electromancy" type="Magic Item" source="Ravenloft: The Horror Within" id="ID_RHW_MAGIC_ITEM_CHARM_OF_ELECTROMANCY">
+		<description>
+			<p>You gain this Charm by spending a Long Rest in a Lightning Generator (a Bastion facility), taking 8d6 Lightning damage as you do. It has 3 charges, and you can spend 1 to cast <i>Telekinesis</i>. It vanishes after 7 days or when its charges run out.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 3, p. 210</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_TELEKINESIS" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Charm of Exorcism" type="Magic Item" source="Ravenloft: The Horror Within" id="ID_RHW_MAGIC_ITEM_CHARM_OF_EXORCISM">
+		<description>
+			<p>You gain this Charm by spending a Long Rest in a Spirit Vault (a Bastion facility), choosing it or the Charm of Malediction. As a Magic action, use it to cast <i>Dispel Evil and Good</i> or <i>Remove Curse</i> with no Material components. It lasts 7 days or until used. Pick Intelligence, Wisdom, or Charisma as its spellcasting ability each time you gain it.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 3, p. 211</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DISPEL_EVIL_AND_GOOD" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_REMOVE_CURSE" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+
+	<element name="Charm of Malediction" type="Magic Item" source="Ravenloft: The Horror Within" id="ID_RHW_MAGIC_ITEM_CHARM_OF_MALEDICTION">
+		<description>
+			<p>You gain this Charm by spending a Long Rest in a Spirit Vault (a Bastion facility), choosing it or the Charm of Exorcism. As a Magic action, use it to cast <i>Bestow Curse</i>, or <i>Hex</i> as a level 3 spell, with no Material components. It lasts 7 days or until used. Pick Intelligence, Wisdom, or Charisma as its spellcasting ability each time you gain it.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 3, p. 211</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_HEX" /></div>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+</elements>

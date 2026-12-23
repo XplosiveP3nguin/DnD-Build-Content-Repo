@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Grave Domain</name>
+		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Grave Domain" type="Archetype" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_CLERIC_GRAVE_DOMAIN">
+		<supports>Cleric Subclass</supports>
+		<description>
+			<p class="flavor">Embody Deific Forces of Death</p>
+			<p>Clerics of the Grave Domain watch over the line between living and dead. They usher lost spirits onward, put Undead to rest, and hold death back only until its proper hour.</p>
+			<div element="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_GRAVE_DOMAIN_SPELLS" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_CIRCLE_OF_MORTALITY" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_PATH_TO_THE_GRAVE" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_SENTINEL_AT_DEATHS_DOOR" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_DIVINE_REAPER" />
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_GRAVE_DOMAIN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_CIRCLE_OF_MORTALITY" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_PATH_TO_THE_GRAVE" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_SENTINEL_AT_DEATHS_DOOR" level="6" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_DIVINE_REAPER" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Grave Domain Spells" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_GRAVE_DOMAIN_SPELLS">
+		<description>
+			<p>These spells are always prepared for you from the listed Cleric level.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Detect Evil and Good, False Life, Gentle Repose, Ray of Enfeeblement, Spare the Dying</i></td></tr><tr><td>5</td><td><i>Revivify, Vampiric Touch</i></td></tr><tr><td>7</td><td><i>Blight, Death Ward</i></td></tr><tr><td>9</td><td><i>Dispel Evil and Good, Raise Dead</i></td></tr></table>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_EVIL_AND_GOOD" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FALSE_LIFE" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAY_OF_ENFEEBLEMENT" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_REVIVIFY" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_VAMPIRIC_TOUCH" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISPEL_EVIL_AND_GOOD" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAISE_DEAD" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Circle of Mortality" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_CIRCLE_OF_MORTALITY">
+		<description>
+			<p><b><i>Pull of Death.</i></b> Once per turn, when your spell or attack roll damages a creature that isn’t at full Hit Points, it takes 1d4 more Necrotic damage (1d6 from Cleric level 11).</p>
+			<p class="indent"><b><i>Return to Life.</i></b> <i>Spare the Dying</i> takes you only a Bonus Action. Also, when a spell or Channel Divinity of yours would roll dice to heal a creature at 0 Hit Points, every die counts as its maximum (2d4 heals 8, for example).</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet alt="Circle of Mortality">
+			<description>Once per turn, a creature missing any HP that you damage with a spell or attack takes 1d{{circle of mortality:die}} extra Necrotic damage. Cast Spare the Dying as a Bonus Action. Healing dice from your spells and Channel Divinity are maximized on creatures at 0 HP. [RHW]</description>
+		</sheet>
+		<rules>
+			<stat name="circle of mortality:die" value="4" bonus="base" />
+			<stat name="circle of mortality:die" value="6" bonus="base" level="11" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Path to the Grave" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_PATH_TO_THE_GRAVE">
+		<description>
+			<p>As a Bonus Action, show your Holy Symbol and spend a use of Channel Divinity to curse a creature you can see within 30 feet until your next turn starts. The cursed creature has Disadvantage on attack rolls and saves.</p>
+			<p class="indent">When you or an ally you can see hits it with an attack roll, you can end the curse at no action cost so that the attack deals extra Necrotic or Radiant damage (you choose) equal to your Cleric level.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet alt="Path to the Grave" action="Bonus Action" usage="Channel Divinity">
+			<description>Curse a creature you can see within 30 ft. until your next turn: Disadvantage on attack rolls and saves. When you or an ally you can see hits it, end the curse to deal {{level:cleric}} extra Necrotic or Radiant damage. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Sentinel at Death’s Door" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_SENTINEL_AT_DEATHS_DOOR">
+		<description>
+			<p>When an attack roll hits you or a Bloodied creature you can see within 60 feet, you can take a Reaction to halve the damage (round down). On a Critical Hit, this also cancels anything the critical would have triggered.</p>
+			<p class="indent">You can do this a number of times equal to your Wisdom modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet alt="Sentinel at Death’s Door" action="Reaction" usage="{{sentinel at deaths door:uses}}/Long Rest">
+			<description>When you or a Bloodied creature you can see within 60 ft. is hit by an attack roll, halve the damage and cancel any Critical Hit effects. [RHW]</description>
+		</sheet>
+		<rules>
+			<stat name="sentinel at deaths door:uses" value="1" bonus="base" />
+			<stat name="sentinel at deaths door:uses" value="wisdom:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Divine Reaper" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_CLERIC_GRAVE_DOMAIN_DIVINE_REAPER">
+		<description>
+			<p><b><i>Enhanced Necromancy.</i></b> When you cast a Necromancy spell of level 5 or lower at a single creature, or any spell from your Grave Domain Spells table, you can spend a use of Channel Divinity to target a second creature in range. Costly or consumed Material components are needed for each target.</p>
+			<p class="indent"><b><i>Keeper of Souls.</i></b> When an enemy within 60 feet dies, you or a creature you can see within 60 feet regains Hit Points equal to twice your Cleric level, provided you aren’t Incapacitated. This recharges on a Short or Long Rest, or you can spend a level 6+ spell slot (no action) to recharge it.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet alt="Divine Reaper">
+			<description>Spend Channel Divinity to have a level 5 or lower Necromancy spell with one target, or a Grave Domain spell, affect a second creature in range. Once per Short or Long Rest (or by spending a level 6+ slot), when an enemy within 60 ft. dies, you or a creature you can see within 60 ft. regains {{keeper of souls:hp}} HP. [RHW]</description>
+		</sheet>
+		<rules>
+			<stat name="keeper of souls:hp" value="level:cleric" />
+			<stat name="keeper of souls:hp" value="level:cleric" />
+		</rules>
+	</element>
+</elements>

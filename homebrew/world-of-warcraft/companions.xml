@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warlock Minions</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Fel Imp" type="Companion" source="World of Warcraft" id="ID_DWOW_COMPANION_FEL_IMP">
+		<description>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 227</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Fiend (Demon)</set>
+			<set name="alignment">Chaotic Evil</set>
+			<set name="ac">13</set>
+			<set name="hp">21 (6d4 + 6)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">6</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">11</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">14</set>
+			<set name="skills">Stealth +5</set>
+			<set name="resistances">Cold</set>
+			<set name="immunities">Fire, Poison</set>
+			<set name="conditionImmunities">Poisoned</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 11</set>
+			<set name="languages">Common, Eredun, Orcish</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_DWOW_COMPANION_TRAIT_FEL_IMP_MAGIC_RESISTANCE</set>
+			<set name="actions">ID_DWOW_COMPANION_ACTION_FEL_IMP_MULTIATTACK,ID_DWOW_COMPANION_ACTION_FEL_IMP_FEL_FIREBOLT</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" bonus="base" />
+			<stat name="companion:hp:max" value="21" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<grant type="Companion Trait" id="ID_DWOW_COMPANION_TRAIT_FEL_IMP_MAGIC_RESISTANCE" />
+		</rules>
+	</element>
+
+	<element name="Magic Resistance" type="Companion Trait" source="World of Warcraft" id="ID_DWOW_COMPANION_TRAIT_FEL_IMP_MAGIC_RESISTANCE">
+		<compendium display="false" />
+		<description>
+			<p>The imp has Advantage on saves against spells and other magical effects.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 227</i></p>
+		</description>
+		<sheet>
+			<description>The imp has Advantage on saves against spells and other magical effects. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="World of Warcraft" id="ID_DWOW_COMPANION_ACTION_FEL_IMP_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The imp makes two Fel Firebolt attacks.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 227</i></p>
+		</description>
+		<sheet>
+			<description>The imp makes two Fel Firebolt attacks. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Fel Firebolt" type="Companion Action" source="World of Warcraft" id="ID_DWOW_COMPANION_ACTION_FEL_IMP_FEL_FIREBOLT">
+		<compendium display="false" />
+		<description>
+			<p><i>Ranged Attack Roll:</i> +4, range 30 ft. <i>Hit:</i> 7 (2d6) Fire damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 227</i></p>
+		</description>
+		<sheet>
+			<description>Ranged Attack Roll: +4, range 30 ft. Hit: 7 (2d6) Fire damage. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Felguard" type="Companion" source="World of Warcraft" id="ID_DWOW_COMPANION_FELGUARD">
+		<description>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 227</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Fiend (Demon)</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">17</set>
+			<set name="hp">60 (8d8 + 24)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">11</set>
+			<set name="skills">Athletics +5</set>
+			<set name="resistances">Cold, Fire, Lightning</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 10</set>
+			<set name="languages">Common, Eredun, Orcish</set>
+			<set name="challenge">4</set>
+			<set name="traits">ID_DWOW_COMPANION_TRAIT_FELGUARD_DEMONIC_RESTORATION,ID_DWOW_COMPANION_TRAIT_FELGUARD_FIENDISH_DEVOTION,ID_DWOW_COMPANION_TRAIT_FELGUARD_PACK_TACTICS</set>
+			<set name="actions">ID_DWOW_COMPANION_ACTION_FELGUARD_MULTIATTACK,ID_DWOW_COMPANION_ACTION_FELGUARD_FEL_BATTLEAXE,ID_DWOW_COMPANION_ACTION_FELGUARD_FEL_JAVELIN</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="17" bonus="base" />
+			<stat name="companion:hp:max" value="60" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<grant type="Companion Trait" id="ID_DWOW_COMPANION_TRAIT_FELGUARD_DEMONIC_RESTORATION" />
+			<grant type="Companion Trait" id="ID_DWOW_COMPANION_TRAIT_FELGUARD_FIENDISH_DEVOTION" />
+			<grant type="Companion Trait" id="ID_DWOW_COMPANION_TRAIT_FELGUARD_PACK_TACTICS" />
+		</rules>
+	</element>
+
+	<element name="Demonic Restoration" type="Companion Trait" source="World of Warcraft" id="ID_DWOW_COMPANION_TRAIT_FELGUARD_DEMONIC_RESTORATION">
+		<compendium display="false" />
+		<description>
+			<p>If the felguard dies outside the Twisting Nether, its body melts into ichor. It returns with all its Hit Points somewhere in the Twisting Nether 2d4 weeks later.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 227</i></p>
+		</description>
+		<sheet>
+			<description>If the felguard dies outside the Twisting Nether, its body melts into ichor. It returns with all its Hit Points somewhere in the Twisting Nether 2d4 weeks later. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Fiendish Devotion" type="Companion Trait" source="World of Warcraft" id="ID_DWOW_COMPANION_TRAIT_FELGUARD_FIENDISH_DEVOTION">
+		<compendium display="false" />
+		<description>
+			<p>The felguard has Advantage on saves against the Charmed and Frightened conditions.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 227</i></p>
+		</description>
+		<sheet>
+			<description>The felguard has Advantage on saves against the Charmed and Frightened conditions. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Pack Tactics" type="Companion Trait" source="World of Warcraft" id="ID_DWOW_COMPANION_TRAIT_FELGUARD_PACK_TACTICS">
+		<compendium display="false" />
+		<description>
+			<p>The felguard has Advantage on an attack roll against a creature if one of its allies that isn’t Incapacitated is within 5 feet of that creature.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 227</i></p>
+		</description>
+		<sheet>
+			<description>The felguard has Advantage on an attack roll against a creature if one of its allies that isn’t Incapacitated is within 5 feet of that creature. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="World of Warcraft" id="ID_DWOW_COMPANION_ACTION_FELGUARD_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The felguard makes two attacks with Fel Battleaxe, Fel Javelin, or one of each.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 227</i></p>
+		</description>
+		<sheet>
+			<description>The felguard makes two attacks with Fel Battleaxe, Fel Javelin, or one of each. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Fel Battleaxe" type="Companion Action" source="World of Warcraft" id="ID_DWOW_COMPANION_ACTION_FELGUARD_FEL_BATTLEAXE">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee Attack Roll:</i> +5, reach 5 ft. <i>Hit:</i> 12 (2d8 + 3) Slashing damage plus 7 (2d6) Fire damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 227</i></p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +5, reach 5 ft. Hit: 12 (2d8 + 3) Slashing damage plus 7 (2d6) Fire damage. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Fel Javelin" type="Companion Action" source="World of Warcraft" id="ID_DWOW_COMPANION_ACTION_FELGUARD_FEL_JAVELIN">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee or Ranged Attack Roll:</i> +5, reach 5 ft. or range 30/120 ft. <i>Hit:</i> 10 (2d6 + 3) Piercing damage plus 7 (2d6) Fire damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 227</i></p>
+		</description>
+		<sheet>
+			<description>Melee or Ranged Attack Roll: +5, reach 5 ft. or range 30/120 ft. Hit: 10 (2d6 + 3) Piercing damage plus 7 (2d6) Fire damage. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Felhunter (Felhound)" type="Companion" source="World of Warcraft" id="ID_DWOW_COMPANION_FELHOUND">
+		<description>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 228</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Fiend (Demon)</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">15</set>
+			<set name="hp">84 (13d8 + 26)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">8</set>
+			<set name="skills">Perception +8</set>
+			<set name="resistances">Cold, Fire, Lightning</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 18</set>
+			<set name="languages">Understands Eredun but can’t speak</set>
+			<set name="challenge">5</set>
+			<set name="traits">ID_DWOW_COMPANION_TRAIT_FELHOUND_DEMONIC_RESTORATION,ID_DWOW_COMPANION_TRAIT_FELHOUND_MAGIC_RESISTANCE,ID_DWOW_COMPANION_TRAIT_FELHOUND_SMELL_MAGIC,ID_DWOW_COMPANION_TRAIT_FELHOUND_DEXTERITY_SAVE</set>
+			<set name="actions">ID_DWOW_COMPANION_ACTION_FELHOUND_MULTIATTACK,ID_DWOW_COMPANION_ACTION_FELHOUND_BITE,ID_DWOW_COMPANION_ACTION_FELHOUND_GRAPPLING_TENTACLES,ID_DWOW_COMPANION_ACTION_FELHOUND_DRINK_MAGIC_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" bonus="base" />
+			<stat name="companion:hp:max" value="84" bonus="base" />
+			<stat name="companion:speed" value="50" bonus="base" />
+			<grant type="Companion Trait" id="ID_DWOW_COMPANION_TRAIT_FELHOUND_DEMONIC_RESTORATION" />
+			<grant type="Companion Trait" id="ID_DWOW_COMPANION_TRAIT_FELHOUND_MAGIC_RESISTANCE" />
+			<grant type="Companion Trait" id="ID_DWOW_COMPANION_TRAIT_FELHOUND_SMELL_MAGIC" />
+			<grant type="Companion Trait" id="ID_DWOW_COMPANION_TRAIT_FELHOUND_DEXTERITY_SAVE" />
+		</rules>
+	</element>
+
+	<element name="Demonic Restoration" type="Companion Trait" source="World of Warcraft" id="ID_DWOW_COMPANION_TRAIT_FELHOUND_DEMONIC_RESTORATION">
+		<compendium display="false" />
+		<description>
+			<p>If the felhound dies outside the Twisting Nether, its body melts into ichor. It returns with all its Hit Points somewhere in the Twisting Nether 2d4 weeks later.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 228</i></p>
+		</description>
+		<sheet>
+			<description>If the felhound dies outside the Twisting Nether, its body melts into ichor. It returns with all its Hit Points somewhere in the Twisting Nether 2d4 weeks later. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Resistance" type="Companion Trait" source="World of Warcraft" id="ID_DWOW_COMPANION_TRAIT_FELHOUND_MAGIC_RESISTANCE">
+		<compendium display="false" />
+		<description>
+			<p>The felhound has Advantage on saves against spells and other magical effects.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 228</i></p>
+		</description>
+		<sheet>
+			<description>The felhound has Advantage on saves against spells and other magical effects. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Smell Magic" type="Companion Trait" source="World of Warcraft" id="ID_DWOW_COMPANION_TRAIT_FELHOUND_SMELL_MAGIC">
+		<compendium display="false" />
+		<description>
+			<p>The felhound senses where magic is within 120 feet. It has Advantage on attack rolls against creatures that cast a spell or took the Magic action since its last turn ended.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 228</i></p>
+		</description>
+		<sheet>
+			<description>The felhound senses where magic is within 120 feet. It has Advantage on attack rolls against creatures that cast a spell or took the Magic action since its last turn ended. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Dexterity Save" type="Companion Trait" source="World of Warcraft" id="ID_DWOW_COMPANION_TRAIT_FELHOUND_DEXTERITY_SAVE">
+		<compendium display="false" />
+		<description>
+			<p>The felhound’s Dexterity save is +6.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 228</i></p>
+		</description>
+		<sheet>
+			<description>The felhound’s Dexterity save is +6. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="World of Warcraft" id="ID_DWOW_COMPANION_ACTION_FELHOUND_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>The felhound makes one Bite attack and one Grappling Tentacles attack.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 228</i></p>
+		</description>
+		<sheet>
+			<description>The felhound makes one Bite attack and one Grappling Tentacles attack. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Bite" type="Companion Action" source="World of Warcraft" id="ID_DWOW_COMPANION_ACTION_FELHOUND_BITE">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 13 (3d6 + 3) Piercing damage, and a Medium or smaller creature falls Prone.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 228</i></p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +6, reach 5 ft. Hit: 13 (3d6 + 3) Piercing damage, and a Medium or smaller creature falls Prone. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Grappling Tentacles" type="Companion Action" source="World of Warcraft" id="ID_DWOW_COMPANION_ACTION_FELHOUND_GRAPPLING_TENTACLES">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 12 (2d8 + 3) Bludgeoning damage, and a Medium or smaller creature is Grappled (escape DC 13) by both tentacles.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 228</i></p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +6, reach 5 ft. Hit: 12 (2d8 + 3) Bludgeoning damage, and a Medium or smaller creature is Grappled (escape DC 13) by both tentacles. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Drink Magic (Bonus Action)" type="Companion Action" source="World of Warcraft" id="ID_DWOW_COMPANION_ACTION_FELHOUND_DRINK_MAGIC_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p><i>Constitution Saving Throw:</i> DC 13, one Medium or smaller creature Grappled by the felhound. <i>Failure:</i> 10 (3d6) Necrotic damage, and the target can’t take the Magic action until the felhound’s next turn starts.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 228</i></p>
+		</description>
+		<sheet>
+			<description>Constitution Saving Throw: DC 13, one Medium or smaller creature Grappled by the felhound. Failure: 10 (3d6) Necrotic damage, and the target can’t take the Magic action until the felhound’s next turn starts. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Voidwalker" type="Companion" source="World of Warcraft" id="ID_DWOW_COMPANION_VOIDWALKER">
+		<requirements>ID_DWOW_CLASS_FEATURE_ELDRITCH_INVOCATION_CALL_OF_THE_VOID</requirements>
+		<description>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 256</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Fiend</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">16</set>
+			<set name="hp">38 (7d8 + 7)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">14</set>
+			<set name="resistances">Poison</set>
+			<set name="immunities">Necrotic</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="senses">Darkvision 120 ft.; Passive Perception 11</set>
+			<set name="languages">Common, Eredun, Orcish</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_DWOW_COMPANION_TRAIT_VOIDWALKER_MAGIC_RESISTANCE,ID_DWOW_COMPANION_TRAIT_VOIDWALKER_THREATENING_PRESENCE</set>
+			<set name="actions">ID_DWOW_COMPANION_ACTION_VOIDWALKER_CONSUMING_SHADOWS</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="16" bonus="base" />
+			<stat name="companion:hp:max" value="38" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<grant type="Companion Trait" id="ID_DWOW_COMPANION_TRAIT_VOIDWALKER_MAGIC_RESISTANCE" />
+			<grant type="Companion Trait" id="ID_DWOW_COMPANION_TRAIT_VOIDWALKER_THREATENING_PRESENCE" />
+		</rules>
+	</element>
+
+	<element name="Magic Resistance" type="Companion Trait" source="World of Warcraft" id="ID_DWOW_COMPANION_TRAIT_VOIDWALKER_MAGIC_RESISTANCE">
+		<compendium display="false" />
+		<description>
+			<p>The voidwalker has Advantage on saves against spells and other magical effects.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 256</i></p>
+		</description>
+		<sheet>
+			<description>The voidwalker has Advantage on saves against spells and other magical effects. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Threatening Presence" type="Companion Trait" source="World of Warcraft" id="ID_DWOW_COMPANION_TRAIT_VOIDWALKER_THREATENING_PRESENCE">
+		<compendium display="false" />
+		<description>
+			<p>An enemy that starts its turn within 5 feet of the voidwalker has Disadvantage on attack rolls against any creature that isn’t a voidwalker.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 256</i></p>
+		</description>
+		<sheet>
+			<description>An enemy that starts its turn within 5 feet of the voidwalker has Disadvantage on attack rolls against any creature that isn’t a voidwalker. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Consuming Shadows" type="Companion Action" source="World of Warcraft" id="ID_DWOW_COMPANION_ACTION_VOIDWALKER_CONSUMING_SHADOWS">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee Attack Roll:</i> +6, reach 5 ft. <i>Hit:</i> 6 (1d4 + 4) Necrotic damage, and the voidwalker regains 3 Hit Points.</p>
+			<p><i>Source: World of Warcraft, Chapter 7, p. 256</i></p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +6, reach 5 ft. Hit: 6 (1d4 + 4) Necrotic damage, and the voidwalker regains 3 Hit Points. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

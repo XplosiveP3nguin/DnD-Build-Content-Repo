@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Evolving Magic Items</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Budding Blossom Rod" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_BUDDING_BLOSSOM_ROD">
+		<description>
+			<p>Living plant stems twine together to form this rod.</p>
+			<p class="indent"><b><i>Budding (Uncommon).</i></b> Colorful leaves and a few buds dress the stems. While holding the rod, you can cast <i>Druidcraft</i>, or <i>Plant Growth</i> (Overgrowth only) once per dawn. You can also take a Magic action to revive nonmagical plants in a 5-foot Cube you can see within 15 feet. They stay lush for 1d4 days, then live or die naturally.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 137)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DRUIDCRAFT" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PLANT_GROWTH" /></div>
+		</description>
+		<setters>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Flowering Blossom Rod" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_FLOWERING_BLOSSOM_ROD">
+		<description>
+			<p>Living plant stems twine together to form this rod.</p>
+			<p class="indent"><b><i>Budding (Uncommon).</i></b> Colorful leaves and a few buds dress the stems. While holding the rod, you can cast <i>Druidcraft</i>, or <i>Plant Growth</i> (Overgrowth only) once per dawn. You can also take a Magic action to revive nonmagical plants in a 5-foot Cube you can see within 15 feet. They stay lush for 1d4 days, then live or die naturally.</p>
+			<p class="indent"><b><i>Flowering (Rare).</i></b> Fragrant flowers bloom at both ends. While holding the rod, you can cast <i>Insect Plague</i> once per dawn using your spell save DC. The insects look like bumblebees.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 137)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DRUIDCRAFT" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PLANT_GROWTH" /></div>
+		</description>
+		<setters>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Somniferous Blossom Rod" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_SOMNIFEROUS_BLOSSOM_ROD">
+		<description>
+			<p>Living plant stems twine together to form this rod.</p>
+			<p class="indent"><b><i>Budding (Uncommon).</i></b> Colorful leaves and a few buds dress the stems. While holding the rod, you can cast <i>Druidcraft</i>, or <i>Plant Growth</i> (Overgrowth only) once per dawn. You can also take a Magic action to revive nonmagical plants in a 5-foot Cube you can see within 15 feet. They stay lush for 1d4 days, then live or die naturally.</p>
+			<p class="indent"><b><i>Flowering (Rare).</i></b> Fragrant flowers bloom at both ends. While holding the rod, you can cast <i>Insect Plague</i> once per dawn using your spell save DC. The insects look like bumblebees.</p>
+			<p class="indent"><b><i>Somniferous (Very Rare).</i></b> Blooms run the rod’s whole length. Once per dawn while holding it, you can take a Magic action to release drowsy pollen in a 30-foot Emanation. Creatures you choose there must succeed on a DC 17 Constitution save or be Unconscious for 1 hour. A creature wakes if it takes damage or if someone within 5 feet spends an action to rouse it. Creatures that don’t sleep or are immune to Exhaustion succeed automatically.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 137)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DRUIDCRAFT" /></div>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_PLANT_GROWTH" /></div>
+		</description>
+		<setters>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Blemished Idol of Good Fortunes" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_BLEMISHED_IDOL_OF_GOOD_FORTUNES">
+		<description>
+			<p>This idol is a seated elephant smiling behind its raised trunk.</p>
+			<p class="indent"><b><i>Blemished (Uncommon).</i></b> The bronze is tarnished and dented. Once per dawn, you can cast <i>Augury</i> from the idol, which speaks the omen aloud.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 138)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_AUGURY" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Tarnished Idol of Good Fortunes" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_TARNISHED_IDOL_OF_GOOD_FORTUNES">
+		<description>
+			<p>This idol is a seated elephant smiling behind its raised trunk.</p>
+			<p class="indent"><b><i>Blemished (Uncommon).</i></b> The bronze is tarnished and dented. Once per dawn, you can cast <i>Augury</i> from the idol, which speaks the omen aloud.</p>
+			<p class="indent"><b><i>Tarnished (Rare).</i></b> The idol is now dusty gold. While attuned, you have a +1 bonus to AC. While holding it, you can take a Magic action to touch a nonmagical trade bar or gemstone and turn it into coins of equal value.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 138)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_AUGURY" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" alt="Idol of Good Fortunes" />
+		</rules>
+	</element>
+
+	<element name="Golden Idol of Good Fortunes" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_GOLDEN_IDOL_OF_GOOD_FORTUNES">
+		<description>
+			<p>This idol is a seated elephant smiling behind its raised trunk.</p>
+			<p class="indent"><b><i>Blemished (Uncommon).</i></b> The bronze is tarnished and dented. Once per dawn, you can cast <i>Augury</i> from the idol, which speaks the omen aloud.</p>
+			<p class="indent"><b><i>Tarnished (Rare).</i></b> The idol is now dusty gold. While attuned, you have a +1 bonus to AC. While holding it, you can take a Magic action to touch a nonmagical trade bar or gemstone and turn it into coins of equal value.</p>
+			<p class="indent"><b><i>Golden (Very Rare).</i></b> The gold gleams, and rubies shine in the elephant’s eyes. Once per dawn while holding it, you can cast <i>Globe of Invulnerability</i>.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 138)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_AUGURY" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" alt="Idol of Good Fortunes" />
+		</rules>
+	</element>
+
+	<element name="Three Keyholes Dagger" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_THREE_KEYHOLES_DAGGER">
+		<description>
+			<p>Gold filigree frames the ornate keyholes on this magic Dagger’s hilt.</p>
+			<p class="indent"><b><i>Three (Uncommon).</i></b> Three keyholes mark the hilt. The weapon has a +1 bonus to attack and damage rolls. When you take the Attack action, you can turn it into a Handaxe or Mace until the start of your next turn. In any form, you can use Strength or Dexterity for its attack and damage rolls (the same one for both).</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 138)</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Dagger">Weapon</set>
+			<set name="weapon">Dagger</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">402</set>
+		</setters>
+	</element>
+
+	<element name="Ten Keyholes Dagger" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_TEN_KEYHOLES_DAGGER">
+		<description>
+			<p>Gold filigree frames the ornate keyholes on this magic Dagger’s hilt.</p>
+			<p class="indent"><b><i>Three (Uncommon).</i></b> Three keyholes mark the hilt. The weapon has a +1 bonus to attack and damage rolls. When you take the Attack action, you can turn it into a Handaxe or Mace until the start of your next turn. In any form, you can use Strength or Dexterity for its attack and damage rolls (the same one for both).</p>
+			<p class="indent"><b><i>Ten (Rare).</i></b> Ten keyholes mark the hilt. The bonus becomes +2, and the weapon can become any Simple Melee weapon.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 138)</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Dagger">Weapon</set>
+			<set name="weapon">Dagger</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+			<set name="cost" currency="gp">4002</set>
+		</setters>
+	</element>
+
+	<element name="Many Keyholes Dagger" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_MANY_KEYHOLES_DAGGER">
+		<description>
+			<p>Gold filigree frames the ornate keyholes on this magic Dagger’s hilt.</p>
+			<p class="indent"><b><i>Three (Uncommon).</i></b> Three keyholes mark the hilt. The weapon has a +1 bonus to attack and damage rolls. When you take the Attack action, you can turn it into a Handaxe or Mace until the start of your next turn. In any form, you can use Strength or Dexterity for its attack and damage rolls (the same one for both).</p>
+			<p class="indent"><b><i>Ten (Rare).</i></b> Ten keyholes mark the hilt. The bonus becomes +2, and the weapon can become any Simple Melee weapon.</p>
+			<p class="indent"><b><i>Many (Very Rare).</i></b> Overlapping keyholes cover the hilt. The bonus becomes +3, and the weapon can also become a Battleaxe, Longsword, Rapier, Scimitar, or Warhammer. Once per dawn when you miss with it, you can reroll the attack and must use the new roll.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 138)</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Dagger">Weapon</set>
+			<set name="weapon">Dagger</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+			<set name="cost" currency="gp">40002</set>
+		</setters>
+	</element>
+
+	<element name="Ominous Staff of Skulls" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_OMINOUS_STAFF_OF_SKULLS">
+		<description>
+			<p>Polished bones carved with runes lock together to form this magic Quarterstaff.</p>
+			<p class="indent"><b><i>Ominous (Uncommon).</i></b> A skull tops the staff. While holding it, you can cast <i>Chill Touch</i> with your spell attack bonus and have Advantage on Charisma (Intimidation) checks. Its eye sockets glow a sickly green, shedding Dim Light for 5 feet.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 139)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CHILL_TOUCH" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Staff">Weapon</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">400</set>
+		</setters>
+	</element>
+
+	<element name="Chattering Staff of Skulls" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_CHATTERING_STAFF_OF_SKULLS">
+		<description>
+			<p>Polished bones carved with runes lock together to form this magic Quarterstaff.</p>
+			<p class="indent"><b><i>Ominous (Uncommon).</i></b> A skull tops the staff. While holding it, you can cast <i>Chill Touch</i> with your spell attack bonus and have Advantage on Charisma (Intimidation) checks. Its eye sockets glow a sickly green, shedding Dim Light for 5 feet.</p>
+			<p class="indent"><b><i>Chattering (Rare).</i></b> Several fused skulls top the staff. When a creature you can see within 30 feet makes an attack roll, you can take a Reaction to impose Disadvantage on it as the skulls glow and clack their teeth.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 139)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CHILL_TOUCH" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Staff">Weapon</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">4000</set>
+		</setters>
+	</element>
+
+	<element name="Pulverizing Staff of Skulls" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_PULVERIZING_STAFF_OF_SKULLS">
+		<description>
+			<p>Polished bones carved with runes lock together to form this magic Quarterstaff.</p>
+			<p class="indent"><b><i>Ominous (Uncommon).</i></b> A skull tops the staff. While holding it, you can cast <i>Chill Touch</i> with your spell attack bonus and have Advantage on Charisma (Intimidation) checks. Its eye sockets glow a sickly green, shedding Dim Light for 5 feet.</p>
+			<p class="indent"><b><i>Chattering (Rare).</i></b> Several fused skulls top the staff. When a creature you can see within 30 feet makes an attack roll, you can take a Reaction to impose Disadvantage on it as the skulls glow and clack their teeth.</p>
+			<p class="indent"><b><i>Pulverizing (Very Rare).</i></b> The staff is now nothing but fused skulls. Once per dawn while holding it, you can take a Magic action to point it at a Humanoid you can see, which makes a DC 17 Constitution save. On a failure, it takes 10d8 Necrotic damage and falls Prone as its bones buckle. On a success, it takes half damage only.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 139)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CHILL_TOUCH" /></div>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Staff">Weapon</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">40000</set>
+		</setters>
+	</element>
+
+	<element name="Barnacled Wave-Swept Weapon" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_BARNACLED_WAVE_SWEPT_WEAPON">
+		<description>
+			<p>Wave etchings cover this weapon’s blade, and sea monsters are stitched into its leather hilt.</p>
+			<p class="indent"><b><i>Barnacled (Uncommon).</i></b> Barnacles cling to the guard and blade. The weapon has a +1 bonus to attack and damage rolls. While holding it, you can take a Magic action to touch up to a gallon of liquid and make it briny.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 139)</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Greatsword, Longsword, Rapier, Scimitar, Shortsword">Weapon</set>
+			<set name="weapon">Greatsword||Longsword||Rapier||Scimitar||Shortsword</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="name-format">Barnacled Wave-Swept {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Aquatic Wave-Swept Weapon" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_AQUATIC_WAVE_SWEPT_WEAPON">
+		<description>
+			<p>Wave etchings cover this weapon’s blade, and sea monsters are stitched into its leather hilt.</p>
+			<p class="indent"><b><i>Barnacled (Uncommon).</i></b> Barnacles cling to the guard and blade. The weapon has a +1 bonus to attack and damage rolls. While holding it, you can take a Magic action to touch up to a gallon of liquid and make it briny.</p>
+			<p class="indent"><b><i>Aquatic (Rare).</i></b> The etched waves glow, shedding Bright Light for 5 feet and Dim Light 5 feet beyond that. The bonus becomes +2. While holding the weapon, you can breathe underwater and have a Swim Speed of 30 feet.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 139)</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Greatsword, Longsword, Rapier, Scimitar, Shortsword">Weapon</set>
+			<set name="weapon">Greatsword||Longsword||Rapier||Scimitar||Shortsword</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">2</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="name-format">Aquatic Wave-Swept {{parent}}</set>
+		</setters>
+		<rules>
+			<stat name="speed:swim" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Ascendant Wave-Swept Weapon" type="Magic Item" source="Arcana Unleashed" id="ID_ARCU_MAGIC_ITEM_ASCENDANT_WAVE_SWEPT_WEAPON">
+		<description>
+			<p>Wave etchings cover this weapon’s blade, and sea monsters are stitched into its leather hilt.</p>
+			<p class="indent"><b><i>Barnacled (Uncommon).</i></b> Barnacles cling to the guard and blade. The weapon has a +1 bonus to attack and damage rolls. While holding it, you can take a Magic action to touch up to a gallon of liquid and make it briny.</p>
+			<p class="indent"><b><i>Aquatic (Rare).</i></b> The etched waves glow, shedding Bright Light for 5 feet and Dim Light 5 feet beyond that. The bonus becomes +2. While holding the weapon, you can breathe underwater and have a Swim Speed of 30 feet.</p>
+			<p class="indent"><b><i>Ascendant (Very Rare).</i></b> Gem chips glitter on the hilt’s sea monsters. The bonus becomes +3. While holding the weapon, you have a Fly Speed of 30 feet, borne along by a salty breeze.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 5 (PDF p. 139)</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Greatsword, Longsword, Rapier, Scimitar, Shortsword">Weapon</set>
+			<set name="weapon">Greatsword||Longsword||Rapier||Scimitar||Shortsword</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="name-format">Ascendant Wave-Swept {{parent}}</set>
+		</setters>
+		<rules>
+			<stat name="speed:swim" value="30" bonus="base" />
+			<stat name="speed:fly" value="30" bonus="base" />
+		</rules>
+	</element>
+</elements>

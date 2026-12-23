@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Pandaren</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Pandaren" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_PANDAREN">
+		<description>
+			<p>Pandaren prize food, craft, and calm. Forbidden weapons under the mogu, they learned to fight bare-handed and won their freedom. Long hidden by mists, they now take sides in the wider world.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Humanoid</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 6–7 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> 3 with the Huojin (Horde) or the Tushui (Alliance), your choice</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_PANDAREN_BOUNCY" />
+			<div element="ID_DWOW_RACIAL_TRAIT_PANDAREN_INNER_PEACE" />
+			<div element="ID_DWOW_RACIAL_TRAIT_PANDAREN_QUAKING_PALM" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 88</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Pandaren)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Pandaren)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Pandaren)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Pandaren)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_PANDAREN_BOUNCY" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_PANDAREN_INNER_PEACE" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_PANDAREN_QUAKING_PALM" />
+		</rules>
+	</element>
+
+	<element name="Bouncy" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_PANDAREN_BOUNCY">
+		<description>
+			<p>You have Resistance to Bludgeoning damage from falling.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 88</i></p>
+		</description>
+		<sheet>
+			<description>You have Resistance to Bludgeoning damage from falling. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Inner Peace" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_PANDAREN_INNER_PEACE">
+		<description>
+			<p>When you spend Hit Point Dice after a Short Rest, you regain 1 more Hit Point per die.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 88</i></p>
+		</description>
+		<sheet>
+			<description>When you spend Hit Point Dice after a Short Rest, you regain 1 more Hit Point per die. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Quaking Palm" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_PANDAREN_QUAKING_PALM">
+		<description>
+			<p>After your melee attack hits a creature on your turn, you can move freely around it: it can’t make Opportunity Attacks against you for the rest of that turn.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 88</i></p>
+		</description>
+		<sheet>
+			<description>After your melee attack hits a creature on your turn, you can move freely around it: it can’t make Opportunity Attacks against you for the rest of that turn. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

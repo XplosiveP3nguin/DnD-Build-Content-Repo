@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Origin Feats</name>
+		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Sharp Eye" type="Feat" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_SHARP_EYE">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p>You can gain Advantage on the ability check of a Search or Study action you take. You can do this a number of times equal to your Proficiency Bonus per Long Rest, and a failed check doesn’t use it up.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 32</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>When you take the Search or Study action, gain Advantage on its ability check. A failed check doesn’t expend the use. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Survivor" type="Feat" source="Ravenloft: The Horror Within" id="ID_RHW_FEAT_SURVIVOR">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Hypervigilance.</i></b> When you roll Initiative and the d20 shows 9 or lower, you can reroll it, but you must keep the new roll.</p>
+			<p class="indent"><b><i>Steel Yourself.</i></b> Once per Long Rest, you can take a Reaction to add your Proficiency Bonus to a failed save against the Charmed or Frightened condition (avoiding or ending it), which might make it succeed.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 32</i></p>
+		</description>
+		<sheet>
+			<description>You can reroll an Initiative d20 of 9 or lower and must use the new roll. Reaction (1/Long Rest): add {{proficiency}} to a failed save to avoid or end Charmed or Frightened. [RHW]</description>
+		</sheet>
+	</element>
+</elements>

@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>General Feats</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Cold Caster" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_COLD_CASTER">
+		<supports>General</supports>
+		<requirements>([character:4])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Cantrip.</i></b> You know <i>Ray of Frost</i>, or another Wizard cantrip if you already did, using the ability raised by this feat.</p>
+			<p class="indent"><b><i>Frostbite.</i></b> Once per turn when you hit a creature with an attack roll and deal Cold damage, it subtracts 1d4 from its next save before the end of your next turn.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 39</i></p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>When you hit with an attack roll and deal Cold damage, the target subtracts 1d4 from its next save before the end of your next turn. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Cold Caster)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<select type="Spell" name="Cantrip (Cold Caster): Ray of Frost, unless known" supports="0,Wizard" default="ID_WOTC_PHB24_SPELL_RAY_OF_FROST" />
+		</rules>
+	</element>
+
+	<element name="Dragonscarred" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_DRAGONSCARRED">
+		<supports>General</supports>
+		<requirements>([character:4],ID_FRHF_FEAT_CULT_OF_THE_DRAGON_INITIATE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Cult of the Dragon Initiate Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Cult of the Dragon Initiate Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Constitution or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Damage Resistance.</i></b> You have Resistance to Acid, Cold, Fire, Lightning, or Poison damage (your choice when you take this feat).</p>
+			<p class="indent"><b><i>Fearsome Power.</i></b> When you damage a creature with the Attack or Magic action on your turn, you can use Dragon’s Terror from Cult of the Dragon Initiate as a Bonus Action that turn.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 39</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>When you damage a creature with the Attack or Magic action on your turn, you can use Dragon’s Terror as a Bonus Action that turn. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Dragonscarred)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<select type="Feat Feature" name="Damage Resistance (Dragonscarred)" supports="ID_FRHF_FEAT_FEATURE_DRAGONSCARRED_ACID|ID_FRHF_FEAT_FEATURE_DRAGONSCARRED_COLD|ID_FRHF_FEAT_FEATURE_DRAGONSCARRED_FIRE|ID_FRHF_FEAT_FEATURE_DRAGONSCARRED_LIGHTNING|ID_FRHF_FEAT_FEATURE_DRAGONSCARRED_POISON" />
+		</rules>
+	</element>
+
+	<element name="Acid" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FEATURE_DRAGONSCARRED_ACID">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Acid damage.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 39</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_ACID" />
+		</rules>
+	</element>
+
+	<element name="Cold" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FEATURE_DRAGONSCARRED_COLD">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Cold damage.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 39</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+		</rules>
+	</element>
+
+	<element name="Fire" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FEATURE_DRAGONSCARRED_FIRE">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Fire damage.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 39</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Lightning" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FEATURE_DRAGONSCARRED_LIGHTNING">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Lightning damage.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 39</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+		</rules>
+	</element>
+
+	<element name="Poison" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FEATURE_DRAGONSCARRED_POISON">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Poison damage.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 39</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Enclave Magic" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_ENCLAVE_MAGIC">
+		<supports>General</supports>
+		<requirements>([character:4],ID_FRHF_FEAT_EMERALD_ENCLAVE_FLEDGLING)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Emerald Enclave Fledgling Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Emerald Enclave Fledgling Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Friend to Animals.</i></b> You have Advantage on ability checks for the Influence action with Beasts.</p>
+			<p class="indent"><b><i>Two Hearts, One Mind.</i></b> <i>Beast Sense</i> is always prepared, using the ability raised by this feat. Once per Long Rest you can cast it without a slot, and that casting needs no Concentration. You can also cast it with suitable slots.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 39</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast Beast Sense without a slot or Concentration. You have Advantage on Influence checks with Beasts. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Enclave Magic)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BEAST_SENSE" />
+		</rules>
+	</element>
+
+	<element name="Fairy Trickster" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FAIRY_TRICKSTER">
+		<supports>General</supports>
+		<requirements>([character:4])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Dexterity or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Faerie Trod Trotter.</i></b> When you Disengage on your turn, Difficult Terrain costs you no extra movement for the rest of it.</p>
+			<p class="indent"><b><i>Flustering Strike.</i></b> When you hit a creature with an attack roll, you can make it roll a Wisdom save (DC 8 + the modifier of the ability raised by this feat + your Proficiency Bonus). On a failure, it has Disadvantage on saves until the end of your next turn. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 39</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>When you hit with an attack roll, the target makes a Wisdom save (DC 8 + PB + the modifier of the ability this feat raised) or has Disadvantage on saves until the end of your next turn. After you Disengage, Difficult Terrain costs no extra movement that turn. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Fairy Trickster)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Genie Magic" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_GENIE_MAGIC">
+		<supports>General</supports>
+		<requirements>([character:4])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Wish Magic.</i></b> Once per Long Rest as a Magic action, you can cast any level 1 Sorcerer spell that takes an action, using the ability raised by this feat. From level 11, it is cast as if with a level 2 slot, and from level 17, a level 3 slot.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 39</i></p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest">
+			<description>Cast any level 1 Sorcerer spell with a casting time of an action, using the ability this feat raised (as a level 2 slot from level 11, or level 3 from level 17). [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Genie Magic)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Harper Teamwork" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_HARPER_TEAMWORK">
+		<supports>General</supports>
+		<requirements>([character:4],ID_FRHF_FEAT_HARPER_AGENT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Harper Agent Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Harper Agent Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Dexterity or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Withering Wordplay.</i></b> When you Help an ally’s attack roll against an enemy, that enemy also has Disadvantage on its first save before the start of your next turn.</p>
+			<p class="indent"><b><i>Inspiring Willpower.</i></b> When you succeed on a save to end the Frightened or Paralyzed condition on yourself, an ally you can see within 30 feet is freed of the same condition.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 39</i></p>
+		</description>
+		<sheet>
+			<description>When you Help an ally’s attack roll, the enemy has Disadvantage on its first save before your next turn. When you save to end Frightened or Paralyzed on yourself, end it on an ally within 30 ft. too. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Harper Teamwork)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Lordly Resolve" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_LORDLY_RESOLVE">
+		<supports>General</supports>
+		<requirements>([character:4],ID_FRHF_FEAT_LORDS_ALLIANCE_AGENT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Lords’ Alliance Agent Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Lords’ Alliance Agent Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Strength or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Standard Bearer.</i></b> Once per Long Rest as a Bonus Action, choose up to three creatures within 60 feet that can see you. Each can immediately take a Reaction to stand up from Prone if its Speed isn’t 0.</p>
+			<p class="indent">You also bolster them for 1 minute, or until you are Incapacitated. A bolstered creature can’t be possessed, Charmed, or Frightened, and if it already is, it has Advantage on new saves against the effect.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 40</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>Up to three creatures within 60 ft. that can see you may use a Reaction to end Prone. For 1 min they can’t be possessed, Charmed, or Frightened (or have Advantage on new saves if already affected). [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Lordly Resolve)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Mythal Touched" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_MYTHAL_TOUCHED">
+		<supports>General</supports>
+		<requirements>([character:4])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Mythal Ward.</i></b> When a spell attack hits you or you fail a save against a spell, you can take a Reaction to roll on the table below. Saves have a DC of 8 + the modifier of the ability raised by this feat + your Proficiency Bonus. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<table><thead><tr><td>1d20</td><td>Effect</td></tr></thead><tr><td>1–2</td><td>You and creatures within 15 feet make a Dexterity save, taking 1d8 Force damage per level of the triggering spell on a failure or half on a success.</td></tr><tr><td>3–7</td><td>You and the spell’s caster share a telepathic link for 1 hour.</td></tr><tr><td>8–10</td><td>As <i>Reverse Gravity</i>, gravity flips for 1 minute in a 15-foot-radius, 60-foot-tall Cylinder centered on you.</td></tr><tr><td>11–13</td><td>You and the caster each make a Constitution save. On a failure, a creature is Stunned until the end of its next turn.</td></tr><tr><td>14–17</td><td>You have +2 AC for 1 minute, which might make a triggering spell attack miss.</td></tr><tr><td>18–19</td><td>Nonmagical flammable objects within 10 feet of the caster that no other creature is wearing or carrying take 1d4 Fire damage and start burning.</td></tr><tr><td>20</td><td>The spell fizzles. Its action, Bonus Action, or Reaction is wasted, but any slot isn’t spent.</td></tr></table>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 40</i></p>
+		</description>
+		<sheet action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>When a spell attack hits you or you fail a save against a spell, roll 1d20 on the Mythal-Touched Magic table (see feat). Save DC 8 + PB + the modifier of the ability this feat raised. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Mythal Touched)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Order’s Resilience" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_ORDERS_RESILIENCE">
+		<supports>General</supports>
+		<requirements>([character:4],ID_FRHF_FEAT_TYRO_OF_THE_GAUNTLET)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Tyro of the Gauntlet Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Tyro of the Gauntlet Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Strength, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Resurge.</i></b> Standing up from Prone costs you only 5 feet of movement.</p>
+			<p class="indent"><b><i>Stronger Together.</i></b> While you are within 5 feet of an ally, you both have Advantage on Strength saves, unless either of you is Incapacitated.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 40</i></p>
+		</description>
+		<sheet>
+			<description>Stand up from Prone with 5 ft. of movement. You and an ally within 5 ft. have Advantage on Strength saves unless either is Incapacitated. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Order’s Resilience)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Purple Dragon Commandant" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_PURPLE_DRAGON_COMMANDANT">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_FRHF_FEAT_PURPLE_DRAGON_ROOK||ID_PROFICIENCY_WEAPON_PROFICIENCY_MARTIAL_WEAPONS))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Purple Dragon Rook Feat or Martial Weapon Proficiency</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Purple Dragon Rook Feat or Martial Weapon Proficiency)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Strength or Dexterity by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Encourage Ally.</i></b> As a Bonus Action, an ally you can see within 30 feet gains Temporary Hit Points equal to 2d6 + the modifier of the ability raised by this feat. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Last Stand.</i></b> You have Advantage on attack rolls while Bloodied.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 40</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>An ally you can see within 30 ft. gains 2d6 + the modifier of the ability this feat raised in Temporary HP. You have Advantage on attack rolls while Bloodied. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Purple Dragon Commandant)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY" />
+		</rules>
+	</element>
+
+	<element name="Spellfire Adept" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_SPELLFIRE_ADEPT">
+		<supports>General</supports>
+		<requirements>([character:4],(ID_FRHF_FEAT_SPELLFIRE_SPARK||ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Spellfire Spark Feat or the Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Spellfire Spark Feat or the Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Fueled Spellfire.</i></b> Once per turn when a spell you cast deals Radiant damage, you can spend up to two Hit Dice, roll them, and add the total to one of the spell’s damage rolls.</p>
+			<p class="indent"><b><i>Searing Spellfire.</i></b> Your Radiant damage ignores Resistance to Radiant damage.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 41</i></p>
+		</description>
+		<sheet usage="1/Turn">
+			<description>When your spell deals Radiant damage, spend up to two Hit Dice and add the total to one damage roll. Your Radiant damage ignores Resistance. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Spellfire Adept)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Street Justice" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_STREET_JUSTICE">
+		<supports>General</supports>
+		<requirements>([character:4])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Strength or Dexterity by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Headlock.</i></b> Your allies have Advantage on attack rolls against creatures you are Grappling.</p>
+			<p class="indent"><b><i>Sturdy Knot.</i></b> When you bind a creature with Chain, Manacles, or Rope, add your Proficiency Bonus to the DC to escape or burst it.</p>
+			<p class="indent"><b><i>Tough Talk.</i></b> A Hostile creature’s attitude doesn’t give you Disadvantage on Charisma (Intimidation) checks to influence it.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 41</i></p>
+		</description>
+		<sheet>
+			<description>Allies have Advantage on attack rolls against creatures you Grapple. Add {{proficiency}} to the DC to escape or burst Chain, Manacles, or Rope you bind with. No Disadvantage on Intimidation against Hostile creatures. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Street Justice)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY" />
+		</rules>
+	</element>
+
+	<element name="Zhentarim Tactics" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_ZHENTARIM_TACTICS">
+		<supports>General</supports>
+		<requirements>([character:4],ID_FRHF_FEAT_ZHENTARIM_RUFFIAN)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Zhentarim Ruffian Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Zhentarim Ruffian Feat)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Dexterity or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Retaliate.</i></b> Right after a creature within 5 feet hits you with a melee attack, you can make an Opportunity Attack against it.</p>
+			<p class="indent"><b><i>Versatile Merc.</i></b> After each Long Rest, choose a skill you’re proficient in. You have Expertise in it until your next Long Rest.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 41</i></p>
+		</description>
+		<sheet>
+			<description>When a creature within 5 ft. hits you with a melee attack, you can make an Opportunity Attack against it. After a Long Rest, change this feat’s Expertise. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Zhentarim Tactics)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CHARISMA" />
+			<select type="Proficiency" name="Expertise (Versatile Merc)" supports="Skill Expertise" />
+		</rules>
+	</element>
+</elements>

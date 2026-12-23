@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Epic Boon Feats</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Boon of Siberys" type="Feat" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_BOON_OF_SIBERYS">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Eberron Campaign</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Eberron Campaign)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Aberrant Magic.</i></b> Choose a Sorcerer spell of level 8 or lower, or a spell from the table. It is always prepared. You can cast it once per Short or Long Rest without a slot or components, or with suitable slots (choose Intelligence, Wisdom, or Charisma as the spellcasting ability).</p>
+			<table><thead><tr><td>Spell</td><td>Suggested Dragonmark</td></tr></thead><tr><td><i>Animal Shapes</i></td><td>Handling</td></tr><tr><td><i>Control Weather</i></td><td>Storm</td></tr><tr><td><i>Demiplane</i></td><td>Making</td></tr><tr><td><i>Heroes’ Feast</i></td><td>Hospitality</td></tr><tr><td><i>Maze</i></td><td>Warding</td></tr><tr><td><i>Mind Blank</i></td><td>Sentinel</td></tr><tr><td><i>Plane Shift</i></td><td>Passage</td></tr><tr><td><i>Project Image</i></td><td>Shadow</td></tr><tr><td><i>Regenerate</i></td><td>Healing</td></tr><tr><td><i>Symbol</i></td><td>Scribing</td></tr><tr><td><i>Teleport</i></td><td>Finding</td></tr><tr><td><i>True Seeing</i></td><td>Detection</td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 45</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Cast this feat’s spell once per Short or Long Rest without a slot or components. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Siberys)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+			<select type="Feat Feature" name="Spell Source (Boon of Siberys)" supports="ID_EFA_FEAT_FEATURE_BOON_OF_SIBERYS_SORCERER|ID_EFA_FEAT_FEATURE_BOON_OF_SIBERYS_DRAGONMARK" />
+			<select type="Feat Feature" name="Spellcasting Ability (Boon of Siberys)" supports="ID_EFA_FEAT_FEATURE_BOON_OF_SIBERYS_INTELLIGENCE|ID_EFA_FEAT_FEATURE_BOON_OF_SIBERYS_WISDOM|ID_EFA_FEAT_FEATURE_BOON_OF_SIBERYS_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Sorcerer Spell" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_BOON_OF_SIBERYS_SORCERER">
+		<compendium display="false" />
+		<description>
+			<p>Choose a Sorcerer spell of level 8 or lower.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 45</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Sorcerer Spell (Boon of Siberys)" supports="Sorcerer,(0||1||2||3||4||5||6||7||8)" />
+		</rules>
+	</element>
+
+	<element name="Siberys Dragonmark Spell" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_BOON_OF_SIBERYS_DRAGONMARK">
+		<compendium display="false" />
+		<description>
+			<p>Choose a spell from the Siberys Dragonmark Spells table.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 45</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Siberys Dragonmark Spell (Boon of Siberys)" supports="ID_WOTC_PHB24_SPELL_ANIMAL_SHAPES|ID_WOTC_PHB24_SPELL_CONTROL_WEATHER|ID_WOTC_PHB24_SPELL_DEMIPLANE|ID_WOTC_PHB24_SPELL_HEROES_FEAST|ID_WOTC_PHB24_SPELL_MAZE|ID_WOTC_PHB24_SPELL_MIND_BLANK|ID_WOTC_PHB24_SPELL_PLANE_SHIFT|ID_WOTC_PHB24_SPELL_PROJECT_IMAGE|ID_WOTC_PHB24_SPELL_REGENERATE|ID_WOTC_PHB24_SPELL_SYMBOL|ID_WOTC_PHB24_SPELL_TELEPORT|ID_WOTC_PHB24_SPELL_TRUE_SEEING" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_BOON_OF_SIBERYS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 45</i></p>
+		</description>
+		<sheet alt="Boon of Siberys: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_BOON_OF_SIBERYS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 45</i></p>
+		</description>
+		<sheet alt="Boon of Siberys: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_FEAT_FEATURE_BOON_OF_SIBERYS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 45</i></p>
+		</description>
+		<sheet alt="Boon of Siberys: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [EFA]</description>
+		</sheet>
+	</element>
+</elements>

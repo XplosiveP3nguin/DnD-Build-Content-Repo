@@ -1,0 +1,1301 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Bonestorm" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_BONESTORM">
+		<supports>Death Knight, Damaging Spell, Spell Saving Throw, Healing Spell</supports>
+		<description>
+			<p>Bone and gore whirl around you. You regain 4d6 Hit Points, and creatures in a 10-foot Emanation from you make a Constitution save, taking 4d8 Necrotic damage on a failure or half as much on a success.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 14</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">5</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Chains of Ice" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_CHAINS_OF_ICE">
+		<supports>Death Knight, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Icy chains wrap a creature you can see in range, which makes a Dexterity save. On a failure, it takes 1d10 Cold damage and its Speed is halved until its next turn ends. On a success, it only takes half the damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d10 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 14</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Death and Decay" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_DEATH_AND_DECAY">
+		<supports>Death Knight, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Rot spreads through a 20-foot-radius Sphere centered on a spot on the ground you can see in range. Creatures there make a Wisdom save. On a failure, one takes 2d6 Necrotic damage and is cursed until your next turn ends; whenever you damage a cursed target with an attack roll, it takes another 1d6 Necrotic damage. On a success, it only takes half the initial damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 14</i></p>
+		</description>
+		<setters>
+			<set name="keywords">necromancy</set>
+			<set name="level">2</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Death Grip" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_DEATH_GRIP">
+		<supports>Death Knight, Spell Saving Throw</supports>
+		<description>
+			<p>Runic power yanks a foe to you. One creature you can see in range must succeed on a Strength save or be dragged straight to you, ending in the closest free space within 5 feet of you.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 14</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">1</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Frostscythe" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_FROSTSCYTHE">
+		<supports>Death Knight, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Your weapon’s sweep throws out freezing air. Creatures in a 20-foot Cone make a Constitution save. On a failure, one takes 3d8 Cold damage and loses 10 feet of Speed for 1 minute. On a success, it only takes half the damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d8 per slot level above 2.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 14–15</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Leeching Strike" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_LEECHING_STRIKE">
+		<supports>Death Knight, Damaging Spell, Healing Spell</supports>
+		<description>
+			<p>The attack deals its target an extra 3d8 Necrotic damage, and you regain 3d4 Hit Points.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> Per slot level above 3, add 1d8 to the damage and 1d4 to the healing.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 15</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">3</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Bonus Action, right after you hit a target with a Melee weapon or an Unarmed Strike</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Remorseless Winter" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_REMORSELESS_WINTER">
+		<supports>Death Knight, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You leach heat from the air. Creatures you choose in a 30-foot Emanation from you make a Constitution save, taking 6d6 Cold damage on a failure or half as much on a success. Either way, clinging frost cuts a creature’s Speed to 10 feet until the end of its next turn.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d6 per slot level above 3.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 15</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Rune Strike" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_RUNE_STRIKE">
+		<supports>Death Knight, Damaging Spell</supports>
+		<description>
+			<p>The target takes 2d8 more Necrotic damage, or 3d8 if it is a Celestial.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d8 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 15</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Bonus Action, right after you hit a target with a Melee weapon or an Unarmed Strike</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Scourge Strike" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_SCOURGE_STRIKE">
+		<supports>Death Knight, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>The attack deals its target an extra 2d6 Necrotic damage. The target must also succeed on a Constitution save or be Poisoned until the spell ends. It repeats the save at the end of each of its turns, ending the spell on a success.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d6 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 15</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Bonus Action, right after you hit a target with a Melee weapon or an Unarmed Strike</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Vampiric Blood" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_VAMPIRIC_BLOOD">
+		<supports>Death Knight, Healing Spell</supports>
+		<description>
+			<p>Until the spell ends, your Hit Point maximum is 10 higher, and each time you regain Hit Points you regain 1d6 more.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The extra healing goes up by 1d6 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 15</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Chaos Nova" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_CHAOS_NOVA">
+		<supports>Demon Hunter, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Raw chaos bursts from you. Creatures you choose in a 20-foot Emanation take 2d6 Force damage and must succeed on a Wisdom save or be Stunned until your next turn ends.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 19</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Collapsing Star" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_COLLAPSING_STAR">
+		<supports>Demon Hunter, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Void energy implodes in a 20-foot-radius Sphere centered on a point you can see in range. Creatures of your choice in it make a Constitution save, taking 4d12 Force damage on a failure or half as much on a success.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 19</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Consume Soul" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_CONSUME_SOUL">
+		<supports>Demon Hunter, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You siphon the essence of a creature in range, which makes a Constitution save. On a failure, it takes 4d4 Force damage and you gain half that amount as Temporary Hit Points. On a success, it only takes half the damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d4 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 19</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Demon Spikes" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_DEMON_SPIKES">
+		<supports>Demon Hunter, Damaging Spell</supports>
+		<description>
+			<p>Jagged spikes push through your skin. You have a +2 bonus to AC until the spell ends, and any creature within 5 feet that hits you with a melee attack roll takes 10 Piercing damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 19</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">3</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Eye Beam" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_EYE_BEAM">
+		<supports>Demon Hunter, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Fel magic blazes from your eyes. On casting, and with a Magic action on each later turn until the spell ends, you blast a 15-foot Cone. Creatures in it make a Dexterity save, taking 3d6 Force damage on a failure or half as much on a success.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d6 per slot level above 1 (as printed, though this is a level 2 spell).</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 20</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Fel Rush" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_FEL_RUSH">
+		<supports>Demon Hunter, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You streak forward in a blaze of fel fire. Until your turn ends, you have 30 more feet of Speed and your movement provokes no Opportunity Attacks.</p>
+			<p class="indent">Any creature, or object no one is wearing or carrying, that you move within 5 feet of makes a Dexterity save, taking 2d6 Fire damage on a failure or half as much on a success. The fire can hurt each of them just once a turn.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d6 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 20</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Fiery Brand" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_FIERY_BRAND">
+		<supports>Demon Hunter, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You sear a demonic mark onto a creature in range, which makes a Wisdom save. On a failure, it takes 3d10 Fire damage and is cursed, and you have Resistance to all damage it deals while the curse lasts. On a success, it only takes half the damage.</p>
+			<p class="indent">The creature gets a new save as each of its turns ends, and a success ends the spell.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 20</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Infernal Strike" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_INFERNAL_STRIKE">
+		<supports>Demon Hunter, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You leap to a free space within 30 feet without provoking Opportunity Attacks. When you land, creatures in a 10-foot Emanation from you make a Dexterity save. On a failure, one takes 2d6 Fire damage and has Disadvantage on attack rolls against anyone but you until your next turn starts. On a success, it only takes half the damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d6 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 20</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Metamorphosis" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_METAMORPHOSIS">
+		<supports>Demon Hunter</supports>
+		<description>
+			<p>Fel or Void power gives you demonic features and one of these benefits until the spell ends.</p>
+			<p class="indent"><b><i>Devourer.</i></b> When a spell, weapon, or feature of yours deals Force damage, each 1 or 2 on its damage dice counts as a 3.</p>
+			<p class="indent"><b><i>Havoc.</i></b> Your hits with Melee weapon attack rolls deal an extra 1d6 Fire damage.</p>
+			<p class="indent"><b><i>Vengeance.</i></b> You have a +2 bonus to AC, and your current and maximum Hit Points are 5 higher.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 20</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">3</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">one soul fragment, which the spell consumes</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Sigil of Chains" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_SIGIL_OF_CHAINS">
+		<supports>Demon Hunter, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You mark a spot on the ground you can see in range, and a 20-foot-radius Sphere erupts from it. Creatures in the Sphere make a Dexterity save. On a failure, one takes 5d6 Force damage, is pulled up to 10 feet straight toward the sigil, and is Restrained until your next turn ends. On a success, it takes half the damage and loses 10 feet of Speed until your next turn ends.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 20–21</i></p>
+		</description>
+		<setters>
+			<set name="keywords">conjuration</set>
+			<set name="level">5</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Sigil of Flame" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_SIGIL_OF_FLAME">
+		<supports>Demon Hunter, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A burning sigil brands a creature you can see in range, which makes a Constitution save, taking 2d8 Fire damage on a failure or half as much on a success. Whatever the result, the target gives off heat in a 10-foot Emanation until the end of its next turn. When that turn starts, the target and every creature in the Emanation must succeed on a Constitution save or take 1d8 Fire damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> Both damage rolls go up by 1d8 per slot level above 2.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 21</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Soul Reap" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_SOUL_REAP">
+		<supports>Demon Hunter, Damaging Spell, Ranged, Spell Attack</supports>
+		<description>
+			<p>Through a tear in reality, you fling cosmic matter at a creature in range, ignoring Half and Three-Quarters Cover. Make a ranged spell attack, dealing 6d6 Force damage on a hit.</p>
+			<p class="indent">Each time a d6 for this spell shows a 6, you can roll another d6 and add it. You can add at most a number of these dice per casting equal to your spellcasting ability modifier.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d6 per slot level above 3.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 21</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">3</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Throw Glaive" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_THROW_GLAIVE">
+		<supports>Demon Hunter, Damaging Spell, Ranged, Spell Attack</supports>
+		<description>
+			<p>You throw a conjured warglaive at a creature or object in range, making a ranged spell attack. A hit deals 1d8 Slashing plus 1d8 Fire damage, and the glaive bounces to another target you choose within 30 feet of that one. Roll a new attack and new damage for it. A creature can be targeted only once per casting.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The Fire damage goes up by 1d8 per slot level above 1, and the glaive can bounce a number of times equal to the slot’s level.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 21</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Feral Prowl" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_FERAL_PROWL">
+		<supports>Druid</supports>
+		<description>
+			<p>You change shape as if using Wild Shape, without spending a use of it, and are Invisible until the spell ends. It ends early right after you make an attack roll, deal damage, cast a spell, or return to your true form.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 26</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">2</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Innervate" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_INNERVATE">
+		<supports>Druid</supports>
+		<description>
+			<p>A creature you choose in range gains one level 4 spell slot, usable for any spell it has prepared. The slot is lost once spent or when the creature finishes a Long Rest. You also regain one use of Wild Shape.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 26</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">5</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Moonfire" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_MOONFIRE">
+		<supports>Druid, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Moonlight scorches a creature you can see in range, which makes a Dexterity save. On a failure, it takes 2d8 Radiant damage; until the end of its next turn, it sheds Dim Light in a 10-foot radius and gains nothing from being Invisible. It then takes 1d8 more Radiant damage at the end of that turn, and the spell ends. On a success, it only takes half the initial damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> Both damage rolls go up by 1d8 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 26</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Regrowth" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_REGROWTH">
+		<supports>Druid, Healing Spell</supports>
+		<description>
+			<p>A creature you can see in range regains 3d8 Hit Points, then 1d8 more at the start of each of your turns until the spell ends. The spell stops early once it has restored 24 or more Hit Points.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 26</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">3</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Roar of Ursoc" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_ROAR_OF_URSOC">
+		<supports>Druid</supports>
+		<description>
+			<p>You change shape as if using Wild Shape, without spending a use of it. Until your next turn starts, a creature that begins its turn within 5 feet of you has Disadvantage on attack rolls against anyone but you.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 26</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">2</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Starfall" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_STARFALL">
+		<supports>Druid, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Stars rain into a 30-foot-radius, 40-foot-high Cylinder in range. Creatures there make a Dexterity save, taking 7d8 Radiant damage on a failure or half as much on a success.</p>
+			<p class="indent">Until your next turn starts, a creature that ends its turn in the Cylinder or enters it for the first time on a turn takes Radiant damage equal to your Druid level, no more than once per turn.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 26</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pinch of stardust</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Tranquility" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_TRANQUILITY">
+		<supports>Druid, Healing Spell</supports>
+		<description>
+			<p>A 60-foot Emanation of nature’s power surrounds you until the spell ends. Creatures you choose in it have Resistance to Bludgeoning, Piercing, and Slashing damage. As a Bonus Action, you can have each ally in it regain 2d8 + your spellcasting ability modifier Hit Points.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The healing goes up by 1d8 per slot level above 6.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 27</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">6</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Tree of Life" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_TREE_OF_LIFE">
+		<supports>Druid</supports>
+		<description>
+			<p>You turn into a living tree much like a treant, with these benefits.</p>
+			<p class="indent"><b><i>Tree Form.</i></b> You are Large. Your Speed is 10 feet and can’t be lowered, and Difficult Terrain costs you no extra movement.</p>
+			<p class="indent"><b><i>Bark Skin.</i></b> You have a +2 bonus to AC and gain 10 Temporary Hit Points.</p>
+			<p class="indent"><b><i>Condition Immunity.</i></b> You are immune to the Paralyzed and Restrained conditions, and no one can shape-shift you against your will.</p>
+			<p class="indent"><b><i>Source of Life.</i></b> When you heal a creature with a spell cast from a slot, it regains 1d8 more Hit Points on the turn you cast the spell.</p>
+			<p class="indent"><b><i>Spells Enhanced.</i></b> Your Druid spells have +1 to their save DC and Advantage on their attack rolls.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 27</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">8</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Wrath" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_WRATH">
+		<supports>Druid, Damaging Spell, Ranged, Spell Attack</supports>
+		<description>
+			<p>You throw crackling energy at a target in range with a ranged spell attack. A hit deals 1d8 Lightning damage and lowers the target’s Speed by 10 feet until your next turn ends.</p>
+			<p class="indent"><b><i>Cantrip Upgrade.</i></b> The damage becomes 2d8 at level 5, 3d8 at level 11, and 4d8 at level 17.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 27</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Azure Strike" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_AZURE_STRIKE">
+		<supports>Sorcerer, Damaging Spell, Ranged, Spell Attack</supports>
+		<description>
+			<p>You fire icy arcane rays at one or two targets in range that are no more than 30 feet apart, making a ranged spell attack against each. A hit deals 2d6 Force damage and lowers the target’s Speed by 10 feet until its next turn ends.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d6 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 31</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Azure Sweep" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_AZURE_SWEEP">
+		<supports>Sorcerer, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A wave of pure magic rolls out in a 30-foot Emanation. Creatures you choose there make a Constitution save. On a failure, one takes 7d8 Force damage and loses 20 feet of Speed until the spell ends. On a success, it only takes half the damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 31</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">6</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Blistering Scales" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_BLISTERING_SCALES">
+		<supports>Sorcerer, Damaging Spell</supports>
+		<description>
+			<p>A willing creature you can see in range grows five explosive scales and has a +1 bonus to AC until the spell ends. Each time a creature hits it with a melee attack roll, one scale bursts and deals the attacker 1d8 Fire damage. The spell ends early when no scales are left.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The target grows one more scale per slot level above 3.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 31</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">3</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a scale of a Dragon</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Breath of Eons" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_BREATH_OF_EONS">
+		<supports>Sorcerer, Damaging Spell</supports>
+		<description>
+			<p>The bronze dragonflight’s magic gives you these benefits until the spell ends.</p>
+			<p class="indent"><b><i>Temporal Wounds.</i></b> Coming within 5 feet of a creature lets you curse it until your next turn starts. The next damage it takes includes an extra 1d10 Force damage, and that ends the curse. A creature can be cursed this way only once per turn.</p>
+			<p class="indent"><b><i>Wings.</i></b> You grow spectral wings, unless you have wings already. You have a Fly Speed of 60 feet, can hover, and provoke no Opportunity Attacks when you move.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 31</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">4</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Dream Breath" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_DREAM_BREATH">
+		<supports>Sorcerer, Healing Spell</supports>
+		<description>
+			<p>You breathe out green healing magic. Creatures you choose in a 15-foot Cone regain 2d6 Hit Points.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The healing goes up by 2d6 per slot level above 2.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 31</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">2</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Dream Flight" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_DREAM_FLIGHT">
+		<supports>Sorcerer, Healing Spell</supports>
+		<description>
+			<p>The green dragonflight’s magic gives you these benefits until the spell ends.</p>
+			<p class="indent"><b><i>Healing Presence.</i></b> Coming within 5 feet of a creature lets you restore 5d4 Hit Points to it. A creature can be healed this way only once per turn.</p>
+			<p class="indent"><b><i>Wings.</i></b> You grow spectral wings, unless you have wings already. You have a Fly Speed of 60 feet, can hover, and provoke no Opportunity Attacks when you move.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 31–32</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">5</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Ebon Might" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_EBON_MIGHT">
+		<supports>Sorcerer</supports>
+		<description>
+			<p>The black dragonflight’s strength pours from you into creatures of your choice in a 10-foot Emanation. Until your next turn ends, each deals an extra 1d4 Force damage when it hits with an attack roll.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 32</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">1</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Emberstorm" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_EMBERSTORM">
+		<supports>Sorcerer, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Searing embers fill a 20-foot-radius Sphere centered on a point in range. Creatures in it make a Constitution save, taking 6d8 Fire damage on a failure or half as much on a success.</p>
+			<p class="indent">Creatures in the Sphere, and flammable objects there that no one is wearing or carrying, also start burning. This fire deals 1d8 Fire damage at the start of each of their turns in place of the usual burning damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d8 per slot level above 4.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 32</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Emerald Blossom" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_EMERALD_BLOSSOM">
+		<supports>Sorcerer, Healing Spell</supports>
+		<description>
+			<p>A spectral bulb sprouts in a free space on the ground that you can see in range and stays until the spell ends. At the end of each of your turns, allies you choose in a 10-foot Emanation from it regain 5 Hit Points. The bulb disappears once it has restored 20 Hit Points in all.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The bulb’s total goes up by 5 Hit Points per slot level above 3.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 32</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">3</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Eruption" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_ERUPTION">
+		<supports>Sorcerer, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Fire bursts from the ground in a 20-foot-radius Sphere centered on a point in range. Creatures in it make a Dexterity save, taking 3d8 Fire damage on a failure or half as much on a success. The cracked ground is Difficult Terrain until your next turn ends.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d8 per slot level above 2.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 32</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Lay Waste" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_LAY_WASTE">
+		<supports>Sorcerer, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You breathe molten cinders in a Line 120 feet long and 10 feet wide. Creatures in it make a Dexterity save, taking 12d6 Fire damage on a failure or half as much on a success. You then teleport to a free space within 5 feet of the Line’s far end.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 32</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">7</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Living Flame" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_LIVING_FLAME">
+		<supports>Sorcerer, Damaging Spell, Ranged, Spell Attack, Healing Spell</supports>
+		<description>
+			<p>Dancing fire flies at a creature you choose in range, with one of these effects.</p>
+			<p class="indent"><b><i>Healing Flames.</i></b> The target regains 2d6 Hit Points.</p>
+			<p class="indent"><b><i>Searing Flames.</i></b> Make a ranged attack roll against the target. A hit deals 2d8 Fire damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> You can pick more targets, choosing the effect for each: two with a level 3–4 slot, three with 5–6, four with 7–8, and five with 9.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 32–33</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Rescue" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_RESCUE">
+		<supports>Sorcerer</supports>
+		<description>
+			<p>You teleport to a free space you can see in range. One willing creature within 60 feet of where you left teleports too, to a free space within 5 feet of where you arrive.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 33</i></p>
+		</description>
+		<setters>
+			<set name="keywords">conjuration</set>
+			<set name="level">5</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Shattering Star" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_SHATTERING_STAR">
+		<supports>Sorcerer, Damaging Spell, Ranged, Spell Attack</supports>
+		<description>
+			<p>You breathe a bolt of focused power at a creature in range, making a ranged spell attack. A hit deals 10d8 Force damage and leaves the target brittle with frost, with a −2 penalty to AC until your next turn starts.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d8 per slot level above 5.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 33</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">5</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Time Dilation" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_TIME_DILATION">
+		<supports>Sorcerer</supports>
+		<description>
+			<p>The target takes 4d8 less damage. It then loses 1d8 Hit Points at the end of each of its turns, until it has lost a total of 4d8. Roll that total separately from the reduction.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 33</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">4</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Reaction, which you take when you or a creature you can see within 60 feet of you takes damage</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Upheaval" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_UPHEAVAL">
+		<supports>Sorcerer, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Burning rock bursts up in a Cylinder 20 feet in radius and 10 feet tall, from a point on the ground you can see in range. Creatures in it make a Dexterity save. On a failure, one takes 1d12 Bludgeoning plus 3d8 Fire damage and is thrown up to the Cylinder’s top, then falls. On a success, it only takes half the damage. The ground there is Difficult Terrain until your next turn ends.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The Bludgeoning damage goes up by 1d12 per slot level above 4.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 33</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Explosive Trap" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_EXPLOSIVE_TRAP">
+		<supports>Ranger, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You set an Invisible, intangible trap on the ground at a point in range. It goes off the first time a creature comes within 5 feet, ending the spell and filling a 20-foot-radius Sphere with fire. Creatures in the Sphere make a Dexterity save. On a failure, one takes 8d6 Fire damage and is pushed 20 feet straight away from the trap if it is Huge or smaller.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 37</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">5</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Freezing Trap" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_FREEZING_TRAP">
+		<supports>Ranger, Spell Saving Throw</supports>
+		<description>
+			<p>You set an Invisible, intangible trap on the ground at a point in range. The first time a creature comes within 5 feet, the trap bursts with frost, the spell ends, and that creature makes a Constitution save. On a failure, it is Restrained for 1 minute or until it takes any damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 37</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Serpent Sting" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_SERPENT_STING">
+		<supports>Ranger, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>The attack deals its target an extra 4d6 Poison damage, and the target is Poisoned until the spell ends. It makes a Constitution save at the end of each of its turns, taking 2d6 Poison damage on a failure or ending the spell on a success.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 37</i></p>
+		</description>
+		<setters>
+			<set name="keywords">necromancy</set>
+			<set name="level">3</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Bonus Action, right after you hit a creature with a weapon</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Combustion" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_COMBUSTION">
+		<supports>Wizard, Damaging Spell</supports>
+		<description>
+			<p>Fire wreathes you until the spell ends, shedding Bright Light for 20 feet and Dim Light 10 feet beyond. You have Immunity to Fire damage and Advantage on spell attack rolls. At the end of each of your turns, creatures you choose in a 5-foot Emanation from you take 3d8 Fire damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 41</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">6</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Flurry" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_FLURRY">
+		<supports>Wizard, Damaging Spell, Ranged, Spell Attack</supports>
+		<description>
+			<p>You launch three ice shards at one or more targets in range, making a ranged spell attack for each. A hit deals 3d6 Cold damage. If it is a Critical Hit, the target is also Restrained until your next turn ends.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> You launch one more shard per slot level above 3.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 41</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Frost Nova" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_FROST_NOVA">
+		<supports>Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Frost bursts from you in a 15-foot Emanation. Creatures you choose there make a Constitution save. On a failure, one takes 2d6 Cold damage and is Restrained until your next turn ends. On a success, it only takes half the damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d6 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 41</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Mass Polymorph" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_MASS_POLYMORPH">
+		<supports>Wizard, Spell Saving Throw</supports>
+		<description>
+			<p>You try to turn any number of creatures in a 30-foot Emanation from you into the same kind of Beast. Each must succeed on a Wisdom save or change shape until the spell ends. Only Beasts, Giants, Humanoids, and Monstrosities can be affected; anything else succeeds automatically.</p>
+			<p class="indent">Pick any Beast of Challenge Rating 0 (a Goat is a good choice). Its stat block replaces the target’s statistics, except for alignment, personality, creature type, Hit Points, and Hit Point Dice. The target gains Temporary Hit Points equal to the Beast’s Hit Points, and the spell ends for it when those are gone.</p>
+			<p class="indent">A target can do only what its new body allows and can’t speak or cast spells. Its gear melds into the form and can’t be used.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 41</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">9</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a caterpillar cocoon</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 hour</set>
+		</setters>
+	</element>
+
+	<element name="Consecration" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_CONSECRATION">
+		<supports>Paladin, Damaging Spell</supports>
+		<description>
+			<p>You hallow a 15-foot Emanation from you. Creatures you choose that start their turn in it take 1d8 Radiant damage, and it is Difficult Terrain for Fiends and Undead.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 49</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Divine Shield" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_DIVINE_SHIELD">
+		<supports>Paladin</supports>
+		<description>
+			<p>You are immune to all damage, including what triggered this spell, until your next turn starts. Until then, nothing can lower your Speed or move you against your will, and Speed reductions already on you are suspended.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 49</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">4</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Reaction, which you take when you take damage</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Guided Prayer" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_GUIDED_PRAYER">
+		<supports>Paladin, Healing Spell</supports>
+		<description>
+			<p>You regain 8d4 + your spellcasting ability modifier Hit Points, and your next attack roll before your next turn ends has Advantage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 49</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">Reaction, which you take when you become Bloodied or take damage while Bloodied</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Apotheosis" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_APOTHEOSIS">
+		<supports>Cleric</supports>
+		<description>
+			<p>You take on a ghostly angelic form with these benefits.</p>
+			<p class="indent"><b><i>Angelic Wings.</i></b> You have a Fly Speed of 90 feet.</p>
+			<p class="indent"><b><i>Spectral Form.</i></b> You resist Bludgeoning, Piercing, Radiant, and Slashing damage.</p>
+			<p class="indent"><b><i>Holy Empowerment.</i></b> When you cast a spell with a slot that restores Hit Points or deals Radiant damage, it works as if the slot were 2 levels higher (maximum 9).</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 54</i></p>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">9</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Holy Nova" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_HOLY_NOVA">
+		<supports>Cleric, Damaging Spell, Spell Saving Throw, Healing Spell</supports>
+		<description>
+			<p>Holy light explodes from you in a 30-foot Emanation. Creatures you choose there make a Constitution save, taking 5d6 Radiant damage on a failure or half as much on a success. The other creatures there regain 3d6 Hit Points.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage and the healing both go up by 1d6 per slot level above 4.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 54</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">4</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Prayer of Mending" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_PRAYER_OF_MENDING">
+		<supports>Cleric, Healing Spell</supports>
+		<description>
+			<p>You ward one willing creature in range. The next time it takes damage, it regains 1d8 + your spellcasting ability modifier Hit Points, and the ward jumps to another ally you choose within 30 feet of it with the same effect. The spell ends if there is no such ally, or once the ward has healed five times.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The ward can heal one more time per slot level above 3.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 54</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">3</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a pinch of powdered silver</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Psychic Horror" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_PSYCHIC_HORROR">
+		<supports>Cleric, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Visions of the Void swamp the mind of a creature in range, which makes a Wisdom save. On a failure, it takes 2d10 Psychic damage and is Frightened for 1 minute, and while Frightened it is also Stunned until your next turn ends. It repeats the save at the end of each of its turns, ending the effect on a success. If the first save succeeds, it only takes half the damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage goes up by 1d10 per slot level above 4.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 55</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">4</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">not specified in the book</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Shadow Word: Pain" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_SHADOW_WORD_PAIN">
+		<supports>Cleric, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A word of Void power racks a creature in range, which makes a Wisdom save. On a failure, it takes 1d10 + your spellcasting ability modifier Psychic damage and is cursed until the spell ends. On a success, it only takes half the damage.</p>
+			<p class="indent">The cursed target takes 1d10 Psychic damage at the start of each of its turns and repeats the save at the end of each, ending the curse on a success.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The initial damage goes up by 1d10 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 55</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Void Eruption" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_VOID_ERUPTION">
+		<supports>Cleric, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>The Void erupts in a 20-foot-radius Sphere centered on a point in range. Creatures in it make a Constitution save, taking 5d6 Necrotic damage on a failure or half as much on a success. You also take on a Void form with these benefits until the spell ends.</p>
+			<p class="indent"><b><i>Void Bolt.</i></b> As a Bonus Action, make a ranged spell attack against a creature within 60 feet. A hit deals 2d6 + your spellcasting ability modifier Necrotic damage.</p>
+			<p class="indent"><b><i>Void Stealth.</i></b> You are Invisible while in Dim Light or Darkness.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 55</i></p>
+		</description>
+		<setters>
+			<set name="keywords">necromancy</set>
+			<set name="level">5</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Bonus Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Curse of Agony" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_CURSE_OF_AGONY">
+		<supports>Warlock, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>You curse a creature in range with terrible pain. The damage starts at 1d4 Psychic. The target makes a Constitution save now and at the end of each of its turns, taking the current damage either way. On a failure, the die then grows one size (1d4, 1d6, 1d8, 1d10, then 1d12 at most). On a success, the effect ends.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 64</i></p>
+		</description>
+		<setters>
+			<set name="keywords">necromancy</set>
+			<set name="level">2</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Hand of Gul’dan" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_HAND_OF_GULDAN">
+		<supports>Warlock, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>A demonic meteor strikes a point in range. Creatures in a 20-foot-radius Sphere there make a Dexterity save, taking 2d8 Fire plus 2d8 Necrotic damage on a failure or half as much on a success.</p>
+			<p class="indent">Implike spirits then swarm in the Sphere until the spell ends. A creature that enters it or ends its turn there makes a Dexterity save, taking 1d8 Fire plus 1d8 Necrotic damage on a failure or half as much on a success. The spell can affect a creature only once per turn.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 65</i></p>
+		</description>
+		<setters>
+			<set name="keywords">conjuration</set>
+			<set name="level">3</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Rain of Fire" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_RAIN_OF_FIRE">
+		<supports>Warlock, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Hellfire falls in a 20-foot-radius, 40-foot-high Cylinder centered on a point in range. On later turns, you can take a Magic action to move it up to 60 feet.</p>
+			<p class="indent">Creatures in the Cylinder when it appears make a Dexterity save, taking 3d8 Fire damage on a failure or half as much on a success. A creature also saves when the area moves onto it, when it enters the area, or when it ends its turn there, but only once per turn.</p>
+			<p class="indent">Your spell attack rolls against creatures in the Cylinder have Advantage and deal an extra 1d6 Necrotic damage on a hit.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The Fire damage goes up by 1d8 per slot level above 3.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 65</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Arcane Pulse" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_ARCANE_PULSE">
+		<supports>Nightborne, Wizard, Damaging Spell, Spell Saving Throw</supports>
+		<description>
+			<p>Arcane energy pulses through a 10-foot Emanation from you. Creatures you choose there must succeed on a Constitution save or take 1d8 Force damage and lose 10 feet of Speed (minimum 0) until your next turn ends.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">0</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="duration">1 round</set>
+		</setters>
+	</element>
+
+	<element name="Entropic Embrace" type="Spell" source="World of Warcraft" id="ID_DWOW_SPELL_ENTROPIC_EMBRACE">
+		<supports>Void Elf, Warlock, Damaging Spell</supports>
+		<description>
+			<p>Void energy cloaks you in shadow and turns you dark blue or purple, with these benefits until the spell ends.</p>
+			<p class="indent"><b><i>Preternatural Calm.</i></b> You automatically succeed on Constitution saves to keep Concentration.</p>
+			<p class="indent"><b><i>Shadow Shroud.</i></b> Your space is Lightly Obscured.</p>
+			<p class="indent"><b><i>Touch of the Void.</i></b> Once on each of your turns, you can add 1d4 Necrotic damage when you damage a creature, or restore 1d4 more Hit Points when you heal one.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The extra damage or healing goes up by 1d4 per slot level above 1.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 78</i></p>
+		</description>
+		<setters>
+			<set name="keywords">upcasting</set>
+			<set name="level">1</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Reaction, which you take when you make a D20 Test with Advantage or Disadvantage and both dice show the same number</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+</elements>

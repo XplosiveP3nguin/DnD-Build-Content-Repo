@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Human Origin Feats</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Arathi Heritage" type="Feat" source="World of Warcraft" id="ID_DWOW_FEAT_ARATHI_HERITAGE">
+		<supports>Origin</supports>
+		<requirements>ID_WOTC_PHB24_RACE_HUMAN||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>World of Warcraft Campaign, Human Species</prerequisite>
+		<description>
+			<p class="flavor">Origin Feat (Prerequisite: World of Warcraft Campaign, Human Species)</p>
+			<p>You descend from Arathor’s humans and the high elves of Quel’Thalas.</p>
+			<p class="indent"><b><i>Fey Ancestry.</i></b> You have Advantage on saves to avoid or end the Charmed condition.</p>
+			<p class="indent"><b><i>Lethargy Resilience.</i></b> When you fail a save to avoid or end the Unconscious condition, you can succeed instead. You can’t do so again until you finish 1d4 Long Rests.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 85</i></p>
+		</description>
+		<sheet>
+			<description>Advantage on saves to avoid or end the Charmed condition. When you fail a save to avoid or end the Unconscious condition, succeed instead (then not again until you finish 1d4 Long Rests). [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Child of the Sea" type="Feat" source="World of Warcraft" id="ID_DWOW_FEAT_CHILD_OF_THE_SEA">
+		<supports>Origin</supports>
+		<requirements>ID_WOTC_PHB24_RACE_HUMAN||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>World of Warcraft Campaign, Human Species</prerequisite>
+		<description>
+			<p class="flavor">Origin Feat (Prerequisite: World of Warcraft Campaign, Human Species)</p>
+			<p>You come from Kul Tiras.</p>
+			<p class="indent"><b><i>Lasting Breath.</i></b> You can hold your breath for 2 + your Constitution modifier minutes (minimum 1).</p>
+			<p class="indent"><b><i>Ocean Born.</i></b> You have a Swim Speed equal to your Speed.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 85</i></p>
+		</description>
+		<sheet>
+			<description>You can hold your breath for 2 + your Constitution modifier minutes (minimum 1). [DWOW]</description>
+		</sheet>
+		<rules>
+			<stat name="innate speed:swim" value="innate speed" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Will to Survive" type="Feat" source="World of Warcraft" id="ID_DWOW_FEAT_WILL_TO_SURVIVE">
+		<supports>Origin</supports>
+		<requirements>ID_WOTC_PHB24_RACE_HUMAN||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>World of Warcraft Campaign, Human Species</prerequisite>
+		<description>
+			<p class="flavor">Origin Feat (Prerequisite: World of Warcraft Campaign, Human Species)</p>
+			<p>The pride of Stormwind or Stromgarde keeps you fighting. When you are Incapacitated but not Unconscious, you can ignore the Incapacitated condition on your turn. If you do, you gain 1 Exhaustion level.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 85</i></p>
+		</description>
+		<sheet>
+			<description>While Incapacitated but not Unconscious, you can ignore the Incapacitated condition on your turn. If you do, you gain 1 Exhaustion level. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

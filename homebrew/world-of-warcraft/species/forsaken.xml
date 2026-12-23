@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Forsaken</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Forsaken" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_FORSAKEN">
+		<description>
+			<p>Once mindless soldiers of the Scourge, the Forsaken broke free of the Lich King. Most were human in life. Their souls sit loosely in their dead bodies, and the Holy Light hurts them.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Undead</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 4–7 feet tall) or Small (about 2–4 feet tall), chosen when you pick this species</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> 3 with Undercity (Horde)</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_FORSAKEN_DEATHLY_ENDURANCE" />
+			<div element="ID_DWOW_RACIAL_TRAIT_FORSAKEN_EVERLASTING" />
+			<div element="ID_DWOW_RACIAL_TRAIT_FORSAKEN_TOUCH_OF_THE_GRAVE" />
+			<div element="ID_DWOW_RACIAL_TRAIT_FORSAKEN_WILL_OF_THE_FORSAKEN" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 79</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Forsaken)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Racial Trait" name="Size (Forsaken)" supports="ID_INTERNAL_RACIAL_TRAIT_SMALL|ID_INTERNAL_RACIAL_TRAIT_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Forsaken)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_DWOW_LANGUAGE_ORCISH" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Forsaken)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Forsaken)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_FORSAKEN_DEATHLY_ENDURANCE" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_FORSAKEN_EVERLASTING" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_FORSAKEN_TOUCH_OF_THE_GRAVE" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_FORSAKEN_WILL_OF_THE_FORSAKEN" />
+		</rules>
+	</element>
+
+	<element name="Deathly Endurance" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_FORSAKEN_DEATHLY_ENDURANCE">
+		<description>
+			<p>You have Resistance to Necrotic damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 79</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Everlasting" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_FORSAKEN_EVERLASTING">
+		<description>
+			<p>Dehydration, malnutrition, and suffocation don’t give you Exhaustion. Sleep is optional for you, and no magic can force it on you. Four hours of staying motionless but awake count as a Long Rest.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 79</i></p>
+		</description>
+		<sheet>
+			<description>Dehydration, malnutrition, and suffocation don’t give you Exhaustion. Sleep is optional for you, and no magic can force it on you. Four hours of staying motionless but awake count as a Long Rest. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Touch of the Grave" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_FORSAKEN_TOUCH_OF_THE_GRAVE">
+		<description>
+			<p>Once per Long Rest when you damage a creature, you can roll a number of d4s equal to your Proficiency Bonus. The creature takes the total as extra Necrotic damage, and you regain that many Hit Points.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 79</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When you damage a creature, deal an extra {{proficiency}}d4 Necrotic damage and regain that many HP. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Will of the Forsaken" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_FORSAKEN_WILL_OF_THE_FORSAKEN">
+		<description>
+			<p>You have Advantage on saves to avoid or end the Charmed or Frightened condition.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 79</i></p>
+		</description>
+		<sheet>
+			<description>You have Advantage on saves to avoid or end the Charmed or Frightened condition. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

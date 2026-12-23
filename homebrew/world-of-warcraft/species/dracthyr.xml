@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Dracthyr</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Dracthyr" type="Race" source="World of Warcraft" id="ID_DWOW_RACE_DRACTHYR">
+		<description>
+			<p>Neltharion the Earth-Warder made the dracthyr as soldiers by blending dragon essence with mortal adaptability, then sealed them away for ages. Now awake, their fighting groups, called weyrns, choose their own causes.</p>
+			<p class="indent"><b><i>Darkvision.</i></b> You have Darkvision out to 60 feet.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Dragon</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 7 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<p class="indent"><b><i>Starting Renown:</i></b> 3 with the Dark Talons (Horde) or the Obsidian Warders (Alliance) if you join that weyrn, or with the Valdrakken Accord if you join another</p>
+			<div element="ID_DWOW_RACIAL_TRAIT_DRACTHYR_GLIDING_WINGS" />
+			<div element="ID_DWOW_RACIAL_TRAIT_DRACTHYR_NATURAL_WEAPONRY" />
+			<div element="ID_DWOW_RACIAL_TRAIT_DRACTHYR_VISAGE" />
+			<div element="ID_DWOW_RACIAL_TRAIT_DRACTHYR_DRACONIC_FLIGHT" />
+			<p><i>Source: World of Warcraft, Chapter 2, p. 71</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Dracthyr)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<select type="Language" name="Common Tongue (Dracthyr)" supports="ID_LANGUAGE_COMMON|ID_DWOW_LANGUAGE_ORCISH" default="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Dracthyr)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Dracthyr)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_DRACTHYR_GLIDING_WINGS" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_DRACTHYR_NATURAL_WEAPONRY" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_DRACTHYR_VISAGE" />
+			<grant type="Racial Trait" id="ID_DWOW_RACIAL_TRAIT_DRACTHYR_DRACONIC_FLIGHT" />
+		</rules>
+	</element>
+
+	<element name="Gliding Wings" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRACTHYR_GLIDING_WINGS">
+		<description>
+			<p>While you are in your natural form and not Incapacitated, subtract up to 100 feet from a fall when working out its damage, and you can glide up to 2 feet sideways for each foot you drop.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 71</i></p>
+		</description>
+		<sheet>
+			<description>In natural form while not Incapacitated: subtract up to 100 ft. from a fall when calculating damage, and move up to 2 ft. horizontally per 1 ft. you descend. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Natural Weaponry" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRACTHYR_NATURAL_WEAPONRY">
+		<description>
+			<p>While in your natural form, you can take a Bonus Action to Shove a creature with an Unarmed Strike, using your wings or tail.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 71</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>While in your natural form, you can take a Bonus Action to Shove a creature with an Unarmed Strike, using your wings or tail. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Visage" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRACTHYR_VISAGE">
+		<description>
+			<p>As a Magic action, you can shape-shift into your visage, a humanoid form, or back to your natural form. You set the visage’s look (coloring, height, weight, hair, and sex) when you pick this species. Shifting doesn’t change your statistics, clothes, or gear.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 71</i></p>
+		</description>
+		<sheet action="Magic Action">
+			<description>Shape-shift into your humanoid visage or back to your natural form. Statistics, clothes and gear don’t change. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Draconic Flight" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_DRACTHYR_DRACONIC_FLIGHT">
+		<description>
+			<p>From character level 5, once per Long Rest while in your natural form, you can take a Bonus Action to give yourself a Fly Speed equal to your Speed for 10 minutes.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 71</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Long Rest">
+			<description>Available from level 5. [DWOW]</description>
+			<description level="5">In natural form, gain a Fly Speed equal to your Speed for 10 minutes. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

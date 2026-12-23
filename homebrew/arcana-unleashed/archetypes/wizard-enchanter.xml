@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Enchanter</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Enchanter" type="Archetype" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_WIZARD_ENCHANTER">
+		<supports>Wizard Subclass</supports>
+		<description>
+			<p class="flavor">Entrance and Beguile Others</p>
+			<p>Enchanters work on the mind, dulling it or holding it spellbound. Some do so to keep the peace, others to get their way.</p>
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_ENCHANTING_CONVERSATIONALIST" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_ENCHANTMENT_SAVANT" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_HYPNOTIC_PRESENCE" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_SPLIT_ENCHANTMENT" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_INSTINCTIVE_CHARM" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_ALTER_MEMORIES" />
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 21)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_ENCHANTING_CONVERSATIONALIST" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_ENCHANTMENT_SAVANT" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_HYPNOTIC_PRESENCE" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_SPLIT_ENCHANTMENT" level="6" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_INSTINCTIVE_CHARM" level="10" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_ALTER_MEMORIES" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Enchanting Conversationalist" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_ENCHANTING_CONVERSATIONALIST">
+		<description>
+			<p>Choose Deception, Intimidation, or Persuasion. You become proficient in it and add your Intelligence modifier (minimum +1) to checks made with it.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 21)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<stat name="enchanting conversationalist:bonus" value="1" bonus="base" />
+			<stat name="enchanting conversationalist:bonus" value="intelligence:modifier" bonus="base" />
+			<select type="Archetype Feature" name="Skill (Enchanting Conversationalist)" supports="ID_ARCU_ARCHETYPE_FEATURE_ENCHANTING_CONVERSATIONALIST_DECEPTION|ID_ARCU_ARCHETYPE_FEATURE_ENCHANTING_CONVERSATIONALIST_INTIMIDATION|ID_ARCU_ARCHETYPE_FEATURE_ENCHANTING_CONVERSATIONALIST_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Enchantment Savant" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_ENCHANTMENT_SAVANT">
+		<description>
+			<p>Add two Enchantment spells from the Wizard list (level 2 or lower) to your spellbook at no cost. Each time a new level of Wizard spell slot opens up, add one more Enchantment Wizard spell of a level you can cast, also free.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 21)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Enchantment Spell (Enchantment Savant)" supports="$(spellcasting:slots),Enchantment,Wizard" number="2" level="3" spellcasting="Wizard" />
+			<select type="Spell" name="Enchantment Spell (Enchantment Savant)" supports="$(spellcasting:slots),Enchantment,Wizard" level="5" spellcasting="Wizard" />
+			<select type="Spell" name="Enchantment Spell (Enchantment Savant)" supports="$(spellcasting:slots),Enchantment,Wizard" level="7" spellcasting="Wizard" />
+			<select type="Spell" name="Enchantment Spell (Enchantment Savant)" supports="$(spellcasting:slots),Enchantment,Wizard" level="9" spellcasting="Wizard" />
+			<select type="Spell" name="Enchantment Spell (Enchantment Savant)" supports="$(spellcasting:slots),Enchantment,Wizard" level="11" spellcasting="Wizard" />
+			<select type="Spell" name="Enchantment Spell (Enchantment Savant)" supports="$(spellcasting:slots),Enchantment,Wizard" level="13" spellcasting="Wizard" />
+			<select type="Spell" name="Enchantment Spell (Enchantment Savant)" supports="$(spellcasting:slots),Enchantment,Wizard" level="15" spellcasting="Wizard" />
+			<select type="Spell" name="Enchantment Spell (Enchantment Savant)" supports="$(spellcasting:slots),Enchantment,Wizard" level="17" spellcasting="Wizard" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Hypnotic Presence" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_HYPNOTIC_PRESENCE">
+		<description>
+			<p>As a Magic action, choose a creature you can see within 10 feet that can see or hear you. It must succeed on a Wisdom save against your spell save DC or be Charmed for 1 minute, and while Charmed it is Incapacitated with a Speed of 0. The effect ends if it takes damage, moves more than 10 feet from you, or can no longer see or hear you.</p>
+			<p class="indent">You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 21)</i></p>
+		</description>
+		<sheet alt="Hypnotic Presence" action="Magic Action" usage="{{hypnotic presence:uses}}/Long Rest">
+			<description>As a Magic action, choose a creature you can see within 10 feet that can see or hear you. It must succeed on a Wisdom save against your spell save DC or be Charmed for 1 minute, and while Charmed it is Incapacitated with a Speed of 0. The effect ends if it takes damage, moves more than 10 feet from you, or can no longer see or hear you.
+You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest. [ARCU]</description>
+		</sheet>
+		<rules>
+			<stat name="hypnotic presence:uses" value="1" bonus="base" />
+			<stat name="hypnotic presence:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Split Enchantment" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_SPLIT_ENCHANTMENT">
+		<description>
+			<p>When you use a slot on an Enchantment spell that can target an additional creature at higher levels (such as <i>Charm Person</i>), you can treat the spell as one level higher.</p>
+			<p class="indent">You can do this a number of times equal to your Intelligence modifier per Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 21)</i></p>
+		</description>
+		<sheet alt="Split Enchantment" usage="{{split enchantment:uses}}/Long Rest">
+			<description>When you use a slot on an Enchantment spell that can target an additional creature at higher levels (such as Charm Person), you can treat the spell as one level higher.
+You can do this a number of times equal to your Intelligence modifier per Long Rest. [ARCU]</description>
+		</sheet>
+		<rules>
+			<stat name="split enchantment:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Instinctive Charm" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_INSTINCTIVE_CHARM">
+		<description>
+			<p>When a creature you can see within 30 feet hits you with an attack roll, you can take a Reaction to make it roll a Wisdom save against your spell save DC. On a failure, the attack misses you and strikes another creature in the attack’s range (not the attacker), using the same roll. If several are in range, you choose.</p>
+			<p class="indent">This recharges on a Long Rest, or when you cast an Enchantment spell with a slot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 21)</i></p>
+		</description>
+		<sheet alt="Instinctive Charm" action="Reaction" usage="1/Long Rest">
+			<description>When a creature you can see within 30 feet hits you with an attack roll, you can take a Reaction to make it roll a Wisdom save against your spell save DC. On a failure, the attack misses you and strikes another creature in the attack’s range (not the attacker), using the same roll. If several are in range, you choose.
+This recharges on a Long Rest, or when you cast an Enchantment spell with a slot. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Alter Memories" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_ENCHANTER_ALTER_MEMORIES">
+		<description>
+			<p>When you use a slot on an Enchantment spell that inflicts Charmed, choose one target; it never realizes you charmed it.</p>
+			<p class="indent">Once before the spell ends, you can take a Magic action to make that creature roll an Intelligence save against your spell save DC. On a failure, it forgets up to 1 + your Intelligence modifier hours (minimum 1), though no more than the spell’s duration.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 22)</i></p>
+		</description>
+		<sheet alt="Alter Memories">
+			<description>When you use a slot on an Enchantment spell that inflicts Charmed, choose one target; it never realizes you charmed it.
+Once before the spell ends, you can take a Magic action to make that creature roll an Intelligence save against your spell save DC. On a failure, it forgets up to 1 + your Intelligence modifier hours (minimum 1), though no more than the spell’s duration. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Deception" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_ENCHANTING_CONVERSATIONALIST_DECEPTION">
+		<compendium display="false" />
+		<description>
+			<p>You are proficient in Deception and add your Intelligence modifier (minimum +1) to Deception checks.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<stat name="deception:misc" value="enchanting conversationalist:bonus" />
+		</rules>
+	</element>
+
+	<element name="Intimidation" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_ENCHANTING_CONVERSATIONALIST_INTIMIDATION">
+		<compendium display="false" />
+		<description>
+			<p>You are proficient in Intimidation and add your Intelligence modifier (minimum +1) to Intimidation checks.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<stat name="intimidation:misc" value="enchanting conversationalist:bonus" />
+		</rules>
+	</element>
+
+	<element name="Persuasion" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_ENCHANTING_CONVERSATIONALIST_PERSUASION">
+		<compendium display="false" />
+		<description>
+			<p>You are proficient in Persuasion and add your Intelligence modifier (minimum +1) to Persuasion checks.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 21)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<stat name="persuasion:misc" value="enchanting conversationalist:bonus" />
+		</rules>
+	</element>
+</elements>

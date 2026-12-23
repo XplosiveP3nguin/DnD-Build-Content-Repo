@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warrior Maneuvers</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Battle Shout" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MANEUVER_BATTLE_SHOUT">
+		<supports>Maneuver, PHB24 Battle Master</supports>
+		<description>
+			<p>As a Bonus Action, you can spend one Superiority Die to rally allies within 30 feet who can hear you. Each adds the die to its damage roll the next time it hits with a melee attack before your next turn starts.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 67</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="Superiority Die">
+			<description>Allies within 30 ft. who can hear you each add 1d{{combat superiority:dice size}} to the damage of their next melee hit before the start of your next turn. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Demoralizing Shout" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MANEUVER_DEMORALIZING_SHOUT">
+		<supports>Maneuver, PHB24 Battle Master</supports>
+		<description>
+			<p>As a Bonus Action, you can spend one Superiority Die to unnerve enemies within 30 feet who can hear you. Until your next turn ends, each subtracts the die from its damage roll the next time it hits anyone but you with a melee attack.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 67</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="Superiority Die">
+			<description>Enemies within 30 ft. who can hear you each subtract 1d{{combat superiority:dice size}} from the damage of their next melee hit against anyone but you, until the end of your next turn. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Heroic Leap" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MANEUVER_HEROIC_LEAP">
+		<supports>Maneuver, PHB24 Battle Master</supports>
+		<description>
+			<p>As a Bonus Action, you can spend one Superiority Die to jump a number of feet up to your Strength score. Creatures within 5 feet of where you land make a Strength save, taking Bludgeoning damage equal to the die roll on a failure or half as much on a success.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 67</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="Superiority Die">
+			<description>Jump up to {{strength:score}} ft. Creatures within 5 ft. of where you land make a DC {{combat superiority:dc}} Strength save, taking 1d{{combat superiority:dice size}} Bludgeoning damage, or half on a success. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Mortal Strike" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MANEUVER_MORTAL_STRIKE">
+		<supports>Maneuver, PHB24 Battle Master</supports>
+		<description>
+			<p>When an attack roll of yours hits a creature, you can spend one Superiority Die and add it to the damage roll. The target can’t regain Hit Points until your next turn ends.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 67</i></p>
+		</description>
+		<sheet usage="Superiority Die">
+			<description>When you hit with an attack roll, add 1d{{combat superiority:dice size}} to the damage. The target can’t regain HP until the end of your next turn. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Warding Maneuver" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MANEUVER_WARDING_MANEUVER">
+		<supports>Maneuver, PHB24 Battle Master</supports>
+		<description>
+			<p>When an attack roll hits you or a creature you can see within 5 feet, and you are wielding a Melee weapon or a Shield, you can take a Reaction and spend one Superiority Die. Add the die to the target’s AC against that attack. If it still hits, the target resists its damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 67</i></p>
+		</description>
+		<sheet action="Reaction" usage="Superiority Die">
+			<description>While wielding a Melee weapon or Shield, when you or a creature you can see within 5 ft. is hit by an attack roll, add 1d{{combat superiority:dice size}} to the target’s AC against it. If it still hits, the target has Resistance to its damage. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

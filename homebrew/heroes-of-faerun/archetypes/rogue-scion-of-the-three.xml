@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Scion of the Three</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Scion of the Three" type="Archetype" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_ROGUE_SCION_OF_THE_THREE">
+		<supports>Rogue Subclass</supports>
+		<description>
+			<p class="flavor">Become a Gruesome Agent of Malice</p>
+			<p>By devotion or by curse, these Rogues carry the power of the Dead Three: Bane, Bhaal, and Myrkul. Most are found in Baldur’s Gate, where the three once walked as mortals.</p>
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_BLOODTHIRST" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_DREAD_ALLEGIANCE" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_STRIKE_FEAR" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_AURA_OF_MALEVOLENCE" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_DREAD_INCARNATE" />
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 23-24</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_BLOODTHIRST" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_DREAD_ALLEGIANCE" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_STRIKE_FEAR" level="9" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_AURA_OF_MALEVOLENCE" level="13" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_DREAD_INCARNATE" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bloodthirst" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_BLOODTHIRST">
+		<description>
+			<p>When an enemy you can see within 30 feet takes damage and is left Bloodied but not killed outright, you can take a Reaction to teleport to a free space you can see within 5 feet of it and make one melee attack.</p>
+			<p class="indent">You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 23-24</i></p>
+		</description>
+		<sheet alt="Bloodthirst" action="Reaction" usage="{{bloodthirst:uses}}/Long Rest">
+			<description>When an enemy you can see within 30 feet takes damage and is left Bloodied but not killed outright, you can take a Reaction to teleport to a free space you can see within 5 feet of it and make one melee attack.
+You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest. [FRHF]</description>
+		</sheet>
+		<rules>
+			<stat name="bloodthirst:uses" value="1" bonus="base" />
+			<stat name="bloodthirst:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Dread Allegiance" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_DREAD_ALLEGIANCE">
+		<description>
+			<p>Choose Bane, Bhaal, or Myrkul to gain a Resistance and a cantrip that uses Intelligence. You can change your choice after a Long Rest.</p>
+			<table><thead><tr><td>God</td><td>Resistance</td><td>Cantrip</td></tr></thead><tr><td>Bane</td><td>Psychic</td><td><i>Minor Illusion</i></td></tr><tr><td>Bhaal</td><td>Poison</td><td><i>Blade Ward</i></td></tr><tr><td>Myrkul</td><td>Necrotic</td><td><i>Chill Touch</i></td></tr></table>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 23-24</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="God (Dread Allegiance)" supports="ID_FRHF_ARCHETYPE_FEATURE_DREAD_ALLEGIANCE_BANE|ID_FRHF_ARCHETYPE_FEATURE_DREAD_ALLEGIANCE_BHAAL|ID_FRHF_ARCHETYPE_FEATURE_DREAD_ALLEGIANCE_MYRKUL" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Strike Fear" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_STRIKE_FEAR">
+		<description>
+			<p>You gain a new Cunning Strike option.</p>
+			<p class="indent"><b><i>Terrify (Cost: 1d6).</i></b> The target must succeed on a Wisdom save or be Frightened for 1 minute, and you have Advantage on attack rolls against it while it is. It repeats the save at the end of each of its turns, ending the effect on a success.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 23-24</i></p>
+		</description>
+		<sheet alt="Strike Fear" usage="Cunning Strike">
+			<description>Terrify (1d6): the target makes a Wisdom save or is Frightened for 1 min; you have Advantage on attack rolls against it. It repeats the save at the end of each of its turns. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 13: Aura of Malevolence" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_AURA_OF_MALEVOLENCE">
+		<description>
+			<p>When you teleport with Bloodthirst, creatures of your choice within 10 feet of either the space you left or the one you arrive in (you pick which) take damage equal to your Intelligence modifier. The type matches your Dread Allegiance Resistance, and the damage ignores Resistance.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 23-24</i></p>
+		</description>
+		<sheet alt="Aura of Malevolence">
+			<description>When you teleport with Bloodthirst, creatures of your choice within 10 feet of either the space you left or the one you arrive in (you pick which) take damage equal to your Intelligence modifier. The type matches your Dread Allegiance Resistance, and the damage ignores Resistance. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Dread Incarnate" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_DREAD_INCARNATE">
+		<description>
+			<p><b><i>Cutthroat.</i></b> A Short Rest restores one use of Bloodthirst.</p>
+			<p class="indent"><b><i>Murderous Intent.</i></b> 1s and 2s on your Sneak Attack dice count as 3s.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 23-24</i></p>
+		</description>
+		<sheet alt="Dread Incarnate">
+			<description>Cutthroat. A Short Rest restores one use of Bloodthirst.
+Murderous Intent. 1s and 2s on your Sneak Attack dice count as 3s. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Bane" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_DREAD_ALLEGIANCE_BANE">
+		<compendium display="false" />
+		<description>
+			<p>You resist Psychic damage and know <i>Minor Illusion</i>, with Intelligence as the spellcasting ability.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 23</i></p>
+		</description>
+		<sheet alt="Dread Allegiance: Bane">
+			<description>Resistance to Psychic damage; Minor Illusion cantrip (Intelligence). Aura of Malevolence deals Psychic damage. [FRHF]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MINOR_ILLUSION" />
+		</rules>
+	</element>
+
+	<element name="Bhaal" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_DREAD_ALLEGIANCE_BHAAL">
+		<compendium display="false" />
+		<description>
+			<p>You resist Poison damage and know <i>Blade Ward</i>, with Intelligence as the spellcasting ability.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 23</i></p>
+		</description>
+		<sheet alt="Dread Allegiance: Bhaal">
+			<description>Resistance to Poison damage; Blade Ward cantrip (Intelligence). Aura of Malevolence deals Poison damage. [FRHF]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLADE_WARD" />
+		</rules>
+	</element>
+
+	<element name="Myrkul" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_DREAD_ALLEGIANCE_MYRKUL">
+		<compendium display="false" />
+		<description>
+			<p>You resist Necrotic damage and know <i>Chill Touch</i>, with Intelligence as the spellcasting ability.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 23</i></p>
+		</description>
+		<sheet alt="Dread Allegiance: Myrkul">
+			<description>Resistance to Necrotic damage; Chill Touch cantrip (Intelligence). Aura of Malevolence deals Necrotic damage. [FRHF]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHILL_TOUCH" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>College of the Moon</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="College of the Moon" type="Archetype" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_BARD_COLLEGE_OF_THE_MOON">
+		<supports>Bard Subclass</supports>
+		<description>
+			<p class="flavor">Inspire Allies with Primal Tales</p>
+			<p>Druids of the Moonshae Isles taught the first of these Bards to keep the islands’ stories. Fey magic and the power of the moonwells run through their performances.</p>
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_MOONS_INSPIRATION" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_PRIMAL_LORE" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_BLESSING_OF_MOONLIGHT" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_EVENTIDES_SPLENDOR" />
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_MOONS_INSPIRATION" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_PRIMAL_LORE" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_BLESSING_OF_MOONLIGHT" level="6" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_EVENTIDES_SPLENDOR" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Moon’s Inspiration" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_MOONS_INSPIRATION">
+		<description>
+			<p><b><i>Inspired Eclipse.</i></b> When you use a Bonus Action to give out a Bardic Inspiration die, you can also turn Invisible and teleport up to 30 feet to a free space you can see. You stay Invisible until the start of your next turn, or until right after you make an attack roll, deal damage, or cast a spell.</p>
+			<p class="indent"><b><i>Lunar Vitality.</i></b> Once per turn when a spell of yours restores Hit Points to a creature, you can spend a Bardic Inspiration die to add its roll to the healing. That creature’s Speed also rises by 10 feet until the end of its next turn.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet alt="Moon’s Inspiration" usage="Bardic Inspiration">
+			<description>When you give Bardic Inspiration as a Bonus Action, become Invisible (until your next turn, or you attack, deal damage or cast) and teleport 30 ft. Once per turn when your spell heals, spend a die to add 1d{{bardic-inspiration:dice}} healing and +10 ft. Speed until the end of the target’s next turn. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Primal Lore" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_PRIMAL_LORE">
+		<description>
+			<p>You know Druidic and a Druid cantrip, which is a Bard spell for you and doesn’t count toward your cantrips known. You can swap it for another Druid cantrip whenever you gain a Bard level. You are also proficient in Animal Handling, Insight, Medicine, Nature, Perception, or Survival.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Language" id="ID_LANGUAGE_DRUIDIC" />
+			<select type="Spell" name="Druid Cantrip (Primal Lore)" supports="0,Druid" spellcasting="Bard" />
+			<select type="Proficiency" name="Skill Proficiency (Primal Lore)" supports="ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_SURVIVAL" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Blessing of Moonlight" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_BLESSING_OF_MOONLIGHT">
+		<description>
+			<p><i>Moonbeam</i> is always prepared. Once per Long Rest when you cast it, you can make yourself glow for as long as the spell lasts, shedding Dim Light for 5 feet. Whenever a creature then fails its save against that <i>Moonbeam</i>, another creature of your choice that you can see within 60 feet regains 2d4 Hit Points.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet alt="Blessing of Moonlight" usage="1/Long Rest">
+			<description>Moonbeam is always prepared. Once per Long Rest when you cast it, you can make yourself glow for as long as the spell lasts, shedding Dim Light for 5 feet. Whenever a creature then fails its save against that Moonbeam, another creature of your choice that you can see within 60 feet regains 2d4 Hit Points. [FRHF]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MOONBEAM" level="6" spellcasting="Bard" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Eventide’s Splendor" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_THE_MOON_EVENTIDES_SPLENDOR">
+		<description>
+			<p><b><i>Shadow of the New Moon.</i></b> When you use Inspired Eclipse, the creature receiving the die can also turn Invisible until the start of its next turn and immediately take a Reaction to teleport up to 30 feet to a free space it can see.</p>
+			<p class="indent"><b><i>Vibrance of the Full Moon.</i></b> For Lunar Vitality, you can roll 1d6 instead of spending a Bardic Inspiration die.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 16-17</i></p>
+		</description>
+		<sheet alt="Eventide’s Splendor">
+			<description>Shadow of the New Moon. When you use Inspired Eclipse, the creature receiving the die can also turn Invisible until the start of its next turn and immediately take a Reaction to teleport up to 30 feet to a free space it can see.
+Vibrance of the Full Moon. For Lunar Vitality, you can roll 1d6 instead of spending a Bardic Inspiration die. [FRHF]</description>
+		</sheet>
+	</element>
+</elements>

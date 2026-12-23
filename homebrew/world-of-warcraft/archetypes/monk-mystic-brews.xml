@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Warrior of Mystic Brews</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Warrior of Mystic Brews" type="Archetype" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_MONK_WARRIOR_OF_MYSTIC_BREWS">
+		<supports>Monk Subclass</supports>
+		<description>
+			<p class="flavor">Drink Mystic Brews to Overwhelm and Confound Foes</p>
+			<p>These Monks sway and stagger as if drunk, and every stumble hides a block, dodge, or strike. Magical brews of their own making sharpen the act.</p>
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_BONUS_PROFICIENCIES" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_DRUNKEN_TECHNIQUE" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_TIPSY_SWAY" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_MYSTIC_BREW" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_WIZENED_BREWER" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_MASTER_BREWER" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_INTOXICATED_FRENZY" />
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44-45</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_BONUS_PROFICIENCIES" level="3" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_DRUNKEN_TECHNIQUE" level="3" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_TIPSY_SWAY" level="6" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_MYSTIC_BREW" level="6" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_WIZENED_BREWER" level="11" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_MASTER_BREWER" level="17" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_INTOXICATED_FRENZY" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Bonus Proficiencies" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_BONUS_PROFICIENCIES">
+		<description>
+			<p>You are proficient in Performance. If you already were, pick a skill from the Monk’s level 1 list instead. You are also proficient with Brewer’s Supplies.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44-45</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Bonus Proficiencies)" supports="ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_ACROBATICS|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_RELIGION|ID_PROFICIENCY_SKILL_STEALTH" default="ID_PROFICIENCY_SKILL_PERFORMANCE" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_BREWERS_SUPPLIES" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Drunken Technique" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_DRUNKEN_TECHNIQUE">
+		<description>
+			<p>When you spend a Focus Point on Patient Defense, your Speed increases by 10 feet until the turn ends, and you can make one Unarmed Strike right after the Bonus Action.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44-45</i></p>
+		</description>
+		<sheet alt="Drunken Technique">
+			<description>When you spend a Focus Point on Patient Defense, your Speed increases by 10 feet until the turn ends, and you can make one Unarmed Strike right after the Bonus Action. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Tipsy Sway" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_TIPSY_SWAY">
+		<description>
+			<p><b><i>Leap to Your Feet.</i></b> Standing up from Prone costs you only 5 feet of movement.</p>
+			<p class="indent"><b><i>Redirect Attack.</i></b> When an enemy’s melee attack roll misses you, you can take a Reaction and spend 1 Focus Point to make it hit another creature you choose instead. That creature must be one you can see within 5 feet of you, and it can’t be the attacker.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44-45</i></p>
+		</description>
+		<sheet alt="Tipsy Sway">
+			<description>Leap to Your Feet. Standing up from Prone costs you only 5 feet of movement.
+Redirect Attack. When an enemy’s melee attack roll misses you, you can take a Reaction and spend 1 Focus Point to make it hit another creature you choose instead. That creature must be one you can see within 5 feet of you, and it can’t be the attacker. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Mystic Brew" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_MYSTIC_BREW">
+		<description>
+			<p>After a Short or Long Rest while holding Brewer’s Supplies, you can create a pint of one magical beverage: Cinnamon Dragon, Heavenly Spirit, or Refreshing Dip. It appears in a bottle or flask you have with you, or is wasted if you have none, and any left over vanishes when you next finish a Short or Long Rest.</p>
+			<p class="indent"><b><i>Drinking.</i></b> It works only for you, and only if you drink the whole pint, which takes 1 minute. Its benefits last 1 hour or until you drink another magical beverage.</p>
+			<p class="indent"><b><i>Enhancing.</i></b> When you create it, you can spend 1 Focus Point to make the benefits last 8 hours.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44-45</i></p>
+		</description>
+		<sheet alt="Mystic Brew">
+			<description>After a Short or Long Rest with Brewer’s Supplies in hand, create one brew. Drink it over 1 minute; it lasts 1 hour, or 8 hours if you spent 1 Focus Point when creating it. [DWOW]</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Mystic Brew" supports="DWOW Mystic Brew" />
+		</rules>
+	</element>
+
+	<element name="Level 11: Wizened Brewer" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_WIZENED_BREWER">
+		<description>
+			<p>You can also brew Blue Lightning, Drunkard’s Luck, and Stumbling Monk with Mystic Brew.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44-45</i></p>
+		</description>
+		<sheet display="false" />
+	</element>
+
+	<element name="Level 17: Master Brewer" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_MASTER_BREWER">
+		<description>
+			<p>When you use Mystic Brew, you can pick two different options for the same beverage. Drinking it gives you both for the duration.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44-45</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Mystic Brew (Master Brewer)" supports="DWOW Mystic Brew" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Intoxicated Frenzy" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_INTOXICATED_FRENZY">
+		<description>
+			<p>Right after you use Patient Defense, you can move up to your Speed. Each time you come within 5 feet of a creature during this move, you can make an Unarmed Strike against it, but only once per creature per turn. A creature you hit this way must succeed on a Dexterity save or fall Prone.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44-45</i></p>
+		</description>
+		<sheet alt="Intoxicated Frenzy">
+			<description>Right after you use Patient Defense, you can move up to your Speed. Each time you come within 5 feet of a creature during this move, you can make an Unarmed Strike against it, but only once per creature per turn. A creature you hit this way must succeed on a Dexterity save or fall Prone. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Cinnamon Dragon" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_BREW_CINNAMON_DRAGON">
+		<supports>DWOW Mystic Brew</supports>
+		<compendium display="false" />
+		<description>
+			<p>As a Magic action, you can breathe toxic fire in a 30-foot Cone. Creatures in it make a Dexterity save (DC 8 + your Wisdom modifier + your Proficiency Bonus). On a failure, one takes Fire damage equal to four rolls of your Martial Arts die and is Poisoned until its next turn ends. On a success, it only takes half the damage.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44</i></p>
+		</description>
+		<sheet alt="Mystic Brew: Cinnamon Dragon">
+			<description>Magic action: 30-ft. Cone, DC {{monks focus:dc}} Dex save, 4d{{martial arts:dice}} Fire and Poisoned until the end of its next turn, or half damage only. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Heavenly Spirit" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_BREW_HEAVENLY_SPIRIT">
+		<supports>DWOW Mystic Brew</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to two of these damage types, which you choose: Cold, Necrotic, Psychic, and Radiant.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44</i></p>
+		</description>
+		<sheet alt="Mystic Brew: Heavenly Spirit">
+			<description>Resistance to two of Cold, Necrotic, Psychic, and Radiant damage (your choice). [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Refreshing Dip" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_BREW_REFRESHING_DIP">
+		<supports>DWOW Mystic Brew</supports>
+		<compendium display="false" />
+		<description>
+			<p>You have a pool of dice the size of your Martial Arts die, numbering your Wisdom modifier + half your Monk level (round down). When you regain Hit Points, you can spend and roll one die to regain that many more.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44</i></p>
+		</description>
+		<sheet alt="Mystic Brew: Refreshing Dip">
+			<description>Pool of {{refreshing dip:dice}}d{{martial arts:dice}}. When you regain HP, you can spend one die and regain that many more. [DWOW]</description>
+		</sheet>
+		<rules>
+			<stat name="refreshing dip:dice" value="wisdom:modifier" />
+			<stat name="refreshing dip:dice" value="level:monk:half" />
+		</rules>
+	</element>
+
+	<element name="Blue Lightning" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_BREW_BLUE_LIGHTNING">
+		<supports>DWOW Mystic Brew</supports>
+		<compendium display="false" />
+		<requirements>[level:monk:11]</requirements>
+		<prerequisite>Monk level 11</prerequisite>
+		<description>
+			<p>When you take a Reaction for anything but an Opportunity Attack or a spell, you can also make one Unarmed Strike as part of it.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44</i></p>
+		</description>
+		<sheet alt="Mystic Brew: Blue Lightning">
+			<description>When you take a Reaction that isn’t an Opportunity Attack or a spell, make one Unarmed Strike as part of it. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Drunkard’s Luck" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_BREW_DRUNKARDS_LUCK">
+		<supports>DWOW Mystic Brew</supports>
+		<compendium display="false" />
+		<requirements>[level:monk:11]</requirements>
+		<prerequisite>Monk level 11</prerequisite>
+		<description>
+			<p>You gain Heroic Inspiration if you don’t have it. You can also give it to yourself whenever you make an ability check or save without it.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44</i></p>
+		</description>
+		<sheet alt="Mystic Brew: Drunkard’s Luck">
+			<description>Gain Heroic Inspiration. You can give it to yourself again whenever you make an ability check or save without it. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Stumbling Monk" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_BREW_STUMBLING_MONK">
+		<supports>DWOW Mystic Brew</supports>
+		<compendium display="false" />
+		<requirements>[level:monk:11]</requirements>
+		<prerequisite>Monk level 11</prerequisite>
+		<description>
+			<p>When you take a Bonus Action other than Patient Defense, you can use Patient Defense too, right after it.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 44</i></p>
+		</description>
+		<sheet alt="Mystic Brew: Stumbling Monk">
+			<description>Right after a Bonus Action other than Patient Defense, you can also use Patient Defense. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

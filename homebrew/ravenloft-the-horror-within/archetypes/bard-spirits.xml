@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>College of Spirits</name>
+		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="College of Spirits" type="Archetype" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_BARD_COLLEGE_OF_SPIRITS">
+		<supports>Bard Subclass</supports>
+		<description>
+			<p class="flavor">Call Forth Spirits from Beyond the Grave</p>
+			<p>These Bards open a door to the dead and let old legends step through. The spirits that answer are potent allies, but they come with minds of their own.</p>
+			<div element="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_CHANNELER" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_SPIRITS_FROM_BEYOND" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_EMPOWERED_CHANNELING" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_MYSTICAL_CONNECTION" />
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 17-18</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_CHANNELER" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_SPIRITS_FROM_BEYOND" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_EMPOWERED_CHANNELING" level="6" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_MYSTICAL_CONNECTION" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Channeler" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_CHANNELER">
+		<description>
+			<p><b><i>Guiding Whispers.</i></b> You know <i>Guidance</i>, and its range is 60 feet when you cast it.</p>
+			<p class="indent"><b><i>Spiritual Focus.</i></b> You gain a Gaming Set (playing cards) and are proficient with it. Your Bard spells can use that set, an Arcane Focus (crystal or orb), a Candle, or an Ink Pen as their Spellcasting Focus.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 17-18</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_ITEM_TOOL_PLAYING_CARDS_SET" /></div>
+		</description>
+		<sheet alt="Channeler">
+			<description>Your Guidance cantrip has a range of 60 ft. You can use Playing Cards, a crystal or orb, a Candle, or an Ink Pen as your Bard Spellcasting Focus. [RHW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDANCE" spellcasting="Bard" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_GAMING_SET_PROFICIENCY_PLAYING_CARD_SET" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Spirits from Beyond" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_SPIRITS_FROM_BEYOND">
+		<description>
+			<p>When you spend a Bonus Action to give out a Bardic Inspiration die, you can also channel a random spirit: roll that die and look it up on the table. The spirit stays until unleashed, or until your next Short or Long Rest ends.</p>
+			<p class="indent"><b><i>Controlled Channeling.</i></b> Alternatively, spend one use of Bardic Inspiration as a Bonus Action to channel a spirit you pick. Its number can’t be higher than the highest number on your Bardic Inspiration die, so a d8 allows any spirit up to the Shade.</p>
+			<p class="indent"><b><i>Unleashing a Spirit.</i></b> As a Magic action, you release a channeled spirit at a creature you can see within 30 feet. Any save is made against your Bard spell save DC. Each “die roll” in the table is a roll of your Bardic Inspiration die.</p>
+			<table><thead><tr><td>Die</td><td>Spirit and Effect</td></tr></thead><tr><td>1</td><td><b><i>Beloved.</i></b> The target regains Hit Points equal to one die roll + your Charisma modifier.</td></tr><tr><td>2</td><td><b><i>Sharpshooter.</i></b> The target takes Force damage equal to one die roll + your Charisma modifier.</td></tr><tr><td>3</td><td><b><i>Avenger.</i></b> Until your next turn ends, a creature that hits the target with a melee attack roll takes Force damage equal to one die roll.</td></tr><tr><td>4</td><td><b><i>Renegade.</i></b> The target can take an immediate Reaction to teleport to a free space it can see within 30 feet.</td></tr><tr><td>5</td><td><b><i>Fortune Teller.</i></b> Until your next turn starts, the target has Advantage on D20 Tests.</td></tr><tr><td>6</td><td><b><i>Wayfarer.</i></b> The target gains Temporary Hit Points equal to one die roll + your Bard level, and its Speed increases by 10 feet while it has them.</td></tr><tr><td>7</td><td><b><i>Trickster.</i></b> The target makes a Wisdom save. On a failure, it takes Psychic damage equal to two die rolls and is Charmed until your next turn starts. On a success, it takes only half the damage.</td></tr><tr><td>8</td><td><b><i>Shade.</i></b> The target is Invisible until its next turn ends, or until it makes an attack roll, deals damage, or casts a spell. When this ends, creatures in a 5-foot Emanation around it must succeed on a Constitution save or take Necrotic damage equal to two die rolls.</td></tr><tr><td>9</td><td><b><i>Arsonist.</i></b> The target makes a Dexterity save, taking Fire damage equal to four die rolls on a failure or half on a success.</td></tr><tr><td>10</td><td><b><i>Coward.</i></b> The target and creatures of your choice in a 30-foot Emanation around it must succeed on a Wisdom save or be Frightened until your next turn starts. A creature Frightened this way has half Speed (round down) and can take an action or a Bonus Action, but not both.</td></tr><tr><td>11</td><td><b><i>Brute.</i></b> Creatures of your choice in a 30-foot Emanation around the target make a Strength save. On a failure, a creature takes Thunder damage equal to three die rolls and is knocked Prone. On a success, it takes only half the damage.</td></tr><tr><td>12</td><td><b><i>Priest.</i></b> The target regains Hit Points equal to two die rolls, and you end one of these conditions on it: Blinded, Charmed, Deafened, Paralyzed, Poisoned, or Stunned.</td></tr></table>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 17-18</i></p>
+		</description>
+		<sheet alt="Spirits from Beyond" action="Magic Action" usage="Channeled spirit">
+			<description>When you give Bardic Inspiration, roll the die (1d{{bardic-inspiration:dice}}) for a random spirit; or spend a use as a Bonus Action to choose one numbered {{bardic-inspiration:dice}} or lower. Magic action: unleash it on a creature you can see within 30 ft. (save DC {{bard:spellcasting:dc}}). 1: Beloved, regain 1d{{bardic-inspiration:dice}}+{{charisma:modifier}} HP. 2: Sharpshooter, 1d{{bardic-inspiration:dice}}+{{charisma:modifier}} Force. 3: Avenger, melee attackers that hit the target take 1d{{bardic-inspiration:dice}} Force until the end of your next turn. 4: Renegade, target can use its Reaction to teleport 30 ft.. 5: Fortune Teller, Advantage on D20 Tests until your next turn. 6: Wayfarer, 1d{{bardic-inspiration:dice}}+{{level:bard}} Temporary HP and +10 ft. Speed while they last. [RHW]</description>
+			<description level="5">When you give Bardic Inspiration, roll the die (1d{{bardic-inspiration:dice}}) for a random spirit; or spend a use as a Bonus Action to choose one numbered {{bardic-inspiration:dice}} or lower. Magic action: unleash it on a creature you can see within 30 ft. (save DC {{bard:spellcasting:dc}}). 1: Beloved, regain 1d{{bardic-inspiration:dice}}+{{charisma:modifier}} HP. 2: Sharpshooter, 1d{{bardic-inspiration:dice}}+{{charisma:modifier}} Force. 3: Avenger, melee attackers that hit the target take 1d{{bardic-inspiration:dice}} Force until the end of your next turn. 4: Renegade, target can use its Reaction to teleport 30 ft.. 5: Fortune Teller, Advantage on D20 Tests until your next turn. 6: Wayfarer, 1d{{bardic-inspiration:dice}}+{{level:bard}} Temporary HP and +10 ft. Speed while they last. 7: Trickster, Wis save, 2d{{bardic-inspiration:dice}} Psychic and Charmed until your next turn, or half damage only. 8: Shade, Invisible until the end of its next turn or until it attacks, deals damage or casts; then creatures within 5 ft. make a Con save or take 2d{{bardic-inspiration:dice}} Necrotic. [RHW]</description>
+			<description level="10">When you give Bardic Inspiration, roll the die (1d{{bardic-inspiration:dice}}) for a random spirit; or spend a use as a Bonus Action to choose one numbered {{bardic-inspiration:dice}} or lower. Magic action: unleash it on a creature you can see within 30 ft. (save DC {{bard:spellcasting:dc}}). 1: Beloved, regain 1d{{bardic-inspiration:dice}}+{{charisma:modifier}} HP. 2: Sharpshooter, 1d{{bardic-inspiration:dice}}+{{charisma:modifier}} Force. 3: Avenger, melee attackers that hit the target take 1d{{bardic-inspiration:dice}} Force until the end of your next turn. 4: Renegade, target can use its Reaction to teleport 30 ft.. 5: Fortune Teller, Advantage on D20 Tests until your next turn. 6: Wayfarer, 1d{{bardic-inspiration:dice}}+{{level:bard}} Temporary HP and +10 ft. Speed while they last. 7: Trickster, Wis save, 2d{{bardic-inspiration:dice}} Psychic and Charmed until your next turn, or half damage only. 8: Shade, Invisible until the end of its next turn or until it attacks, deals damage or casts; then creatures within 5 ft. make a Con save or take 2d{{bardic-inspiration:dice}} Necrotic. 9: Arsonist, Dex save, 4d{{bardic-inspiration:dice}} Fire or half. 10: Coward, target and creatures of your choice within 30 ft. of it: Wis save or Frightened until your next turn, with half Speed and only an action or a Bonus Action. [RHW]</description>
+			<description level="15">When you give Bardic Inspiration, roll the die (1d{{bardic-inspiration:dice}}) for a random spirit; or spend a use as a Bonus Action to choose one numbered {{bardic-inspiration:dice}} or lower. Magic action: unleash it on a creature you can see within 30 ft. (save DC {{bard:spellcasting:dc}}). 1: Beloved, regain 1d{{bardic-inspiration:dice}}+{{charisma:modifier}} HP. 2: Sharpshooter, 1d{{bardic-inspiration:dice}}+{{charisma:modifier}} Force. 3: Avenger, melee attackers that hit the target take 1d{{bardic-inspiration:dice}} Force until the end of your next turn. 4: Renegade, target can use its Reaction to teleport 30 ft.. 5: Fortune Teller, Advantage on D20 Tests until your next turn. 6: Wayfarer, 1d{{bardic-inspiration:dice}}+{{level:bard}} Temporary HP and +10 ft. Speed while they last. 7: Trickster, Wis save, 2d{{bardic-inspiration:dice}} Psychic and Charmed until your next turn, or half damage only. 8: Shade, Invisible until the end of its next turn or until it attacks, deals damage or casts; then creatures within 5 ft. make a Con save or take 2d{{bardic-inspiration:dice}} Necrotic. 9: Arsonist, Dex save, 4d{{bardic-inspiration:dice}} Fire or half. 10: Coward, target and creatures of your choice within 30 ft. of it: Wis save or Frightened until your next turn, with half Speed and only an action or a Bonus Action. 11: Brute, creatures of your choice within 30 ft. of the target: Str save, 3d{{bardic-inspiration:dice}} Thunder and Prone, or half damage only. 12: Priest, regain 2d{{bardic-inspiration:dice}} HP and end Blinded, Charmed, Deafened, Paralyzed, Poisoned or Stunned. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Empowered Channeling" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_EMPOWERED_CHANNELING">
+		<description>
+			<p><b><i>Power from Beyond.</i></b> Once per turn, when a Bard spell you cast with a spell slot deals damage or restores Hit Points, roll 1d6 and add it to one of its damage rolls or to its total healing.</p>
+			<p class="indent"><b><i>Spiritual Manifestation.</i></b> <i>Spirit Guardians</i> is always prepared, and once per Long Rest you can cast it without a slot. When you cast it, you can also have the spirits shield your side, giving you and allies in its Emanation Half Cover. Once you add this protection, you can’t again until you finish a Short or Long Rest.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 17-18</i></p>
+		</description>
+		<sheet alt="Empowered Channeling">
+			<description>Once per turn, add 1d6 to a damage roll or the total healing of a Bard spell cast with a slot. Cast Spirit Guardians once per Long Rest without a slot. Once per Short or Long Rest when you cast it, you and allies in its Emanation have Half Cover. [RHW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIRIT_GUARDIANS" spellcasting="Bard" />
+		</rules>
+	</element>
+
+	<element name="Level 14: Mystical Connection" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_BARD_COLLEGE_OF_SPIRITS_MYSTICAL_CONNECTION">
+		<description>
+			<p>When you roll on the Spirits from Beyond table, you can roll two dice and pick either result. Matching dice let you pick any effect on the table.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 17-18</i></p>
+		</description>
+		<sheet alt="Mystical Connection">
+			<description>When you roll on the Spirits from Beyond table, you can roll two dice and pick either result. Matching dice let you pick any effect on the table. [RHW]</description>
+		</sheet>
+	</element>
+</elements>

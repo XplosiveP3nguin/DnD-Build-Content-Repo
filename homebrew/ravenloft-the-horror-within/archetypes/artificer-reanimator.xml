@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Reanimator</name>
+		<description>Personal-use Aurora content for Ravenloft: The Horror Within. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Reanimator" type="Archetype" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_ARTIFICER_REANIMATOR">
+		<supports>Artificer Subclass</supports>
+		<description>
+			<p class="flavor">Reassemble Corpses and Raise the Dead</p>
+			<p>Reanimators treat death as an engineering problem. Their workshops turn out stitched servants, shocks that restart hearts, and a very hands-on brand of necromancy.</p>
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REANIMATOR_SPELLS" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REANIMATORS_SKILL_SET" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REANIMATED_COMPANION" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_STRANGE_MODIFICATIONS" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_IMPROVED_REANIMATION" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MACABRE_MODIFICATIONS" />
+			<div element="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REFINED_REANIMATION" />
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15-17</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REANIMATOR_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REANIMATORS_SKILL_SET" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REANIMATED_COMPANION" level="3" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_STRANGE_MODIFICATIONS" level="5" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_IMPROVED_REANIMATION" level="9" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MACABRE_MODIFICATIONS" level="9" />
+			<grant type="Archetype Feature" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REFINED_REANIMATION" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Reanimator Spells" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REANIMATOR_SPELLS">
+		<description>
+			<p>These spells are always prepared for you from the listed Artificer level.</p>
+			<table><thead><tr><td>Artificer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>False Life, Spare the Dying, Witch Bolt</i></td></tr><tr><td>5</td><td><i>Blindness/Deafness, Enhance Ability</i></td></tr><tr><td>9</td><td><i>Animate Dead, Lightning Bolt</i></td></tr><tr><td>13</td><td><i>Blight, Death Ward</i></td></tr><tr><td>17</td><td><i>Antilife Shell, Raise Dead</i></td></tr></table>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15-17</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FALSE_LIFE" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPARE_THE_DYING" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_WITCH_BOLT" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLINDNESS_DEAFNESS" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENHANCE_ABILITY" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMATE_DEAD" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LIGHTNING_BOLT" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BLIGHT" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DEATH_WARD" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANTILIFE_SHELL" level="17" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAISE_DEAD" level="17" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Reanimator’s Skill Set" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REANIMATORS_SKILL_SET">
+		<description>
+			<p><b><i>Jolt to Life.</i></b> You can charge <i>Spare the Dying</i> with electricity as you cast it. The target regains Hit Points equal to your Artificer level, and creatures of your choice in a 10-foot Emanation around it make a Dexterity save against your spell save DC, taking 2d4 Lightning damage on a failure or half on a success. The damage rises to 3d4 at Artificer level 11 and 4d4 at level 17. You can do this a number of times equal to your Intelligence modifier per Long Rest.</p>
+			<p class="indent"><b><i>Reanimator’s Tools.</i></b> You are proficient with Alchemist’s Supplies, or with another kind of Artisan’s Tools if you already were.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15-17</i></p>
+		</description>
+		<sheet alt="Reanimator’s Skill Set" usage="{{jolt to life:uses}}/Long Rest">
+			<description>Jolt to Life: when you cast Spare the Dying, the target regains {{level:artificer}} HP and creatures of your choice within 10 ft. of it make a DC {{artificer:spellcasting:dc}} Dexterity save, taking {{jolt to life:dice}}d4 Lightning damage or half. [RHW]</description>
+		</sheet>
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_ALCHEMISTS_SUPPLIES" />
+			<stat name="jolt to life:uses" value="intelligence:modifier" />
+			<stat name="jolt to life:dice" value="2" bonus="base" level="3" />
+			<stat name="jolt to life:dice" value="3" bonus="base" level="11" />
+			<stat name="jolt to life:dice" value="4" bonus="base" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Reanimated Companion" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REANIMATED_COMPANION">
+		<description>
+			<p>As a Magic action using Tinker’s Tools or other Artisan’s Tools you are proficient with, you build a Reanimated Companion in a free space within 5 feet, looking however you like. It obeys you and treats you and your allies as friends. It lasts until you finish a Long Rest or dismiss it as a Magic action, when it slumps into harmless remains. If you die, it drops to 0 Hit Points and dies too, setting off Death Burst.</p>
+			<p class="indent">You can do this once per Long Rest, or again by spending a spell slot. You can have only one companion, and must be without one to make another.</p>
+			<p class="indent"><b><i>In Combat.</i></b> It acts on your turn, moving and using its Reaction freely, but it only Dodges unless you spend a Bonus Action to command something else. If you are Incapacitated, it acts on its own without that limit.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15-17</i></p>
+		</description>
+		<sheet alt="Reanimated Companion" action="Magic Action" usage="1/Long Rest or spell slot">
+			<description>Create your companion within 5 ft. using Artisan’s Tools; it lasts until you finish a Long Rest. Commanding it to do anything but Dodge takes a Bonus Action. If you die, it dies too and sets off Death Burst. [RHW]</description>
+		</sheet>
+		<rules>
+			<select type="Companion" name="Reanimated Companion" supports="ID_RHW_COMPANION_REANIMATED_COMPANION" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Strange Modifications" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_STRANGE_MODIFICATIONS">
+		<description>
+			<p>Each time you create a Reanimated Companion, give it one modification: Arcane Conduit or Ferocity.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15-17</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Strange Modification (5)" supports="RHW Strange Modification" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Improved Reanimation" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_IMPROVED_REANIMATION">
+		<description>
+			<p>Your companion’s Death Burst deals 4d4 damage, and its Necrotic damage ignores Resistance.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15-17</i></p>
+		</description>
+		<sheet alt="Improved Reanimation">
+			<description>Your companion’s Death Burst deals 4d4, and its Necrotic damage ignores Resistance. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 9: Macabre Modifications" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MACABRE_MODIFICATIONS">
+		<description>
+			<p>Your companion now gets two Strange Modifications when you create it, and Bloated, Gaunt, and Moist join the options.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15-17</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Archetype Feature" name="Strange Modification (9)" supports="RHW Strange Modification" />
+		</rules>
+	</element>
+
+	<element name="Level 15: Refined Reanimation" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_REFINED_REANIMATION">
+		<description>
+			<p><b><i>Facilitated Revival.</i></b> Once per Long Rest, you can cast <i>Raise Dead</i> with no spell slot or Material components, as long as your Spellcasting Focus is Tinker’s Tools or other Artisan’s Tools you are proficient with.</p>
+			<p class="indent"><b><i>Life Transfer.</i></b> If either you or your companion takes damage, your Reaction can turn its remaining Hit Points into yours: you gain as many as it currently has. It then drops to 0 Hit Points and dies, setting off Death Burst.</p>
+			<p class="indent"><b><i>Superior Modifications.</i></b> Your companion gets three Strange Modifications when you create it.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15-17</i></p>
+		</description>
+		<sheet alt="Refined Reanimation">
+			<description>Cast Raise Dead once per Long Rest without a slot or Material components, using Artisan’s Tools as your focus. Life Transfer (Reaction): when you or your companion takes damage, gain HP equal to its current HP; it dies and sets off Death Burst. [RHW]</description>
+		</sheet>
+		<rules>
+			<select type="Archetype Feature" name="Strange Modification (15)" supports="RHW Strange Modification" />
+		</rules>
+	</element>
+
+	<element name="Arcane Conduit" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MODIFICATION_ARCANE_CONDUIT">
+		<supports>RHW Strange Modification</supports>
+		<description>
+			<p>You can cast spells as if you stood in the companion’s space, though you still rely on your own senses. Also, once per turn when an Evocation or Necromancy Artificer spell of yours deals damage while the companion is within 120 feet, add your Intelligence modifier to one of its damage rolls.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 16</i></p>
+		</description>
+		<sheet alt="Modification: Arcane Conduit">
+			<description>Cast spells from the companion’s space, using your own senses. Once per turn while it is within 120 ft., add {{intelligence:modifier}} to one damage roll of an Evocation or Necromancy Artificer spell. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Ferocity" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MODIFICATION_FEROCITY">
+		<supports>RHW Strange Modification</supports>
+		<description>
+			<p>Dreadful Swipe uses a d6 for damage instead of a d4.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 16</i></p>
+		</description>
+		<sheet alt="Modification: Ferocity">
+			<description>The companion’s Dreadful Swipe deals 1d6 instead of 1d4. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Bloated" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MODIFICATION_BLOATED">
+		<supports>RHW Strange Modification</supports>
+		<requirements>[level:artificer:9]</requirements>
+		<prerequisite>Artificer level 9</prerequisite>
+		<description>
+			<p>The companion is Large. Its Dreadful Swipe pushes a Large or smaller creature it hits up to 10 feet away, and you can add your Intelligence modifier to Death Burst’s damage.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 16</i></p>
+		</description>
+		<sheet alt="Modification: Bloated">
+			<description>Companion is Large. Dreadful Swipe pushes a Large or smaller target up to 10 ft. Death Burst deals {{intelligence:modifier}} extra damage. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Gaunt" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MODIFICATION_GAUNT">
+		<supports>RHW Strange Modification</supports>
+		<requirements>[level:artificer:9]</requirements>
+		<prerequisite>Artificer level 9</prerequisite>
+		<description>
+			<p>The companion’s Speed becomes 45 feet, with a matching Climb Speed that works on difficult surfaces and ceilings without an ability check. When a creature of your choice starts its turn in a 10-foot Emanation around the companion, it must succeed on a Wisdom save against your spell save DC or be Frightened until its next turn begins.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 16</i></p>
+		</description>
+		<sheet alt="Modification: Gaunt">
+			<description>Companion has Speed 45 ft. and Climb 45 ft. (ceilings too, no check). Creatures of your choice starting their turn within 10 ft. of it make a DC {{artificer:spellcasting:dc}} Wisdom save or are Frightened until their next turn begins. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Moist" type="Archetype Feature" source="Ravenloft: The Horror Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MODIFICATION_MOIST">
+		<supports>RHW Strange Modification</supports>
+		<requirements>[level:artificer:9]</requirements>
+		<prerequisite>Artificer level 9</prerequisite>
+		<description>
+			<p>The companion has a Swim Speed equal to its Speed and can squeeze through 1-inch gaps at no extra movement cost. A creature within 10 feet that hits it with an attack roll takes Acid damage equal to your Intelligence modifier.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 16</i></p>
+		</description>
+		<sheet alt="Modification: Moist">
+			<description>Companion has a Swim Speed equal to its Speed and fits through 1-inch gaps freely. An attacker within 10 ft. that hits it takes {{intelligence:modifier}} Acid damage. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Reanimated Companion" type="Companion" source="Ravenloft: The Horror Within" id="ID_RHW_COMPANION_REANIMATED_COMPANION">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Neutral</set>
+			<set name="ac">10 + your Intelligence modifier</set>
+			<set name="hp">5 + five times your Artificer level (Hit Dice: one d8 per Artificer level)</set>
+			<set name="speed">30 ft. (45 ft., Climb 45 ft. with Gaunt; Swim equal to its Speed with Moist)</set>
+			<set name="strength">11</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="resistances">Necrotic, Poison</set>
+			<set name="immunities">Lightning</set>
+			<set name="conditionImmunities">Charmed, Exhaustion, Poisoned</set>
+			<set name="senses">Blindsight 60 ft.; Passive Perception 10</set>
+			<set name="languages">Understands the languages you know</set>
+			<set name="challenge">—</set>
+			<set name="traits">ID_RHW_COMPANION_TRAIT_REANIMATED_COMPANION_DEATH_BURST,ID_RHW_COMPANION_TRAIT_REANIMATED_COMPANION_LIGHTNING_ABSORPTION</set>
+			<set name="actions">ID_RHW_COMPANION_ACTION_REANIMATED_COMPANION_DREADFUL_SWIPE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="10" bonus="base" />
+			<stat name="companion:ac" value="intelligence:modifier" bonus="ability" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:hp:max" value="level:artificer" />
+			<stat name="companion:hp:max" value="level:artificer" />
+			<stat name="companion:hp:max" value="level:artificer" />
+			<stat name="companion:hp:max" value="level:artificer" />
+			<stat name="companion:hp:max" value="level:artificer" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:proficiency" value="proficiency" bonus="base" />
+			<stat name="companion:proficiency" value="-2" bonus="base companion PB removal" />
+			<grant type="Companion Trait" id="ID_RHW_COMPANION_TRAIT_REANIMATED_COMPANION_DEATH_BURST" />
+			<grant type="Companion Trait" id="ID_RHW_COMPANION_TRAIT_REANIMATED_COMPANION_LIGHTNING_ABSORPTION" />
+		</rules>
+	</element>
+
+	<element name="Death Burst" type="Companion Trait" source="Ravenloft: The Horror Within" id="ID_RHW_COMPANION_TRAIT_REANIMATED_COMPANION_DEATH_BURST">
+		<compendium display="false" />
+		<description>
+			<p>It explodes on death. Creatures in a 10-foot Emanation around it make a Dexterity save against your spell save DC, taking 2d4 Necrotic damage (4d4 from Artificer level 9) on a failure or half on a success. If it is Bloated, you can add your Intelligence modifier.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15</i></p>
+		</description>
+		<sheet>
+			<description>It explodes on death. Creatures in a 10-foot Emanation around it make a Dexterity save against your spell save DC, taking 2d4 Necrotic damage (4d4 from Artificer level 9) on a failure or half on a success. If it is Bloated, you can add your Intelligence modifier. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Lightning Absorption" type="Companion Trait" source="Ravenloft: The Horror Within" id="ID_RHW_COMPANION_TRAIT_REANIMATED_COMPANION_LIGHTNING_ABSORPTION">
+		<compendium display="false" />
+		<description>
+			<p>Lightning damage heals it instead, restoring Hit Points equal to the amount dealt.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15</i></p>
+		</description>
+		<sheet>
+			<description>Lightning damage heals it instead, restoring Hit Points equal to the amount dealt. [RHW]</description>
+		</sheet>
+	</element>
+
+	<element name="Dreadful Swipe" type="Companion Action" source="Ravenloft: The Horror Within" id="ID_RHW_COMPANION_ACTION_REANIMATED_COMPANION_DREADFUL_SWIPE">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee Attack Roll:</i> your spell attack modifier, reach 5 ft. <i>Hit:</i> 1d4 (1d6 with Ferocity) + your Intelligence modifier Necrotic damage, and the target can’t make Opportunity Attacks until its next turn begins.</p>
+			<p><i>Source: Ravenloft: The Horror Within, Chapter 1, p. 15</i></p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: your spell attack modifier, reach 5 ft. Hit: 1d4 (1d6 with Ferocity) + your Intelligence modifier Necrotic damage, and the target can’t make Opportunity Attacks until its next turn begins. [RHW]</description>
+		</sheet>
+	</element>
+</elements>

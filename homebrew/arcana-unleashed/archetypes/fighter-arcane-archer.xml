@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Arcane Archer</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Arcane Archer" type="Archetype" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FIGHTER_ARCANE_ARCHER">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p class="flavor">Deploy Magical Effects Through Enchanted Ammunition</p>
+			<p>Heirs to an elven style of archery, Arcane Archers thread spells through the ammunition of any ranged weapon and carry a touch of magic into life away from battle.</p>
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_ARCANE_ARCHER_LORE" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_ARCANE_SHOT" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_CURVING_SHOT" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_MAGICAL_AMMUNITION" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_EVER_READY_SHOT" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_INDOMITABLE_TELEPORT" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_MASTERFUL_SHOTS" />
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 13)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_ARCANE_ARCHER_LORE" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_ARCANE_SHOT" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_CURVING_SHOT" level="7" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_MAGICAL_AMMUNITION" level="7" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_EVER_READY_SHOT" level="10" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_INDOMITABLE_TELEPORT" level="15" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_MASTERFUL_SHOTS" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Arcane Archer Lore" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_ARCANE_ARCHER_LORE">
+		<description>
+			<p><b><i>Cantrip.</i></b> You know <i>Druidcraft</i> or <i>Prestidigitation</i>, using Intelligence as the spellcasting ability.</p>
+			<p class="indent"><b><i>Skills.</i></b> You gain proficiency in Arcana and Nature. For each one you already had, pick another skill from the Fighter list instead.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 13)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Cantrip (Arcane Archer Lore)" supports="ID_WOTC_PHB24_SPELL_DRUIDCRAFT|ID_WOTC_PHB24_SPELL_PRESTIDIGITATION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Arcane Shot" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_ARCANE_SHOT">
+		<description>
+			<p>You learn two Arcane Shot options, plus one more at Fighter levels 7, 10, 15, and 18. Whenever you learn one, you can also replace one you know.</p>
+			<p class="indent"><b><i>Using Arcane Shot.</i></b> Once per turn when you attack with a weapon that has the Ammunition property, you can apply one option. Choose it when you hit and damage a creature, unless the option uses no attack roll. You can do this a number of times equal to your Intelligence modifier (minimum once), and a Short or Long Rest restores all uses.</p>
+			<p class="indent"><b><i>Arcane Shot Die.</i></b> The die is a d6. It becomes a d8 at level 10, a d10 at level 15, and a d12 at level 18.</p>
+			<p class="indent"><b><i>Saving Throws.</i></b> The save DC is 8 + your Intelligence modifier + your Proficiency Bonus.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 13)</i></p>
+		</description>
+		<sheet alt="Arcane Shot" usage="{{arcane shot:uses}}/Short Rest">
+			<description>Once per turn when you attack with an Ammunition weapon, apply one Arcane Shot option (on a hit that deals damage, unless the option has no attack roll). Arcane Shot Die: d{{arcane shot:die}}. Save DC {{arcane shot:dc}}. [ARCU]</description>
+		</sheet>
+		<rules>
+			<stat name="arcane shot:uses" value="1" bonus="base" />
+			<stat name="arcane shot:uses" value="intelligence:modifier" bonus="base" />
+			<stat name="arcane shot:die" value="6" bonus="base" />
+			<stat name="arcane shot:die" value="8" bonus="base" level="10" />
+			<stat name="arcane shot:die" value="10" bonus="base" level="15" />
+			<stat name="arcane shot:die" value="12" bonus="base" level="18" />
+			<stat name="arcane shot:dc" value="8" bonus="base" />
+			<stat name="arcane shot:dc" value="proficiency" bonus="proficiency" />
+			<stat name="arcane shot:dc" value="intelligence:modifier" bonus="ability" />
+			<select type="Archetype Feature" name="Arcane Shot Option (3)" supports="ARCU Arcane Shot" number="2" />
+			<select type="Archetype Feature" name="Arcane Shot Option (7)" supports="ARCU Arcane Shot" level="7" />
+			<select type="Archetype Feature" name="Arcane Shot Option (10)" supports="ARCU Arcane Shot" level="10" />
+			<select type="Archetype Feature" name="Arcane Shot Option (15)" supports="ARCU Arcane Shot" level="15" />
+			<select type="Archetype Feature" name="Arcane Shot Option (18)" supports="ARCU Arcane Shot" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Curving Shot" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_CURVING_SHOT">
+		<description>
+			<p>When your ranged attack with an Ammunition weapon misses, you can immediately use a Bonus Action to redirect it. Make an attack roll against a different creature that you can see, that is within the weapon’s range, and that is within 60 feet of the first target.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Curving Shot" action="Bonus Action">
+			<description>When your ranged attack with an Ammunition weapon misses, you can immediately use a Bonus Action to redirect it. Make an attack roll against a different creature that you can see, that is within the weapon’s range, and that is within 60 feet of the first target. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 7: Magical Ammunition" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_MAGICAL_AMMUNITION">
+		<description>
+			<p>As a Magic action, enchant a nonmagical piece of ammunition and fire it at a solid surface you can see within range. It sticks there and one effect begins. You can pull it free as a Magic action to stop the effect, and it is destroyed when the effect ends.</p>
+			<p class="indent">This recharges on a Short or Long Rest, or when you spend a use of Second Wind (no action).</p>
+			<p class="indent"><b><i>Darkening.</i></b> For 1 minute, shadows fill a 15-foot Emanation from the ammunition. Nonmagical flames there go out, and creatures there take a −5 penalty to Wisdom (Perception) checks and Passive Perception.</p>
+			<p class="indent"><b><i>Unlocking.</i></b> Objects in a 15-foot Emanation that are stuck, barred, or held by a nonmagical lock come open (one lock per object). The knock can be heard 300 feet away.</p>
+			<p class="indent"><b><i>Vine.</i></b> A climbable 120-foot vine grows from the ammunition and withers after 10 minutes.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Magical Ammunition" action="Magic Action" usage="1/Short Rest">
+			<description>Fire enchanted ammunition at a surface: Darkening (15-ft. Emanation, 1 min, snuffs nonmagical flames, -5 to Perception), Unlocking (opens nonmagical locks, bars and stuck objects in a 15-ft. Emanation; audible 300 ft.), or Vine (120-ft. climbable vine, 10 min). Also restored by spending a Second Wind use. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Ever-Ready Shot" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_EVER_READY_SHOT">
+		<description>
+			<p>Rolling Initiative lets you regain one spent use of Arcane Shot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Ever-Ready Shot">
+			<description>Rolling Initiative lets you regain one spent use of Arcane Shot. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Indomitable Teleport" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_INDOMITABLE_TELEPORT">
+		<description>
+			<p>When you use Indomitable and the reroll succeeds, you can teleport up to 60 feet to a free space you can see.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Indomitable Teleport">
+			<description>When you use Indomitable and the reroll succeeds, you can teleport up to 60 feet to a free space you can see. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Masterful Shots" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_FIGHTER_ARCANE_ARCHER_MASTERFUL_SHOTS">
+		<description>
+			<p>If a visible attacker’s attack roll misses you, your Reaction lets you retreat from it by as much as half your Speed, free of Opportunity Attacks. The same Reaction includes a ranged attack against that attacker if your weapon can reach it.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Masterful Shots" action="Reaction">
+			<description>If a visible attacker’s attack roll misses you, your Reaction lets you retreat from it by as much as half your Speed, free of Opportunity Attacks. The same Reaction includes a ranged attack against that attacker if your weapon can reach it. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Banishing Shot" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_ARCANE_SHOT_BANISHING_SHOT">
+		<supports>ARCU Arcane Shot</supports>
+		<description>
+			<p>The creature you hit takes one extra Arcane Shot Die of Psychic damage and makes a Charisma save. On a failure it is banished to a harmless demiplane, Incapacitated with a Speed of 0, until the end of its next turn. It then returns to its space or the nearest free one.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Banishing Shot" usage="Arcane Shot">
+			<description>+1d{{arcane shot:die}} Psychic. DC {{arcane shot:dc}} Cha save or banished (Incapacitated, Speed 0) until the end of its next turn. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Beguiling Shot" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_ARCANE_SHOT_BEGUILING_SHOT">
+		<supports>ARCU Arcane Shot</supports>
+		<description>
+			<p>The creature you hit takes two extra Arcane Shot Dice of Psychic damage and makes a Wisdom save. On a failure it is Charmed until the start of your next turn by you or by an ally of yours within 30 feet of it (you pick). The charm breaks early if the charmer attacks it, damages it, or makes it roll a save.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Beguiling Shot" usage="Arcane Shot">
+			<description>+2d{{arcane shot:die}} Psychic. DC {{arcane shot:dc}} Wis save or Charmed by you or an ally within 30 ft. of it until the start of your next turn; ends if the charmer attacks it, damages it, or forces a save. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Bursting Shot" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_ARCANE_SHOT_BURSTING_SHOT">
+		<supports>ARCU Arcane Shot</supports>
+		<description>
+			<p>Right after your shot deals damage, the target and every creature in a 10-foot Emanation around it take two Arcane Shot Dice of Force damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Bursting Shot" usage="Arcane Shot">
+			<description>After dealing damage, the target and each creature in a 10-ft. Emanation from it take 2d{{arcane shot:die}} Force. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Enfeebling Shot" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_ARCANE_SHOT_ENFEEBLING_SHOT">
+		<supports>ARCU Arcane Shot</supports>
+		<description>
+			<p>The creature you hit takes two extra Arcane Shot Dice of Necrotic damage and makes a Constitution save. On a failure it is Poisoned until the end of its next turn, and while Poisoned this way each of its hits deals less damage: roll one Arcane Shot Die and subtract it.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Enfeebling Shot" usage="Arcane Shot">
+			<description>+2d{{arcane shot:die}} Necrotic. DC {{arcane shot:dc}} Con save or Poisoned until the end of its next turn; while so, its hits deal 1d{{arcane shot:die}} less damage. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Grasping Shot" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_ARCANE_SHOT_GRASPING_SHOT">
+		<supports>ARCU Arcane Shot</supports>
+		<description>
+			<p>The creature you hit takes one extra Arcane Shot Die of Slashing damage and makes a Strength save. On a failure, brambles leave it Restrained for 1 minute or until you use this option again. The target, or a creature that can reach it, can spend an action on a Strength (Athletics) check against your Arcane Shot DC to tear them away.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Grasping Shot" usage="Arcane Shot">
+			<description>+1d{{arcane shot:die}} Slashing. DC {{arcane shot:dc}} Str save or Restrained for 1 min or until you reuse this option. Action: Str (Athletics) vs. the DC frees it. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Piercing Shot" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_ARCANE_SHOT_PIERCING_SHOT">
+		<supports>ARCU Arcane Shot</supports>
+		<description>
+			<p>Make no attack roll. The ammunition passes through solid objects along a 30-foot-long, 1-foot-wide Line from you, ignoring cover. Creatures in the Line make a Dexterity save. A failure means damage as though hit plus two Arcane Shot Dice of Piercing damage; a success means half.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Piercing Shot" usage="Arcane Shot">
+			<description>No attack roll. 30-ft. x 1-ft. Line, ignores cover. DC {{arcane shot:dc}} Dex save: normal hit damage + 2d{{arcane shot:die}} Piercing, or half on a success. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Seeking Shot" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_ARCANE_SHOT_SEEKING_SHOT">
+		<supports>ARCU Arcane Shot</supports>
+		<description>
+			<p>Make no attack roll. Pick a creature you have seen within the past minute; the ammunition curves around corners toward it and ignores Half and Three-Quarters Cover. If it is within long range it makes a Dexterity save. A failure means damage as though hit plus two Arcane Shot Dice of Force damage, and you learn where it is; a success means half damage and no location. If it is out of range, the ammunition vanishes at the end of its flight.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Seeking Shot" usage="Arcane Shot">
+			<description>No attack roll. Choose a creature seen in the last minute within long range; ignores Half and Three-Quarters Cover. DC {{arcane shot:dc}} Dex save: normal hit damage + 2d{{arcane shot:die}} Force and you learn its location, or half damage only. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Shadow Shot" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_ARCANE_SHOT_SHADOW_SHOT">
+		<supports>ARCU Arcane Shot</supports>
+		<description>
+			<p>The creature you hit takes one extra Arcane Shot Die of Psychic damage and makes a Wisdom save. On a failure it is Blinded until the end of its next turn.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 14)</i></p>
+		</description>
+		<sheet alt="Shadow Shot" usage="Arcane Shot">
+			<description>+1d{{arcane shot:die}} Psychic. DC {{arcane shot:dc}} Wis save or Blinded until the end of its next turn. [ARCU]</description>
+		</sheet>
+	</element>
+</elements>

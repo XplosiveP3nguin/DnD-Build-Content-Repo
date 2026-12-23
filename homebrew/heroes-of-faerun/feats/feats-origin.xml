@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Origin Feats</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Cult of the Dragon Initiate" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_CULT_OF_THE_DRAGON_INITIATE">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Dragon’s Tongue.</i></b> You know Draconic, or another language of your choice if you already did.</p>
+			<p class="indent"><b><i>Dragon’s Terror.</i></b> As a Magic action, a creature you can see within 30 feet must succeed on a Wisdom save (DC 8 + your Wisdom modifier + your Proficiency Bonus) or be Frightened until the end of your next turn. Once it saves or the effect ends, it is immune for 24 hours.</p>
+			<p class="indent"><b><i>Inspired by Fear.</i></b> Once per Short or Long Rest when you Frighten a creature, you can gain Heroic Inspiration if you lack it.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 37</i></p>
+		</description>
+		<sheet>
+			<description>Dragon’s Terror (Magic action): a creature within 30 ft. makes a Wisdom save (DC {{dragons terror:dc}}) or is Frightened until the end of your next turn; then immune for 24 hours. Once per Short or Long Rest when you Frighten a creature, gain Heroic Inspiration. [FRHF]</description>
+		</sheet>
+		<rules>
+			<stat name="dragons terror:dc" value="8" bonus="base" />
+			<stat name="dragons terror:dc" value="wisdom:modifier" bonus="ability" />
+			<stat name="dragons terror:dc" value="proficiency" bonus="proficiency" />
+			<select type="Language" name="Language (Cult of the Dragon Initiate): Draconic, unless known" supports="Standard" />
+		</rules>
+	</element>
+
+	<element name="Emerald Enclave Fledgling" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_EMERALD_ENCLAVE_FLEDGLING">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Speak with Animals.</i></b> <i>Speak with Animals</i> is always prepared, and you can cast it with any slots you have (choose Intelligence, Wisdom, or Charisma as the spellcasting ability). Cast as a Ritual, it lasts 8 hours.</p>
+			<p class="indent"><b><i>Tag Team.</i></b> When you take the Help action, you can trade places with a willing ally within 5 feet as part of it, provoking no Opportunity Attacks. The ally can’t be Incapacitated.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 37</i></p>
+		</description>
+		<sheet>
+			<description>Speak with Animals cast as a Ritual lasts 8 hours. When you Help, swap places with a willing ally within 5 ft. without provoking Opportunity Attacks. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Emerald Enclave Fledgling)" supports="ID_FRHF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_INTELLIGENCE|ID_FRHF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_WISDOM|ID_FRHF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPEAK_WITH_ANIMALS" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 37</i></p>
+		</description>
+		<sheet alt="Emerald Enclave Fledgling: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 37</i></p>
+		</description>
+		<sheet alt="Emerald Enclave Fledgling: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FEATURE_EMERALD_ENCLAVE_FLEDGLING_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 37</i></p>
+		</description>
+		<sheet alt="Emerald Enclave Fledgling: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Harper Agent" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_HARPER_AGENT">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Thieves’ Cant.</i></b> You know Thieves’ Cant.</p>
+			<p class="indent"><b><i>Instrument Training.</i></b> You are proficient with a Musical Instrument of your choice.</p>
+			<p class="indent"><b><i>Distracting Melody.</i></b> When you Help an ally’s attack roll, the enemy you distract can be up to 30 feet from you instead of 5, if it can see or hear you.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 37</i></p>
+		</description>
+		<sheet>
+			<description>When you Help an ally’s attack roll, the enemy can be within 30 ft. of you if it can see or hear you. [FRHF]</description>
+		</sheet>
+		<rules>
+			<grant type="Language" id="ID_WOTC_PHB_LANGUAGE_THIEVES_CANT" />
+			<select type="Proficiency" name="Musical Instrument (Harper Agent)" supports="Musical Instrument" />
+		</rules>
+	</element>
+
+	<element name="Lords’ Alliance Agent" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_LORDS_ALLIANCE_AGENT">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Inspiring Strike.</i></b> Once per turn when you score a Critical Hit against a creature, an ally within 30 feet who can see or hear you gains Heroic Inspiration if it lacks it.</p>
+			<p class="indent"><b><i>Reassert Honor.</i></b> When an enemy you can see damages your ally within 5 feet of you, you have Advantage on your next attack roll against that enemy before the end of your next turn.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 38</i></p>
+		</description>
+		<sheet>
+			<description>Once per turn on a Critical Hit, give Heroic Inspiration to an ally within 30 ft. When an enemy damages your ally within 5 ft. of you, gain Advantage on your next attack roll against it before the end of your next turn. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Purple Dragon Rook" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_PURPLE_DRAGON_ROOK">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Entreat.</i></b> You are proficient in Insight, Performance, or Persuasion.</p>
+			<p class="indent"><b><i>Rallying Cry.</i></b> Once per Long Rest when you roll Initiative without being Incapacitated, choose creatures you can see within 30 feet, up to your Proficiency Bonus. They gain Heroic Inspiration.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 38</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>When you roll Initiative, up to {{proficiency}} creatures you can see within 30 ft. gain Heroic Inspiration. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Purple Dragon Rook)" supports="ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" />
+		</rules>
+	</element>
+
+	<element name="Spellfire Spark" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_SPELLFIRE_SPARK">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Magic Absorption.</i></b> Once per turn when you take damage from a spell or magical effect, reduce the total by 1d4, unless you are Incapacitated.</p>
+			<p class="indent"><b><i>Spellfire Flame.</i></b> You know <i>Sacred Flame</i> (choose Intelligence, Wisdom, or Charisma as the spellcasting ability). You can also cast it as a Bonus Action a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 38</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Cast Sacred Flame as a Bonus Action. Once per turn when a spell or magical effect damages you, reduce the damage by 1d4 unless you are Incapacitated. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Spellfire Spark)" supports="ID_FRHF_FEAT_FEATURE_SPELLFIRE_SPARK_INTELLIGENCE|ID_FRHF_FEAT_FEATURE_SPELLFIRE_SPARK_WISDOM|ID_FRHF_FEAT_FEATURE_SPELLFIRE_SPARK_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SACRED_FLAME" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FEATURE_SPELLFIRE_SPARK_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 38</i></p>
+		</description>
+		<sheet alt="Spellfire Spark: Spellcasting Ability">
+			<description>Intelligence is your spellcasting ability for the spells this feat grants. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FEATURE_SPELLFIRE_SPARK_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 38</i></p>
+		</description>
+		<sheet alt="Spellfire Spark: Spellcasting Ability">
+			<description>Wisdom is your spellcasting ability for the spells this feat grants. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_FEATURE_SPELLFIRE_SPARK_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells this feat grants.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 38</i></p>
+		</description>
+		<sheet alt="Spellfire Spark: Spellcasting Ability">
+			<description>Charisma is your spellcasting ability for the spells this feat grants. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Tyro of the Gauntlet" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_TYRO_OF_THE_GAUNTLET">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Stand as One.</i></b> When an effect would push or pull an ally within 5 feet of you, you can take a Reaction to stop it, unless the ally is Incapacitated.</p>
+			<p class="indent"><b><i>Vigilant.</i></b> When you take the Ready action, the next attack roll against you before the start of your next turn has Disadvantage.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 38</i></p>
+		</description>
+		<sheet>
+			<description>Reaction: stop an ally within 5 ft. from being pushed or pulled. When you take the Ready action, the next attack roll against you before your next turn has Disadvantage. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Zhentarim Ruffian" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_ZHENTARIM_RUFFIAN">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p><b><i>Exploit Opening.</i></b> Roll the damage dice of your Opportunity Attacks twice and use either result.</p>
+			<p class="indent"><b><i>Family First.</i></b> If you have Heroic Inspiration when you roll Initiative, you can spend it to give yourself and your allies Advantage on the roll.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 38</i></p>
+		</description>
+		<sheet>
+			<description>Roll Opportunity Attack damage twice and use either result. When you roll Initiative, spend Heroic Inspiration to give yourself and your allies Advantage on the roll. [FRHF]</description>
+		</sheet>
+	</element>
+</elements>

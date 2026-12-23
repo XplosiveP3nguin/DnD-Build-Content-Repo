@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Cartographer</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Cartographer" type="Archetype" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_ARTIFICER_CARTOGRAPHER">
+		<supports>Artificer Subclass</supports>
+		<description>
+			<p class="flavor">Chart Advantageous Courses through Turmoil</p>
+			<p>Cartographers scout and navigate, marking out threats, watching over allies, and opening ways to far-off places.</p>
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_TOOLS_OF_THE_TRADE" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_CARTOGRAPHER_SPELLS" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_ADVENTURERS_ATLAS" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_MAPPING_MAGIC" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_GUIDED_PRECISION" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_INGENIOUS_MOVEMENT" />
+			<div element="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_SUPERIOR_ATLAS" />
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_TOOLS_OF_THE_TRADE" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_CARTOGRAPHER_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_ADVENTURERS_ATLAS" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_MAPPING_MAGIC" level="3" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_GUIDED_PRECISION" level="5" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_INGENIOUS_MOVEMENT" level="9" />
+			<grant type="Archetype Feature" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_SUPERIOR_ATLAS" level="15" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Tools of the Trade" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_TOOLS_OF_THE_TRADE">
+		<description>
+			<p><b><i>Tool Proficiency.</i></b> You are proficient with Calligrapher’s Supplies and Cartographer’s Tools. For any you already had, pick another kind of Artisan’s Tools.</p>
+			<p class="indent"><b><i>Scroll Crafting.</i></b> You scribe <i>Spell Scrolls</i> in half the time.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CALLIGRAPHERS_SUPPLIES" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CARTOGRAPHERS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Cartographer Spells" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_CARTOGRAPHER_SPELLS">
+		<description>
+			<p>These spells are always prepared for you once you reach the listed Artificer level.</p>
+			<table><thead><tr><td>Artificer Level</td><td>Spells</td></tr></thead><tr><td>3</td><td><i>Faerie Fire, Guiding Bolt, Healing Word</i></td></tr><tr><td>5</td><td><i>Locate Object, Mind Spike</i></td></tr><tr><td>9</td><td><i>Call Lightning, Clairvoyance</i></td></tr><tr><td>13</td><td><i>Banishment, Locate Creature</i></td></tr><tr><td>17</td><td><i>Scrying, Teleportation Circle</i></td></tr></table>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GUIDING_BOLT" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEALING_WORD" level="3" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_OBJECT" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIND_SPIKE" level="5" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CALL_LIGHTNING" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE" level="9" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANISHMENT" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LOCATE_CREATURE" level="13" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCRYING" level="17" spellcasting="Artificer" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TELEPORTATION_CIRCLE" level="17" spellcasting="Artificer" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Adventurer’s Atlas" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_ADVENTURERS_ATLAS">
+		<description>
+			<p>After a Long Rest while holding Cartographer’s Tools, touch at least two creatures (you can be one) to give each a magical map, up to 1 + your Intelligence modifier creatures (minimum two). The maps show every holder’s relative position, make no sense to anyone else, and last until you die or use this feature again. A creature carrying its map gains these benefits.</p>
+			<p class="indent"><b><i>Awareness.</i></b> It adds 1d4 to Initiative rolls.</p>
+			<p class="indent"><b><i>Positioning.</i></b> It knows where the other holders on its plane are, and it can target them with spells and effects that need sight, ignoring sight and cover, if they are in range.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet alt="Adventurer’s Atlas">
+			<description>After a Long Rest while holding Cartographer’s Tools, touch at least two creatures (you can be one) to give each a magical map, up to 1 + your Intelligence modifier creatures (minimum two). The maps show every holder’s relative position, make no sense to anyone else, and last until you die or use this feature again. A creature carrying its map gains these benefits.
+Awareness. It adds 1d4 to Initiative rolls.
+Positioning. It knows where the other holders on its plane are, and it can target them with spells and effects that need sight, ignoring sight and cover, if they are in range. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Mapping Magic" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_MAPPING_MAGIC">
+		<description>
+			<p><b><i>Illuminated Cartography.</i></b> You can cast <i>Faerie Fire</i> without a slot, outlining creatures as if in ink, a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
+			<p class="indent"><b><i>Portal Jump.</i></b> On your turn, you can spend half your Speed (round down) to teleport to a free space you can see within 10 feet of you, or within 5 feet of a map holder who is within 30 feet of you. You can’t do this if your Speed is 0.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet alt="Mapping Magic" usage="{{mapping magic:uses}}/Long Rest">
+			<description>Cast Faerie Fire without a slot. Portal Jump: spend half your Speed to teleport within 10 ft., or within 5 ft. of a map holder within 30 ft. of you. [EFA]</description>
+		</sheet>
+		<rules>
+			<stat name="mapping magic:uses" value="1" bonus="base" />
+			<stat name="mapping magic:uses" value="intelligence:modifier" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 5: Guided Precision" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_GUIDED_PRECISION">
+		<description>
+			<p>Once per turn when you cast one of your Cartographer Spells or hit a creature affected by your <i>Faerie Fire</i>, you can add your Intelligence modifier to one of the damage rolls. Damage also can’t break your Concentration on <i>Faerie Fire</i>.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet alt="Guided Precision">
+			<description>Once per turn when you cast one of your Cartographer Spells or hit a creature affected by your Faerie Fire, you can add your Intelligence modifier to one of the damage rolls. Damage also can’t break your Concentration on Faerie Fire. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 9: Ingenious Movement" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_INGENIOUS_MOVEMENT">
+		<description>
+			<p>When you use Flash of Genius, you or a willing creature you can see within 30 feet can teleport up to 30 feet to a free space you can see as part of the same Reaction.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 20-21</i></p>
+		</description>
+		<sheet alt="Ingenious Movement">
+			<description>When you use Flash of Genius, you or a willing creature you can see within 30 feet can teleport up to 30 feet to a free space you can see as part of the same Reaction. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Superior Atlas" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_SUPERIOR_ATLAS">
+		<description>
+			<p><b><i>Safe Haven.</i></b> When a map holder would drop to 0 Hit Points without being killed outright, it can destroy its map instead. Its Hit Points become twice your Artificer level, and it teleports to a free space within 5 feet of you or another holder it chooses.</p>
+			<p class="indent"><b><i>Unerring Path.</i></b> Once per Long Rest while you hold one of the maps, you can cast <i>Find the Path</i> without a slot, preparation, or components.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 20-21</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FIND_THE_PATH" /></div>
+		</description>
+		<sheet alt="Superior Atlas">
+			<description>Safe Haven. When a map holder would drop to 0 Hit Points without being killed outright, it can destroy its map instead. Its Hit Points become twice your Artificer level, and it teleports to a free space within 5 feet of you or another holder it chooses.
+Unerring Path. Once per Long Rest while you hold one of the maps, you can cast Find the Path without a slot, preparation, or components. [EFA]</description>
+		</sheet>
+	</element>
+</elements>

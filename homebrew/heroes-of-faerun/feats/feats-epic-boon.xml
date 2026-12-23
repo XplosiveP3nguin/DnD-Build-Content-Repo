@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Epic Boon Feats</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Boon of Bloodshed" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_BLOODSHED">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Killer’s Fortune.</i></b> When an enemy you can see drops to 0 Hit Points, you have Advantage on your next attack roll before the end of your next turn.</p>
+			<p class="indent"><b><i>Power from Pain.</i></b> Once per turn when you make an attack roll while Bloodied, you can deal the target extra damage of the attack’s type equal to your Proficiency Bonus.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 42</i></p>
+		</description>
+		<sheet>
+			<description>When an enemy you can see drops to 0 HP, gain Advantage on your next attack roll before the end of your next turn. Once per turn while Bloodied, an attack deals +{{proficiency}} damage. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Bloodshed)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Boon of Bountiful Health" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_BOUNTIFUL_HEALTH">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Augmented Health.</i></b> Whenever you gain Temporary Hit Points, you gain 5 more.</p>
+			<p class="indent"><b><i>Superior Recuperation.</i></b> When you spend Hit Dice to regain Hit Points, you can use each die’s maximum instead of rolling.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 42</i></p>
+		</description>
+		<sheet>
+			<description>Gain 5 extra Temporary HP whenever you gain any. Hit Dice you spend to heal can use their maximum. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Bountiful Health)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Boon of Communication" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_COMMUNICATION">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Cunning Speaker.</i></b> You don’t have Disadvantage on checks to influence Hostile creatures.</p>
+			<p class="indent"><b><i>Gifted Interpreter.</i></b> You understand the literal meaning of any language you hear, see signed, or read.</p>
+			<p class="indent"><b><i>Mental Communication.</i></b> You have telepathy out to 120 feet.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 42</i></p>
+		</description>
+		<sheet>
+			<description>No Disadvantage on checks to influence Hostile creatures. You understand all heard, signed, and written languages literally. Telepathy 120 ft. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Communication)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Boon of Desperate Resilience" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_DESPERATE_RESILIENCE">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Strength or Constitution by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Defense of Body and Mind.</i></b> While Bloodied, you resist all damage except Force.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 42</i></p>
+		</description>
+		<sheet>
+			<description>While Bloodied, you have Resistance to every damage type except Force. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Desperate Resilience)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CONSTITUTION" />
+		</rules>
+	</element>
+
+	<element name="Boon of Exquisite Radiance" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_EXQUISITE_RADIANCE">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Eternal Rest.</i></b> Creatures you drop to 0 Hit Points can’t become Undead.</p>
+			<p class="indent"><b><i>Powerful Radiance.</i></b> Once per Long Rest when you roll Radiant damage, you can use each die’s maximum instead.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 42</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Use the maximum on each die of a Radiant damage roll. Creatures you drop to 0 HP can’t become Undead. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Exquisite Radiance)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Boon of Fluid Forms" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_FLUID_FORMS">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Shapechanger.</i></b> Once per Long Rest as a Magic action, you can shape-shift into a Beast, Humanoid, or Monstrosity of CR 10 or lower for 1 hour. You gain Temporary Hit Points equal to the form’s Hit Points. The change ends early if they run out or you take a Magic action to turn back.</p>
+			<p class="indent">You use the form’s stat block but keep your creature type, alignment, personality, Intelligence, Wisdom, and Charisma scores, Hit Points, Hit Dice, proficiencies, ability to communicate, and Spellcasting or Pact Magic. You decide whether your gear drops or reshapes to fit.</p>
+			<p class="indent"><b><i>Hardy Transformation.</i></b> When you gain Temporary Hit Points from shape-shifting, you gain 20 more.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 42</i></p>
+		</description>
+		<sheet action="Magic Action" usage="1/Long Rest">
+			<description>Shape-shift into a Beast, Humanoid, or Monstrosity (CR 10 or lower) for 1 hour, gaining its HP + 20 as Temporary HP. Keep your mental scores, HP, proficiencies and spellcasting. Ends if the Temporary HP run out. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Fluid Forms)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Boon of Fortune’s Favor" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_FORTUNES_FAVOR">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Saving Throw Reroll.</i></b> When you fail a save, you can reroll it and must use the new roll. You can’t do so again until the start of your next turn.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 42</i></p>
+		</description>
+		<sheet usage="1/Round">
+			<description>When you fail a save, reroll it and use the new roll. Recharges at the start of your next turn. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Fortune’s Favor)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Boon of Poison Mastery" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_POISON_MASTERY">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Antitoxic.</i></b> You are immune to Poison damage and the Poisoned condition.</p>
+			<p class="indent"><b><i>Perfect Poisoner.</i></b> Once per turn when you roll Poison damage for an attack, spell, or feature, you can use each die’s maximum instead.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 43</i></p>
+		</description>
+		<sheet>
+			<description>You are immune to the Poisoned condition. Once per turn, use the maximum on each die of a Poison damage roll. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Poison Mastery)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_POISON" />
+		</rules>
+	</element>
+
+	<element name="Boon of Revelry" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_REVELRY">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Inspire Dance.</i></b> <i>Otto’s Irresistible Dance</i> is always prepared. You can cast it once per Long Rest without a slot, or with suitable slots. It needs no components, and damage can’t break your Concentration on it.</p>
+			<p class="indent"><b><i>Sing Out.</i></b> A creature Charmed by it after failing its save can’t cast spells with Verbal components, and it sings cheerful nonsense if it can.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 43</i></p>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Cast Otto’s Irresistible Dance without a slot. It needs no components, damage can’t break your Concentration on it, and Charmed targets can’t cast spells with Verbal components. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Revelry)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_OTTOS_IRRESISTIBLE_DANCE" />
+		</rules>
+	</element>
+
+	<element name="Boon of Terror" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_TERROR">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Charisma by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Fearless.</i></b> You are immune to the Frightened condition.</p>
+			<p class="indent"><b><i>Flee, Fools!</i></b> Once per Short or Long Rest when a Frightened creature you can see starts its turn within 60 feet and isn’t behind Total Cover, you can take a Reaction to stoke its fear. It must succeed on a Wisdom save (DC 8 + your Charisma modifier + your Proficiency Bonus) or spend its turn moving away from you as fast as it can.</p>
+			<p class="indent"><b><i>Intimidating.</i></b> You have proficiency and Expertise in Intimidation.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 43</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>You are immune to Frightened. Reaction when a Frightened creature you can see starts its turn within 60 ft.: Wisdom save (DC 8 + PB + {{charisma:modifier}}) or it spends its turn fleeing. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of Terror)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INTIMIDATION" />
+			<grant type="Proficiency" id="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_INTIMIDATION" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Bright Sun" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_THE_BRIGHT_SUN">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Constitution, Wisdom, or Charisma by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Daylight Presence.</i></b> As a Bonus Action, you shed Bright Light that counts as sunlight in a 30-foot Emanation. Spells creating Darkness that it overlaps are dispelled. It lasts until you dismiss it (no action), are Incapacitated, or die.</p>
+			<p class="indent"><b><i>Fortifying Light.</i></b> At the start of each of your turns while it shines, you and allies you can see in it gain 10 Temporary Hit Points.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 43</i></p>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Shed sunlight in a 30-ft. Emanation until dismissed, dispelling overlapping magical Darkness. At the start of each of your turns, you and allies you can see in it gain 10 Temporary HP. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Bright Sun)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Furious Storm" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_THE_FURIOUS_STORM">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19],(ID_INTERNAL_GRANTS_SPELLCASTING_FEATURE||ID_INTERNAL_GRANTS_PACT_MAGIC_FEATURE))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+, Spellcasting or Pact Magic Feature</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+, Spellcasting or Pact Magic Feature)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Eye of the Storm.</i></b> You resist Lightning and Thunder damage, and you are immune to both while Bloodied.</p>
+			<p class="indent"><b><i>Storm’s Strength.</i></b> Creatures have Disadvantage on saves against your spells that deal Lightning or Thunder damage.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 43</i></p>
+		</description>
+		<sheet>
+			<description>Immune to Lightning and Thunder while Bloodied. Creatures have Disadvantage on saves against your spells that deal Lightning or Thunder damage. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Furious Storm)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Boon of the Soul Drinker" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_BOON_OF_THE_SOUL_DRINKER">
+		<supports>Epic Boon</supports>
+		<requirements>([character:19])||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 19+</prerequisite>
+		<description>
+			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
+			<p><b><i>Ability Score Increase.</i></b> Raise one ability score by 1 (maximum 30).</p>
+			<p class="indent"><b><i>Grave Resistance.</i></b> You resist Cold and Necrotic damage.</p>
+			<p class="indent"><b><i>Siphon Life.</i></b> Once per Short or Long Rest when an enemy within 120 feet drops to 0 Hit Points, you can take a Reaction to regain 50 Hit Points.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 43</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>When an enemy within 120 ft. drops to 0 HP, regain 50 HP. [FRHF]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Boon of the Soul Drinker)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CONSTITUTION|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_INTELLIGENCE|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_WISDOM|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_BOON_CHARISMA" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_COLD" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+</elements>

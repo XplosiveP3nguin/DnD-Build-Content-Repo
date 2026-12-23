@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Conjurer</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Conjurer" type="Archetype" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_WIZARD_CONJURER">
+		<supports>Wizard Subclass</supports>
+		<description>
+			<p class="flavor">Step Across Space and Call Creatures from Thin Air</p>
+			<p>To a Conjurer, distance is negotiable. These Wizards flit from place to place and call allies out of nothing.</p>
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_BENIGN_TRANSPOSITION" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_CONJURATION_SAVANT" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_DISTANT_TRANSPOSITION" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_DURABLE_SUMMONS" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_FOCUSED_CONJURATION" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_SPLINTERED_SUMMONS" />
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 19)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_BENIGN_TRANSPOSITION" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_CONJURATION_SAVANT" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_DISTANT_TRANSPOSITION" level="6" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_DURABLE_SUMMONS" level="6" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_FOCUSED_CONJURATION" level="10" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_SPLINTERED_SUMMONS" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Benign Transposition" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_BENIGN_TRANSPOSITION">
+		<description>
+			<p>As a Bonus Action, teleport up to 30 feet to a free space you can see. Or choose a space in range holding a willing Medium or smaller creature, and the two of you swap places.</p>
+			<p class="indent">You can do this a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 20)</i></p>
+		</description>
+		<sheet alt="Benign Transposition" action="Bonus Action" usage="{{benign transposition:uses}}/Long Rest">
+			<description>Teleport up to {{benign transposition:range}} ft. to a free space you can see, or swap places with a willing Medium or smaller creature in range. [ARCU]</description>
+		</sheet>
+		<rules>
+			<stat name="benign transposition:uses" value="1" bonus="base" />
+			<stat name="benign transposition:uses" value="intelligence:modifier" bonus="base" />
+			<stat name="benign transposition:range" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Conjuration Savant" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_CONJURATION_SAVANT">
+		<description>
+			<p>Add two Conjuration spells from the Wizard list (level 2 or lower) to your spellbook at no cost. Each time a new level of Wizard spell slot opens up, add one more Conjuration Wizard spell of a level you can cast, also free.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 20)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Conjuration Spell (Conjuration Savant)" supports="$(spellcasting:slots),Conjuration,Wizard" number="2" level="3" spellcasting="Wizard" />
+			<select type="Spell" name="Conjuration Spell (Conjuration Savant)" supports="$(spellcasting:slots),Conjuration,Wizard" level="5" spellcasting="Wizard" />
+			<select type="Spell" name="Conjuration Spell (Conjuration Savant)" supports="$(spellcasting:slots),Conjuration,Wizard" level="7" spellcasting="Wizard" />
+			<select type="Spell" name="Conjuration Spell (Conjuration Savant)" supports="$(spellcasting:slots),Conjuration,Wizard" level="9" spellcasting="Wizard" />
+			<select type="Spell" name="Conjuration Spell (Conjuration Savant)" supports="$(spellcasting:slots),Conjuration,Wizard" level="11" spellcasting="Wizard" />
+			<select type="Spell" name="Conjuration Spell (Conjuration Savant)" supports="$(spellcasting:slots),Conjuration,Wizard" level="13" spellcasting="Wizard" />
+			<select type="Spell" name="Conjuration Spell (Conjuration Savant)" supports="$(spellcasting:slots),Conjuration,Wizard" level="15" spellcasting="Wizard" />
+			<select type="Spell" name="Conjuration Spell (Conjuration Savant)" supports="$(spellcasting:slots),Conjuration,Wizard" level="17" spellcasting="Wizard" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Distant Transposition" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_DISTANT_TRANSPOSITION">
+		<description>
+			<p>Benign Transposition now reaches 60 feet. You can also spend a level 3+ spell slot (no action) to regain one use of it.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 20)</i></p>
+		</description>
+		<sheet alt="Distant Transposition">
+			<description>Expend a level 3+ spell slot (no action) to regain one use of Benign Transposition. [ARCU]</description>
+		</sheet>
+		<rules>
+			<stat name="benign transposition:range" value="60" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Durable Summons" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_DURABLE_SUMMONS">
+		<description>
+			<p>A creature you summon or create with a Conjuration spell cast from a slot arrives with Temporary Hit Points equal to twice your Wizard level. While any remain, it resists all damage except Force, Necrotic, Psychic, and Radiant.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 20)</i></p>
+		</description>
+		<sheet alt="Durable Summons">
+			<description>A creature you summon or create with a Conjuration spell cast from a slot arrives with Temporary Hit Points equal to twice your Wizard level. While any remain, it resists all damage except Force, Necrotic, Psychic, and Radiant. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Focused Conjuration" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_FOCUSED_CONJURATION">
+		<description>
+			<p>Damage can’t break your Concentration on Conjuration spells.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 20)</i></p>
+		</description>
+		<sheet alt="Focused Conjuration">
+			<description>Damage can’t break your Concentration on Conjuration spells. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Splintered Summons" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_CONJURER_SPLINTERED_SUMMONS">
+		<description>
+			<p>When you use a slot on a Conjuration spell that summons a spirit with its own stat block (such as <i>Summon Aberration</i>), you can summon two of that spirit instead of one, in separate spaces within range. Each has half the normal Hit Points, and both vanish if you lose Concentration.</p>
+			<p class="indent">This recharges on a Long Rest, or when you spend a level 5+ slot (no action).</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 20)</i></p>
+		</description>
+		<sheet alt="Splintered Summons" usage="1/Long Rest">
+			<description>When you use a slot on a Conjuration spell that summons a spirit with its own stat block (such as Summon Aberration), you can summon two of that spirit instead of one, in separate spaces within range. Each has half the normal Hit Points, and both vanish if you lose Concentration.
+This recharges on a Long Rest, or when you spend a level 5+ slot (no action). [ARCU]</description>
+		</sheet>
+	</element>
+</elements>

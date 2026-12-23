@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Languages of Faerûn</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Aglarondan" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_AGLARONDAN">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Aglarond.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Alzhedo" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_ALZHEDO">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Calimshan.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Bothii" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_BOTHII">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from the Uthgardt nomads.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Chessentan" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_CHESSENTAN">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Chessenta.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Chondathan" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_CHONDATHAN">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Chondath.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Damaran" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_DAMARAN">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Damara.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Illuskan" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_ILLUSKAN">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from the North.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Lantanese" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_LANTANESE">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Lantan.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Midani" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_MIDANI">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from the Bedine nomads.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Mulhorandi" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_MULHORANDI">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Mulhorand.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Netherese" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_NETHERESE">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Netheril.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Rashemi" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_RASHEMI">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Rashemen.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Reghedjic" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_REGHEDJIC">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from the Reghed nomads.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Sespech" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_SESPECH">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Sespech.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Thayan" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_THAYAN">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Thay.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Turmic" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_TURMIC">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Turmish.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+
+	<element name="Untheric" type="Language" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_LANGUAGE_UNTHERIC">
+		<supports>Standard</supports>
+		<description>
+			<p>A regional language of Faerûn, from Unther.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 2, p. 49</i></p>
+		</description>
+	</element>
+</elements>

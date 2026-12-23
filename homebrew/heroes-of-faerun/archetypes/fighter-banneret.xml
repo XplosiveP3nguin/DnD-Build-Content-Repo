@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Banneret</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Banneret" type="Archetype" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FIGHTER_BANNERET">
+		<supports>Fighter Subclass</supports>
+		<description>
+			<p class="flavor">Rally Fellow Heroes with Inspiring Leadership</p>
+			<p>Bannerets lead from the front. Often knights sworn to justice, they are capable alone, but at their best they turn any band of allies into an army.</p>
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_KNIGHTLY_ENVOY" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_GROUP_RECOVERY" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_TEAM_TACTICS" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_RALLYING_SURGE" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_SHARED_RESILIENCE" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_INSPIRING_COMMANDER" />
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_KNIGHTLY_ENVOY" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_GROUP_RECOVERY" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_TEAM_TACTICS" level="7" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_RALLYING_SURGE" level="10" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_SHARED_RESILIENCE" level="15" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_INSPIRING_COMMANDER" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Knightly Envoy" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_KNIGHTLY_ENVOY">
+		<description>
+			<p><b><i>Comprehension.</i></b> You can cast <i>Comprehend Languages</i>, but only as a Ritual, using Charisma.</p>
+			<p class="indent"><b><i>Polyglot.</i></b> You know one more language. After a Long Rest, you can swap it for one you have heard, seen signed, or read in the past 24 hours.</p>
+			<p class="indent"><b><i>Well Spoken.</i></b> You are proficient in Insight, Intimidation, Persuasion, or Performance.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet alt="Knightly Envoy">
+			<description>Cast Comprehend Languages as a Ritual only (Charisma). After a Long Rest, swap this feature’s language for one you heard, saw or read in the last 24 hours. [FRHF]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMPREHEND_LANGUAGES" />
+			<select type="Language" name="Language (Knightly Envoy)" supports="Standard" />
+			<select type="Proficiency" name="Skill Proficiency (Knightly Envoy)" supports="ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_PERFORMANCE" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Group Recovery" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_GROUP_RECOVERY">
+		<description>
+			<p>When you use Second Wind to regain Hit Points, you can also heal allies in a 30-foot Emanation around you, up to your Charisma modifier (minimum one). Each regains 1d4 + your Fighter level Hit Points.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet alt="Group Recovery" usage="1/Short Rest">
+			<description>When you use Second Wind, up to {{group recovery:allies}} allies in a {{group recovery:range}}-ft. Emanation regain 1d4+{{level:fighter}} HP. [FRHF]</description>
+		</sheet>
+		<rules>
+			<stat name="group recovery:allies" value="1" bonus="base" />
+			<stat name="group recovery:allies" value="charisma:modifier" bonus="base" />
+			<stat name="group recovery:range" value="30" bonus="base" />
+			<stat name="group recovery:range" value="60" bonus="base" level="18" />
+		</rules>
+	</element>
+
+	<element name="Level 7: Team Tactics" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_TEAM_TACTICS">
+		<description>
+			<p>Allies you choose with Group Recovery have Advantage on D20 Tests until the start of your next turn.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet alt="Team Tactics">
+			<description>Allies you choose with Group Recovery have Advantage on D20 Tests until the start of your next turn. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 10: Rallying Surge" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_RALLYING_SURGE">
+		<description>
+			<p>When you use Action Surge, choose allies in a 30-foot Emanation around you, up to your Charisma modifier (minimum one). Each can immediately take a Reaction to do one of the following.</p>
+			<p class="indent"><b><i>Attack.</i></b> Make one attack with a weapon or an Unarmed Strike.</p>
+			<p class="indent"><b><i>Move.</i></b> Move up to half its Speed without provoking Opportunity Attacks.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet alt="Rallying Surge">
+			<description>When you use Action Surge, up to {{group recovery:allies}} allies in a {{group recovery:range}}-ft. Emanation can use a Reaction to make one weapon attack or Unarmed Strike, or move half their Speed without provoking Opportunity Attacks. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 15: Shared Resilience" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_SHARED_RESILIENCE">
+		<description>
+			<p>When an ally you can see within 60 feet fails a save, you can take a Reaction and spend a use of Indomitable. The ally rerolls the save with a bonus equal to your Fighter level and must use the new roll.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet alt="Shared Resilience" action="Reaction" usage="Indomitable">
+			<description>When an ally you can see within 60 feet fails a save, you can take a Reaction and spend a use of Indomitable. The ally rerolls the save with a bonus equal to your Fighter level and must use the new roll. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 18: Inspiring Commander" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_INSPIRING_COMMANDER">
+		<description>
+			<p><b><i>Bolstered Rally.</i></b> Group Recovery and Rallying Surge now reach a 60-foot Emanation.</p>
+			<p class="indent"><b><i>Unshakable Bravery.</i></b> You are immune to the Charmed and Frightened conditions.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 19-20</i></p>
+		</description>
+		<sheet alt="Inspiring Commander">
+			<description>You are immune to the Charmed and Frightened conditions. [FRHF]</description>
+		</sheet>
+	</element>
+</elements>

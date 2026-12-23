@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Swashbuckler</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Swashbuckler" type="Archetype" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_ROGUE_SWASHBUCKLER">
+		<supports>Rogue Subclass</supports>
+		<description>
+			<p class="flavor">Glide into Melee with Panache and Agility</p>
+			<p>Speed, style, and charm are your weapons as much as your blade. You shine in a duel and make it look like a show.</p>
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_FANCY_FOOTWORK" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_RAKISH_AUDACITY" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_PANACHE" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_DASHING_STRIKES" />
+			<div element="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_MASTER_DUELIST" />
+			<p><i>Source: World of Warcraft, Chapter 1, p. 57</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_FANCY_FOOTWORK" level="3" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_RAKISH_AUDACITY" level="3" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_PANACHE" level="9" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_DASHING_STRIKES" level="13" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_MASTER_DUELIST" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Fancy Footwork" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_FANCY_FOOTWORK">
+		<description>
+			<p>When you make a melee attack roll against a creature on your turn, it can’t make Opportunity Attacks against you for the rest of that turn.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 57</i></p>
+		</description>
+		<sheet alt="Fancy Footwork">
+			<description>When you make a melee attack roll against a creature on your turn, it can’t make Opportunity Attacks against you for the rest of that turn. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 3: Rakish Audacity" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_RAKISH_AUDACITY">
+		<description>
+			<p>You can add your Charisma modifier to your Initiative rolls.</p>
+			<p class="indent">You also have another way to use Sneak Attack. You don’t need Advantage on the attack roll if you are within 5 feet of the target, no other creature is within 5 feet of you, and you don’t have Disadvantage. The feature’s other rules still apply.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 57</i></p>
+		</description>
+		<sheet alt="Rakish Audacity">
+			<description>You can Sneak Attack without Advantage if you are within 5 ft. of the target, no other creature is within 5 ft. of you, and you don’t have Disadvantage. [DWOW]</description>
+		</sheet>
+		<rules>
+			<stat name="initiative" value="charisma:modifier" alt="Rakish Audacity" />
+		</rules>
+	</element>
+
+	<element name="Level 9: Panache" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_PANACHE">
+		<description>
+			<p>You have these new Cunning Strike options.</p>
+			<p class="indent"><b><i>Goad (Cost: 1d6).</i></b> The target must succeed on a Wisdom save, or until its next turn ends it has Disadvantage on attack rolls against anyone but you and can’t make Opportunity Attacks against them.</p>
+			<p class="indent"><b><i>Awe (Cost: 3d6).</i></b> Creatures you choose within 30 feet must succeed on a Wisdom save or be Charmed until your next turn ends.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 57</i></p>
+		</description>
+		<sheet alt="Panache">
+			<description>Cunning Strike options (DC {{cunning strike:dc}} Wis save). Goad (1d6): until the end of its next turn, the target has Disadvantage on attacks and can’t make Opportunity Attacks against anyone but you. Awe (3d6): creatures you choose within 30 ft. are Charmed until the end of your next turn. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 13: Dashing Strikes" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_DASHING_STRIKES">
+		<description>
+			<p>You have these new Cunning Strike options.</p>
+			<p class="indent"><b><i>Invigorate (Cost: 2d6).</i></b> Pick a creature you can see within 30 feet. Until its next turn ends, it can add 1d6 to each attack roll and save it makes.</p>
+			<p class="indent"><b><i>Parrying Stance (Cost: 2d6).</i></b> Roll 1d6 and add it to your AC until your next turn starts.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 57</i></p>
+		</description>
+		<sheet alt="Dashing Strikes">
+			<description>Cunning Strike options. Invigorate (2d6): a creature you can see within 30 ft. adds 1d6 to attack rolls and saves until the end of its next turn. Parrying Stance (2d6): add 1d6 to your AC until the start of your next turn. [DWOW]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 17: Master Duelist" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_MASTER_DUELIST">
+		<description>
+			<p>Right after you use Sneak Attack, you can attack the same target again if you are within 5 feet of it and no other creature is within 5 feet of you.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 57</i></p>
+		</description>
+		<sheet alt="Master Duelist">
+			<description>Right after you use Sneak Attack, you can attack the same target again if you are within 5 feet of it and no other creature is within 5 feet of you. [DWOW]</description>
+		</sheet>
+	</element>
+</elements>

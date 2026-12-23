@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Class Guides and Rules</name>
+		<description>Personal-use Aurora content for World of Warcraft. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Playing a World of Warcraft Death Knight" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_DEATH_KNIGHT">
+		<description>
+			<p>Use the Paladin class with the Oath of the Ebon Blade subclass. This is a Hero Class, usually started at level 3 or higher.</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Blood.</i></b> Blood rune; mastery with Greataxes, Greatswords, or Mauls; Interception.</p>
+			<p class="indent"><b><i>Feats (Blood).</i></b> Charger, Crusher, Great Weapon Fighting, Great Weapon Master, Heavy Armor Master, Piercer, Slasher, Tough.</p>
+			<p class="indent"><b><i>Frost.</i></b> Frost rune; mastery with Light Hammers or Scimitars; Two-Weapon Fighting.</p>
+			<p class="indent"><b><i>Feats (Frost).</i></b> Charger, Crusher, Dual Wielder, Slasher.</p>
+			<p class="indent"><b><i>Unholy.</i></b> Unholy rune; mastery with Greataxes, Greatswords, or Mauls; Great Weapon Fighting.</p>
+			<p class="indent"><b><i>Feats (Unholy).</i></b> Charger, Crusher, Great Weapon Master, Piercer, Slasher.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 11-12</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, death knight, paladin, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Demon Hunter" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_DEMON_HUNTER">
+		<description>
+			<p>Use the Ranger class with the Demon Hunter subclass. This is a Hero Class, usually started at level 3 or higher, and demon hunters are normally blood elves, night elves, or void elves.</p>
+			<p class="indent"><b><i>Warglaives.</i></b> These weapons vary in shape. Use the statistics of a Battleaxe, Handaxe, Longsword, or Scimitar.</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Devourer.</i></b> Devourer spells; mastery with Handaxes, Scimitars, or Shortswords; Void Warrior with <i>Chill Touch</i> and <i>Mind Sliver</i>.</p>
+			<p class="indent"><b><i>Feats (Devourer).</i></b> Defensive Duelist, Mage Slayer, Shadow Touched, Slasher, Speedy, Spell Sniper.</p>
+			<p class="indent"><b><i>Havoc.</i></b> Havoc spells; mastery with Handaxes, Scimitars, or Shortswords; Two-Weapon Fighting.</p>
+			<p class="indent"><b><i>Feats (Havoc).</i></b> Charger, Dual Wielder, Mage Slayer, Slasher.</p>
+			<p class="indent"><b><i>Vengeance.</i></b> Vengeance spells; mastery with Battleaxes or Longswords; Interception.</p>
+			<p class="indent"><b><i>Feats (Vengeance).</i></b> Charger, Durable, Sentinel, Slasher.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 17-18</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, demon hunter, ranger, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Druid" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_DRUID">
+		<description>
+			<p>Use the Druid class. Your Renown Score with the Cenarion Circle goes up by 3.</p>
+			<p class="indent"><b><i>Classic Forms.</i></b> Circle of the Moon Druids can use this book’s Cat Form and Bear Form (equip <i>Druid, LV03: Cat Form and Bear Form</i>). Others can become a Panther (level 2), Black Bear (level 4), or Tiger or Brown Bear (level 8). For travel, use an Elk (level 2), a Giant Seahorse (level 4, or 3 for Circle of the Moon), or from level 8 an Eagle, Giant Bat, Hawk, Pteranodon, or Raven.</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Balance.</i></b> Magician; Circle of the Stars, whose Starry Form can look like a moonkin; <i>Druidcraft, Starry Wisp, Wrath</i>; <i>Cure Wounds, Entangle, Moonfire, Thunderwave</i>.</p>
+			<p class="indent"><b><i>Feats (Balance).</i></b> Elemental Adept, War Caster.</p>
+			<p class="indent"><b><i>Spells by level (Balance).</i></b> 2: <i>Barkskin, Moonbeam, Summon Beast</i>; 3: <i>Call Lightning, Daylight, Dispel Magic, Summon Fey</i>; 4: <i>Fount of Moonlight, Starfall</i>; 5: <i>Reincarnate, Scrying</i>; 6: <i>Conjure Fey, Sunbeam</i>; 7: <i>Fire Storm</i>; 8: <i>Sunburst</i>; 9: <i>Storm of Vengeance</i></p>
+			<p class="indent"><b><i>Feral.</i></b> Warden; Circle of the Moon with Cat Form; <i>Druidcraft, Poison Spray</i>; <i>Cure Wounds, Entangle, Speak with Animals, Thunderwave</i>. From level 5, trading slots for Wild Shape uses is often worth it.</p>
+			<p class="indent"><b><i>Feats (Feral).</i></b> Skulker, Slasher, Speedy.</p>
+			<p class="indent"><b><i>Spells by level (Feral).</i></b> 2: <i>Feral Prowl, Pass without Trace, Summon Beast</i>; 3: <i>Call Lightning, Conjure Animals</i>; 4: <i>Dominate Beast, Freedom of Movement</i>; 5: <i>Commune with Nature, Innervate</i>; 6: <i>Wind Walk</i>; 7: <i>Regenerate</i>; 8: <i>Animal Shapes</i>; 9: <i>Shapechange</i></p>
+			<p class="indent"><b><i>Guardian.</i></b> Warden; Circle of the Moon with Bear Form; <i>Druidcraft, Thorn Whip</i>; <i>Entangle, Healing Word, Speak with Animals, Thunderwave</i>. From level 5, trading slots for Wild Shape uses is often worth it.</p>
+			<p class="indent"><b><i>Feats (Guardian).</i></b> Durable, Sentinel, Slasher.</p>
+			<p class="indent"><b><i>Spells by level (Guardian).</i></b> 2: <i>Aid, Barkskin, Roar of Ursoc</i>; 3: <i>Aura of Vitality, Call Lightning</i>; 4: <i>Grasping Vine, Stoneskin</i>; 5: <i>Commune with Nature, Innervate</i>; 6: <i>Wall of Thorns</i>; 7: <i>Regenerate</i>; 8: <i>Animal Shapes</i>; 9: <i>Shapechange</i></p>
+			<p class="indent"><b><i>Restoration.</i></b> Magician; Circle of the Land; <i>Druidcraft, Produce Flame, Spare the Dying</i>; <i>Cure Wounds, Entangle, Goodberry, Healing Word</i>.</p>
+			<p class="indent"><b><i>Feats (Restoration).</i></b> Chef, Healer, Inspiring Leader, War Caster.</p>
+			<p class="indent"><b><i>Spells by level (Restoration).</i></b> 2: <i>Aid, Lesser Restoration, Protection from Poison</i>; 3: <i>Aura of Vitality, Regrowth, Revivify</i>; 4: <i>Divination, Freedom of Movement</i>; 5: <i>Greater Restoration, Mass Cure Wounds</i>; 6: <i>Heal, Tranquility</i>; 7: <i>Regenerate</i>; 8: <i>Tree of Life</i>; 9: <i>Foresight</i></p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 23-25</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, druid, druid, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Evoker" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_EVOKER">
+		<description>
+			<p>Use the Sorcerer class with the Draconic Sorcery subclass, and equip <i>Sorcerer, LV03: Evoker Spells</i> to swap Draconic Spells for Evoker Spells. This is a Hero Class, usually started at level 3 or higher, and evokers are normally dracthyr.</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Augmentation.</i></b> Augmentation spells; <i>Elementalism, Light, Sorcerous Burst, Thunderclap</i>; <i>Arcane Vigor, Enhance Ability, Flaming Sphere, Ice Knife, Living Flame, Shield</i>; Empowered Spell and Extended Spell; Fire for Elemental Affinity.</p>
+			<p class="indent"><b><i>Feats (Augmentation).</i></b> Elemental Adept (Fire), Speedy, Spell Sniper, War Caster.</p>
+			<p class="indent"><b><i>Spells by level (Augmentation).</i></b> 3: <i>Fireball, Haste, Slow</i>; 4: <i>Fire Shield, Stoneskin</i>; 5: <i>Hold Monster, Wall of Stone</i>; 6: <i>Sunbeam</i>; 7: <i>Reverse Gravity</i>; 8: <i>Earthquake</i>; 9: <i>Time Stop</i></p>
+			<p class="indent"><b><i>Devastation.</i></b> Devastation spells; <i>Elementalism, Light, Ray of Frost, Sorcerous Burst</i>; <i>Arcane Vigor, Burning Hands, Cloud of Daggers, Flame Blade, Ice Knife, Living Flame</i>; Empowered Spell and Transmuted Spell; Cold or Fire for Elemental Affinity.</p>
+			<p class="indent"><b><i>Feats (Devastation).</i></b> Elemental Adept (Cold and Fire), Spell Sniper, War Caster.</p>
+			<p class="indent"><b><i>Spells by level (Devastation).</i></b> 3: <i>Counterspell, Fly, Sleet Storm</i>; 4: <i>Ice Storm, Wall of Fire</i>; 5: <i>Cone of Cold, Telekinesis</i>; 6: <i>Azure Sweep, Otiluke’s Freezing Sphere</i>; 7: <i>Fire Storm, Lay Waste</i>; 8: <i>Incendiary Cloud</i>; 9: <i>Meteor Swarm</i></p>
+			<p class="indent"><b><i>Preservation.</i></b> Preservation spells; <i>Blade Ward, Elementalism, Light, Sorcerous Burst</i>; <i>Alter Self, Arcane Vigor, False Life, Hold Person, Ray of Sickness, Witch Bolt</i>; Heightened Spell and Twinned Spell; Lightning or Poison for Elemental Affinity.</p>
+			<p class="indent"><b><i>Feats (Preservation).</i></b> Elemental Adept (Lightning and Poison), Spell Sniper, War Caster.</p>
+			<p class="indent"><b><i>Spells by level (Preservation).</i></b> 3: <i>Dispel Magic, Haste, Lightning Bolt</i>; 4: <i>Polymorph, Vitriolic Sphere</i>; 5: <i>Cloudkill, Hold Monster, Rescue</i>; 6: <i>Globe of Invulnerability</i>; 7: <i>Prismatic Spray</i>; 8: <i>Dominate Monster</i>; 9: <i>Time Stop</i></p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 29-30</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, evoker, sorcerer, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Hunter" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_HUNTER">
+		<description>
+			<p>Use the Ranger class. Beast Masters can equip <i>Ranger, LV03: Hunter Pets</i> to pick a pet family, and beast mastery hunters also equip <i>Ranger, LV06: Pet Specialization (Hunter)</i>.</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Beast Mastery.</i></b> Beast Master; <i>Ensnaring Strike, Speak with Animals</i>; mastery with two of Heavy Crossbows, Longbows, and Muskets; Archery.</p>
+			<p class="indent"><b><i>Feats (Beast Mastery).</i></b> Crossbow Expert, Medium Armor Master, Piercer, Sharpshooter, Weapon Master.</p>
+			<p class="indent"><b><i>Spells by level (Beast Mastery).</i></b> 1: <i>Freezing Trap</i>; 2: <i>Beast Sense, Summon Beast</i>; 3: <i>Conjure Animals, Serpent Sting</i>; 4: <i>Dominate Beast</i>; 5: <i>Conjure Volley</i></p>
+			<p class="indent"><b><i>Marksmanship.</i></b> Hunter subclass; <i>Cure Wounds, Ensnaring Strike</i>; mastery with two of Heavy Crossbows, Longbows, and Muskets; Archery.</p>
+			<p class="indent"><b><i>Feats (Marksmanship).</i></b> Crossbow Expert, Medium Armor Master, Piercer, Sharpshooter.</p>
+			<p class="indent"><b><i>Spells by level (Marksmanship).</i></b> 1: <i>Freezing Trap</i>; 2: <i>Cordon of Arrows, Magic Weapon</i>; 3: <i>Conjure Barrage, Lightning Arrow, Serpent Sting</i>; 4: <i>Conjure Woodland Beings, Grasping Vine</i>; 5: <i>Conjure Volley, Swift Quiver</i></p>
+			<p class="indent"><b><i>Survival.</i></b> Beast Master; <i>Cure Wounds, Ensnaring Strike</i>; mastery with two of Glaives, Halberds, and Pikes; Great Weapon Fighting.</p>
+			<p class="indent"><b><i>Feats (Survival).</i></b> Great Weapon Master, Poisoner, Polearm Master, Sentinel.</p>
+			<p class="indent"><b><i>Spells by level (Survival).</i></b> 1: <i>Freezing Trap</i>; 2: <i>Cordon of Arrows, Spike Growth</i>; 3: <i>Serpent Sting</i>; 4: <i>Grasping Vine, Stoneskin</i>; 5: <i>Explosive Trap, Steel Wind Strike</i></p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 35-36</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, hunter, ranger, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Mage" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_MAGE">
+		<description>
+			<p>Use the Wizard class. Every specialization suggests the Evoker subclass. Your Renown Score with the Kirin Tor goes up by 3. Equip <i>Wizard, LV01: Mage Spells</i> to add three <i>Player’s Handbook</i> spells to your list.</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Arcane.</i></b> <i>Light, Mage Hand, Thunderclap</i>; <i>Detect Magic, Feather Fall, Mage Armor, Magic Missile, Shield, Thunderwave</i>.</p>
+			<p class="indent"><b><i>Feats (Arcane).</i></b> Clearcasting, Spell Sniper, War Caster.</p>
+			<p class="indent"><b><i>Spells by level (Arcane).</i></b> 1: <i>Chromatic Orb, Comprehend Languages, Disguise Self, Find Familiar, Frost Nova</i>; 2: <i>Enhance Ability, Invisibility, Mirror Image, Misty Step, Shatter</i>; 3: <i>Blink, Counterspell, Create Food and Water, Dispel Magic, Haste, Remove Curse, Slow, Tongues</i>; 4: <i>Conjure Minor Elementals, Fire Shield, Greater Invisibility, Otiluke’s Resilient Sphere, Polymorph</i>; 5: <i>Bigby’s Hand, Teleportation Circle, Wall of Force</i>; 6: <i>Arcane Gate, Disintegrate, Globe of Invulnerability, Heroes’ Feast</i>; 7: <i>Forcecage, Mordenkainen’s Sword, Prismatic Spray, Teleport</i>; 8: <i>Befuddlement, Maze</i>; 9: <i>Mass Polymorph, Prismatic Wall, Time Stop</i></p>
+			<p class="indent"><b><i>Fire.</i></b> <i>Fire Bolt, Light, Mage Hand</i>; <i>Burning Hands, Detect Magic, Feather Fall, Mage Armor, Shield, Thunderwave</i>.</p>
+			<p class="indent"><b><i>Feats (Fire).</i></b> Elemental Adept, Hot Streak, Spell Sniper, War Caster.</p>
+			<p class="indent"><b><i>Spells by level (Fire).</i></b> 1: <i>Chromatic Orb, Comprehend Languages, Disguise Self, Find Familiar, Frost Nova</i>; 2: <i>Dragon’s Breath, Enhance Ability, Flaming Sphere, Invisibility, Mirror Image, Misty Step, Scorching Ray</i>; 3: <i>Counterspell, Create Food and Water, Dispel Magic, Fireball, Haste, Remove Curse, Slow, Tongues</i>; 4: <i>Conjure Minor Elementals, Fire Shield, Greater Invisibility, Polymorph, Wall of Fire</i>; 5: <i>Flame Strike, Teleportation Circle</i>; 6: <i>Arcane Gate, Combustion, Heroes’ Feast</i>; 7: <i>Delayed Blast Fireball, Prismatic Spray, Teleport</i>; 8: <i>Befuddlement, Incendiary Cloud, Maze</i>; 9: <i>Mass Polymorph, Meteor Swarm, Prismatic Wall, Time Stop</i></p>
+			<p class="indent"><b><i>Frost.</i></b> <i>Light, Mage Hand, Ray of Frost</i>; <i>Detect Magic, Feather Fall, Frost Nova, Ice Knife, Mage Armor, Shield</i>.</p>
+			<p class="indent"><b><i>Feats (Frost).</i></b> Fingers of Frost, Spell Sniper, War Caster.</p>
+			<p class="indent"><b><i>Spells by level (Frost).</i></b> 1: <i>Chromatic Orb, Comprehend Languages, Disguise Self, Find Familiar</i>; 2: <i>Dragon’s Breath, Enhance Ability, Invisibility, Mirror Image, Misty Step</i>; 3: <i>Counterspell, Create Food and Water, Dispel Magic, Flurry, Haste, Remove Curse, Sleet Storm, Slow, Tongues</i>; 4: <i>Conjure Minor Elementals, Fire Shield, Greater Invisibility, Ice Storm, Polymorph</i>; 5: <i>Cone of Cold, Teleportation Circle</i>; 6: <i>Arcane Gate, Heroes’ Feast, Otiluke’s Freezing Sphere, Wall of Ice</i>; 7: <i>Prismatic Spray, Teleport</i>; 8: <i>Befuddlement, Maze</i>; 9: <i>Mass Polymorph, Prismatic Wall, Time Stop</i></p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 39-40</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, mage, wizard, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Monk" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_MONK">
+		<description>
+			<p>Use the Monk class.</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Brewmaster.</i></b> Warrior of Mystic Brews.</p>
+			<p class="indent"><b><i>Feats (Brewmaster).</i></b> Chef, Crusher, Elusive Brawler, Grappler, Sentinel, Stagger and Sway.</p>
+			<p class="indent"><b><i>Mistweaver.</i></b> Warrior of Mercy.</p>
+			<p class="indent"><b><i>Feats (Mistweaver).</i></b> Enveloping Mist, Observant, Poisoner, Shadow Touched, Skulker.</p>
+			<p class="indent"><b><i>Windwalker.</i></b> Warrior of the Open Hand.</p>
+			<p class="indent"><b><i>Feats (Windwalker).</i></b> Charger, Crusher, Fists of Fury, Speedy.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 43</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, monk, monk, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Paladin" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_PALADIN">
+		<description>
+			<p>Use the Paladin class. A dedicated healer could instead be a War Domain Cleric that follows the Holy advice.</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Holy.</i></b> Oath of the Holy; <i>Cure Wounds, Shield of Faith</i>; mastery with at least one of Flails, Longswords, Morningstars, and Warhammers; Blessed Warrior with <i>Sacred Flame</i> and <i>Spare the Dying</i>.</p>
+			<p class="indent"><b><i>Feats (Holy).</i></b> Durable, Healer, Inspiring Leader, Shield Master, War Caster.</p>
+			<p class="indent"><b><i>Spells by level (Holy).</i></b> 1: <i>Bless, Heroism, Searing Smite</i>; 2: <i>Aid, Warding Bond</i>; 3: <i>Crusader’s Mantle, Revivify</i>; 4: <i>Aura of Purity, Divine Shield</i>; 5: <i>Circle of Power, Raise Dead</i></p>
+			<p class="indent"><b><i>Protection.</i></b> Oath of Devotion; <i>Compelled Duel, Searing Smite</i>; mastery with at least one of Battleaxes, Flails, Longswords, Morningstars, and Warhammers; Interception or Protection.</p>
+			<p class="indent"><b><i>Feats (Protection).</i></b> Durable, Heavy Armor Master, Sentinel, Shield Master, Tough.</p>
+			<p class="indent"><b><i>Spells by level (Protection).</i></b> 1: <i>Heroism, Shield of Faith</i>; 2: <i>Shining Smite, Warding Bond</i>; 3: <i>Crusader’s Mantle, Guided Prayer</i>; 4: <i>Banishment, Divine Shield</i>; 5: <i>Banishing Smite, Circle of Power</i></p>
+			<p class="indent"><b><i>Retribution.</i></b> Oath of Vengeance; <i>Heroism, Wrathful Smite</i>; mastery with at least one of Greataxes, Greatswords, and Mauls; Great Weapon Fighting.</p>
+			<p class="indent"><b><i>Feats (Retribution).</i></b> Crusher, Great Weapon Master, Slasher.</p>
+			<p class="indent"><b><i>Spells by level (Retribution).</i></b> 1: <i>Divine Favor, Thunderous Smite</i>; 2: <i>Consecration, Shining Smite</i>; 3: <i>Crusader’s Mantle, Elemental Weapon</i>; 4: <i>Staggering Smite</i>; 5: <i>Destructive Wave</i></p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 47-48</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, paladin, paladin, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Priest" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_PRIEST">
+		<description>
+			<p>Use the Cleric class with Thaumaturge as your Divine Order. Equip <i>Cleric, LV01: Priest Spells</i> to add seven <i>Player’s Handbook</i> spells to your list (automatic for the Discipline and Shadow Domains).</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Discipline.</i></b> Discipline Domain; <i>Guidance, Resistance, Thaumaturgy, Word of Radiance</i>; <i>Cure Wounds, Guiding Bolt, Sanctuary, Shield of Faith</i>.</p>
+			<p class="indent"><b><i>Feats (Discipline).</i></b> Durable, Inspiring Leader, Mage Slayer, War Caster.</p>
+			<p class="indent"><b><i>Spells by level (Discipline).</i></b> 1: <i>Bless, Protection from Evil and Good, Shadow Word: Pain</i>; 2: <i>Aid, Blur, Levitate, Spiritual Weapon</i>; 3: <i>Aura of Vitality, Dispel Magic, Spirit Guardians</i>; 4: <i>Aura of Purity, Holy Nova</i>; 5: <i>Flame Strike, Greater Restoration, Summon Celestial</i>; 6: <i>Blade Barrier, Sunbeam</i>; 7: <i>Fire Storm, Power Word Fortify</i>; 8: <i>Sunburst</i>; 9: <i>Gate</i></p>
+			<p class="indent"><b><i>Holy.</i></b> Life Domain; <i>Guidance, Light, Sacred Flame, Spare the Dying</i>; <i>Bless, Cure Wounds, Healing Word, Purify Food and Drink</i>.</p>
+			<p class="indent"><b><i>Feats (Holy).</i></b> Chef, Healer, Inspiring Leader, War Caster.</p>
+			<p class="indent"><b><i>Spells by level (Holy).</i></b> 1: <i>Detect Evil and Good, Protection from Evil and Good, Shadow Word: Pain</i>; 2: <i>Blur, Calm Emotions, Prayer of Healing, Protection from Poison</i>; 3: <i>Beacon of Hope, Daylight, Prayer of Mending</i>; 4: <i>Aura of Purity, Guardian of Faith, Holy Nova</i>; 5: <i>Commune, Dispel Evil and Good, Raise Dead</i>; 6: <i>Heal, Sunbeam</i>; 7: <i>Conjure Celestial, Regenerate</i>; 8: <i>Holy Aura</i>; 9: <i>Apotheosis, Mass Heal</i></p>
+			<p class="indent"><b><i>Shadow.</i></b> Shadow Domain; <i>Mending, Resistance, Thaumaturgy, Toll the Dead</i>; <i>Bane, Command, Healing Word, Shadow Word: Pain</i>.</p>
+			<p class="indent"><b><i>Feats (Shadow).</i></b> Actor, Mage Slayer, Shadow Touched, Skulker, Telepathic.</p>
+			<p class="indent"><b><i>Spells by level (Shadow).</i></b> 1: <i>Detect Poison and Disease</i>; 2: <i>Blindness/Deafness, Blur, Hold Person, Silence</i>; 3: <i>Bestow Curse, Dispel Magic, Speak with Dead</i>; 4: <i>Banishment, Freedom of Movement, Locate Creature</i>; 5: <i>Contagion, Geas, Insect Plague</i>; 6: <i>Create Undead, Harm</i>; 7: <i>Etherealness, Plane Shift</i>; 8: <i>Antimagic Field</i>; 9: <i>Astral Projection</i></p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 51-52</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, priest, cleric, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Rogue" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_ROGUE">
+		<description>
+			<p>Use the Rogue class.</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Assassination.</i></b> Assassin; mastery with Daggers and Shortbows; use Cunning Strike’s Poison option often.</p>
+			<p class="indent"><b><i>Feats (Assassination).</i></b> Actor, Alert, Defensive Duelist, Piercer, Poisoner, Skulker, Speedy.</p>
+			<p class="indent"><b><i>Outlaw.</i></b> Swashbuckler; mastery with Daggers and Rapiers.</p>
+			<p class="indent"><b><i>Feats (Outlaw).</i></b> Athlete, Defensive Duelist, Martial Weapon Training, Piercer, Speedy, Tough.</p>
+			<p class="indent"><b><i>Subtlety.</i></b> Soulknife; mastery with Daggers and Maces.</p>
+			<p class="indent"><b><i>Feats (Subtlety).</i></b> Dual Wielder, Mage Slayer, Shadow Touched, Skulker.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 56-57</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, rogue, rogue, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Shaman" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_SHAMAN">
+		<description>
+			<p>Use the Barbarian class, and equip <i>Barbarian, LV03: Totems (Shaman)</i> to swap Primal Knowledge for Totems. Your Renown Score with the Earthen Ring goes up by 3.</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Elemental.</i></b> Path of the Elements; mastery with two of Battleaxes, Longswords, and Maces.</p>
+			<p class="indent"><b><i>Feats (Elemental).</i></b> Athlete, Crusher, Durable, Medium Armor Master, Ritual Caster, Slasher.</p>
+			<p class="indent"><b><i>Enhancement.</i></b> Path of the Spiritual Guardian; mastery with two of Handaxes, Light Hammers, Scimitars, and Shortswords.</p>
+			<p class="indent"><b><i>Feats (Enhancement).</i></b> Athlete, Charger, Crusher, Dual Wielder, Durable, Medium Armor Master, Slasher.</p>
+			<p class="indent"><b><i>Restoration.</i></b> Path of the World Tree; mastery with two of Flails, Maces, and Warhammers.</p>
+			<p class="indent"><b><i>Feats (Restoration).</i></b> Chef, Crusher, Durable, Inspiring Leader, Medium Armor Master, Sentinel, Shield Master.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 59-60</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, shaman, barbarian, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Warlock" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_WARLOCK">
+		<description>
+			<p>Use the Warlock class. The Fiend stands for the Burning Legion, and the Great Old One for the Void and the Old Gods.</p>
+			<p class="indent"><b><i>Summon Fiend.</i></b> Your spirit looks like an infernal (Devil), a demonic tyrant (Yugoloth), or a vilefiend (Demon).</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Affliction.</i></b> Great Old One Patron; <i>Eldritch Blast, Poison Spray</i>; <i>Hex, Witch Bolt</i>. Invocations: Pact of the Legion; then Agonizing Blast and Curse of Corruption; from level 5, Call of the Void, Eldritch Mind, Gift of the Depths, Legion Summoning, and Visions of Distant Realms.</p>
+			<p class="indent"><b><i>Spells by level (Affliction).</i></b> 1: <i>Bane</i>; 2: <i>Ray of Enfeeblement</i>; 3: <i>Fear</i>; 4: <i>Blight</i>; 5: <i>Synaptic Static</i>; 6: <i>Eyebite</i>; 7: <i>Finger of Death</i>; 8: <i>Befuddlement</i>; 9: <i>Weird</i></p>
+			<p class="indent"><b><i>Demonology.</i></b> Fiend Patron; <i>Eldritch Blast, Toll the Dead</i>; <i>Arms of Hadar, Hex</i>. Invocations: Pact of the Legion; then Health Funnel and Repelling Blast; from level 5, Call of the Void, Expendable Minions, Gift of the Depths, Legion Summoning, Master Demonologist, and Visions of Distant Realms.</p>
+			<p class="indent"><b><i>Spells by level (Demonology).</i></b> 1: <i>Hellish Rebuke</i>; 2: <i>Suggestion</i>; 3: <i>Hand of Gul’dan</i>; 4: <i>Summon Aberration</i>; 5: <i>Planar Binding</i>; 6: <i>Summon Fiend</i>; 7: <i>Plane Shift</i>; 8: <i>Dominate Monster</i>; 9: <i>Gate</i></p>
+			<p class="indent"><b><i>Destruction.</i></b> Fiend Patron; <i>Eldritch Blast, Thunderclap</i>; <i>Hellish Rebuke, Hex</i>. Invocations: Pact of the Legion; then Agonizing Blast and Repelling Blast; from level 5, Call of the Void, Gift of the Depths, Legion Summoning, and Visions of Distant Realms.</p>
+			<p class="indent"><b><i>Spells by level (Destruction).</i></b> 1: <i>Arms of Hadar</i>; 2: <i>Cloud of Daggers</i>; 3: <i>Rain of Fire</i>; 4: <i>Blight</i>; 5: <i>Jallarzi’s Storm of Radiance</i>; 6: <i>Circle of Death</i>; 7: <i>Finger of Death</i>; 8: <i>Power Word Stun</i>; 9: <i>Power Word Kill</i></p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 63-64</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, warlock, warlock, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Playing a World of Warcraft Warrior" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PLAYING_A_WORLD_OF_WARCRAFT_WARRIOR">
+		<description>
+			<p>Use the Fighter class. A fury warrior could instead be a Path of the Berserker Barbarian.</p>
+			<p class="indent">The book suggests these choices for each specialization. None are required.</p>
+			<p class="indent"><b><i>Arms.</i></b> Battle Master; Great Weapon Fighting; mastery with at least one of Greataxes, Greatswords, and Mauls. Maneuvers: Battle Shout, Disarming Attack, Distracting Strike, Mortal Strike, Pushing Attack, Sweeping Attack, Trip Attack.</p>
+			<p class="indent"><b><i>Feats (Arms).</i></b> Charger, Crusher, Great Weapon Master, Piercer, Slasher, Speedy.</p>
+			<p class="indent"><b><i>Fury.</i></b> Champion; Two-Weapon Fighting; mastery with Scimitars among others.</p>
+			<p class="indent"><b><i>Feats (Fury).</i></b> Charger, Crusher, Dual Wielder, Piercer, Slasher.</p>
+			<p class="indent"><b><i>Protection.</i></b> Battle Master; Interception or Protection; mastery with at least one of Battleaxes, Longswords, and Morningstars. Maneuvers: Bait and Switch, Battle Shout, Demoralizing Shout, Goading Attack, Maneuvering Attack, Parry, Warding Maneuver.</p>
+			<p class="indent"><b><i>Feats (Protection).</i></b> Crusher, Durable, Heavy Armor Master, Piercer, Sentinel, Shield Master, Slasher.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 66-67</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, warrior, fighter, specialization, build</set>
+		</setters>
+	</element>
+
+	<element name="Azeroth Species That Use Player’s Handbook Traits" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_AZEROTH_SPECIES_THAT_USE_PLAYERS_HANDBOOK_TRAITS">
+		<description>
+			<p>Pick the <i>Player’s Handbook</i> species for these peoples.</p>
+			<table><thead><tr><td>People</td><td>Species to Use</td><td>Starting Renown</td></tr></thead><tr><td>Dwarf (Bronzebeard, Dark Iron, Frostborn, Wildhammer)</td><td>Dwarf</td><td>3 with Ironforge (Alliance)</td></tr><tr><td>Elf</td><td>Elf, with the High Elf lineage or one of this book’s: Blood Elf, Night Elf, Nightborne, Void Elf</td><td>High Elf none; Blood Elf and Nightborne 3 with Silvermoon City (Horde); Night Elf and Void Elf 3 with Darnassus (Alliance)</td></tr><tr><td>Gnome</td><td>Gnome, Rock Gnome lineage</td><td>3 with Gnomeregan (Alliance)</td></tr><tr><td>Human</td><td>Human; this book’s Origin feats suit Arathi, Kul Tiran, and Stormwind or Stromgarde humans, and Magic Initiate (Wizard) suits Dalaran</td><td>3 with Stormwind (Alliance); none if from the Arathi Empire</td></tr><tr><td>Orc (including Mag’har)</td><td>Orc</td><td>3 with Orgrimmar (Horde)</td></tr></table>
+			<p class="indent"><b><i>Languages.</i></b> An Azeroth character knows Common (Alliance) or Orcish (Horde), plus two more from that side’s table. Someone in neither faction picks any three from either table, and Common or Orcish is wise. The other Alliance languages are Common Sign Language, Darnassian, Draconic, Draenei, Dwarven, Gnomish, Hara’ni, Pandaren, and Thalassian. The other Horde languages are Draconic, Forsaken, Goblin, Hara’ni, Orcish Sign Language, Pandaren, Shalassian, Taur-ahe, Thalassian, Vulpera, and Zandali.</p>
+			<p><i>Source: World of Warcraft, Chapter 2, p. 69-87</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, languages, dwarf, elf, gnome, human, orc</set>
+		</setters>
+	</element>
+
+	<element name="Professions: Gathering" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PROFESSIONS_GATHERING">
+		<description>
+			<p>You can practice any profession whose proficiency you have. Your Proficiency Bonus is your rank: Apprentice (+2), Journeyman (+3), Expert (+4), Artisan (+5), or Master (+6), which let you craft Common, Uncommon, Rare, Very Rare, and Legendary magic items in turn. If your campaign uses training to gain levels, raising a profession’s rank takes days equal to the new Proficiency Bonus at 2 GP a day.</p>
+			<p class="indent"><b><i>Gathering.</i></b> Once per journey stage (or per day, if stages are shorter), make a Wisdom (Survival) check. A success finds one resource per day of the stage, and beating the DC by 5 or more makes one of them rare. A failure finds nothing.</p>
+			<table><thead><tr><td>Region Levels</td><td>DC</td><td>Common Resource</td><td>Rare Resource</td></tr></thead><tr><td>1–4</td><td>10</td><td>10 GP</td><td>25 GP</td></tr><tr><td>5–10</td><td>12</td><td>50 GP</td><td>100 GP</td></tr><tr><td>11–16</td><td>15</td><td>250 GP</td><td>500 GP</td></tr><tr><td>17–20</td><td>17</td><td>1,000 GP</td><td>2,500 GP</td></tr><tr><td>Endgame</td><td>20</td><td>5,000 GP</td><td>7,500 GP</td></tr></table>
+			<p class="indent"><b><i>Archaeology (History).</i></b> Spend 1 hour at a dig site, then make an Intelligence (History) check against the region’s DC. A success turns up 1d6 fragments, beating the DC by 5 or more a complete relic worth a rare resource, and a natural 20 one magic fragment instead. Six fragments of the same origin become a relic worth a common resource for your level with a DC 15 Intelligence (History) check; after a failure, you need another matching fragment to retry. Six magic fragments of the same origin become a magic item of the DM’s choice, with a rarity set by your rank.</p>
+			<p class="indent"><b><i>Fishing (no proficiency).</i></b> It mainly finds food. A natural 20 on the Wisdom (Survival) check might bring up a container of other resources worth a rare resource. You can also fish for one type of fish once per journey stage, against a DC from the table.</p>
+			<p class="indent"><b><i>Herbalism (Herbalism Kit).</i></b> It supplies alchemy and inscription. In unusual cases, you can also gather resources from Plant creatures, using the Skinning rules as a guide to the DC and value.</p>
+			<p class="indent"><b><i>Mining (Mason’s Tools).</i></b> It supplies blacksmithing, engineering, and jewelcrafting. Smelting ore takes a forge or refinery and 1 hour per 10 GP of value.</p>
+			<p class="indent"><b><i>Skinning (Leatherworker’s Tools).</i></b> Spend 10 minutes on a dead Beast or animal-like Monstrosity, then make a Wisdom (Survival) check, using its Challenge Rating as the region level (above 20 counts as Endgame). A success gives leather worth a common resource, and beating the DC by 5 or more gives hide worth a rare one. Animal-like Fiends need Journeyman rank and Dragons need Artisan rank, and both give hide.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 94-98</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, profession, archaeology, fishing, herbalism, mining, skinning, crafting</set>
+		</setters>
+	</element>
+
+	<element name="Professions: Production" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_PROFESSIONS_PRODUCTION">
+		<description>
+			<p>These follow the crafting rules in the <i>Player’s Handbook</i> and <i>Dungeon Master’s Guide</i>, with one change. The ingredients supply the magic, so you don’t need Arcana proficiency or prepared spells, only the right recipe. Any mix of coins and gathered resources can pay the cost. You learn basic recipes as your rank rises: mundane items and Common to Rare Armor, Potions, Scrolls, Wands, and Weapons. Others are bought, found, or earned with renown, and Artisan and Master recipes are always hard to come by.</p>
+			<table><thead><tr><td>Profession</td><td>Proficiency</td><td>What You Make</td></tr></thead><tr><td>Alchemy</td><td>Alchemist’s Supplies or Herbalism Kit</td><td>Acid, Alchemist’s Fire, Fuel, Oil, and Potions</td></tr><tr><td>Blacksmithing</td><td>Mason’s Tools or Smith’s Tools</td><td>Melee weapons, Medium and Heavy armor, Shields, metal goods</td></tr><tr><td>Cooking</td><td>Brewer’s Supplies or Cook’s Utensils</td><td>Antitoxin, Rations, and magical food; from Artisan rank, 1 hour and 1,000 GP of resources give the effect of <i>Heroes’ Feast</i></td></tr><tr><td>Enchanting</td><td>Carpenter’s Tools, Potter’s Tools, or Woodcarver’s Tools</td><td>Wooden and Ranged weapons, ammunition, Rods, and Wands</td></tr><tr><td>Engineering</td><td>Tinker’s Tools</td><td>Firearms, gadgets, and powered vehicles</td></tr><tr><td>Inscription</td><td>Calligrapher’s Supplies, Cartographer’s Tools, or Painter’s Supplies</td><td>Inks, Maps, Scrolls, Staffs, and magical books</td></tr><tr><td>Jewelcrafting</td><td>Glassblower’s Tools or Jeweler’s Tools</td><td>Rings, amulets, gems, and glass</td></tr><tr><td>Leatherworking</td><td>Cobbler’s Tools or Leatherworker’s Tools</td><td>Leather and Hide armor, Slings, Whips, boots, and bags</td></tr><tr><td>Tailoring</td><td>Weaver’s Tools</td><td>Padded armor, clothes, cloaks, robes, and Rope</td></tr></table>
+			<p class="indent"><b><i>Disenchanting.</i></b> From Journeyman rank, an enchanter can spend 1 hour with a permanent magic item that no one else is attuned to and turn its magic into residue, used as a resource for enchanting. Legendary items and Artifacts can’t be disenchanted.</p>
+			<table><thead><tr><td>Item Rarity</td><td>Rank Needed</td><td>Residue Value</td></tr></thead><tr><td>Common</td><td>Journeyman (+3)</td><td>25 GP</td></tr><tr><td>Uncommon</td><td>Expert (+4)</td><td>100 GP</td></tr><tr><td>Rare</td><td>Artisan (+5)</td><td>1,000 GP</td></tr><tr><td>Very Rare</td><td>Master (+6)</td><td>10,000 GP</td></tr></table>
+			<p class="indent">The book lists specific recipes by rank for each profession.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 98-103</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, profession, alchemy, blacksmithing, cooking, enchanting, engineering, inscription, jewelcrafting, leatherworking, tailoring, crafting</set>
+		</setters>
+	</element>
+
+	<element name="Companion Creatures" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_COMPANION_CREATURES">
+		<description>
+			<p>Companion creatures are small pets bound to you by magic. Summoning, dismissing, or switching off one takes a Magic action, and you can have only one out at a time. It stays within 5 feet of you, takes no actions, and can’t be targeted by attacks. Any damage dismisses it at once.</p>
+			<p class="indent"><b><i>Loyalty.</i></b> A new companion’s Loyalty Score equals your Charisma modifier (minimum 1) and can’t go above your Charisma score. Treating it especially well raises the score by 1d4, and being dismissed by damage lowers it by 1. At 10 or higher, the companion gives you a Blessing while it is out, based on its type. Add the matching <i>Blessing of the … Companion</i> from the magic items list.</p>
+			<p><i>Source: World of Warcraft, Chapter 3, p. 103-106</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, pet, companion, loyalty, blessing</set>
+		</setters>
+	</element>
+
+	<element name="Renown on Azeroth" type="Rule" source="World of Warcraft" id="ID_DWOW_RULE_RENOWN_ON_AZEROTH">
+		<description>
+			<p>Your species or class can give you a starting Renown Score with a faction, usually 3. These perks apply to every faction.</p>
+			<table><thead><tr><td>Renown</td><td>Rank</td><td>Perk</td></tr></thead><tr><td>3+</td><td>Friendly</td><td>Members are Friendly to you by default</td></tr><tr><td>10+</td><td>Honored</td><td>10% off <i>Player’s Handbook</i> equipment and Common or Uncommon magic items from the faction</td></tr><tr><td>25+</td><td>Revered</td><td>15% off, including Rare magic items</td></tr><tr><td>50+</td><td>Exalted</td><td>25% off, including Very Rare magic items</td></tr></table>
+			<p class="indent"><b><i>Linked Subfactions.</i></b> If you start with renown in an Alliance or Horde subfaction, reaching a rank with another subfaction of the same side raises your starting score, once per rank per subfaction: 1 for Friendly, 2 for Honored, 3 for Revered, and 5 for Exalted.</p>
+			<p class="indent"><b><i>Training.</i></b> Some perks let you train for 30 days, at 8 hours a day and not necessarily in a row, to learn a language or gain one proficiency.</p>
+			<p class="indent">Blessings and Charms from specific factions are in the magic items list.</p>
+			<p><i>Source: World of Warcraft, Chapter 4, p. 114-117</i></p>
+		</description>
+		<setters>
+			<set name="keywords">World of Warcraft, faction, reputation, friendly, honored, revered, exalted</set>
+		</setters>
+	</element>
+</elements>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Knowledge Domain</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Heroes of Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Knowledge Domain" type="Archetype" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_CLERIC_KNOWLEDGE_DOMAIN">
+		<supports>Cleric Subclass</supports>
+		<description>
+			<p class="flavor">Unearth Secrets and Master the Mind</p>
+			<p>For these Clerics, learning is worship. They gather old books and hidden lore and study the workings of the mind in the name of gods such as Oghma and Gond.</p>
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_BLESSINGS_OF_KNOWLEDGE" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_KNOWLEDGE_DOMAIN_SPELLS" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_MIND_MAGIC" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_UNFETTERED_MIND" />
+			<div element="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_DIVINE_FOREKNOWLEDGE" />
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_BLESSINGS_OF_KNOWLEDGE" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_KNOWLEDGE_DOMAIN_SPELLS" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_MIND_MAGIC" level="3" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_UNFETTERED_MIND" level="6" />
+			<grant type="Archetype Feature" id="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_DIVINE_FOREKNOWLEDGE" level="17" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Blessings of Knowledge" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_BLESSINGS_OF_KNOWLEDGE">
+		<description>
+			<p>You are proficient with one kind of Artisan’s Tools. You also gain proficiency and Expertise in two of these skills: Arcana, History, Nature, and Religion.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Proficiency" name="Artisan’s Tools (Blessings of Knowledge)" supports="Tool, Artisan tools" />
+			<select type="Proficiency" name="Skill Proficiency (Blessings of Knowledge)" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_RELIGION" number="2" />
+			<select type="Proficiency" name="Expertise, same two skills (Blessings of Knowledge)" supports="ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_ARCANA|ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_HISTORY|ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_NATURE|ID_INTERNAL_PROFICIENCY_SKILL_EXPERTISE_RELIGION" number="2" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Knowledge Domain Spells" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_KNOWLEDGE_DOMAIN_SPELLS">
+		<description>
+			<p>These spells are always prepared for you once you reach the listed Cleric level.</p>
+			<table><thead><tr><td>Cleric Level</td><td>Prepared Spells</td></tr></thead><tr><td>3</td><td><i>Command, Comprehend Languages, Detect Magic, Detect Thoughts, Identify, Mind Spike</i></td></tr><tr><td>5</td><td><i>Dispel Magic, Nondetection, Tongues</i></td></tr><tr><td>7</td><td><i>Arcane Eye, Banishment, Confusion</i></td></tr><tr><td>9</td><td><i>Legend Lore, Scrying, Synaptic Static</i></td></tr></table>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMPREHEND_LANGUAGES" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_MAGIC" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DETECT_THOUGHTS" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_IDENTIFY" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MIND_SPIKE" level="3" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DISPEL_MAGIC" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_NONDETECTION" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_TONGUES" level="5" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARCANE_EYE" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BANISHMENT" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CONFUSION" level="7" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LEGEND_LORE" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SCRYING" level="9" spellcasting="Cleric" prepared="true" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SYNAPTIC_STATIC" level="9" spellcasting="Cleric" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Mind Magic" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_MIND_MAGIC">
+		<description>
+			<p>As a Magic action, you can spend a use of Channel Divinity to cast a Divination spell from your Knowledge Domain Spells without a slot or Material components. Those spells are <i>Comprehend Languages</i>, <i>Detect Magic</i>, <i>Detect Thoughts</i>, <i>Identify</i>, <i>Mind Spike</i>, <i>Tongues</i>, <i>Arcane Eye</i>, <i>Legend Lore</i>, and <i>Scrying</i>, once you have them prepared.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet alt="Mind Magic" action="Magic Action" usage="Channel Divinity">
+			<description>Cast a prepared Divination spell from your domain list (Comprehend Languages, Detect Magic, Detect Thoughts, Identify, Mind Spike, Tongues, Arcane Eye, Legend Lore, Scrying) without a slot or Material components. [FRHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Unfettered Mind" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_UNFETTERED_MIND">
+		<description>
+			<p>You have telepathy out to 60 feet and can contact as many creatures at once as your Wisdom modifier (minimum one). You are also proficient in Intelligence saves, or in another save of your choice if you already were.</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet alt="Unfettered Mind">
+			<description>Telepathy 60 ft., contacting up to {{unfettered mind:targets}} creatures at once. [FRHF]</description>
+		</sheet>
+		<rules>
+			<stat name="unfettered mind:targets" value="1" bonus="base" />
+			<stat name="unfettered mind:targets" value="wisdom:modifier" bonus="base" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SAVINGTHROW_INTELLIGENCE" />
+		</rules>
+	</element>
+
+	<element name="Level 17: Divine Foreknowledge" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_CLERIC_KNOWLEDGE_DOMAIN_DIVINE_FOREKNOWLEDGE">
+		<description>
+			<p>As a Bonus Action, you see ahead in time, gaining Advantage on D20 Tests for 1 hour. This recharges on a Long Rest, or when you spend a level 6+ spell slot (no action).</p>
+			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet alt="Divine Foreknowledge" action="Bonus Action" usage="1/Long Rest">
+			<description>As a Bonus Action, you see ahead in time, gaining Advantage on D20 Tests for 1 hour. This recharges on a Long Rest, or when you spend a level 6+ spell slot (no action). [FRHF]</description>
+		</sheet>
+	</element>
+</elements>

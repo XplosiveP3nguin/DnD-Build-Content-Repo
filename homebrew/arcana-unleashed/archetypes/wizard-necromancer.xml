@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Necromancer</name>
+		<description>Personal-use Aurora content for Arcana Unleashed. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Necromancer" type="Archetype" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_WIZARD_NECROMANCER">
+		<supports>Wizard Subclass</supports>
+		<description>
+			<p class="flavor">Command the Powers of Death and Undeath</p>
+			<p>Necromancers study the energy that drives living and undead alike, drawing power from the darker pages of their spellbooks. Their reputation is grim, but not every one of them earns it.</p>
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_NECROMANCY_SAVANT" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_NECROMANCY_SPELLBOOK" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_GRAVE_POWER" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_UNDEAD_THRALLS" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_HARVEST_UNDEAD" />
+			<div element="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_DEATHS_MASTER" />
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 22)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_NECROMANCY_SAVANT" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_NECROMANCY_SPELLBOOK" level="3" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_GRAVE_POWER" level="6" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_UNDEAD_THRALLS" level="6" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_HARVEST_UNDEAD" level="10" />
+			<grant type="Archetype Feature" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_DEATHS_MASTER" level="14" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Necromancy Savant" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_NECROMANCY_SAVANT">
+		<description>
+			<p>Add two Necromancy spells from the Wizard list (level 2 or lower) to your spellbook at no cost. Each time a new level of Wizard spell slot opens up, add one more Necromancy Wizard spell of a level you can cast, also free.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 22)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Spell" name="Necromancy Spell (Necromancy Savant)" supports="$(spellcasting:slots),Necromancy,Wizard" number="2" level="3" spellcasting="Wizard" />
+			<select type="Spell" name="Necromancy Spell (Necromancy Savant)" supports="$(spellcasting:slots),Necromancy,Wizard" level="5" spellcasting="Wizard" />
+			<select type="Spell" name="Necromancy Spell (Necromancy Savant)" supports="$(spellcasting:slots),Necromancy,Wizard" level="7" spellcasting="Wizard" />
+			<select type="Spell" name="Necromancy Spell (Necromancy Savant)" supports="$(spellcasting:slots),Necromancy,Wizard" level="9" spellcasting="Wizard" />
+			<select type="Spell" name="Necromancy Spell (Necromancy Savant)" supports="$(spellcasting:slots),Necromancy,Wizard" level="11" spellcasting="Wizard" />
+			<select type="Spell" name="Necromancy Spell (Necromancy Savant)" supports="$(spellcasting:slots),Necromancy,Wizard" level="13" spellcasting="Wizard" />
+			<select type="Spell" name="Necromancy Spell (Necromancy Savant)" supports="$(spellcasting:slots),Necromancy,Wizard" level="15" spellcasting="Wizard" />
+			<select type="Spell" name="Necromancy Spell (Necromancy Savant)" supports="$(spellcasting:slots),Necromancy,Wizard" level="17" spellcasting="Wizard" />
+		</rules>
+	</element>
+
+	<element name="Level 3: Necromancy Spellbook" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_NECROMANCY_SPELLBOOK">
+		<description>
+			<p><b><i>Necrotic Resistance.</i></b> You have Resistance to Necrotic damage.</p>
+			<p class="indent"><b><i>Undead Familiar.</i></b> <i>Find Familiar</i> is in your spellbook. Your familiar can take a Skeleton or Zombie form, and in an ordinary form it can count as Undead. When you take the Attack action, you can give up one attack to let the familiar make one with its Reaction.</p>
+			<p class="indent"><b><i>Undead Vitality.</i></b> When you use a slot on a Necromancy spell, an Undead you can see within 60 feet regains Hit Points equal to the slot’s level + your Wizard level.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 22)</i></p>
+		</description>
+		<sheet alt="Necromancy Spellbook">
+			<description>Find Familiar can produce a Skeleton or Zombie, or an Undead version of a normal form. Give up one attack to let your familiar attack with its Reaction. When you cast a Necromancy spell with a slot, an Undead within 60 ft. regains slot level + {{level:wizard}} HP. [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FIND_FAMILIAR" spellcasting="Wizard" />
+			<select type="Companion" name="Undead Familiar" supports="ID_WOTC_MM25_COMPANION_SKELETON|ID_ARCU_COMPANION_ZOMBIE" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Level 6: Grave Power" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_GRAVE_POWER">
+		<description>
+			<p>These benefits apply while you hold your spellbook.</p>
+			<p class="indent"><b><i>Grave Resilience.</i></b> Using Arcane Recovery also removes one Exhaustion level.</p>
+			<p class="indent"><b><i>Overwhelming Necrosis.</i></b> Your Wizard spells and features ignore Resistance to Necrotic damage.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 22)</i></p>
+		</description>
+		<sheet alt="Grave Power">
+			<description>These benefits apply while you hold your spellbook.
+Grave Resilience. Using Arcane Recovery also removes one Exhaustion level.
+Overwhelming Necrosis. Your Wizard spells and features ignore Resistance to Necrotic damage. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 6: Undead Thralls" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_UNDEAD_THRALLS">
+		<description>
+			<p><i>Animate Dead</i> is always prepared, and you can cast it once per Long Rest without a slot. Whenever you cast it, you can treat it as one level higher.</p>
+			<p class="indent">You also gain these benefits while holding your spellbook.</p>
+			<p class="indent"><b><i>Undead Fortitude.</i></b> Undead you create or summon with a Necromancy spell gain extra current and maximum Hit Points equal to your Intelligence modifier + half your Wizard level (round down).</p>
+			<p class="indent"><b><i>Withering Strike.</i></b> When an Undead you control within 60 feet of you hits with an attack roll, it deals extra Necrotic damage equal to your Intelligence modifier (minimum 1).</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 23)</i></p>
+		</description>
+		<sheet alt="Undead Thralls" usage="1/Long Rest">
+			<description>Animate Dead is always prepared, and you can cast it once per Long Rest without a slot. Whenever you cast it, you can treat it as one level higher.
+You also gain these benefits while holding your spellbook.
+Undead Fortitude. Undead you create or summon with a Necromancy spell gain extra current and maximum Hit Points equal to your Intelligence modifier + half your Wizard level (round down).
+Withering Strike. When an Undead you control within 60 feet of you hits with an attack roll, it deals extra Necrotic damage equal to your Intelligence modifier (minimum 1). [ARCU]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ANIMATE_DEAD" level="6" spellcasting="Wizard" prepared="true" />
+		</rules>
+	</element>
+
+	<element name="Level 10: Harvest Undead" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_HARVEST_UNDEAD">
+		<description>
+			<p>Right after damage leaves you Bloodied but above 0 Hit Points, you can take a Reaction to drop an Undead you control and can see to 0 Hit Points. You regain Hit Points equal to your Wizard level.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 23)</i></p>
+		</description>
+		<sheet alt="Harvest Undead" action="Reaction">
+			<description>Right after damage leaves you Bloodied but above 0 Hit Points, you can take a Reaction to drop an Undead you control and can see to 0 Hit Points. You regain Hit Points equal to your Wizard level. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Level 14: Death’s Master" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_DEATHS_MASTER">
+		<description>
+			<p>These benefits apply while you hold your spellbook.</p>
+			<p class="indent"><b><i>Bolster Undead.</i></b> As a Bonus Action once per Long Rest, any number of Undead within 60 feet that you made or summoned with Necromancy spells each gain Temporary Hit Points equal to your Wizard level.</p>
+			<p class="indent"><b><i>Extinguish Undead.</i></b> When an Undead you can see drops to 0 Hit Points, you can detonate it. Creatures in a 10-foot Emanation from it make a Dexterity save, taking Necrotic damage equal to a number of d6s equal to half its unspent Hit Dice (round up, minimum 1d6) and losing Reactions until the start of their next turn on a failure, or half damage only on a success. If you don’t control the Undead, this costs a Reaction and a level 5+ slot.</p>
+			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 23)</i></p>
+		</description>
+		<sheet alt="Death’s Master">
+			<description>These benefits apply while you hold your spellbook.
+Bolster Undead. As a Bonus Action once per Long Rest, any number of Undead within 60 feet that you made or summoned with Necromancy spells each gain Temporary Hit Points equal to your Wizard level.
+Extinguish Undead. When an Undead you can see drops to 0 Hit Points, you can detonate it. Creatures in a 10-foot Emanation from it make a Dexterity save, taking Necrotic damage equal to a number of d6s equal to half its unspent Hit Dice (round up, minimum 1d6) and losing Reactions until the start of their next turn on a failure, or half damage only on a success. If you don’t control the Undead, this costs a Reaction and a level 5+ slot. [ARCU]</description>
+		</sheet>
+	</element>
+
+	<element name="Zombie" type="Companion" source="Arcana Unleashed" id="ID_ARCU_COMPANION_ZOMBIE">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: System Reference Document 5.2</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Undead</set>
+			<set name="alignment">Neutral Evil</set>
+			<set name="ac">8</set>
+			<set name="hp">15 (2d8 + 6)</set>
+			<set name="speed">20 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">6</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">6</set>
+			<set name="charisma">5</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="senses">Darkvision 60 ft.; Passive Perception 8</set>
+			<set name="languages">Understands Common plus one other language but can’t speak</set>
+			<set name="challenge">1/4</set>
+			<set name="proficiency">2</set>
+			<set name="traits">ID_ARCU_COMPANION_TRAIT_ZOMBIE_UNDEAD_FORTITUDE</set>
+			<set name="actions">ID_ARCU_COMPANION_ACTION_ZOMBIE_SLAM</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="8" bonus="base" />
+			<stat name="companion:hp:max" value="15" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<grant type="Companion Trait" id="ID_ARCU_COMPANION_TRAIT_ZOMBIE_UNDEAD_FORTITUDE" />
+		</rules>
+	</element>
+
+	<element name="Undead Fortitude" type="Companion Trait" source="Arcana Unleashed" id="ID_ARCU_COMPANION_TRAIT_ZOMBIE_UNDEAD_FORTITUDE">
+		<compendium display="false" />
+		<description>
+			<p>When damage would drop it to 0 Hit Points, it makes a Constitution save (DC 5 + the damage taken), dropping to 1 Hit Point instead on a success. This doesn’t work against Radiant damage or a Critical Hit.</p>
+			<p><i>Source: System Reference Document 5.2</i></p>
+		</description>
+		<sheet>
+			<description>When damage would drop it to 0 HP, Con save (DC 5 + damage) to drop to 1 HP instead, unless the damage is Radiant or a Critical Hit. [SRD]</description>
+		</sheet>
+	</element>
+
+	<element name="Slam" type="Companion Action" source="Arcana Unleashed" id="ID_ARCU_COMPANION_ACTION_ZOMBIE_SLAM">
+		<compendium display="false" />
+		<description>
+			<p><i>Melee Attack Roll:</i> +3, reach 5 ft. <i>Hit:</i> 1d8 + 1 Bludgeoning damage.</p>
+			<p><i>Source: System Reference Document 5.2</i></p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +3, reach 5 ft. Hit: 1d8 + 1 Bludgeoning damage. [SRD]</description>
+		</sheet>
+	</element>
+</elements>

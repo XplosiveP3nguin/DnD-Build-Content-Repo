@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Kalashtar</name>
+		<description>Personal-use Aurora content for Eberron: Forge of the Artificer. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Kalashtar" type="Race" source="Eberron: Forge of the Artificer" id="ID_EFA_RACE_KALASHTAR">
+		<description>
+			<p>Kalashtar come from the joining of humans and quori, rebel spirits of the plane of dreams. They look human, with even features and eyes that glow with strong feeling. The spirit never speaks to them, but it lends instinct, psionic gifts, and a guarded mind.</p>
+			<p class="indent"><b><i>Creature Type:</i></b> Aberration</p>
+			<p class="indent"><b><i>Size:</i></b> Medium (about 6–7 feet tall)</p>
+			<p class="indent"><b><i>Speed:</i></b> 30 feet</p>
+			<div element="ID_EFA_RACIAL_TRAIT_KALASHTAR_DUAL_MIND" />
+			<div element="ID_EFA_RACIAL_TRAIT_KALASHTAR_MENTAL_DISCIPLINE" />
+			<div element="ID_EFA_RACIAL_TRAIT_KALASHTAR_MIND_LINK" />
+			<div element="ID_EFA_RACIAL_TRAIT_KALASHTAR_SEVERED_FROM_DREAMS" />
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 35</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Grants" id="ID_INTERNAL_GRANT_RACE_KALASHTAR" />
+			<select type="Ability Score Improvement" name="Ability Score Improvement Option (Kalashtar)" supports="Custom Ability Score Improvement Option" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Size" id="ID_SIZE_MEDIUM" />
+			<stat name="innate speed" value="30" bonus="base" />
+			<grant type="Language" id="ID_LANGUAGE_COMMON" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Language (Kalashtar)" supports="Standard" number="2" requirements="!ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" />
+			<select type="Language" name="Customized Language (Kalashtar)" supports="Custom Race Language" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_LANGUAGE" number="3" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_KALASHTAR_DUAL_MIND" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_KALASHTAR_MENTAL_DISCIPLINE" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_KALASHTAR_MIND_LINK" />
+			<grant type="Racial Trait" id="ID_EFA_RACIAL_TRAIT_KALASHTAR_SEVERED_FROM_DREAMS" />
+		</rules>
+	</element>
+
+	<element name="Dual Mind" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_KALASHTAR_DUAL_MIND">
+		<description>
+			<p>You have Advantage on Wisdom and Charisma saves.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 35</i></p>
+		</description>
+		<sheet>
+			<description>You have Advantage on Wisdom and Charisma saves. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Mental Discipline" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_KALASHTAR_MENTAL_DISCIPLINE">
+		<description>
+			<p>You have Resistance to Psychic damage.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 35</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PSYCHIC" />
+		</rules>
+	</element>
+
+	<element name="Mind Link" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_KALASHTAR_MIND_LINK">
+		<description>
+			<p>You have telepathy out to 10 feet per level. While speaking to a creature this way, you can take a Magic action to let it answer telepathically for 1 hour, or until you take another Magic action to stop.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 35</i></p>
+		</description>
+		<sheet>
+			<description>Telepathy with a range of 10 x {{level}} ft. As a Magic action, let a creature you are speaking to reply telepathically for 1 hour. [EFA]</description>
+		</sheet>
+	</element>
+
+	<element name="Severed from Dreams" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_KALASHTAR_SEVERED_FROM_DREAMS">
+		<description>
+			<p><i>Dream</i> can’t target you. After each Long Rest, choose a skill to be proficient in until your next Long Rest.</p>
+			<p><i>Source: Eberron: Forge of the Artificer, Chapter 2, p. 35</i></p>
+		</description>
+		<sheet>
+			<description>You can’t be targeted by the Dream spell. Change this trait’s skill proficiency after each Long Rest. [EFA]</description>
+		</sheet>
+		<rules>
+			<select type="Proficiency" name="Skill Proficiency (Severed from Dreams)" supports="Skill" />
+		</rules>
+	</element>
+</elements>
