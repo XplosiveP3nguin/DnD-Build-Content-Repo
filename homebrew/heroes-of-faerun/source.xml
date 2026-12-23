@@ -16,6 +16,7 @@
 			<set name="official">false</set>
 			<set name="core">false</set>
 			<set name="supplement">true</set>
+			<set name="release">20251111</set>
 		</setters>
 	</element>
 </elements>

@@ -20,8 +20,7 @@
 			<set name="official">true</set>
 			<set name="core">false</set>
 			<set name="supplement">true</set>
-			<set name="release">20140714</set>
-			<!-- Release date was changed so the source appears right before Lost Mine of Phandelver. Correct release date: 20141209 -->
+			<set name="release">20140930</set>
 		</setters>
 	</element>
 </elements>

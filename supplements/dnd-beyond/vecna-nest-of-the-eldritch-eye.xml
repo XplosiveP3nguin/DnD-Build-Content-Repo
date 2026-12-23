@@ -18,7 +18,7 @@
 			<set name="author" abbreviation="WOTC" url="http://dnd.wizards.com">Wizards of the Coast, D&amp;D Beyond</set>
 			<set name="official">true</set>
 			<set name="supplement">true</set>
-			<set name="release">20240323</set>
+			<set name="release">20240416</set>
 		</setters>
 	</element>
 
