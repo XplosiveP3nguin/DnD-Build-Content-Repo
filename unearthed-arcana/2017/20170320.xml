@@ -2108,9 +2108,13 @@
 		<description>
 			<p>At 6th level, when you take the Help action to aid an ally’s attack, you can make one weapon attack as a bonus action. You can use this feature a number of times equal to your Wisdom modifier (minimum of once). You regain expended uses when you finish a long rest.</p>
 		</description>
-		<sheet usage="wisdom:modifier}}/Long Rest">
+		<sheet action="Bonus Action" usage="{{solidaritys action:usages}}/Long Rest">
 			<description>When you take the Help action you can make one attack as a bonus action.</description>
 		</sheet>
+		<rules>
+			<stat name="solidaritys action:usages" value="1" bonus="base" />
+			<stat name="solidaritys action:usages" value="wisdom:modifier" bonus="base" />
+		</rules>
 	</element>
 	<element name="Channel Divinity: Oketra’s Blessing" type="Archetype Feature" source="Plane Shift: Amonkhet" id="ID_WOTC_UA20170320_PSA_ARCHETYPE_FEATURE_SOLIDARITY_DOMAIN_CD_OKETRAS_BLESSING">
 		<compendium display="false" />
@@ -2226,7 +2230,7 @@
 		</sheet>
 		<rules>
 			<select type="Spell" name="Cantrip (Acolyte of Strength)" supports="0,Druid" spellcasting="Wizard" />
-			<select type="Proficiency" name="Skill Proficiency (Acolyte of Strength)" supports="ID_PROFICIENCY_SKILL_ANIMAL_HANDLING|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<select type="Proficiency" name="Skill Proficiency (Acolyte of Strength)" supports="ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_SURVIVAL" />
 		</rules>
 	</element>
 	<element name="Channel Divinity: Rhona’s Blessing" type="Archetype Feature" source="Plane Shift: Amonkhet" id="ID_WOTC_UA20170320_PSA_ARCHETYPE_FEATURE_STRENGTH_DOMAIN_CD_RHONAS_BLESSING">

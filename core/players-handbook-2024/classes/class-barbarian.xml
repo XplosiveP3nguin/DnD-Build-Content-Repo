@@ -200,9 +200,9 @@
 		</sheet>
 		<rules>
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_WEAPON_MASTERY_FEATURE" />
-			<select type="Class Feature" name="Weapon Mastery (Barbarian 1)" supports="Weapon Mastery" number="2"/>
-			<select type="Class Feature" name="Weapon Mastery (Barbarian 4)" supports="Weapon Mastery" level="4"/>
-			<select type="Class Feature" name="Weapon Mastery (Barbarian 10)" supports="Weapon Mastery" level="10"/>
+			<select type="Class Feature" name="Weapon Mastery (Barbarian 1)" supports="Weapon Mastery, Melee" number="2"/>
+			<select type="Class Feature" name="Weapon Mastery (Barbarian 4)" supports="Weapon Mastery, Melee" level="4"/>
+			<select type="Class Feature" name="Weapon Mastery (Barbarian 10)" supports="Weapon Mastery, Melee" level="10"/>
 		</rules>
 	</element>
 

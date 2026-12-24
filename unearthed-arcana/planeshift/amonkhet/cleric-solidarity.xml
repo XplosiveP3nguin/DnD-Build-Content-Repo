@@ -84,9 +84,13 @@
 			<p>At 1st level, when you take the Help action to aid an ally’s attack, you can make one weapon attack as a bonus action. You can use this feature a number of times equal to your Wisdom modifier (minimum of once). You regain expended uses when you finish a long rest.</p>
 			<p class="indent"></p>
 		</description>
-		<sheet usage="wisdom:modifier}}/Long Rest">
+		<sheet action="Bonus Action" usage="{{solidaritys action:usages}}/Long Rest">
 			<description>When you take the help action you can make one attack as a bonus action.</description>
 		</sheet>
+		<rules>
+			<stat name="solidaritys action:usages" value="1" bonus="base" />
+			<stat name="solidaritys action:usages" value="wisdom:modifier" bonus="base" />
+		</rules>
 	</element>
 	<element name="Channel Divinity: Preserve Life" type="Archetype Feature" source="Plane Shift: Amonkhet" id="ID_WOTC_PSA_ARCHETYPE_FEATURE_SOLIDARITY_DOMAIN_CD_PRESERVE_LIFE">
 		<description>

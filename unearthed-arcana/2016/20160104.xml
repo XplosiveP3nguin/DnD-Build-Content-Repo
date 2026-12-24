@@ -136,7 +136,7 @@
 		<li>If you are hit by an attack while wearing light or medium armor, you can expend one superiority die as a reaction, adding the number rolled to your AC. If the attack still hits, you take half damage from it.</li>
 		</ul>
 		</description>
-		<sheet>
+		<sheet usage="{{superiority dice:amount}}d{{superiority dice:size}}/Short Rest">
 			<description>You have {{superiority dice:amount}}d{{superiority dice:size}}s superiority dice. You can expend them to choose between following effects: Roll one superiority die and add half the rolled number to a Athletics, Nature, Perception, Stealth, or Survival check that allows you to apply your proficiency (before learning if successful or not). Or, roll a superiority die and add the number to an attack roll. Or, When hit while wearing light or medium armor, roll a superiority die and add the number rolled to your AC, if that attack still hits, you take half damage.</description>
 		</sheet>
 		<rules>

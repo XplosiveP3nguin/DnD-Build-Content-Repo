@@ -76,7 +76,7 @@
 			<p class="indent">You can have a maximum number of soul trinkets equal to your proficiency bonus, and you can’t create one while at your maximum.</p>
 			<p class="indent">As an action, you can destroy one of your soul trinkets, no matter where it’s located. When you do so, you can ask the spirit associated with the trinket one question. The spirit appears to you and answers in a language it knew in life. It’s under no obligation to be truthful, and it answers as concisely as possible, eager to be free.</p>
 		</description>
-		<sheet action="Reaction">
+		<sheet action="Reaction" usage="{{proficiency}} trinkets">
 			<description>When a creature you can see dies within 30 feet of you, you open your free hand and a tiny trinket appears there, a soul trinket.
 			While the soul trinket is on your person, you have advantage on death saving throws and Constitution saving throws.
 			You can have a maximum of {{proficiency}} soul trinkets, and you can’t create one while at your maximum.
@@ -327,7 +327,7 @@
 		<description>
 			<p>Once during each of your turns when you hit with an attack roll, you can deal extra damage to the target equal to your proficiency bonus. The type of this damage is determined by your patron: bludgeoning (dao), thunder (djinni), fire (efreeti), or cold (marid).</p>
 		</description>
-		<sheet usage="Genie’s Vessel">
+		<sheet usage="1/Turn">
 			<description>Once during each of your turns when you hit with an attack roll, you can deal {{proficiency}} extra bludgeoning damage to the target.</description>
 		</sheet>
 	</element>
@@ -336,7 +336,7 @@
 		<description>
 			<p>Once during each of your turns when you hit with an attack roll, you can deal extra damage to the target equal to your proficiency bonus. The type of this damage is determined by your patron: bludgeoning (dao), thunder (djinni), fire (efreeti), or cold (marid).</p>
 		</description>
-		<sheet usage="Genie’s Vessel">
+		<sheet usage="1/Turn">
 			<description>Once during each of your turns when you hit with an attack roll, you can deal {{proficiency}} extra thunder damage to the target.</description>
 		</sheet>
 	</element>
@@ -345,7 +345,7 @@
 		<description>
 			<p>Once during each of your turns when you hit with an attack roll, you can deal extra damage to the target equal to your proficiency bonus. The type of this damage is determined by your patron: bludgeoning (dao), thunder (djinni), fire (efreeti), or cold (marid).</p>
 		</description>
-		<sheet usage="Genie’s Vessel">
+		<sheet usage="1/Turn">
 			<description>Once during each of your turns when you hit with an attack roll, you can deal {{proficiency}} extra fire damage to the target.</description>
 		</sheet>
 	</element>
@@ -354,7 +354,7 @@
 		<description>
 			<p>Once during each of your turns when you hit with an attack roll, you can deal extra damage to the target equal to your proficiency bonus. The type of this damage is determined by your patron: bludgeoning (dao), thunder (djinni), fire (efreeti), or cold (marid).</p>
 		</description>
-		<sheet usage="Genie’s Vessel">
+		<sheet usage="1/Turn">
 			<description>Once during each of your turns when you hit with an attack roll, you can deal {{proficiency}} extra cold damage to the target.</description>
 		</sheet>
 	</element>
@@ -463,7 +463,7 @@
 			<p class="indent">The chosen spell must be of 1st or 2nd level and must have a casting time of 1 action. Once in the scroll, the spell’s power is enhanced, counting as one level higher than normal. You can cast the spell from the scroll by reading it as an action. The scroll is unintelligible to anyone else, and the spell vanishes from the scroll when you cast it or when you finish your next long rest.</p>
 			<p class="indent">You are also adept at crafting spell scrolls, which are described in chapter 7 of the Dungeon Master’s Guide. The gold and time you must spend to make such a scroll are halved if you use your Wizardly Quill.</p>
 		</description>
-		<sheet>
+		<sheet usage="1/Long Rest">
 			<description>Whenever you finish a long rest, you can create one magic scroll by touching your Wizardly Quill to a blank piece of paper or parchment and causing one spell from your Awakened Spellbook to be copied onto the scroll. The spellbook must be within 5 feet of you when you make the scroll.
 			The chosen spell must be of 1st or 2nd level and must have a casting time of 1 action. Once in the scroll, the spell’s power is enhanced, counting as one level higher than normal. You can cast the spell from the scroll by reading it as an action. The scroll is unintelligible to anyone else, and the spell vanishes from the scroll when you cast it or when you finish your next long rest.
 			You are also adept at crafting spell scrolls. The gold and time you must spend to make such a scroll are halved if you use your Wizardly Quill.</description>

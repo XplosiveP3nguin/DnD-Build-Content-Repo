@@ -62,7 +62,7 @@
 			<p class="indent">If a target marked by you is within 5 feet of you on its turn and it moves at least 1 foot or makes an attack that suffers disadvantage from this feature, you can make one melee weapon attack against it using your reaction. This attack roll has advantage, and if it hits, the attack’s weapon deals extra damage to the target equal to your fighter level.</p>
 			<p class="indent">You can make this special attack even if you have already expended your reaction this round, but not if you have already used your reaction this turn. You can make this attack three times, and you regain all expended uses of it when you finish a short or long rest.</p>
 		</description>
-		<sheet>
+		<sheet action="Reaction" usage="3/Short Rest">
 			<description>When you hit a creature with a melee weapon attack, it is marked until the end of your next turn, unless it can’t be frightened. It has disadvantage on attack rolls that don’t target you or another that marked it. If it is within 5ft and moves at least 1ft, or makes an attack that suffers disadvantage from this feature, make a melee attack against it using your reaction. You have advantage on the roll, and  it deals an extra {{level:fighter}} points of damage. You can do this even if your reaction has already been used this round, but not this turn. (3/rest)</description>
 		</sheet>
 	</element>

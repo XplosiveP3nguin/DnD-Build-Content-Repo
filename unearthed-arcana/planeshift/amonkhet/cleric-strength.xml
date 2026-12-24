@@ -91,7 +91,7 @@
 		</sheet>
 		<rules>
 			<select type="Spell" name="Cantrip (Acolyte of Strength)" supports="0,Druid" spellcasting="Cleric" />
-			<select type="Proficiency" name="Skill Proficiency (Acolyte of Strength)" supports="ID_PROFICIENCY_SKILL_ANIMAL_HANDLING|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_SURVIVAL" />
+			<select type="Proficiency" name="Skill Proficiency (Acolyte of Strength)" supports="ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_ATHLETICS|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_SURVIVAL" />
 		</rules>
 	</element>
 	<element name="Channel Divinity: Feat of Strength" type="Archetype Feature" source="Plane Shift: Amonkhet" id="ID_WOTC_PSA_ARCHETYPE_FEATURE_STRENGTH_DOMAIN_CD_FEAT_OF_STRENGTH">

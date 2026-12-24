@@ -146,7 +146,7 @@
 				<li>When you make a Wisdom (Perception) check to detect a hidden creature or object, or a Wisdom (Insight) check to determine if someone is lying to you, you can expend one superiority die to add it to the roll. You can use this feature after seeing the total but before learning if you succeeded or failed.</li>
 			</ul>
 		</description>
-		<sheet>
+		<sheet usage="{{superiority dice:amount}}d{{superiority dice:size}}/Short Rest">
 			<description>You have {{superiority dice:amount}}d{{superiority dice:size}}s superiority dice. You can expend them to choose between following effects: Roll a superiority die and add the number to an attack roll. Or, roll a superiority die and add it to a weapons' damage roll, if this damage causes a target to make a concentration check, it has disadvantage. Or, roll a superiority die and add the number to an Intelligence, Wisdom, or Charisma saving throw(before learning if it succeeded or not). Or, roll a superiority die and add it to the number of a perception or insight check(before learning if it succeeded or not).</description>
 		</sheet>
 		<rules>
@@ -164,6 +164,8 @@
 			<description>You can cast detect magic as a ritual, and you can cast protection from evil and good once per long rest. Wisdom is your spellcasting ability for these spells.</description>
 		</sheet>
 		<rules>
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_MAGIC" />
+			<grant type="Spell" id="ID_PHB_SPELL_PROTECTION_FROM_EVIL_AND_GOOD" />
 			<select type="Language" name="Language (Monster Hunter)" supports="ID_LANGUAGE_ABYSSAL|ID_LANGUAGE_CELESTIAL|ID_LANGUAGE_INFERNAL" number="1" /> 
 		</rules>
 	</element>

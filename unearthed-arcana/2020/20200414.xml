@@ -56,10 +56,11 @@
 			<p class="indent">Whenever you finish a long rest, your Psionic Talent die resets to its starting size. When you reach certain levels in this class, the starting size of your Psionic Talent die increases: at 5th level (d8), 11th level (d10), and 17th level (d12).</p>
 			<p class="indent"><strong><em>Psi Replenishment.</em></strong> As a bonus action, you can calm your mind for a moment and restore your Psionic Talent die to its starting size. You then can’t use Psi Replenishment again until you finish a long rest.</p>
 		</description>
-		<sheet>
+		<sheet usage="{{ua:psionic-talent-die:steps}}/Long Rest">
 			<description>Your Psionic Talent die is a d{{ua:psionic-talent-die:size}}. If you roll the highest number on your Psionic Talent die, it decreases by one die size after the roll. If it’s a d4 and you roll a 4, it becomes unusable until you finish a long rest.
 			If you roll a 1 on your Psionic Talent die, it increases by one die size after the roll, up to its starting size.
-			Whenever you finish a long rest, your Psionic Talent die resets to its starting size.</description>
+			Whenever you finish a long rest, your Psionic Talent die resets to its starting size.
+			The uses counted here are the die sizes left before it becomes unusable: spend one when the die shrinks, and take one back when it grows.</description>
 		</sheet>
 		<rules>
 			<grant type="Grants" id="ID_WOTC_UA20200414_GRANTS_PSIONIC_TALENT_FEATURE" />
@@ -67,6 +68,10 @@
 			<stat name="ua:psionic-talent-die:size" value="8" bonus="base" level="5" />
 			<stat name="ua:psionic-talent-die:size" value="10" bonus="base" level="11" />
 			<stat name="ua:psionic-talent-die:size" value="12" bonus="base" level="17" />
+			<stat name="ua:psionic-talent-die:steps" value="2" bonus="base" />
+			<stat name="ua:psionic-talent-die:steps" value="3" bonus="base" level="5" />
+			<stat name="ua:psionic-talent-die:steps" value="4" bonus="base" level="11" />
+			<stat name="ua:psionic-talent-die:steps" value="5" bonus="base" level="17" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_ARCHETYPE_FEATURE_PSI_KNIGHT_PSI_REPLENISHMENT" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_ARCHETYPE_FEATURE_PSI_KNIGHT_PROTECTIVE_FIELD" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_ARCHETYPE_FEATURE_PSI_KNIGHT_PSI_POWERED_LEAP" />
@@ -243,10 +248,11 @@
 			<p class="indent">Whenever you finish a long rest, your Psionic Talent die resets to its starting size. When you reach certain levels in this class, the starting size of your Psionic Talent die increases: at 5th level (d8), 11th level (d10), and 17th level (d12).</p>
 			<p class="indent"><strong><em>Psi Replenishment.</em></strong> As a bonus action, you can calm your mind for a moment and restore your Psionic Talent die to its starting size. You then can’t use Psi Replenishment again until you finish a long rest.</p>
 		</description>
-		<sheet>
+		<sheet usage="{{ua:psionic-talent-die:steps}}/Long Rest">
 			<description>Your Psionic Talent die is a d{{ua:psionic-talent-die:size}}. If you roll the highest number on your Psionic Talent die, it decreases by one die size after the roll. If it’s a d4 and you roll a 4, it becomes unusable until you finish a long rest.
 			If you roll a 1 on your Psionic Talent die, it increases by one die size after the roll, up to its starting size.
-			Whenever you finish a long rest, your Psionic Talent die resets to its starting size.</description>
+			Whenever you finish a long rest, your Psionic Talent die resets to its starting size.
+			The uses counted here are the die sizes left before it becomes unusable: spend one when the die shrinks, and take one back when it grows.</description>
 		</sheet>
 		<rules>
 			<grant type="Grants" id="ID_WOTC_UA20200414_GRANTS_PSIONIC_TALENT_FEATURE" />
@@ -254,6 +260,10 @@
 			<stat name="ua:psionic-talent-die:size" value="8" bonus="base" level="5" />
 			<stat name="ua:psionic-talent-die:size" value="10" bonus="base" level="11" />
 			<stat name="ua:psionic-talent-die:size" value="12" bonus="base" level="17" />
+			<stat name="ua:psionic-talent-die:steps" value="2" bonus="base" />
+			<stat name="ua:psionic-talent-die:steps" value="3" bonus="base" level="5" />
+			<stat name="ua:psionic-talent-die:steps" value="4" bonus="base" level="11" />
+			<stat name="ua:psionic-talent-die:steps" value="5" bonus="base" level="17" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_ARCHETYPE_FEATURE_SOULKNIFE_PSI_REPLENISHMENT" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_ARCHETYPE_FEATURE_SOULKNIFE_PSI_BOLSTERED_KNACK" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_ARCHETYPE_FEATURE_SOULKNIFE_PSYCHIC_WHISPERS" />
@@ -419,10 +429,11 @@
 			<p class="indent">Whenever you finish a long rest, your Psionic Talent die resets to its starting size. When you reach certain levels in this class, the starting size of your Psionic Talent die increases: at 5th level (d8), 11th level (d10), and 17th level (d12).</p>
 			<p class="indent"><strong><em>Psi Replenishment.</em></strong> As a bonus action, you can calm your mind for a moment and restore your Psionic Talent die to its starting size. You then can’t use Psi Replenishment again until you finish a long rest.</p>
 		</description>
-		<sheet>
+		<sheet usage="{{ua:psionic-talent-die:steps}}/Long Rest">
 			<description>Your Psionic Talent die is a d{{ua:psionic-talent-die:size}}. If you roll the highest number on your Psionic Talent die, it decreases by one die size after the roll. If it’s a d4 and you roll a 4, it becomes unusable until you finish a long rest.
 			If you roll a 1 on your Psionic Talent die, it increases by one die size after the roll, up to its starting size.
-			Whenever you finish a long rest, your Psionic Talent die resets to its starting size.</description>
+			Whenever you finish a long rest, your Psionic Talent die resets to its starting size.
+			The uses counted here are the die sizes left before it becomes unusable: spend one when the die shrinks, and take one back when it grows.</description>
 		</sheet>
 		<rules>
 			<grant type="Grants" id="ID_WOTC_UA20200414_GRANTS_PSIONIC_TALENT_FEATURE" />
@@ -430,6 +441,10 @@
 			<stat name="ua:psionic-talent-die:size" value="8" bonus="base" level="5" />
 			<stat name="ua:psionic-talent-die:size" value="10" bonus="base" level="11" />
 			<stat name="ua:psionic-talent-die:size" value="12" bonus="base" level="17" />
+			<stat name="ua:psionic-talent-die:steps" value="2" bonus="base" />
+			<stat name="ua:psionic-talent-die:steps" value="3" bonus="base" level="5" />
+			<stat name="ua:psionic-talent-die:steps" value="4" bonus="base" level="11" />
+			<stat name="ua:psionic-talent-die:steps" value="5" bonus="base" level="17" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_ARCHETYPE_FEATURE_PSIONIC_SOUL_PSI_REPLENISHMENT" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_ARCHETYPE_FEATURE_PSIONIC_SOUL_PSIONIC_DISCOVERY" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_ARCHETYPE_FEATURE_PSIONIC_SOUL_PSYCHIC_SORCERY" />
@@ -782,10 +797,11 @@
 			<p class="indent">If you have a Psionic Talent die from another source, such as a class feature, you don’t get more than one die; use only the one with the largest starting size.</p>
 			<p class="indent"><strong><em>Psi Replenishment.</em></strong> As a bonus action, you can calm your mind for a moment and restore your Psionic Talent die to its starting size. You then can’t use Psi Replenishment again until you finish a long rest.</p>
 		</description>
-		<sheet>
+		<sheet usage="{{ua:wild-talent-die:steps}}/Long Rest">
 			<description>Your Psionic Talent die is a d{{ua:psionic-talent-die:size}}. If you roll the highest number on your Psionic Talent die, it decreases by one die size after the roll. If it’s a d4 and you roll a 4, it becomes unusable until you finish a long rest.
 			If you roll a 1 on your Psionic Talent die, it increases by one die size after the roll, up to its starting size.
-			Whenever you finish a long rest, your Psionic Talent die resets to its starting size.</description>
+			Whenever you finish a long rest, your Psionic Talent die resets to its starting size.
+			The uses counted here are the die sizes left before it becomes unusable: spend one when the die shrinks, and take one back when it grows.</description>
 		</sheet>
 		<rules>
 			<select type="Ability Score Improvement" name="Ability Score Increase, Wild Talent" supports="Feat" />			
@@ -793,6 +809,10 @@
 			<stat name="ua:psionic-talent-die:size" value="8" bonus="base" level="5" />
 			<stat name="ua:psionic-talent-die:size" value="10" bonus="base" level="11" />
 			<stat name="ua:psionic-talent-die:size" value="12" bonus="base" level="17" />
+			<stat name="ua:wild-talent-die:steps" value="2" bonus="base" requirements="!ID_WOTC_UA20200414_GRANTS_PSIONIC_TALENT_FEATURE" />
+			<stat name="ua:wild-talent-die:steps" value="3" bonus="base" level="5" requirements="!ID_WOTC_UA20200414_GRANTS_PSIONIC_TALENT_FEATURE" />
+			<stat name="ua:wild-talent-die:steps" value="4" bonus="base" level="11" requirements="!ID_WOTC_UA20200414_GRANTS_PSIONIC_TALENT_FEATURE" />
+			<stat name="ua:wild-talent-die:steps" value="5" bonus="base" level="17" requirements="!ID_WOTC_UA20200414_GRANTS_PSIONIC_TALENT_FEATURE" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_FEAT_FEATURE_WILD_TALENT_PSI_BOOSTED_ABILITY" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_FEAT_FEATURE_WILD_TALENT_PSI_GUIDED_STRIKE" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200414_FEAT_FEATURE_WILD_TALENT_PSI_REPLENISHMENT" requirements="!ID_WOTC_UA20200414_GRANTS_PSIONIC_TALENT_FEATURE" />

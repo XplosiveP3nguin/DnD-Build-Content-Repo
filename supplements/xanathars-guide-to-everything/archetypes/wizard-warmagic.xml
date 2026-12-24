@@ -56,7 +56,7 @@
 			<p class="indent">You can store a maximum number of power surges equal to your Intelligence modifier (minimum of one). Whenever you finish a long rest, your number of power surges resets to one. Whenever you successfully end a spell with <i>dispel magic</i> or <i>counterspell</i>, you gain one power surge, as you steal magic from the spell you foiled. If you end a short rest with no power surges, you gain one power surge.</p>
 			<p class="indent">Once per turn when you deal damage to a creature or object with a wizard spell, you can spend one power surge to deal extra force damage to that target. The extra damage equals half your wizard level.</p>
 		</description>
-		<sheet usage="1/Turn">
+		<sheet usage="1/Turn, {{power surge:max}}/Long Rest">
 			<description>You can have up to {{power surge:max}} power surges and you gain one whenever you successfully end a spell with dispel magic or counterspell. Whenever you finish a long rest, your number of power surges resets to one, and when you end a short rest you gain one if you have none left. When you deal damage to a creature or object with a wizard spell, you can spend one power surge to deal an extra {{level:wizard:half}} force damage to that target.</description>
 		</sheet>
 		<rules>

@@ -61,7 +61,7 @@ You can do this a number of times equal to your Intelligence modifier (minimum o
 			<p class="indent"><b><i>Terrify (Cost: 1d6).</i></b> The target must succeed on a Wisdom save or be Frightened for 1 minute, and you have Advantage on attack rolls against it while it is. It repeats the save at the end of each of its turns, ending the effect on a success.</p>
 			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 23-24</i></p>
 		</description>
-		<sheet alt="Strike Fear" usage="Cunning Strike">
+		<sheet alt="Strike Fear">
 			<description>Terrify (1d6): the target makes a Wisdom save or is Frightened for 1 min; you have Advantage on attack rolls against it. It repeats the save at the end of each of its turns. [FRHF]</description>
 		</sheet>
 	</element>

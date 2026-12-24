@@ -1141,7 +1141,7 @@
 		<sheet display="false" />
 		<rules>
 			<select type="Archetype Feature" name="Cantrip (Eloquent Apprentice)" supports="UA20210608 Eloquent Apprentice" />
-			<select type="Proficiency" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_INSIGHT" />
+			<select type="Proficiency" name="Skill Proficiency (Eloquent Apprentice)" number="2" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION|ID_PROFICIENCY_SKILL_INSIGHT" />
 		</rules>
 	</element>
 

@@ -119,7 +119,7 @@
 			<description>Whenever you finish a long rest and your calligrapher’s supplies are with you, you can magically rouse a keen mind within a tiny, nonmagical object. The object is a magic item while the mind is inside it, and you can use it as a spellcasting focus.</description>
 		</sheet>
 		<rules>
-			<select type="Archetype Feature" name="Artifical Mind" supports="UA Artificial Mind" />
+			<select type="Archetype Feature" name="Artificial Mind" supports="UA Artificial Mind" />
 			<!-- <grant type="Archetype Feature" id="ID_WOTC_UA20190514_ARCHETYPE_FEATURE_ARTIFICER_ARCHIVIST_ARTIFICIAL_MIND_TELEPATHIC_ADVISOR" /> -->
 			<grant type="Archetype Feature" id="ID_WOTC_UA20190514_ARCHETYPE_FEATURE_ARTIFICER_ARCHIVIST_ARTIFICIAL_MIND_MANIFEST_MIND" />
 			<grant type="Archetype Feature" id="ID_WOTC_UA20190514_ARCHETYPE_FEATURE_ARTIFICER_ARCHIVIST_ARTIFICIAL_MIND_INFORMATION_OVERLOAD" />
@@ -133,19 +133,23 @@
 			<p class="indent">As a bonus action, you can cause the spectral mind to hover up to 30 feet to an unoccupied space that you or it can see. It can pass through creatures but not objects. The spectral mind stops manifesting if it is ever more than 300 feet away from its magic item or if you dismiss it as a bonus action.</p>
 			<p class="indent">When you cast an artificer spell on your turn, you can cast it as if you were in the spectral mind’s space, instead of your own, using its senses. You can do so a number of times per day equal to your Intelligence modifier (at least once), and you regain all expended uses when you finish a long rest.</p>
 		</description>
-		<sheet action="Bonus Action" usage="Artificial Mind">
+		<sheet action="Bonus Action" usage="{{ua:archivist manifest mind:usages}}/Long Rest">
 			<description>While the item is on your person, you can cause the mind to manifest as a tiny spectral presence, hovering in an unoccupied space of your choice within 60 feet of you. This presence is intangible and invulnerable, and it sheds dim light in a 10-foot radius.
 			While manifested, the spectral mind can hear and see, and it has darkvision with a range of 60 feet. As an action, you can hear and see using the mind’s senses, instead of your own, until your concentration ends (as if concentrating on a spell).
 			As a bonus action, you can cause the spectral mind to hover up to 30 feet to an unoccupied space that you or it can see. It can pass through creatures but not objects. The spectral mind stops manifesting if it is ever more than 300 feet away from its magic item or if you dismiss it as a bonus action.
-			When you cast an artificer spell on your turn, you can cast it as if you were in the spectral mind’s space, instead of your own, using its senses. You can do so {{intelligence:modifier}} times per day, and you regain all expended uses when you finish a long rest.</description>
+			When you cast an artificer spell on your turn, you can cast it as if you were in the spectral mind’s space, instead of your own, using its senses. You can do so {{ua:archivist manifest mind:usages}} times per day, and you regain all expended uses when you finish a long rest.</description>
 		</sheet>
+		<rules>
+			<stat name="ua:archivist manifest mind:usages" value="1" bonus="base" />
+			<stat name="ua:archivist manifest mind:usages" value="intelligence:modifier" bonus="base" />
+		</rules>
 	</element>
 	<element name="Information Overload" type="Archetype Feature" source="Unearthed Arcana: The Artificer Returns" id="ID_WOTC_UA20190514_ARCHETYPE_FEATURE_ARTIFICER_ARCHIVIST_ARTIFICIAL_MIND_INFORMATION_OVERLOAD">
 		<description>
 			<p>As an action while the item is on your person, you can try to magically overload the thoughts of one creature you or the mind can see that is within 5 feet of the manifested mind, channeling a jumble of information from the artificial mind. Unless the target succeeds on an Intelligence saving throw against your spell save DC, the target takes 1d8 psychic damage, and the next attack roll against it before the end of your next turn has advantage, since it is temporarily too distracted to defend itself well. The damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8) in this class.</p>
 			<p class="indent">Whenever you deal damage with this feature, you can expend a spell slot to deal extra damage to the target. The extra damage is 2d8 for a 1st level spell slot, plus 1d8 for each spell level higher than first.</p>
 		</description>
-		<sheet action="Action" usage="Artificial Mind">
+		<sheet action="Action">
 			<description>While the item is on your person, you can try to magically overload the thoughts of one creature you or the mind can see that is within 5 feet of the manifested mind, channeling a jumble of information from the artificial mind. Unless the target succeeds on an Intelligence saving throw against your spell save DC, the target takes 1d8 psychic damage, and the next attack roll against it before the end of your next turn has advantage, since it is temporarily too distracted to defend itself well.
 			Whenever you deal damage with this feature, you can expend a spell slot to deal extra damage to the target. The extra damage is 2d8 for a 1st level spell slot, plus 1d8 for each spell level higher than first.</description>
 			<description level="5">While the item is on your person, you can try to magically overload the thoughts of one creature you or the mind can see that is within 5 feet of the manifested mind, channeling a jumble of information from the artificial mind. Unless the target succeeds on an Intelligence saving throw against your spell save DC, the target takes 2d8 psychic damage, and the next attack roll against it before the end of your next turn has advantage, since it is temporarily too distracted to defend itself well.
@@ -156,7 +160,7 @@
 			Whenever you deal damage with this feature, you can expend a spell slot to deal extra damage to the target. The extra damage is 2d8 for a 1st level spell slot, plus 1d8 for each spell level higher than first.</description>
 		</sheet>
 	</element>
-	<!-- Artifical Minds -->
+	<!-- Artificial Minds -->
 	<element name="Animal" type="Archetype Feature" source="Unearthed Arcana: The Artificer Returns" id="ID_WOTC_UA20190514_ARCHETYPE_FEATURE_ARTIFICER_ARCHIVIST_ARTIFICIAL_MIND_ANIMAL">
 		<supports>UA Artificial Mind</supports>
 		<description>
@@ -165,7 +169,7 @@
 		</description>
 		<sheet />
 		<rules>
-			<select type="Proficiency" name="Skill Proficiency, Artifical Mind" supports="ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_SURVIVAL" number="2" />
+			<select type="Proficiency" name="Skill Proficiency, Artificial Mind" supports="ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_SURVIVAL" number="2" />
 		</rules>
 	</element>
 	<element name="Mineral" type="Archetype Feature" source="Unearthed Arcana: The Artificer Returns" id="ID_WOTC_UA20190514_ARCHETYPE_FEATURE_ARTIFICER_ARCHIVIST_ARTIFICIAL_MIND_MINERAL">
@@ -176,7 +180,7 @@
 		</description>
 		<sheet />
 		<rules>
-			<select type="Proficiency" name="Skill Proficiency, Artifical Mind" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" number="2" />
+			<select type="Proficiency" name="Skill Proficiency, Artificial Mind" supports="ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_PERFORMANCE|ID_PROFICIENCY_SKILL_PERSUASION" number="2" />
 		</rules>
 	</element>
 	<element name="Plant" type="Archetype Feature" source="Unearthed Arcana: The Artificer Returns" id="ID_WOTC_UA20190514_ARCHETYPE_FEATURE_ARTIFICER_ARCHIVIST_ARTIFICIAL_MIND_PLANT">
@@ -187,7 +191,7 @@
 		</description>
 		<sheet />
 		<rules>
-			<select type="Proficiency" name="Skill Proficiency, Artifical Mind" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_RELIGION" number="2" />
+			<select type="Proficiency" name="Skill Proficiency, Artificial Mind" supports="ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_RELIGION" number="2" />
 		</rules>
 	</element>
 

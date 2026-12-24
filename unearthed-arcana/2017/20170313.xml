@@ -526,7 +526,7 @@
 		</description>
 		<sheet display="false" />
 		<rules>
-			<select type="Proficiency" name="Awakened Talent (Mystic)" supports="ID_PROFICIENCY_SKILL_ANIMAL_HANDLING|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_PERSUASION" number="2" />
+			<select type="Proficiency" name="Awakened Talent (Mystic)" supports="ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_DECEPTION|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_INTIMIDATION|ID_PROFICIENCY_SKILL_INVESTIGATION|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_PERSUASION" number="2" />
 		</rules>
 	</element>
 	<element name="Psionic Investigation" type="Archetype Feature" source="Unearthed Arcana: The Mystic Class" id="ID_WOTC_UA20170313_ARCHETYPE_FEATURE_AWAKENED_PSIONIC_INVESTIGATION">
@@ -537,7 +537,7 @@
 			<p class="indent">Additionally, you can embed an intangible psionic sensor within the object. For the next 24 hours, you can use an action to learn the object’s location relative to you (its distance and direction) and to look at the object’s surroundings from its point of view as if you were there. This perception lasts until the start of your next turn.</p>
 			<p class="indent">Once you use this feature, you can’t use it again until you finish a short or long rest.</p>
 		</description>
-		<sheet usage="1/Long Rest">
+		<sheet usage="1/Short Rest">
 			<description>If you hold an object and concentrate on it for 10 minutes, you learn a few basic facts about it. You gain a mental image from the object’s point of view, showing the last creature to hold the object within the past 24 hours, and any events that have occurred within 20 feet of the object within the past hour. You can only see and hear these events. Additionally, you can embed a psionic sensor within the object. For the next 24 hours, you can use an action to learn the object’s distance and direction from you, and to look at the object’s surroundings from its point of view. This perception lasts until the start of your next turn.</description>
 		</sheet>
 	</element>
@@ -648,7 +648,7 @@
 		<description>
 			<p>At 3rd level, you gain the ability to use psionics to recall your steps. As a reaction when you are hit by an attack, you can teleport to an unoccupied space that you occupied since the start of your last turn, and the attack misses you. Once you use this feature, you can’t use it again until you finish a short or long rest.</p>
 		</description>
-		<sheet usage="1/Long Rest">
+		<sheet action="Reaction" usage="1/Short Rest">
 			<description>As a reaction when you are hit by an attack, you can teleport to an unoccupied space that you occupied since the start of your last turn, and the attack misses you.</description>
 		</sheet>
 	</element>
@@ -748,7 +748,7 @@
 		</description>
 		<sheet display="false" />
 		<rules>
-			<select type="Proficiency" name="Awakened Talent (Mystic)" supports="ID_PROFICIENCY_SKILL_ANIMAL_HANDLING|ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_RELIGION|ID_PROFICIENCY_SKILL_SURVIVAL" number="2" />
+			<select type="Proficiency" name="Hermit Talent (Mystic)" supports="ID_PROFICIENCY_SKILL_ANIMALHANDLING|ID_PROFICIENCY_SKILL_ARCANA|ID_PROFICIENCY_SKILL_HISTORY|ID_PROFICIENCY_SKILL_INSIGHT|ID_PROFICIENCY_SKILL_MEDICINE|ID_PROFICIENCY_SKILL_NATURE|ID_PROFICIENCY_SKILL_PERCEPTION|ID_PROFICIENCY_SKILL_RELIGION|ID_PROFICIENCY_SKILL_SURVIVAL" number="2" />
 		</rules>
 	</element>
 	<element name="Elemental Attunement" type="Archetype Feature" source="Unearthed Arcana: The Mystic Class" id="ID_WOTC_UA20170313_ARCHETYPE_FEATURE_WUJEN_ELEMENTAL_ATTUNEMENT">
