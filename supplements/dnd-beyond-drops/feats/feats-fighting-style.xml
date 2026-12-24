@@ -18,6 +18,10 @@
 		<sheet>
 			<description>When you damage a creature with a melee attack and an ally who isn’t Incapacitated is within 5 ft. of it, deal extra damage equal to half your Proficiency Bonus, or +{{proficiency}} if such an ally also has this feat. [DROPS]</description>
 		</sheet>
+		<app>
+			<hit name="Pack Fighting" dice="{{proficiency:half}}" with="melee, unarmed" choice="ally">An ally who isn’t Incapacitated is within 5 feet of the creature: half your Proficiency Bonus.</hit>
+			<hit name="Pack Fighting (ally has it too)" dice="{{proficiency}}" with="melee, unarmed" choice="ally">Such an ally also has this feat: your full Proficiency Bonus instead of half.</hit>
+		</app>
 	</element>
 
 	<element name="Prone Fighting" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_PRONE_FIGHTING">
