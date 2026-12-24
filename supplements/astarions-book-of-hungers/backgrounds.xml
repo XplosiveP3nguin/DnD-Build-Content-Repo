@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Backgrounds</name>
+		<description>Personal-use Aurora content for Astarion’s Book of Hungers. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Carouser" type="Background" source="Astarion’s Book of Hungers" id="ID_ABH_BACKGROUND_CAROUSER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Intelligence, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Tireless Reveler</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Deception and Persuasion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> One kind of Gaming Set</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Gaming Set (same as above), Fine Clothes, Glass Bottle, Mirror, Perfume, Pouch, Tinderbox, 19 GP; or (B) 50 GP</p>
+			<p class="indent">City nights raised you: taverns, theaters, parlors and card tables. You read people well, coax secrets out of them, and have been shown the door by a few hosts with no sense of fun.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 5</i></p>
+			<div class="reference"><div element="ID_ABH_FEAT_TIRELESS_REVELER" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Intelligence, Charisma, Tireless Reveler Feat, Deception and Persuasion Skills, and One kind of Gaming Set</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_INT_CHA" />
+			<grant type="Feat" id="ID_ABH_FEAT_TIRELESS_REVELER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Proficiency" name="Gaming Set (Carouser)" supports="Gaming Set" />
+		</rules>
+	</element>
+
+	<element name="Vampire Devotee" type="Background" source="Astarion’s Book of Hungers" id="ID_ABH_BACKGROUND_VAMPIRE_DEVOTEE">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Constitution, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Vampire’s Plaything</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Persuasion and Stealth</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Cook’s Utensils</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Cook’s Utensils, Fine Clothes, 2 Glass Bottles, Healer’s Kit, Perfume, Lamp, Oil (3 flasks), Waterskin, 19 GP; or (B) 50 GP</p>
+			<p class="indent">You served a vampire, or a den of them, and they fed on you often. Perhaps you hoped to join them, or perhaps you were charmed and remember little. Either way, you’ve left that life.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 5</i></p>
+			<div class="reference"><div element="ID_ABH_FEAT_VAMPIRES_PLAYTHING" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Charisma, Vampire’s Plaything Feat, Persuasion and Stealth Skills, and Cook’s Utensils</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_CHA" />
+			<grant type="Feat" id="ID_ABH_FEAT_VAMPIRES_PLAYTHING" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_STEALTH" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_COOKS_UTENSILS" />
+		</rules>
+	</element>
+
+	<element name="Vampire Survivor" type="Background" source="Astarion’s Book of Hungers" id="ID_ABH_BACKGROUND_VAMPIRE_SURVIVOR">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Constitution, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Vampire Hunter</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Insight and Religion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Woodcarver’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Woodcarver’s Tools, Crowbar, Hooded Lantern, Holy Symbol (reliquary), Holy Water, Mirror, Oil (3 flasks), Tinderbox, Traveler’s Clothes, Waterskin, 4 GP; or (B) 50 GP</p>
+			<p class="indent">You lived through a vampire attack, whether you fought or froze. You’ve stayed on guard ever since, and no vampire will surprise you or your friends again.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 6</i></p>
+			<div class="reference"><div element="ID_ABH_FEAT_VAMPIRE_HUNTER" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Constitution, Wisdom, Vampire Hunter Feat, Insight and Religion Skills, and Woodcarver’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_CON_WIS" />
+			<grant type="Feat" id="ID_ABH_FEAT_VAMPIRE_HUNTER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_RELIGION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_WOODCARVERS_TOOLS" />
+		</rules>
+	</element>
+</elements>

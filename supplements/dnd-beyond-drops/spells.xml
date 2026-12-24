@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Spells</name>
+		<description>Personal-use Aurora content for D&amp;D Beyond Drops. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Astral Flood" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_ASTRAL_FLOOD">
+		<supports>Bard, Cleric, Sorcerer, Warlock, Wizard</supports>
+		<description>
+			<p>Star-stuff pours from you in a 30-foot Cone. Choose Cold or Radiant. Each creature in the Cone makes a Dexterity save, taking 4d10 damage of that type on a failure or half as much on a success.</p>
+			<p class="indent"><b><i>Cold.</i></b> A creature that fails also has Disadvantage on its next D20 Test before the end of your next turn.</p>
+			<p class="indent"><b><i>Radiant.</i></b> A creature that fails is also Blinded until the end of your next turn.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d10 for each slot level above 3.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 1)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">3</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">Self</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a mixture of water and powdered silver</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Buzzing Bee" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_BUZZING_BEE">
+		<supports>Druid, Ranger, Sorcerer, Wizard</supports>
+		<description>
+			<p>A pesky spectral bee harries one creature you can see in range, hovering within 3 feet of it. The target has Disadvantage on Dexterity (Stealth) checks, Wisdom (Perception) checks and Constitution saves to keep Concentration, and it can’t benefit from being Invisible.</p>
+			<p class="indent">The spell ends early if the target is ever outside the spell’s range.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 3)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">conjuration</set>
+			<set name="level">1</set>
+			<set name="school">Conjuration</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a dab of honey</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Insidious Rhythm" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_INSIDIOUS_RHYTHM">
+		<supports>Bard</supports>
+		<description>
+			<p>You plant a maddeningly catchy tune in the mind of one creature you can see in range. It makes a Wisdom save. On a failure, it has Disadvantage on Intelligence checks and on Constitution saves to keep Concentration while the spell lasts.</p>
+			<p class="indent">The target repeats the save at the end of each of its turns, ending the spell on itself on a success.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> You can target one more creature for each slot level above 1.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 11)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enchantment</set>
+			<set name="level">1</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Leomund’s Lamentable Belaborment" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_LEOMUNDS_LAMENTABLE_BELABORMENT">
+		<supports>Bard, Sorcerer, Wizard</supports>
+		<description>
+			<p>You open a pointless argument that draws in everyone nearby. Each creature in a 10-foot-radius Sphere centered on a point in range makes an Intelligence save or is Charmed for the duration. A creature succeeds automatically if it shares no language with you or has an Intelligence below 3.</p>
+			<p class="indent">A creature Charmed this way spends its turns debating. Its Speed is 0, and it is Blinded and Deafened to everything except you and the spell’s other targets. It repeats the save at the end of each of its turns, ending the spell on itself on a success.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 12)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enchantment</set>
+			<set name="level">6</set>
+			<set name="school">Enchantment</set>
+			<set name="time">Action</set>
+			<set name="range">30 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="duration">1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Searing Orb" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_SEARING_ORB">
+		<supports>Cleric, Paladin</supports>
+		<description>
+			<p>You throw a ball of blinding light at one creature in range. Make a ranged spell attack, dealing 3d4 Radiant damage on a hit.</p>
+			<p class="indent">Hit or miss, the orb flares: the target and each creature within 10 feet of it must succeed on a Constitution save or be Blinded until the end of its next turn.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage grows by 1d4 for each slot level above 2.</p>
+			<p><i>Source: D&amp;D Beyond Drops, June 2026 (PDF p. 15)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">evocation</set>
+			<set name="level">2</set>
+			<set name="school">Evocation</set>
+			<set name="time">Action</set>
+			<set name="range">60 feet</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">metallic flakes and a pinch of phosphorus</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+
+	<element name="Sticks to Snakes" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_STICKS_TO_SNAKES">
+		<supports>Cleric, Druid, Ranger</supports>
+		<description>
+			<p>Up to four nonmagical sticks you can see in range, each no longer than a Quarterstaff (Torches, Spears and similar wooden objects count), turn into <i>Venomous Snakes</i>. A creature holding a targeted stick can make a Charisma save to stop that stick from changing.</p>
+			<p class="indent">The snakes are Friendly to you and your allies, share your Initiative and act right after you. As a Bonus Action you can command any of them within 500 feet of you, giving the same order to each. A snake with no orders Dodges.</p>
+			<p class="indent">At 0 Hit Points a snake turns back into a stick, and any leftover damage carries over to it.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> You can target two more objects for each slot level above 4.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 14)</i></p>
+			<div class="reference"><div element="ID_WOTC_MM25_COMPANION_VENOMOUS_SNAKE" /></div>
+		</description>
+		<setters>
+			<set name="keywords">transmutation</set>
+			<set name="level">4</set>
+			<set name="school">Transmutation</set>
+			<set name="time">Action</set>
+			<set name="range">90 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a small piece of bark and several snake scales</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Tortoise Shell" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_TORTOISE_SHELL">
+		<supports>Artificer, Druid, Ranger</supports>
+		<description>
+			<p>A shell of magic closes around a willing creature you touch, giving it +3 AC while it stays in place.</p>
+			<p class="indent">If it moves using its action, Bonus Action, Reaction or movement, the bonus is +1 instead until the start of its next turn.</p>
+			<p><i>Source: D&amp;D Beyond Drops, June 2026 (PDF p. 16)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">abjuration</set>
+			<set name="level">2</set>
+			<set name="school">Abjuration</set>
+			<set name="time">Action</set>
+			<set name="range">Touch</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="isConcentration">true</set>
+			<set name="duration">Concentration, up to 1 minute</set>
+		</setters>
+	</element>
+
+	<element name="Void Star" type="Spell" source="D&amp;D Beyond Drops" id="ID_DROPS_SPELL_VOID_STAR">
+		<supports>Warlock, Wizard</supports>
+		<description>
+			<p>You send a mote of dead starlight at a creature in range. Make a ranged spell attack, dealing 6d12 Necrotic damage on a hit.</p>
+			<p class="indent">Hit or miss, the target takes 3d12 Necrotic damage at the end of its next turn, and you regain Hit Points equal to that damage.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The initial and later damage each grow by 1d12 for each slot level above 7.</p>
+			<p><i>Source: D&amp;D Beyond Drops, June 2026 (PDF p. 18)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">necromancy</set>
+			<set name="level">7</set>
+			<set name="school">Necromancy</set>
+			<set name="time">Action</set>
+			<set name="range">120 feet</set>
+			<set name="hasVerbalComponent">true</set>
+			<set name="hasSomaticComponent">true</set>
+			<set name="hasMaterialComponent">true</set>
+			<set name="materialComponent">a fragment of a meteorite</set>
+			<set name="duration">Instantaneous</set>
+		</setters>
+	</element>
+</elements>

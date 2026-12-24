@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Elven Lineages</name>
+		<description>Personal-use Aurora content for Lorwyn: First Light. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Lorwyn Elf" type="Racial Trait" source="Lorwyn: First Light" id="ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_LORWYN_ELF">
+		<supports>Elven Lineage 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>Elves of Lorwyn have ridged horns, hooves and dark, pupilless eyes, and prize beauty above all else.</p>
+			<p class="indent">You know the <i>Thorn Whip</i> cantrip. Whenever you finish a Long Rest, you can swap it for another Druid cantrip.</p>
+			<p class="indent">You learn <i>Command</i> at character level 3 and <i>Silence</i> at level 5, and always have them prepared. You can cast each once per Long Rest without a spell slot, as well as with slots you have. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for this lineage’s spells.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 16</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Racial Trait" name="Spellcasting Ability (Elven Lineage)" supports="ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_LORWYN_ELF_INTELLIGENCE|ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_LORWYN_ELF_WISDOM|ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_LORWYN_ELF_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="Lorwyn: First Light" id="ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_LORWYN_ELF_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells you cast with your Elven Lineage trait.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 16</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Lorwyn Elf)">
+			<description>You know a Druid cantrip and can swap it for another whenever you finish a Long Rest. Intelligence is your spellcasting ability for it. [LFL]</description>
+			<description level="3">You know a Druid cantrip and can swap it for another whenever you finish a Long Rest. Cast Command once per Long Rest without a slot. Intelligence is your spellcasting ability for these spells. [LFL]</description>
+			<description level="5">You know a Druid cantrip and can swap it for another whenever you finish a Long Rest. Cast Command and Silence once each per Long Rest without a slot. Intelligence is your spellcasting ability for these spells. [LFL]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Druid Cantrip (Lorwyn Elf)" supports="0,Druid" default="ID_WOTC_PHB24_SPELL_THORN_WHIP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENCE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Lorwyn: First Light" id="ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_LORWYN_ELF_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells you cast with your Elven Lineage trait.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 16</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Lorwyn Elf)">
+			<description>You know a Druid cantrip and can swap it for another whenever you finish a Long Rest. Wisdom is your spellcasting ability for it. [LFL]</description>
+			<description level="3">You know a Druid cantrip and can swap it for another whenever you finish a Long Rest. Cast Command once per Long Rest without a slot. Wisdom is your spellcasting ability for these spells. [LFL]</description>
+			<description level="5">You know a Druid cantrip and can swap it for another whenever you finish a Long Rest. Cast Command and Silence once each per Long Rest without a slot. Wisdom is your spellcasting ability for these spells. [LFL]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Druid Cantrip (Lorwyn Elf)" supports="0,Druid" default="ID_WOTC_PHB24_SPELL_THORN_WHIP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENCE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Lorwyn: First Light" id="ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_LORWYN_ELF_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells you cast with your Elven Lineage trait.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 16</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Lorwyn Elf)">
+			<description>You know a Druid cantrip and can swap it for another whenever you finish a Long Rest. Charisma is your spellcasting ability for it. [LFL]</description>
+			<description level="3">You know a Druid cantrip and can swap it for another whenever you finish a Long Rest. Cast Command once per Long Rest without a slot. Charisma is your spellcasting ability for these spells. [LFL]</description>
+			<description level="5">You know a Druid cantrip and can swap it for another whenever you finish a Long Rest. Cast Command and Silence once each per Long Rest without a slot. Charisma is your spellcasting ability for these spells. [LFL]</description>
+		</sheet>
+		<rules>
+			<select type="Spell" name="Druid Cantrip (Lorwyn Elf)" supports="0,Druid" default="ID_WOTC_PHB24_SPELL_THORN_WHIP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COMMAND" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SILENCE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Shadowmoor Elf" type="Racial Trait" source="Lorwyn: First Light" id="ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_ELF">
+		<supports>Elven Lineage 2024</supports>
+		<compendium display="false" />
+		<description>
+			<p>Elves of Shadowmoor have long, thorny horns and measure beauty by deeds, heroism and self-sacrifice above all.</p>
+			<p class="indent">You know the <i>Starry Wisp</i> cantrip, and your Darkvision reaches 120 feet.</p>
+			<p class="indent">You learn <i>Heroism</i> at character level 3 and <i>Gentle Repose</i> at level 5, and always have them prepared. You can cast each once per Long Rest without a spell slot, as well as with slots you have. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for this lineage’s spells.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 16</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Vision" id="ID_VISION_DARKVISION" />
+			<stat name="darkvision:range" value="120" bonus="base" />
+			<select type="Racial Trait" name="Spellcasting Ability (Elven Lineage)" supports="ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_ELF_INTELLIGENCE|ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_ELF_WISDOM|ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_ELF_CHARISMA" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Racial Trait" source="Lorwyn: First Light" id="ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_ELF_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for the spells you cast with your Elven Lineage trait.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 16</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Shadowmoor Elf)">
+			<description>You know the Starry Wisp cantrip. Intelligence is your spellcasting ability for it. [LFL]</description>
+			<description level="3">You know the Starry Wisp cantrip. Cast Heroism once per Long Rest without a slot. Intelligence is your spellcasting ability for these spells. [LFL]</description>
+			<description level="5">You know the Starry Wisp cantrip. Cast Heroism and Gentle Repose once each per Long Rest without a slot. Intelligence is your spellcasting ability for these spells. [LFL]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STARRY_WISP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEROISM" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Racial Trait" source="Lorwyn: First Light" id="ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_ELF_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for the spells you cast with your Elven Lineage trait.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 16</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Shadowmoor Elf)">
+			<description>You know the Starry Wisp cantrip. Wisdom is your spellcasting ability for it. [LFL]</description>
+			<description level="3">You know the Starry Wisp cantrip. Cast Heroism once per Long Rest without a slot. Wisdom is your spellcasting ability for these spells. [LFL]</description>
+			<description level="5">You know the Starry Wisp cantrip. Cast Heroism and Gentle Repose once each per Long Rest without a slot. Wisdom is your spellcasting ability for these spells. [LFL]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STARRY_WISP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEROISM" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE" level="5" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Racial Trait" source="Lorwyn: First Light" id="ID_LFL_RACIAL_TRAIT_ELF_ELVEN_LINEAGE_SHADOWMOOR_ELF_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for the spells you cast with your Elven Lineage trait.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 16</i></p>
+		</description>
+		<sheet alt="Elven Lineage (Shadowmoor Elf)">
+			<description>You know the Starry Wisp cantrip. Charisma is your spellcasting ability for it. [LFL]</description>
+			<description level="3">You know the Starry Wisp cantrip. Cast Heroism once per Long Rest without a slot. Charisma is your spellcasting ability for these spells. [LFL]</description>
+			<description level="5">You know the Starry Wisp cantrip. Cast Heroism and Gentle Repose once each per Long Rest without a slot. Charisma is your spellcasting ability for these spells. [LFL]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_STARRY_WISP" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEROISM" level="3" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_GENTLE_REPOSE" level="5" />
+		</rules>
+	</element>
+</elements>

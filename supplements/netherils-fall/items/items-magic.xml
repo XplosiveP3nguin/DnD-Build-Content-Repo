@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Netheril’s Fall. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Arcane Battery" type="Magic Item" source="Netheril’s Fall" id="ID_NTHF_MAGIC_ITEM_ARCANE_BATTERY">
+		<description>
+			<p>A smooth oval stone covered in faintly glowing symbols. While holding it, you can take a Magic action to touch it to a magic item that regains charges daily. That item regains 1d4 + 1 expended charges at once, and the battery loses its magic.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 93</i></p>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Brooch of the Elements" type="Magic Item" source="Netheril’s Fall" id="ID_NTHF_MAGIC_ITEM_BROOCH_OF_THE_ELEMENTS">
+		<description>
+			<p>The brooch has 3 charges and regains them all daily at dawn. When a creature you can see within 60 feet hits a target with an attack roll and deals damage, you can take a Reaction and expend 1 charge to change one of the attack’s damage types to Acid, Cold, Fire, Lightning, Poison, or Thunder.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 94</i></p>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">neck</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Fork of Eddy Summoning" type="Magic Item" source="Netheril’s Fall" id="ID_NTHF_MAGIC_ITEM_FORK_OF_EDDY_SUMMONING">
+		<description>
+			<p>As a Magic action, tap this Tiny tuning fork against any object to summon an Eldritch Eddy in the free space nearest you. It is Friendly to you and your allies, obeys you, and acts right after you on your Initiative. Without orders, it only defends itself.</p>
+			<p class="indent">It vanishes after 1 hour, when it dies, or when you dismiss it as a Bonus Action. The fork can’t summon again until the next dawn.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 95</i></p>
+		</description>
+		<setters>
+			<set name="keywords">summon, construct</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">onehand</set>
+		</setters>
+		<rules>
+			<select type="Companion" name="Eldritch Eddy" supports="ID_NTHF_COMPANION_ELDRITCH_EDDY" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Hat of Vortexes" type="Magic Item" source="Netheril’s Fall" id="ID_NTHF_MAGIC_ITEM_HAT_OF_VORTEXES">
+		<description>
+			<p>The hat has 3 charges and regains them all daily at dawn. While holding it, you can take a Magic action and expend 1 charge to release a vortex that fills a 10-foot Cube originating from you for 1 hour. That area is Difficult Terrain. You decide how the vortex looks.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 96</i></p>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">head</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Magen Handbell" type="Magic Item" source="Netheril’s Fall" id="ID_NTHF_MAGIC_ITEM_MAGEN_HANDBELL">
+		<description>
+			<p>While holding this bell, you can take a Magic action to ring it and summon a Terran Magen in a free space within 30 feet. It understands your languages, obeys you, and acts right after you on your Initiative. It vanishes after 1 hour, when it dies, or when you dismiss it as a Bonus Action. The bell can’t summon again for 1d6 days.</p>
+			<p class="indent"><b><i>Berserk Magen.</i></b> Whenever the magen starts its turn Bloodied, roll 1d6. On a 6 it goes berserk: it stops obeying, can’t be dismissed, and attacks the nearest creature it can see, or an object if it can reach no creature. This lasts until it disappears, or until a creature holding the bell takes the Influence action and succeeds on a DC 15 Charisma (Persuasion) check.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 97</i></p>
+		</description>
+		<setters>
+			<set name="keywords">summon, construct</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">onehand</set>
+		</setters>
+		<rules>
+			<select type="Companion" name="Terran Magen" supports="ID_NTHF_COMPANION_TERRAN_MAGEN" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Mask of Changed Appearance" type="Magic Item" source="Netheril’s Fall" id="ID_NTHF_MAGIC_ITEM_MASK_OF_CHANGED_APPEARANCE">
+		<description>
+			<p>The mask has 3 charges and regains 1d3 daily at dawn. As a Magic action, expend 1 charge to make minor cosmetic changes to your face for 1 hour, such as smoothing wrinkles or whitening teeth. You can’t look like a different person. The mask is Invisible in that time.</p>
+			<p class="indent">If you expend the last charge, roll 1d20. On a 1, the mask bursts into harmless, sweet-smelling powder and is destroyed.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 98</i></p>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">head</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Mythallar Bracelet" type="Magic Item" source="Netheril’s Fall" id="ID_NTHF_MAGIC_ITEM_MYTHALLAR_BRACELET">
+		<description>
+			<p>Three crystal beads hang on this leather bracelet. As a Magic action, you can pluck one, which then vanishes, to gain Advantage on Strength (Athletics) checks for 1 minute. Once all three are gone, the bracelet is no longer magical.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 99</i></p>
+		</description>
+		<setters>
+			<set name="keywords">advantage, athletics</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">arms</set>
+		</setters>
+	</element>
+
+	<element name="Mythallar Cloak" type="Magic Item" source="Netheril’s Fall" id="ID_NTHF_MAGIC_ITEM_MYTHALLAR_CLOAK">
+		<description>
+			<p>The cloak has 10 charges and regains 1d10 daily at dawn. While wearing it, you can take a Bonus Action and expend 1 charge to activate it for 1 minute, or until you end it (no action).</p>
+			<p class="indent">While it is active, you have a Fly Speed of 30 feet and can hover, and once on each of your turns when you hit a creature with an attack roll and deal damage, you can deal an extra 1d4 Radiant damage. If you are aloft when the magic ends, you fall.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 100</i></p>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn, fly speed</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">shoulders</set>
+			<set name="charges">10</set>
+		</setters>
+	</element>
+
+	<element name="Eldritch Eddy" type="Companion" source="Netheril’s Fall" id="ID_NTHF_COMPANION_ELDRITCH_EDDY">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Netheril’s Fall, PDF p. 104</i></p>
+		</description>
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Chaotic Neutral</set>
+			<set name="ac">11</set>
+			<set name="hp">144 (17d10 + 51)</set>
+			<set name="speed">10 ft., Fly 40 ft. (hover)</set>
+			<set name="strength">10</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">12</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">17</set>
+			<set name="saves">Dex +4, Int +4, Cha +6</set>
+			<set name="resistances">Force</set>
+			<set name="immunities">Fire, Lightning</set>
+			<set name="conditionImmunities">Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned</set>
+			<set name="senses">Blindsight 60 ft.; Passive Perception 9</set>
+			<set name="languages">Understands Common plus one other language but can’t speak</set>
+			<set name="challenge">6</set>
+			<set name="proficiency">3</set>
+			<set name="traits">ID_NTHF_COMPANION_TRAIT_ELDRITCH_EDDY_MAGIC_RESISTANCE</set>
+			<set name="actions">ID_NTHF_COMPANION_ACTION_ELDRITCH_EDDY_MULTIATTACK,ID_NTHF_COMPANION_ACTION_ELDRITCH_EDDY_SEARING_SWIPE,ID_NTHF_COMPANION_ACTION_ELDRITCH_EDDY_ARCANE_BOLT</set>
+			<set name="reactions">ID_NTHF_COMPANION_REACTION_ELDRITCH_EDDY_ELDRITCH_OVERLOAD</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" bonus="base" />
+			<stat name="companion:hp:max" value="144" bonus="base" />
+			<stat name="companion:speed" value="10" bonus="base" />
+			<stat name="companion:speed:fly" value="40" bonus="base" />
+			<grant type="Companion Trait" id="ID_NTHF_COMPANION_TRAIT_ELDRITCH_EDDY_MAGIC_RESISTANCE" />
+		</rules>
+	</element>
+
+	<element name="Magic Resistance" type="Companion Trait" source="Netheril’s Fall" id="ID_NTHF_COMPANION_TRAIT_ELDRITCH_EDDY_MAGIC_RESISTANCE">
+		<compendium display="false" />
+		<description>
+			<p>It has Advantage on saves against spells and other magical effects.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 104</i></p>
+		</description>
+		<sheet>
+			<description>It has Advantage on saves against spells and other magical effects. [NTHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Netheril’s Fall" id="ID_NTHF_COMPANION_ACTION_ELDRITCH_EDDY_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>It makes two attacks, mixing Searing Swipe and Arcane Bolt freely.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 104</i></p>
+		</description>
+		<sheet>
+			<description>It makes two attacks, mixing Searing Swipe and Arcane Bolt freely. [NTHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Searing Swipe" type="Companion Action" source="Netheril’s Fall" id="ID_NTHF_COMPANION_ACTION_ELDRITCH_EDDY_SEARING_SWIPE">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: +6, reach 10 ft. Hit: 13 (3d6 + 3) Fire or Lightning damage (its choice).</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 104</i></p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +6, reach 10 ft. Hit: 13 (3d6 + 3) Fire or Lightning damage (its choice). [NTHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Arcane Bolt" type="Companion Action" source="Netheril’s Fall" id="ID_NTHF_COMPANION_ACTION_ELDRITCH_EDDY_ARCANE_BOLT">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Attack Roll: +6, range 120 ft. Hit: 14 (2d10 + 3) Force damage.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 104</i></p>
+		</description>
+		<sheet>
+			<description>Ranged Attack Roll: +6, range 120 ft. Hit: 14 (2d10 + 3) Force damage. [NTHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Eldritch Overload" type="Companion Reaction" source="Netheril’s Fall" id="ID_NTHF_COMPANION_REACTION_ELDRITCH_EDDY_ELDRITCH_OVERLOAD">
+		<compendium display="false" />
+		<description>
+			<p>When it takes damage, each creature of its choice in a 5-ft. Emanation makes a DC 14 Strength save, taking 7 (2d6) Force damage and falling Prone on a failure.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 104</i></p>
+		</description>
+		<sheet>
+			<description>When it takes damage, each creature of its choice in a 5-ft. Emanation makes a DC 14 Strength save, taking 7 (2d6) Force damage and falling Prone on a failure. [NTHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Terran Magen" type="Companion" source="Netheril’s Fall" id="ID_NTHF_COMPANION_TERRAN_MAGEN">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Netheril’s Fall, PDF p. 108</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">21</set>
+			<set name="hp">121 (22d8 + 22)</set>
+			<set name="speed">30 ft., Fly 20 ft. (hover)</set>
+			<set name="strength">16</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">10</set>
+			<set name="wisdom">18</set>
+			<set name="charisma">10</set>
+			<set name="saves">Wis +7</set>
+			<set name="skills">Perception +7</set>
+			<set name="immunities">Poison, Thunder</set>
+			<set name="conditionImmunities">Blinded, Charmed, Deafened, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned</set>
+			<set name="senses">Passive Perception 17</set>
+			<set name="languages">Understands Common plus two other languages but can’t speak</set>
+			<set name="challenge">8</set>
+			<set name="proficiency">3</set>
+			<set name="traits">ID_NTHF_COMPANION_TRAIT_TERRAN_MAGEN_DISINTEGRATION,ID_NTHF_COMPANION_TRAIT_TERRAN_MAGEN_MAGIC_RESISTANCE</set>
+			<set name="actions">ID_NTHF_COMPANION_ACTION_TERRAN_MAGEN_MULTIATTACK,ID_NTHF_COMPANION_ACTION_TERRAN_MAGEN_HAMMER_FIST,ID_NTHF_COMPANION_ACTION_TERRAN_MAGEN_THUNDEROUS_BOOM,ID_NTHF_COMPANION_ACTION_TERRAN_MAGEN_SPELLCASTING</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="21" bonus="base" />
+			<stat name="companion:hp:max" value="121" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:fly" value="20" bonus="base" />
+			<grant type="Companion Trait" id="ID_NTHF_COMPANION_TRAIT_TERRAN_MAGEN_DISINTEGRATION" />
+			<grant type="Companion Trait" id="ID_NTHF_COMPANION_TRAIT_TERRAN_MAGEN_MAGIC_RESISTANCE" />
+		</rules>
+	</element>
+
+	<element name="Disintegration" type="Companion Trait" source="Netheril’s Fall" id="ID_NTHF_COMPANION_TRAIT_TERRAN_MAGEN_DISINTEGRATION">
+		<compendium display="false" />
+		<description>
+			<p>When it dies it crumbles to dust, leaving behind whatever it wore or carried.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 108</i></p>
+		</description>
+		<sheet>
+			<description>When it dies it crumbles to dust, leaving behind whatever it wore or carried. [NTHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Magic Resistance" type="Companion Trait" source="Netheril’s Fall" id="ID_NTHF_COMPANION_TRAIT_TERRAN_MAGEN_MAGIC_RESISTANCE">
+		<compendium display="false" />
+		<description>
+			<p>It has Advantage on saves against spells and other magical effects.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 108</i></p>
+		</description>
+		<sheet>
+			<description>It has Advantage on saves against spells and other magical effects. [NTHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Multiattack" type="Companion Action" source="Netheril’s Fall" id="ID_NTHF_COMPANION_ACTION_TERRAN_MAGEN_MULTIATTACK">
+		<compendium display="false" />
+		<description>
+			<p>It makes two attacks, mixing Hammer Fist and Thunderous Boom freely.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 108</i></p>
+		</description>
+		<sheet>
+			<description>It makes two attacks, mixing Hammer Fist and Thunderous Boom freely. [NTHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Hammer Fist" type="Companion Action" source="Netheril’s Fall" id="ID_NTHF_COMPANION_ACTION_TERRAN_MAGEN_HAMMER_FIST">
+		<compendium display="false" />
+		<description>
+			<p>Melee Attack Roll: +6, reach 5 ft. Hit: 16 (3d8 + 3) Bludgeoning damage plus 13 (3d8) Force damage.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 108</i></p>
+		</description>
+		<sheet>
+			<description>Melee Attack Roll: +6, reach 5 ft. Hit: 16 (3d8 + 3) Bludgeoning damage plus 13 (3d8) Force damage. [NTHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Thunderous Boom" type="Companion Action" source="Netheril’s Fall" id="ID_NTHF_COMPANION_ACTION_TERRAN_MAGEN_THUNDEROUS_BOOM">
+		<compendium display="false" />
+		<description>
+			<p>Ranged Attack Roll: +7, range 60 ft. Hit: 28 (8d6) Thunder damage.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 108</i></p>
+		</description>
+		<sheet>
+			<description>Ranged Attack Roll: +7, range 60 ft. Hit: 28 (8d6) Thunder damage. [NTHF]</description>
+		</sheet>
+	</element>
+
+	<element name="Spellcasting" type="Companion Action" source="Netheril’s Fall" id="ID_NTHF_COMPANION_ACTION_TERRAN_MAGEN_SPELLCASTING">
+		<compendium display="false" />
+		<description>
+			<p>It casts one of these spells with Wisdom (save DC 15), without Material components. At will: <i>Mage Hand</i>, <i>Mending</i>, <i>Prestidigitation</i>. Once per day each: <i>Disintegrate</i>, <i>Move Earth</i>, <i>Stone Shape</i>.</p>
+			<p><i>Source: Netheril’s Fall, PDF p. 108</i></p>
+		</description>
+		<sheet>
+			<description>It casts one of these spells with Wisdom (save DC 15), without Material components. At will: Mage Hand, Mending, Prestidigitation. Once per day each: Disintegrate, Move Earth, Stone Shape. [NTHF]</description>
+		</sheet>
+	</element>
+</elements>

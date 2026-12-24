@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>General Feats</name>
+		<description>Personal-use Aurora content for D&amp;D Beyond Drops. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Fey Sentinel" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEY_SENTINEL">
+		<supports>General</supports>
+		<requirements>([character:4],ID_DROPS_FEAT_FEY_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Fey Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Fey Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Fading Target.</i></b> When an enemy you can see misses you with an attack roll, you can take a Reaction to become Invisible until the start of your next turn. This recharges on a Short or Long Rest.</p>
+			<p class="indent"><b><i>Fey Shift.</i></b> When you Dash, you can teleport up to half your Speed to a space you can see instead of gaining the extra movement.</p>
+			<p class="indent"><b><i>Nature’s Roots.</i></b> You always have <i>Entangle</i> prepared and can cast it once per Long Rest without a spell slot, as well as with slots you have. At character level 5 you gain <i>Plant Growth</i> in the same way. The ability raised by this feat is your spellcasting ability for them.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 6)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ENTANGLE" /><div element="ID_WOTC_PHB24_SPELL_PLANT_GROWTH" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Ability Score Increase and Spellcasting Ability (Fey Sentinel)" supports="ID_DROPS_FEAT_FEATURE_FEY_SENTINEL_INTELLIGENCE|ID_DROPS_FEAT_FEATURE_FEY_SENTINEL_WISDOM|ID_DROPS_FEAT_FEATURE_FEY_SENTINEL_CHARISMA" />
+			<grant type="Feat Feature" id="ID_DROPS_FEAT_FEATURE_FEY_SENTINEL_NATURES_ROOTS" />
+		</rules>
+	</element>
+
+	<element name="Nature’s Roots" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_FEY_SENTINEL_NATURES_ROOTS">
+		<compendium display="false" />
+		<description>
+			<p>You always have <i>Entangle</i> prepared, and <i>Plant Growth</i> from character level 5. You can cast each once per Long Rest without a spell slot, as well as with slots you have. The ability raised by this feat is your spellcasting ability for them.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 6)</i></p>
+		</description>
+		<sheet alt="Fey Sentinel: Nature’s Roots">
+			<description>Cast Entangle once per Long Rest without a slot. The ability raised by this feat is your spellcasting ability for it. [DROPS]</description>
+			<description level="5">Cast Entangle and Plant Growth once each per Long Rest without a slot. The ability raised by this feat is your spellcasting ability for them. [DROPS]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ENTANGLE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PLANT_GROWTH" requirements="[character:5]" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_FEY_SENTINEL_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence increases by 1, and it is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 6)</i></p>
+		</description>
+		<sheet alt="Fey Sentinel" action="Reaction" usage="1/Short Rest">
+			<description>When an enemy you can see misses you, become Invisible until the start of your next turn. When you Dash, you can teleport half your Speed instead of gaining extra movement. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="intelligence" value="1" alt="Fey Sentinel" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_FEY_SENTINEL_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom increases by 1, and it is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 6)</i></p>
+		</description>
+		<sheet alt="Fey Sentinel" action="Reaction" usage="1/Short Rest">
+			<description>When an enemy you can see misses you, become Invisible until the start of your next turn. When you Dash, you can teleport half your Speed instead of gaining extra movement. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="wisdom" value="1" alt="Fey Sentinel" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_FEY_SENTINEL_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma increases by 1, and it is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 6)</i></p>
+		</description>
+		<sheet alt="Fey Sentinel" action="Reaction" usage="1/Short Rest">
+			<description>When an enemy you can see misses you, become Invisible until the start of your next turn. When you Dash, you can teleport half your Speed instead of gaining extra movement. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="charisma" value="1" alt="Fey Sentinel" />
+		</rules>
+	</element>
+
+	<element name="Fey Tormentor" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEY_TORMENTOR">
+		<supports>General</supports>
+		<requirements>([character:4],ID_DROPS_FEAT_FEY_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Fey Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Fey Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Faerie Time Warp.</i></b> As a Bonus Action, one creature you can see within 60 feet must succeed on a Wisdom save (DC 8 + your Proficiency Bonus + the modifier of the ability raised by this feat) or lose 10 feet of Speed and take a −2 penalty to AC until the start of your next turn. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Hag’s Hex.</i></b> You always have <i>Hex</i> prepared and can cast it once per Long Rest without a spell slot, as well as with slots you have. At character level 5 you gain <i>Bestow Curse</i> in the same way. The ability raised by this feat is your spellcasting ability for them.</p>
+			<p><i>Source: D&amp;D Beyond Drops, August 2026 (PDF p. 2)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_HEX" /><div element="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Ability Score Increase and Spellcasting Ability (Fey Tormentor)" supports="ID_DROPS_FEAT_FEATURE_FEY_TORMENTOR_INTELLIGENCE|ID_DROPS_FEAT_FEATURE_FEY_TORMENTOR_WISDOM|ID_DROPS_FEAT_FEATURE_FEY_TORMENTOR_CHARISMA" />
+			<grant type="Feat Feature" id="ID_DROPS_FEAT_FEATURE_FEY_TORMENTOR_HAGS_HEX" />
+		</rules>
+	</element>
+
+	<element name="Hag’s Hex" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_FEY_TORMENTOR_HAGS_HEX">
+		<compendium display="false" />
+		<description>
+			<p>You always have <i>Hex</i> prepared, and <i>Bestow Curse</i> from character level 5. You can cast each once per Long Rest without a spell slot, as well as with slots you have. The ability raised by this feat is your spellcasting ability for them.</p>
+			<p><i>Source: D&amp;D Beyond Drops, August 2026 (PDF p. 2)</i></p>
+		</description>
+		<sheet alt="Fey Tormentor: Hag’s Hex">
+			<description>Cast Hex once per Long Rest without a slot. The ability raised by this feat is your spellcasting ability for it. [DROPS]</description>
+			<description level="5">Cast Hex and Bestow Curse once each per Long Rest without a slot. The ability raised by this feat is your spellcasting ability for them. [DROPS]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEX" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_BESTOW_CURSE" requirements="[character:5]" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_FEY_TORMENTOR_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence increases by 1, and it is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: D&amp;D Beyond Drops, August 2026 (PDF p. 2)</i></p>
+		</description>
+		<sheet alt="Fey Tormentor" action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>One creature you can see within 60 ft. makes a DC {{fey tormentor:dc}} Wisdom save or has −10 ft. Speed and −2 AC until the start of your next turn. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="intelligence" value="1" alt="Fey Tormentor" />
+			<stat name="fey tormentor:dc" value="8" bonus="base" />
+			<stat name="fey tormentor:dc" value="proficiency" bonus="proficiency" />
+			<stat name="fey tormentor:dc" value="intelligence:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_FEY_TORMENTOR_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom increases by 1, and it is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: D&amp;D Beyond Drops, August 2026 (PDF p. 2)</i></p>
+		</description>
+		<sheet alt="Fey Tormentor" action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>One creature you can see within 60 ft. makes a DC {{fey tormentor:dc}} Wisdom save or has −10 ft. Speed and −2 AC until the start of your next turn. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="wisdom" value="1" alt="Fey Tormentor" />
+			<stat name="fey tormentor:dc" value="8" bonus="base" />
+			<stat name="fey tormentor:dc" value="proficiency" bonus="proficiency" />
+			<stat name="fey tormentor:dc" value="wisdom:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_FEY_TORMENTOR_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma increases by 1, and it is your spellcasting ability for this feat’s spells.</p>
+			<p><i>Source: D&amp;D Beyond Drops, August 2026 (PDF p. 2)</i></p>
+		</description>
+		<sheet alt="Fey Tormentor" action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>One creature you can see within 60 ft. makes a DC {{fey tormentor:dc}} Wisdom save or has −10 ft. Speed and −2 AC until the start of your next turn. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="charisma" value="1" alt="Fey Tormentor" />
+			<stat name="fey tormentor:dc" value="8" bonus="base" />
+			<stat name="fey tormentor:dc" value="proficiency" bonus="proficiency" />
+			<stat name="fey tormentor:dc" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Infernal Bulwark" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_INFERNAL_BULWARK">
+		<supports>General</supports>
+		<requirements>([character:4],ID_DROPS_FEAT_INFERNAL_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Infernal Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Infernal Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Constitution or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Devil’s Flesh.</i></b> While you wear no armor and hold no Shield, your base AC can be 10 + your Dexterity modifier + the modifier of the ability raised by this feat.</p>
+			<p class="indent"><b><i>Infernal Protection.</i></b> You always have <i>Armor of Agathys</i> prepared. Once per Long Rest you can cast it without a slot as a level 2 spell, and it then deals Fire damage instead of Cold. You can also cast it with slots you have. Charisma is your spellcasting ability for it.</p>
+			<p class="indent"><b><i>Vengeful Surge.</i></b> When a creature you can see within 60 feet makes you roll a saving throw and you succeed, you can take a Reaction to deal it 1d10 Fire damage. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 7)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ARMOR_OF_AGATHYS" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Ability Score Increase (Infernal Bulwark)" supports="ID_DROPS_FEAT_FEATURE_INFERNAL_BULWARK_CONSTITUTION|ID_DROPS_FEAT_FEATURE_INFERNAL_BULWARK_CHARISMA" />
+			<grant type="Feat Feature" id="ID_DROPS_FEAT_FEATURE_INFERNAL_BULWARK_INFERNAL_PROTECTION" />
+		</rules>
+	</element>
+
+	<element name="Infernal Protection" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_INFERNAL_BULWARK_INFERNAL_PROTECTION">
+		<compendium display="false" />
+		<description>
+			<p>You always have <i>Armor of Agathys</i> prepared. Once per Long Rest you can cast it without a slot as a level 2 spell, and it then deals Fire damage instead of Cold. You can also cast it with slots you have. Charisma is your spellcasting ability for it.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 7)</i></p>
+		</description>
+		<sheet alt="Infernal Bulwark: Infernal Protection">
+			<description>Cast Armor of Agathys (level 2 version, Fire damage) once per Long Rest without a slot. [DROPS]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_ARMOR_OF_AGATHYS" />
+		</rules>
+	</element>
+
+	<element name="Constitution" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_INFERNAL_BULWARK_CONSTITUTION">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution increases by 1, and Devil’s Flesh uses your Constitution modifier.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 7)</i></p>
+		</description>
+		<sheet alt="Infernal Bulwark" action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>When a creature you can see within 60 ft. makes you roll a save and you succeed, it takes 1d10 Fire damage. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="constitution" value="1" alt="Infernal Bulwark" />
+			<stat name="ac:devils flesh" value="10" bonus="base" />
+			<stat name="ac:devils flesh" value="dexterity:modifier" bonus="dexterity" />
+			<stat name="ac:devils flesh" value="constitution:modifier" bonus="ability" />
+			<stat name="ac:calculation" value="ac:devils flesh" bonus="calculation" equipped="[armor:none],[shield:none]" alt="Devil’s Flesh" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_INFERNAL_BULWARK_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma increases by 1, and Devil’s Flesh uses your Charisma modifier.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 7)</i></p>
+		</description>
+		<sheet alt="Infernal Bulwark" action="Reaction" usage="{{proficiency}}/Long Rest">
+			<description>When a creature you can see within 60 ft. makes you roll a save and you succeed, it takes 1d10 Fire damage. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="charisma" value="1" alt="Infernal Bulwark" />
+			<stat name="ac:devils flesh" value="10" bonus="base" />
+			<stat name="ac:devils flesh" value="dexterity:modifier" bonus="dexterity" />
+			<stat name="ac:devils flesh" value="charisma:modifier" bonus="ability" />
+			<stat name="ac:calculation" value="ac:devils flesh" bonus="calculation" equipped="[armor:none],[shield:none]" alt="Devil’s Flesh" />
+		</rules>
+	</element>
+
+	<element name="Infernal Dragoon" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_INFERNAL_DRAGOON">
+		<supports>General</supports>
+		<requirements>([character:4],ID_DROPS_FEAT_INFERNAL_PACT)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Infernal Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Infernal Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Constitution or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Devilish Aura.</i></b> As a Magic action, you give off dread in a 30-foot Emanation. Each creature of your choice in it makes a Charisma save (DC 8 + your Proficiency Bonus + the modifier of the ability raised by this feat) or is Frightened until the end of its next turn. A creature that succeeds is immune to this for 24 hours.</p>
+			<p class="indent"><b><i>Devil’s Favor.</i></b> When you make a D20 Test, you can add the modifier of the ability raised by this feat. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Diabolic Empowerment.</i></b> You always have <i>Magic Weapon</i> prepared. Once per Long Rest you can cast it without a slot, and it then lasts 8 hours. You can also cast it with slots you have. Charisma is your spellcasting ability for it.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 8)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MAGIC_WEAPON" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Ability Score Increase (Infernal Dragoon)" supports="ID_DROPS_FEAT_FEATURE_INFERNAL_DRAGOON_CONSTITUTION|ID_DROPS_FEAT_FEATURE_INFERNAL_DRAGOON_CHARISMA" />
+			<grant type="Feat Feature" id="ID_DROPS_FEAT_FEATURE_INFERNAL_DRAGOON_DIABOLIC_EMPOWERMENT" />
+		</rules>
+	</element>
+
+	<element name="Diabolic Empowerment" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_INFERNAL_DRAGOON_DIABOLIC_EMPOWERMENT">
+		<compendium display="false" />
+		<description>
+			<p>You always have <i>Magic Weapon</i> prepared. Once per Long Rest you can cast it without a slot, and it then lasts 8 hours. You can also cast it with slots you have. Charisma is your spellcasting ability for it.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 8)</i></p>
+		</description>
+		<sheet alt="Infernal Dragoon: Diabolic Empowerment">
+			<description>Cast Magic Weapon once per Long Rest without a slot, lasting 8 hours. [DROPS]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_MAGIC_WEAPON" />
+		</rules>
+	</element>
+
+	<element name="Constitution" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_INFERNAL_DRAGOON_CONSTITUTION">
+		<compendium display="false" />
+		<description>
+			<p>Your Constitution increases by 1, and this feat’s benefits use your Constitution modifier.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 8)</i></p>
+		</description>
+		<sheet alt="Infernal Dragoon" usage="{{proficiency}}/Long Rest">
+			<description>Add {{constitution:modifier}} to a D20 Test. Magic action (unlimited): creatures of your choice in a 30-ft. Emanation make a DC {{infernal dragoon:dc}} Charisma save or are Frightened until the end of their next turn (immune for 24 hours on a success). [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="constitution" value="1" alt="Infernal Dragoon" />
+			<stat name="infernal dragoon:dc" value="8" bonus="base" />
+			<stat name="infernal dragoon:dc" value="proficiency" bonus="proficiency" />
+			<stat name="infernal dragoon:dc" value="constitution:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_INFERNAL_DRAGOON_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma increases by 1, and this feat’s benefits use your Charisma modifier.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 8)</i></p>
+		</description>
+		<sheet alt="Infernal Dragoon" usage="{{proficiency}}/Long Rest">
+			<description>Add {{charisma:modifier}} to a D20 Test. Magic action (unlimited): creatures of your choice in a 30-ft. Emanation make a DC {{infernal dragoon:dc}} Charisma save or are Frightened until the end of their next turn (immune for 24 hours on a success). [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="charisma" value="1" alt="Infernal Dragoon" />
+			<stat name="infernal dragoon:dc" value="8" bonus="base" />
+			<stat name="infernal dragoon:dc" value="proficiency" bonus="proficiency" />
+			<stat name="infernal dragoon:dc" value="charisma:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Shifting Combatant" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_SHIFTING_COMBATANT">
+		<supports>General</supports>
+		<requirements>([character:4],ID_INTERNAL_GRANTS_WEAPON_MASTERY_FEATURE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Weapon Mastery Feature</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Weapon Mastery Feature)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength or Dexterity by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Domino Strike.</i></b> When you use the Push mastery property to shove a creature into the space of another creature that is Large or smaller, both creatures make a Dexterity save (DC 8 + your Proficiency Bonus + the modifier of the ability raised by this feat), taking 1d10 Bludgeoning damage on a failure.</p>
+			<p class="indent"><b><i>Fearless Leap.</i></b> When you land a Long Jump within 5 feet of two or more enemies, attack rolls against you have Disadvantage until the start of your next turn.</p>
+			<p><i>Source: D&amp;D Beyond Drops, July 2026 (PDF p. 11)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Ability Score Increase (Shifting Combatant)" supports="ID_DROPS_FEAT_FEATURE_SHIFTING_COMBATANT_STRENGTH|ID_DROPS_FEAT_FEATURE_SHIFTING_COMBATANT_DEXTERITY" />
+		</rules>
+	</element>
+
+	<element name="Strength" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_SHIFTING_COMBATANT_STRENGTH">
+		<compendium display="false" />
+		<description>
+			<p>Your Strength increases by 1, and Domino Strike uses your Strength modifier.</p>
+			<p><i>Source: D&amp;D Beyond Drops, July 2026 (PDF p. 11)</i></p>
+		</description>
+		<sheet alt="Shifting Combatant">
+			<description>When your Push mastery sends a creature into the space of a Large or smaller creature, each makes a DC {{shifting combatant:dc}} Dexterity save or takes 1d10 Bludgeoning damage. When you land a Long Jump within 5 ft. of two or more enemies, attacks against you have Disadvantage until the start of your next turn. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="strength" value="1" alt="Shifting Combatant" />
+			<stat name="shifting combatant:dc" value="8" bonus="base" />
+			<stat name="shifting combatant:dc" value="proficiency" bonus="proficiency" />
+			<stat name="shifting combatant:dc" value="strength:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Dexterity" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_SHIFTING_COMBATANT_DEXTERITY">
+		<compendium display="false" />
+		<description>
+			<p>Your Dexterity increases by 1, and Domino Strike uses your Dexterity modifier.</p>
+			<p><i>Source: D&amp;D Beyond Drops, July 2026 (PDF p. 11)</i></p>
+		</description>
+		<sheet alt="Shifting Combatant">
+			<description>When your Push mastery sends a creature into the space of a Large or smaller creature, each makes a DC {{shifting combatant:dc}} Dexterity save or takes 1d10 Bludgeoning damage. When you land a Long Jump within 5 ft. of two or more enemies, attacks against you have Disadvantage until the start of your next turn. [DROPS]</description>
+		</sheet>
+		<rules>
+			<stat name="dexterity" value="1" alt="Shifting Combatant" />
+			<stat name="shifting combatant:dc" value="8" bonus="base" />
+			<stat name="shifting combatant:dc" value="proficiency" bonus="proficiency" />
+			<stat name="shifting combatant:dc" value="dexterity:modifier" bonus="ability" />
+		</rules>
+	</element>
+
+	<element name="Tactical Combatant" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_TACTICAL_COMBATANT">
+		<supports>General</supports>
+		<requirements>([character:4],([str:13]||[dex:13]))||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+, Strength or Dexterity 13+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+, Strength or Dexterity 13+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength or Dexterity by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Buffering Strike.</i></b> When you hit with a weapon, you can gain Temporary Hit Points equal to the total rolled on the weapon’s damage dice. This recharges when you roll Initiative or finish a Short or Long Rest.</p>
+			<p class="indent"><b><i>Honed Instincts.</i></b> When you fail an ability check, you can roll 1d6 and add it, possibly succeeding. This recharges when you roll Initiative or finish a Short or Long Rest.</p>
+			<p><i>Source: D&amp;D Beyond Drops, July 2026 (PDF p. 16)</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>Each of these has its own use and also recharges when you roll Initiative. Hit with a weapon: gain Temporary HP equal to the weapon dice rolled. Fail an ability check: add 1d6. [DROPS]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Tactical Combatant)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY" />
+		</rules>
+	</element>
+</elements>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Origin Feats</name>
+		<description>Personal-use Aurora content for Lorwyn: First Light. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Child of the Sun" type="Feat" source="Lorwyn: First Light" id="ID_LFL_FEAT_CHILD_OF_THE_SUN">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Eyes of Eirdu.</i></b> You and allies within 10 feet of you have Advantage on saves to avoid or end the Blinded condition.</p>
+			<p class="indent"><b><i>Faerie Fire.</i></b> You know <i>Faerie Fire</i> and can cast it once per Long Rest without a spell slot, as well as with slots you have. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for it. When you cast it without a slot this way, taking damage can’t break your Concentration on it.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 13</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Child of the Sun)" supports="ID_LFL_FEAT_FEATURE_CHILD_OF_THE_SUN_INTELLIGENCE|ID_LFL_FEAT_FEATURE_CHILD_OF_THE_SUN_WISDOM|ID_LFL_FEAT_FEATURE_CHILD_OF_THE_SUN_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FAERIE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Lorwyn: First Light" id="ID_LFL_FEAT_FEATURE_CHILD_OF_THE_SUN_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 13</i></p>
+		</description>
+		<sheet alt="Child of the Sun">
+			<description>You and allies within 10 ft. have Advantage on saves to avoid or end Blinded. Cast Faerie Fire once per Long Rest without a slot (Intelligence); damage can’t break your Concentration on that casting. [LFL]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Lorwyn: First Light" id="ID_LFL_FEAT_FEATURE_CHILD_OF_THE_SUN_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 13</i></p>
+		</description>
+		<sheet alt="Child of the Sun">
+			<description>You and allies within 10 ft. have Advantage on saves to avoid or end Blinded. Cast Faerie Fire once per Long Rest without a slot (Wisdom); damage can’t break your Concentration on that casting. [LFL]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Lorwyn: First Light" id="ID_LFL_FEAT_FEATURE_CHILD_OF_THE_SUN_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 13</i></p>
+		</description>
+		<sheet alt="Child of the Sun">
+			<description>You and allies within 10 ft. have Advantage on saves to avoid or end Blinded. Cast Faerie Fire once per Long Rest without a slot (Charisma); damage can’t break your Concentration on that casting. [LFL]</description>
+		</sheet>
+	</element>
+
+	<element name="Shadowmoor Hexer" type="Feat" source="Lorwyn: First Light" id="ID_LFL_FEAT_SHADOWMOOR_HEXER">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Hex.</i></b> You always have <i>Hex</i> prepared and can cast it once per Long Rest without a spell slot, as well as with slots you have. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for it.</p>
+			<p class="indent"><b><i>Curse Magic.</i></b> When a creature cursed by your <i>Hex</i> hits you with an attack roll, it takes Psychic damage equal to your Proficiency Bonus, no more than once per turn.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 13</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_HEX" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Shadowmoor Hexer)" supports="ID_LFL_FEAT_FEATURE_SHADOWMOOR_HEXER_INTELLIGENCE|ID_LFL_FEAT_FEATURE_SHADOWMOOR_HEXER_WISDOM|ID_LFL_FEAT_FEATURE_SHADOWMOOR_HEXER_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_HEX" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Lorwyn: First Light" id="ID_LFL_FEAT_FEATURE_SHADOWMOOR_HEXER_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 13</i></p>
+		</description>
+		<sheet alt="Shadowmoor Hexer">
+			<description>When a creature cursed by your Hex hits you with an attack roll, it takes {{proficiency}} Psychic damage (once per turn). Cast Hex once per Long Rest without a slot (Intelligence). [LFL]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Lorwyn: First Light" id="ID_LFL_FEAT_FEATURE_SHADOWMOOR_HEXER_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 13</i></p>
+		</description>
+		<sheet alt="Shadowmoor Hexer">
+			<description>When a creature cursed by your Hex hits you with an attack roll, it takes {{proficiency}} Psychic damage (once per turn). Cast Hex once per Long Rest without a slot (Wisdom). [LFL]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Lorwyn: First Light" id="ID_LFL_FEAT_FEATURE_SHADOWMOOR_HEXER_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s spell.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 13</i></p>
+		</description>
+		<sheet alt="Shadowmoor Hexer">
+			<description>When a creature cursed by your Hex hits you with an attack roll, it takes {{proficiency}} Psychic damage (once per turn). Cast Hex once per Long Rest without a slot (Charisma). [LFL]</description>
+		</sheet>
+	</element>
+</elements>

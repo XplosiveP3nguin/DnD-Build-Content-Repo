@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Planar Pact Feats</name>
+		<description>Personal-use Aurora content for D&amp;D Beyond Drops. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Fey Pact" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEY_PACT">
+		<supports>Planar Pact, Origin</supports>
+		<requirements>!ID_DROPS_FEAT_INFERNAL_PACT||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Planar Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">Planar Pact Feat (Prerequisite: Can’t Have Another Planar Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Fey Bond.</i></b> You know Sylvan, or one other language of your choice if you already know it. You also gain proficiency in Nature.</p>
+			<p class="indent"><b><i>Fey Cantrips.</i></b> You know <i>Druidcraft</i> and one Divination or Enchantment cantrip of your choice. Choose Intelligence, Wisdom, or Charisma as your spellcasting ability for them.</p>
+			<p class="indent"><b><i>Honeyed Words.</i></b> You can reroll a failed Charisma (Deception or Persuasion) check and must use the new roll. Once this turns a failure into a success, you can’t use it again until you finish a Long Rest.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 4)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DRUIDCRAFT" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Spellcasting Ability (Fey Pact)" supports="ID_DROPS_FEAT_FEATURE_FEY_PACT_INTELLIGENCE|ID_DROPS_FEAT_FEATURE_FEY_PACT_WISDOM|ID_DROPS_FEAT_FEATURE_FEY_PACT_CHARISMA" />
+			<grant type="Language" id="ID_LANGUAGE_SYLVAN" />
+			<select type="Language" name="Language (Fey Pact, if you already know Sylvan)" supports="Standard||Exotic" optional="true" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_DRUIDCRAFT" />
+			<select type="Spell" name="Cantrip (Fey Pact)" supports="0,(Divination||Enchantment)" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_FEY_PACT_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Intelligence is your spellcasting ability for this feat’s cantrips.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 4)</i></p>
+		</description>
+		<sheet alt="Fey Pact" usage="1/Long Rest">
+			<description>Intelligence is your spellcasting ability for this feat’s cantrips. Reroll a failed Charisma (Deception or Persuasion) check, using the new roll. The use is spent only when the reroll succeeds. [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_FEY_PACT_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Wisdom is your spellcasting ability for this feat’s cantrips.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 4)</i></p>
+		</description>
+		<sheet alt="Fey Pact" usage="1/Long Rest">
+			<description>Wisdom is your spellcasting ability for this feat’s cantrips. Reroll a failed Charisma (Deception or Persuasion) check, using the new roll. The use is spent only when the reroll succeeds. [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_FEY_PACT_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Charisma is your spellcasting ability for this feat’s cantrips.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 4)</i></p>
+		</description>
+		<sheet alt="Fey Pact" usage="1/Long Rest">
+			<description>Charisma is your spellcasting ability for this feat’s cantrips. Reroll a failed Charisma (Deception or Persuasion) check, using the new roll. The use is spent only when the reroll succeeds. [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Infernal Pact" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_INFERNAL_PACT">
+		<supports>Planar Pact, Origin</supports>
+		<requirements>!ID_DROPS_FEAT_FEY_PACT||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Can’t Have Another Planar Pact Feat</prerequisite>
+		<description>
+			<p class="flavor">Planar Pact Feat (Prerequisite: Can’t Have Another Planar Pact Feat)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Infernal Resistance.</i></b> You have Resistance to Fire or Poison damage (choose when you take this feat).</p>
+			<p class="indent"><b><i>Infernal Sight.</i></b> You gain Darkvision out to 30 feet, or 30 feet more if you already have it. Magical Darkness doesn’t impede your Darkvision.</p>
+			<p class="indent"><b><i>Silver-Tongued.</i></b> You gain proficiency in Deception.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 9)</i></p>
+		</description>
+		<sheet>
+			<description>Magical Darkness doesn’t impede your Darkvision. [DROPS]</description>
+		</sheet>
+		<rules>
+			<select type="Feat Feature" name="Infernal Resistance (Infernal Pact)" supports="ID_DROPS_FEAT_FEATURE_INFERNAL_PACT_FIRE|ID_DROPS_FEAT_FEATURE_INFERNAL_PACT_POISON" />
+			<grant type="Vision" id="ID_VISION_LESSER_DARKVISION" />
+			<stat name="darkvision:range" value="30" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+		</rules>
+	</element>
+
+	<element name="Fire" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_INFERNAL_PACT_FIRE">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Fire damage.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 9)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
+		</rules>
+	</element>
+
+	<element name="Poison" type="Feat Feature" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_FEATURE_INFERNAL_PACT_POISON">
+		<compendium display="false" />
+		<description>
+			<p>You have Resistance to Poison damage.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 9)</i></p>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+</elements>

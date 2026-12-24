@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Source</name>
+		<description>Personal-use Aurora content for D&amp;D Beyond Drops. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="D&amp;D Beyond Drops" type="Source" source="Core" id="ID_WOTC_SOURCE_DND_BEYOND_DROPS">
+		<description>
+			<p>Monthly character options, spells and magic items from the May to August 2026 D&amp;D Beyond Drops, with the 21 December 2026 errata applied. Personal-use conversion with condensed rules text; keep the book to hand for the full wording.</p>
+		</description>
+		<setters>
+			<set name="abbreviation">DROPS</set>
+			<set name="author" abbreviation="WOTC">Wizards of the Coast</set>
+			<set name="information">D&amp;D 5.5e</set>
+			<set name="official">false</set>
+			<set name="core">false</set>
+			<set name="supplement">true</set>
+			<set name="release">20260507</set>
+		</setters>
+	</element>
+</elements>

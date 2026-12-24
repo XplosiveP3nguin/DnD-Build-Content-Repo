@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Arcana Unleashed: Deadfall. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Crystal Ball of Ominous Portent" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_CRYSTAL_BALL_OF_OMINOUS_PORTENT">
+		<description>
+			<p>While touching this orb of swirling black and scarlet clouds, you can cast <i>Hex</i> or <i>Scrying</i> with it (save DC 17).</p>
+			<p class="indent">When a creature you can see within 60 feet succeeds on a D20 Test, you can take a Reaction to turn the roll into a 1. This can’t be used again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 182</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_HEX" /><div element="ID_WOTC_PHB24_SPELL_SCRYING" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">200000</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Eyes of Deceit" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_EYES_OF_DECEIT">
+		<description>
+			<p>While you wear these tinted lenses, you have a +5 bonus to Charisma (Deception) checks.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 183</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">head</set>
+		</setters>
+		<rules>
+			<stat name="deception:misc" value="5" />
+		</rules>
+	</element>
+
+	<element name="Life-Sapping Blade" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_LIFE_SAPPING_BLADE">
+		<description>
+			<p>You have a +1 bonus to attack and damage rolls made with this magic weapon. A target you hit with it takes an extra 2d4 Necrotic damage and can’t regain Hit Points until the end of its next turn.</p>
+			<p class="indent">A creature reduced to 0 Hit Points by an attack with this weapon dies at once, and only <i>Resurrection</i> or <i>True Resurrection</i> can bring it back.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 184</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enhancement, necrotic</set>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any Melee Weapon with the Finesse Property">Weapon</set>
+			<set name="weapon">(ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE),ID_INTERNAL_WEAPON_PROPERTY_FINESSE</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="name-format">Life-Sapping {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Masquerader’s Brooch" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_MASQUERADERS_BROOCH">
+		<description>
+			<p><b><i>Illusory Fashion.</i></b> As a Bonus Action while wearing or holding the brooch, you can cover your clothing, armor, weapons and other belongings with an illusion of any look you choose. It lasts 1 hour, or until the brooch is removed. It doesn’t survive touch, and a creature that takes the Study action to examine you sees through it with a DC 13 Intelligence (Investigation) check.</p>
+			<p class="indent"><b><i>Shifting Guise.</i></b> As a Magic action while wearing or holding the brooch, you can cast <i>Alter Self</i> from it (Change Appearance only, no Concentration needed).</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 185</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ALTER_SELF" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Ring of Candor" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_RING_OF_CANDOR">
+		<description>
+			<p>While wearing this ring, you have a +5 bonus to Wisdom (Insight) checks. You can also cast <i>Zone of Truth</i> (save DC 13) from it, once until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 186</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ZONE_OF_TRUTH" /></div>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">misc</set>
+		</setters>
+		<rules>
+			<stat name="insight:misc" value="5" />
+		</rules>
+	</element>
+
+	<element name="Robe of Thayan Arcana" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_ROBE_OF_THAYAN_ARCANA">
+		<description>
+			<p><b><i>Combat Mage.</i></b> Your spell save DC and spell attack bonus each increase by 1.</p>
+			<p class="indent"><b><i>Empowered Magic.</i></b> When you roll damage for a spell, you can treat any 1 on a die as a 2.</p>
+			<p class="indent"><b><i>Spellcasting Focus.</i></b> You can use the robe as a Spellcasting Focus.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 187</i></p>
+		</description>
+		<setters>
+			<set name="keywords">spell save dc, spell attack</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement" addition="by a Sorcerer, Warlock, or Wizard">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">shoulders</set>
+		</setters>
+		<rules>
+			<stat name="spellcasting:attack" value="1" bonus="robe of thayan arcana" />
+			<stat name="spellcasting:dc" value="1" bonus="robe of thayan arcana" />
+		</rules>
+	</element>
+
+	<element name="Scarlet Spellbook" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_SCARLET_SPELLBOOK">
+		<description>
+			<p>While attuned to this tome, you can use it as your Spellbook and an Arcane Focus.</p>
+			<p class="indent"><b><i>Arcane Stamina.</i></b> When you use Arcane Recovery, you also regain Hit Points equal to 2d6 + half your Wizard level (round down).</p>
+			<p class="indent"><b><i>Improved Spell Recall.</i></b> When you use Memorize Spell, you can swap one additional prepared level 1+ Wizard spell for another level 1+ spell in this book.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 188</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Wizard">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">onehand</set>
+		</setters>
+	</element>
+
+	<element name="Sniper’s Bracelet" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_SNIPERS_BRACELET">
+		<description>
+			<p>As a Magic action while touching this weapon, you can turn it into a bracelet or back. As a bracelet, it can’t be used to attack.</p>
+			<p class="indent">If the weapon is unloaded, it makes its own magic ammunition, one piece for each ranged attack roll. That ammunition vanishes right after it hits or misses.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 189</i></p>
+		</description>
+		<setters>
+			<set name="keywords">ammunition</set>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Heavy Crossbow, Light Crossbow, Longbow, Musket, Pistol, or Shortbow">Weapon</set>
+			<set name="weapon">Heavy Crossbow||Light Crossbow||Longbow||Musket||Pistol||Shortbow</set>
+			<set name="rarity">Common</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="name-format">Sniper’s Bracelet ({{parent}})</set>
+		</setters>
+	</element>
+
+	<element name="Spell-Fueling Armor" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_SPELL_FUELING_ARMOR">
+		<description>
+			<p><b><i>Potent Spellcasting.</i></b> When you roll damage for a spell while wearing this armor, you can treat any 1 on a die as a 2.</p>
+			<p class="indent"><b><i>Resurgent Power.</i></b> When you finish a Short Rest while wearing this armor, you can recover expended spell slots with combined levels of 3 or less, such as one level 3 slot or three level 1 slots. This can’t be used again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 190</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Any Light, Medium, or Heavy">Armor</set>
+			<set name="armor">ID_INTERNAL_ARMOR_GROUP_LIGHT|ID_INTERNAL_ARMOR_GROUP_MEDIUM|ID_INTERNAL_ARMOR_GROUP_HEAVY</set>
+			<set name="rarity">Very Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">40000</set>
+			<set name="slot">body</set>
+			<set name="name-format">Spell-Fueling {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Spirit-Binding Censer" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_SPIRIT_BINDING_CENSER">
+		<description>
+			<p><b><i>Spellcasting.</i></b> The censer has 10 charges and regains 1d6 daily at dawn. While holding it, you can expend charges to cast a spell from this table (save DC 18).</p>
+			<table><thead><tr><td>Spell</td><td>Charge Cost</td></tr></thead><tr><td><i>Banishment</i></td><td>4</td></tr><tr><td><i>Bless</i></td><td>1</td></tr><tr><td><i>Circle of Power</i></td><td>5</td></tr><tr><td><i>Dispel Magic</i></td><td>3</td></tr><tr><td><i>Remove Curse</i></td><td>3</td></tr></table>
+			<p class="indent"><b><i>Protective Incense.</i></b> As a Magic action while holding it, you can fill a 30-foot Emanation from the censer with smoke for 1 hour, or until you end it (no action). The area is Lightly Obscured, and creatures of your choice in it, you included, gain the benefits of <i>Protection from Evil and Good</i>. This can’t be used again until the next dawn.</p>
+			<p class="indent"><b><i>Spirit Imprisonment.</i></b> When a creature dies within 30 feet of you while you hold the censer, you can trap its soul inside. It can’t be restored to life while trapped, and traits that would revive it don’t work. The censer holds one soul at a time, for 100 years, until you release it as a Magic action, or until the censer is destroyed.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> 1 minor beneficial and 1 major beneficial property (see the <i>Dungeon Master’s Guide</i>).</p>
+			<p class="indent"><b><i>Destroying the Censer.</i></b> While it holds no soul, it is destroyed after 1 year submerged in the River Styx.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 191</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_BANISHMENT" /><div element="ID_WOTC_PHB24_SPELL_BLESS" /><div element="ID_WOTC_PHB24_SPELL_CIRCLE_OF_POWER" /><div element="ID_WOTC_PHB24_SPELL_DISPEL_MAGIC" /><div element="ID_WOTC_PHB24_SPELL_REMOVE_CURSE" /><div element="ID_WOTC_PHB24_SPELL_PROTECTION_FROM_EVIL_AND_GOOD" /></div>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="slot">onehand</set>
+			<set name="charges">10</set>
+		</setters>
+	</element>
+
+	<element name="Staff of the Spirit Aegis" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_STAFF_OF_THE_SPIRIT_AEGIS">
+		<description>
+			<p>This bone staff can be wielded as a magic Quarterstaff with a +3 bonus to attack and damage rolls. While holding it, you have Resistance to Necrotic damage.</p>
+			<p class="indent"><b><i>Aura of Haunted Power.</i></b> As a Magic action while holding it, you give off a 30-foot Emanation for 1 hour, or until you end it (no action). This can’t be used again until the next dawn. Creatures of your choice in it, you included, gain the following.</p>
+			<p class="indent"><b><i>Undead Deterrent.</i></b> Undead have Disadvantage on attack rolls against them.</p>
+			<p class="indent"><b><i>Unholy Protection.</i></b> They have Resistance to Cold, Necrotic, and Psychic damage, and Advantage on saves to avoid or end the Frightened condition.</p>
+			<p class="indent"><b><i>Illuminating Sight.</i></b> As a Bonus Action while holding it, you can make the skull’s eyes glow until you stop it (no action), shedding Bright Light in a 15-foot radius and Dim Light for 15 feet more. Invisible creatures and objects in that light are visible.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 192</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enhancement, resistance</set>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Staff">Weapon</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">3</set>
+			<set name="cost" currency="gp">200000</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_NECROTIC" />
+		</rules>
+	</element>
+
+	<element name="Thayan Sword" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_THAYAN_SWORD">
+		<description>
+			<p>You have a +1 bonus to attack and damage rolls made with this magic weapon.</p>
+			<p class="indent"><b><i>Knight of the Arcane.</i></b> The sword has 4 charges and regains 1d4 daily at dawn. While holding it, you can expend 1 charge to cast <i>Searing Smite</i>, <i>Thunderous Smite</i>, or <i>Wrathful Smite</i> (save DC 15).</p>
+			<p class="indent"><b><i>Resurgent Warrior.</i></b> If you drop to 0 Hit Points while holding it and aren’t killed outright, you can drop to 1 Hit Point instead. This can’t be used again until the next dawn.</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 193</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SEARING_SMITE" /><div element="ID_WOTC_PHB24_SPELL_THUNDEROUS_SMITE" /><div element="ID_WOTC_PHB24_SPELL_WRATHFUL_SMITE" /></div>
+		</description>
+		<setters>
+			<set name="keywords">enhancement, charges, recharge, dawn</set>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Greatsword, Longsword, or Scimitar">Weapon</set>
+			<set name="weapon">Greatsword||Longsword||Scimitar</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="charges">4</set>
+			<set name="name-format">Thayan {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Trick Weapon" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_TRICK_WEAPON">
+		<description>
+			<p>As a Magic action while touching this weapon, you can turn it into a mundane item or back. In item form, it can’t be used to attack. Each Trick Weapon has its own item, which the DM picks or rolls.</p>
+			<table><thead><tr><td>1d10</td><td>Item</td></tr></thead><tr><td>1</td><td>Bracelet</td></tr><tr><td>2</td><td>Comb</td></tr><tr><td>3</td><td>Crutch</td></tr><tr><td>4</td><td>Fake coin</td></tr><tr><td>5</td><td>Hairpin</td></tr><tr><td>6</td><td>Jingle bell</td></tr><tr><td>7</td><td>Pendant necklace</td></tr><tr><td>8</td><td>Playing card</td></tr><tr><td>9</td><td>Quill pen</td></tr><tr><td>10</td><td>Spoon</td></tr></table>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 194</i></p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any Simple or Martial Melee Weapon">Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="name-format">Trick {{parent}}</set>
+		</setters>
+	</element>
+
+	<element name="Wand of Enthralling" type="Magic Item" source="Arcana Unleashed: Deadfall" id="ID_AUD_MAGIC_ITEM_WAND_OF_ENTHRALLING">
+		<description>
+			<p>The wand has 4 charges and regains 1d4 daily at dawn. While holding it, you can expend 1 charge to cast <i>Enthrall</i> (save DC 15).</p>
+			<p><i>Source: Arcana Unleashed: Deadfall, PDF p. 195</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_ENTHRALL" /></div>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn</set>
+			<set name="category">Wands</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">onehand</set>
+			<set name="charges">4</set>
+		</setters>
+	</element>
+</elements>

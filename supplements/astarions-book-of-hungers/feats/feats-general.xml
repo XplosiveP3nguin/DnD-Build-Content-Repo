@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>General Feats</name>
+		<description>Personal-use Aurora content for Astarion’s Book of Hungers. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Bloodlust" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_BLOODLUST">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Strength, Dexterity, or Constitution by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Powerful Recovery.</i></b> When you roll a Hit Point Die to regain Hit Points, treat a 1 or 2 as a 3.</p>
+			<p class="indent"><b><i>Sanguine Feast.</i></b> Once per turn when your attack roll hits a Bloodied creature that isn’t a Construct or Undead, you can expend and roll a Hit Point Die, regaining that many Hit Points + your Constitution modifier. You can do this a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 11</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Long Rest">
+			<description>Once per turn when you hit a Bloodied creature that isn’t a Construct or Undead, expend a Hit Point Die to regain the roll + {{constitution:modifier}} HP. Treat 1s and 2s on Hit Point Dice as 3s when regaining HP. [ABH]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Bloodlust)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_STRENGTH|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY|ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_CONSTITUTION" />
+		</rules>
+	</element>
+
+	<element name="Bomber" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_BOMBER">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Dexterity by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Far Lobber.</i></b> When you throw a vial or flask with the Attack action, you can target an object or creature you can see within 40 feet.</p>
+			<p class="indent"><b><i>Long Shots.</i></b> Attacking at long range doesn’t give you Disadvantage with Thrown weapons.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 11</i></p>
+		</description>
+		<sheet>
+			<description>You can throw vials and flasks at targets within 40 ft. when you take the Attack action. Long range doesn’t give you Disadvantage with Thrown weapons. [ABH]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Bomber)" supports="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_FEAT_DEXTERITY" />
+		</rules>
+	</element>
+
+	<element name="Cloying Mists" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_CLOYING_MISTS">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Arise, Fog.</i></b> You always have <i>Fog Cloud</i> prepared and can cast it once per Long Rest without a spell slot, as well as with slots you have. The ability raised by this feat is your spellcasting ability for it.</p>
+			<p class="indent"><b><i>Grasping Mist.</i></b> When you cast <i>Fog Cloud</i>, it puts out nonmagical flames in its Sphere, and creatures there other than you and your allies have their Speed reduced by 5 feet.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 12</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_FOG_CLOUD" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Ability Score Increase and Spellcasting Ability (Cloying Mists)" supports="ID_ABH_FEAT_FEATURE_CLOYING_MISTS_INTELLIGENCE|ID_ABH_FEAT_FEATURE_CLOYING_MISTS_WISDOM|ID_ABH_FEAT_FEATURE_CLOYING_MISTS_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FOG_CLOUD" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_CLOYING_MISTS_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Cloying Mists">
+			<description>Cast Fog Cloud once per Long Rest without a slot (Intelligence). Your Fog Cloud puts out nonmagical flames in its Sphere and cuts the Speed of creatures there, except you and your allies, by 5 ft. [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="intelligence" value="1" alt="Cloying Mists" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_CLOYING_MISTS_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Cloying Mists">
+			<description>Cast Fog Cloud once per Long Rest without a slot (Wisdom). Your Fog Cloud puts out nonmagical flames in its Sphere and cuts the Speed of creatures there, except you and your allies, by 5 ft. [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="wisdom" value="1" alt="Cloying Mists" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_CLOYING_MISTS_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Cloying Mists">
+			<description>Cast Fog Cloud once per Long Rest without a slot (Charisma). Your Fog Cloud puts out nonmagical flames in its Sphere and cuts the Speed of creatures there, except you and your allies, by 5 ft. [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="charisma" value="1" alt="Cloying Mists" />
+		</rules>
+	</element>
+
+	<element name="Delicious Pain" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_DELICIOUS_PAIN">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Toughened Flesh.</i></b> Right after you take Bludgeoning, Piercing, or Slashing damage, you can take a Reaction to gain Resistance to all three types until the start of your next turn. This recharges on a Short or Long Rest.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 12</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>After you take Bludgeoning, Piercing, or Slashing damage, gain Resistance to all three until the start of your next turn. [ABH]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Delicious Pain)" supports="Feat Ability Score Increase" />
+		</rules>
+	</element>
+
+	<element name="Light Bringer" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_LIGHT_BRINGER">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Sacred Magic.</i></b> You know <i>Light</i> and can cast it without Material components. If you already know it, you learn a different Cleric cantrip instead. The ability raised by this feat is your spellcasting ability for the cantrip.</p>
+			<p class="indent"><b><i>Solar Luminance.</i></b> When you cast <i>Light</i>, you can make its light sunlight. This recharges on a Long Rest.</p>
+			<p class="indent"><b><i>Sun’s Healing.</i></b> While in sunlight, you can take a Bonus Action to expend one Hit Point Die, roll it, and regain that many Hit Points. This recharges on a Short or Long Rest.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 12</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_LIGHT" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Ability Score Increase and Spellcasting Ability (Light Bringer)" supports="ID_ABH_FEAT_FEATURE_LIGHT_BRINGER_INTELLIGENCE|ID_ABH_FEAT_FEATURE_LIGHT_BRINGER_WISDOM|ID_ABH_FEAT_FEATURE_LIGHT_BRINGER_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_LIGHT" />
+			<select type="Spell" name="Cleric Cantrip (Light Bringer, if you already know Light)" supports="0,Cleric" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_LIGHT_BRINGER_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Light Bringer">
+			<description>Bonus Action: while in sunlight, expend one Hit Point Die to regain the number rolled (once per Short or Long Rest). Once per Long Rest, your Light cantrip can shed sunlight. You cast Light without Material components (Intelligence). [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="intelligence" value="1" alt="Light Bringer" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_LIGHT_BRINGER_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Light Bringer">
+			<description>Bonus Action: while in sunlight, expend one Hit Point Die to regain the number rolled (once per Short or Long Rest). Once per Long Rest, your Light cantrip can shed sunlight. You cast Light without Material components (Wisdom). [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="wisdom" value="1" alt="Light Bringer" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_LIGHT_BRINGER_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 12</i></p>
+		</description>
+		<sheet alt="Light Bringer">
+			<description>Bonus Action: while in sunlight, expend one Hit Point Die to regain the number rolled (once per Short or Long Rest). Once per Long Rest, your Light cantrip can shed sunlight. You cast Light without Material components (Charisma). [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="charisma" value="1" alt="Light Bringer" />
+		</rules>
+	</element>
+
+	<element name="Love Bites" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_LOVE_BITES">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Endearing Pain.</i></b> Right after you damage a creature with a Melee weapon or an Unarmed Strike, you can take a Bonus Action to give it the Charmed condition until the start of your next turn, or until you or your allies damage it. This recharges on a Short or Long Rest.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 13</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1/Short Rest">
+			<description>After you damage a creature with a Melee weapon or Unarmed Strike, it is Charmed until the start of your next turn or until you or your allies damage it. [ABH]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Love Bites)" supports="Feat Ability Score Increase" />
+		</rules>
+	</element>
+
+	<element name="Putrefy" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_PUTREFY">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Necrosis.</i></b> When you roll damage that includes Necrotic damage, you can give one creature taking it the Poisoned condition until the start of your next turn. This recharges on a Short or Long Rest.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 13</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you roll Necrotic damage, one creature taking it is Poisoned until the start of your next turn. [ABH]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Putrefy)" supports="Feat Ability Score Increase" />
+		</rules>
+	</element>
+
+	<element name="Rebuke" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_REBUKE">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise one ability score of your choice by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Radiant Strike.</i></b> When you roll damage that includes Radiant damage, you can give one Huge or smaller creature taking it the Prone condition. This recharges on a Short or Long Rest.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 13</i></p>
+		</description>
+		<sheet usage="1/Short Rest">
+			<description>When you roll Radiant damage, one Huge or smaller creature taking it falls Prone. [ABH]</description>
+		</sheet>
+		<rules>
+			<select type="Ability Score Improvement" name="Ability Score Increase (Rebuke)" supports="Feat Ability Score Increase" />
+		</rules>
+	</element>
+
+	<element name="Treacherous Allure" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_TREACHEROUS_ALLURE">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Enchanting Presence.</i></b> You always have <i>Charm Person</i> prepared and can cast it once per Long Rest without a spell slot, as well as with slots you have. The ability raised by this feat is your spellcasting ability for it.</p>
+			<p class="indent"><b><i>Inevitable Betrayal.</i></b> You have Advantage on attack rolls against Charmed creatures.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 14</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CHARM_PERSON" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Ability Score Increase and Spellcasting Ability (Treacherous Allure)" supports="ID_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_INTELLIGENCE|ID_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_WISDOM|ID_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_CHARISMA" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CHARM_PERSON" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 14</i></p>
+		</description>
+		<sheet alt="Treacherous Allure">
+			<description>You have Advantage on attack rolls against Charmed creatures. Cast Charm Person once per Long Rest without a slot (Intelligence). [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="intelligence" value="1" alt="Treacherous Allure" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 14</i></p>
+		</description>
+		<sheet alt="Treacherous Allure">
+			<description>You have Advantage on attack rolls against Charmed creatures. Cast Charm Person once per Long Rest without a slot (Wisdom). [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="wisdom" value="1" alt="Treacherous Allure" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_TREACHEROUS_ALLURE_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 14</i></p>
+		</description>
+		<sheet alt="Treacherous Allure">
+			<description>You have Advantage on attack rolls against Charmed creatures. Cast Charm Person once per Long Rest without a slot (Charisma). [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="charisma" value="1" alt="Treacherous Allure" />
+		</rules>
+	</element>
+
+	<element name="Vampire Touched" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_VAMPIRE_TOUCHED">
+		<supports>General</supports>
+		<requirements>[character:4]||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Level 4+</prerequisite>
+		<description>
+			<p class="flavor">General Feat (Prerequisite: Level 4+)</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Raise Intelligence, Wisdom, or Charisma by 1 (maximum 20).</p>
+			<p class="indent"><b><i>Vampire Magic.</i></b> Choose one level 1 Enchantment or Illusion spell. You always have it and <i>Spider Climb</i> prepared, and can cast each once per Long Rest without a spell slot, as well as with slots you have. When you cast <i>Spider Climb</i> without a slot, you must target yourself. The ability raised by this feat is your spellcasting ability for them.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 14</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_SPIDER_CLIMB" /></div>
+		</description>
+		<sheet display="false" />
+		<rules>
+			<select type="Feat Feature" name="Ability Score Increase and Spellcasting Ability (Vampire Touched)" supports="ID_ABH_FEAT_FEATURE_VAMPIRE_TOUCHED_INTELLIGENCE|ID_ABH_FEAT_FEATURE_VAMPIRE_TOUCHED_WISDOM|ID_ABH_FEAT_FEATURE_VAMPIRE_TOUCHED_CHARISMA" />
+			<select type="Spell" name="Spell (Vampire Touched)" supports="1,(Enchantment||Illusion)" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_SPIDER_CLIMB" />
+		</rules>
+	</element>
+
+	<element name="Intelligence" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_VAMPIRE_TOUCHED_INTELLIGENCE">
+		<compendium display="false" />
+		<description>
+			<p>Your Intelligence increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 14</i></p>
+		</description>
+		<sheet alt="Vampire Touched">
+			<description>Cast Spider Climb (self only) and your chosen level 1 spell once each per Long Rest without a slot. Your spellcasting ability for them is Intelligence. [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="intelligence" value="1" alt="Vampire Touched" />
+		</rules>
+	</element>
+
+	<element name="Wisdom" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_VAMPIRE_TOUCHED_WISDOM">
+		<compendium display="false" />
+		<description>
+			<p>Your Wisdom increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 14</i></p>
+		</description>
+		<sheet alt="Vampire Touched">
+			<description>Cast Spider Climb (self only) and your chosen level 1 spell once each per Long Rest without a slot. Your spellcasting ability for them is Wisdom. [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="wisdom" value="1" alt="Vampire Touched" />
+		</rules>
+	</element>
+
+	<element name="Charisma" type="Feat Feature" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_FEATURE_VAMPIRE_TOUCHED_CHARISMA">
+		<compendium display="false" />
+		<description>
+			<p>Your Charisma increases by 1, and it is your spellcasting ability for this feat’s magic.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 14</i></p>
+		</description>
+		<sheet alt="Vampire Touched">
+			<description>Cast Spider Climb (self only) and your chosen level 1 spell once each per Long Rest without a slot. Your spellcasting ability for them is Charisma. [ABH]</description>
+		</sheet>
+		<rules>
+			<stat name="charisma" value="1" alt="Vampire Touched" />
+		</rules>
+	</element>
+</elements>

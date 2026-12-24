@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Fighting Style Feats</name>
+		<description>Personal-use Aurora content for D&amp;D Beyond Drops. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Pack Fighting" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_PACK_FIGHTING">
+		<supports>Fighting Style</supports>
+		<requirements>(ID_INTERNAL_GRANTS_FIGHTING_STYLE_FEATURE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Fighting Style Feature</prerequisite>
+		<description>
+			<p class="flavor">Fighting Style Feat (Prerequisite: Fighting Style Feature)</p>
+			<p class="indent">When you damage a creature with a melee attack, add half your Proficiency Bonus to the damage if one of your allies is within 5 feet of the creature and isn’t Incapacitated.</p>
+			<p class="indent">If at least one such ally also has this feat, add your full Proficiency Bonus instead.</p>
+			<p><i>Source: D&amp;D Beyond Drops, July 2026 (PDF p. 9)</i></p>
+		</description>
+		<sheet>
+			<description>When you damage a creature with a melee attack and an ally who isn’t Incapacitated is within 5 ft. of it, deal extra damage equal to half your Proficiency Bonus, or +{{proficiency}} if such an ally also has this feat. [DROPS]</description>
+		</sheet>
+	</element>
+
+	<element name="Prone Fighting" type="Feat" source="D&amp;D Beyond Drops" id="ID_DROPS_FEAT_PRONE_FIGHTING">
+		<supports>Fighting Style</supports>
+		<requirements>(ID_INTERNAL_GRANTS_FIGHTING_STYLE_FEATURE)||ID_WOTC_PHB24_GRANTS_FEAT_UNLOCKER</requirements>
+		<prerequisite>Fighting Style Feature</prerequisite>
+		<description>
+			<p class="flavor">Fighting Style Feat (Prerequisite: Fighting Style Feature)</p>
+			<p class="indent">Being Prone doesn’t give you Disadvantage on attack rolls, and attack rolls against you don’t gain Advantage from it.</p>
+			<p><i>Source: D&amp;D Beyond Drops, July 2026 (PDF p. 10)</i></p>
+		</description>
+		<sheet>
+			<description>While Prone, you don’t have Disadvantage on attack rolls and attackers don’t gain Advantage against you from it. [DROPS]</description>
+		</sheet>
+	</element>
+</elements>

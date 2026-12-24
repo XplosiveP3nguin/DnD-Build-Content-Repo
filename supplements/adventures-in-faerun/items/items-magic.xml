@@ -1,0 +1,364 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Forgotten Realms: Adventures in Faerûn. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Calimemnon Crystal" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_MAGIC_ITEM_CALIMEMNON_CRYSTAL">
+		<description>
+			<p>A sixty-sided diamond that fits in one hand and holds an imprisoned genie empire, including the genie lords Calim and Memnon. While attuned to it, you gain these benefits.</p>
+			<p class="indent"><b><i>Arcane Focus.</i></b> You can use the crystal as an Arcane Focus.</p>
+			<p class="indent"><b><i>Flight.</i></b> You have a Fly Speed of 30 feet and can hover.</p>
+			<p class="indent"><b><i>Spells.</i></b> You can cast <i>Create or Destroy Water</i>, <i>Enlarge/Reduce</i>, <i>Invisibility</i> (yourself only), and <i>Major Image</i> with it (save DC 18).</p>
+			<p class="indent"><b><i>Aura of Cold.</i></b> The crystal gives off cold in a 20-foot Emanation. A creature takes 2d6 Cold damage when the Emanation enters its space, or when it enters the Emanation or ends its turn there, no more than once per turn. You are unaffected, and can turn the aura off or on as a Magic action.</p>
+			<p class="indent"><b><i>Healing/Damage Rays.</i></b> As a Magic action while holding the crystal, you fire six rays at one or more creatures within 60 feet. Each ray either heals 2d6 + 2 Hit Points or forces a DC 18 Dexterity save, dealing 6d6 + 6 Radiant damage on a failure or half as much on a success. This can’t be used again until the next dawn.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> 1 minor beneficial, 1 major beneficial, 1 minor detrimental and 1 major detrimental property (see the <i>Dungeon Master’s Guide</i>).</p>
+			<p class="indent"><b><i>Destroying the Crystal.</i></b> Only a <i>Wish</i> cast by the creature attuned to it can destroy it, which frees every genie inside.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 243</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_CREATE_OR_DESTROY_WATER" /><div element="ID_WOTC_PHB24_SPELL_ENLARGE_REDUCE" /><div element="ID_WOTC_PHB24_SPELL_INVISIBILITY" /><div element="ID_WOTC_PHB24_SPELL_MAJOR_IMAGE" /></div>
+		</description>
+		<setters>
+			<set name="keywords">fly speed, arcane focus</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="slot">onehand</set>
+		</setters>
+		<rules>
+			<stat name="innate speed:fly" value="30" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Crown of Horns" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_MAGIC_ITEM_CROWN_OF_HORNS">
+		<description>
+			<p>A silver circlet set with four curved bones and a black diamond, holding the essence of Myrkul, one of the Dead Three.</p>
+			<p class="indent"><b><i>Cursed.</i></b> Attuning to the crown curses you, and only <i>Wish</i> or Myrkul’s will can lift it. While cursed, you wear the crown at all times, won’t part with it and can’t choose to end your Attunement, and your alignment becomes Neutral Evil. Over 365 days you slowly change into a servant of Myrkul. When the change is complete, you become a Lich under the DM’s control. Each use of Cone of Undeath or Myrkul’s Hand adds a cumulative 10 percent chance that this happens at once.</p>
+			<p class="indent"><b><i>Cone of Undeath.</i></b> As a Magic action, you release unholy light in a 60-foot Cone. Each creature in it makes a DC 18 Constitution save, taking 4d8 Necrotic damage on a failure or half as much on a success. A Humanoid killed this way rises at the start of your next turn as a Specter that follows your verbal orders.</p>
+			<p class="indent"><b><i>Damage Immunity.</i></b> You have Immunity to Necrotic damage.</p>
+			<p class="indent"><b><i>Fear Aura.</i></b> You give off terror in a 60-foot Emanation. A creature that enters it for the first time on a turn or starts its turn there must succeed on a DC 16 Wisdom save or be Frightened, and must use its movement to flee you by the safest route. It repeats the save if you damage it or if it ends its turn more than 120 feet from you. A creature that succeeds is immune for 1 minute. The aura is off while you’re Incapacitated, and you can turn it off or on as a Bonus Action.</p>
+			<p class="indent"><b><i>Myrkul’s Hand.</i></b> You can cast <i>Power Word Kill</i> (save DC 18) from the crown, once until the next dawn. A Humanoid killed by it rises at the start of your next turn as a Wraith that follows your verbal orders.</p>
+			<p class="indent"><b><i>Teleportation.</i></b> You can cast <i>Teleport</i> from the crown, once every 7 days. The crown can also cast it of its own will.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> 1 minor beneficial, 1 minor detrimental and 1 major detrimental property (see the <i>Dungeon Master’s Guide</i>).</p>
+			<p class="indent"><b><i>Sentience.</i></b> The crown is sentient and Neutral Evil, with Intelligence 10, Wisdom 16 and Charisma 19. It has hearing and Darkvision out to 120 feet, knows Common, and speaks telepathically with its wearer. It wants its wearer to kill, raise the dead and spread fear.</p>
+			<p class="indent"><b><i>Destroying the Crown.</i></b> It is destroyed if Kelemvor wears it while seated on the throne of the Bone Castle.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 243</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_POWER_WORD_KILL" /><div element="ID_WOTC_PHB24_SPELL_TELEPORT" /></div>
+		</description>
+		<sheet>
+			<description>You have Immunity to Necrotic damage. [FRAF]</description>
+		</sheet>
+		<setters>
+			<set name="keywords">curse, sentient, immunity, necrotic</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="slot">head</set>
+			<set name="cursed">true</set>
+		</setters>
+		<app>
+			<defence immune="Necrotic" />
+		</app>
+	</element>
+
+	<element name="Silver Harper Pin" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_MAGIC_ITEM_SILVER_HARPER_PIN">
+		<description>
+			<p>When you attune to this pin, choose a Harper persona, including an alignment and a creature type. While you wear the pin, magic that would learn your creature type, alignment, or location finds the persona’s instead.</p>
+			<p class="indent">When you attune, you can also devise a line of thought of 25 words or fewer. A creature that reads your thoughts while you wear the pin finds that instead. If it takes the Study action while doing so, a successful DC 13 Intelligence (Investigation) check reveals that the thoughts were planted.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 245</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Golden Harper Pin" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_MAGIC_ITEM_GOLDEN_HARPER_PIN">
+		<description>
+			<p>When you attune to this pin, choose a Harper persona, including an alignment and a creature type. While you wear the pin, magic that would learn your creature type, alignment, or location finds the persona’s instead.</p>
+			<p class="indent">While wearing the pin, you can cast <i>Nondetection</i> on yourself. It lasts until you end it (no action), remove the pin, or are no longer attuned to it.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 245</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_NONDETECTION" /></div>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Mechanical Wonder (Domestic)" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_MAGIC_ITEM_MECHANICAL_WONDER_DOMESTIC">
+		<description>
+			<p>This two-legged helper is built for household chores. Winding it with its own key takes 1 minute, using the Utilize action each turn. Once wound, it uses the Domestic Wonder stat block for 10 days.</p>
+			<p class="indent">It is an ally that shares your Initiative, acts right after you, and follows spoken commands at no action cost. Without orders, it Dodges and keeps out of danger. It is destroyed at 0 Hit Points.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 245</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">misc</set>
+		</setters>
+		<rules>
+			<select type="Companion" name="Domestic Wonder" supports="ID_FRAF_COMPANION_DOMESTIC_WONDER" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Mechanical Wonder (Flying)" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_MAGIC_ITEM_MECHANICAL_WONDER_FLYING">
+		<description>
+			<p>A tiny flying helper. Winding it with its own key takes 1 minute, using the Utilize action each turn. Once wound, it uses the Flying Wonder stat block for 24 hours.</p>
+			<p class="indent">It is an ally that shares your Initiative, acts right after you, and follows spoken commands at no action cost. Without orders, it Dodges and keeps out of danger. It is destroyed at 0 Hit Points.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 245</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">misc</set>
+		</setters>
+		<rules>
+			<select type="Companion" name="Flying Wonder" supports="ID_FRAF_COMPANION_FLYING_WONDER" optional="true" />
+		</rules>
+	</element>
+
+	<element name="Mechanical Wonder (Gyrocopter)" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_MAGIC_ITEM_MECHANICAL_WONDER_GYROCOPTER">
+		<description>
+			<p>A wagon-sized brass flying machine with a spiral propeller. Winding it with its own key takes 1 minute, using the Utilize action each turn. Once wound, it stays active for 8 hours and needs one pilot.</p>
+			<p class="indent"><b><i>Statistics.</i></b> Huge object, 500 pounds; AC 14; HP 50; Speed 5 ft., Fly 20 ft. It carries up to 2,000 pounds and shuts down under more.</p>
+			<p class="indent"><b><i>Spectral Cords.</i></b> Eight cords hang in the cargo bay. A rider can take the Utilize action to attach to one or detach. An attached creature can leap out and glide, moving up to 5 feet sideways for every 1 foot it descends. A cord disappears and returns if its user is more than 500 feet from the gyrocopter.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 245</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Mechanical Wonder (Mobility)" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_MAGIC_ITEM_MECHANICAL_WONDER_MOBILITY">
+		<description>
+			<p>While inactive, this looks like a metal turtle shell with straps, worn on your back or flank. Winding it with its own key takes 1 minute, using the Utilize action each turn. Once wound, it becomes a personal transport for 24 hours that raises your Speed to 30 feet. Other creatures can’t take it off you unless you let them.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 246</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Orb of Damara" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_MAGIC_ITEM_ORB_OF_DAMARA">
+		<description>
+			<p>A glassy, iridescent orb about 6 inches across. It shrinks to the size of a grape if held to the lips by someone who means to swallow it. While attuned to it, you gain these benefits.</p>
+			<p class="indent"><b><i>Dragon’s Breath.</i></b> As a Magic action, you exhale a 15-foot Cone of Acid, Cold, Fire, Lightning, or Poison (your choice). Each creature in it makes a DC 18 Dexterity save, taking 6d6 damage of that type on a failure or half as much on a success.</p>
+			<p class="indent"><b><i>Fear Aura.</i></b> While you aren’t Incapacitated, you give off terror in a 20-foot Emanation. An enemy that starts its turn there must succeed on a DC 18 Wisdom save or be Frightened until the start of its next turn. A creature that succeeds is immune for 24 hours. You can turn the aura off or on as a Magic action.</p>
+			<p class="indent"><b><i>Flight.</i></b> You have a Fly Speed of 60 feet and can hover.</p>
+			<p class="indent"><b><i>Random Properties.</i></b> 2 minor beneficial and 2 minor detrimental properties (see the <i>Dungeon Master’s Guide</i>).</p>
+			<p class="indent"><b><i>Spellcasting.</i></b> The orb has 6 charges and regains 1d4 + 2 daily at dawn. You can expend charges to cast a spell from this table (+10 to hit, save DC 18).</p>
+			<table><thead><tr><td>Spell</td><td>Charge Cost</td></tr></thead><tr><td><i>Disguise Self</i></td><td>0</td></tr><tr><td><i>Fire Shield</i></td><td>2</td></tr><tr><td><i>Hold Person</i></td><td>1</td></tr><tr><td><i>See Invisibility</i></td><td>1</td></tr><tr><td><i>Summon Dragon</i> (level 9 version)</td><td>4</td></tr></table>
+			<p class="indent"><b><i>Dragon Transformation.</i></b> If you swallow the orb, you permanently become an adult chromatic dragon under the DM’s control. If the dragon is slain, its body returns to its original form and the orb reappears.</p>
+			<p class="indent"><b><i>Destroying the Orb.</i></b> If an Ancient Gold Dragon willingly swallows the orb, both are destroyed.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 246</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_DISGUISE_SELF" /><div element="ID_WOTC_PHB24_SPELL_FIRE_SHIELD" /><div element="ID_WOTC_PHB24_SPELL_HOLD_PERSON" /><div element="ID_WOTC_PHB24_SPELL_SEE_INVISIBILITY" /><div element="ID_WOTC_PHB24_SPELL_SUMMON_DRAGON" /></div>
+		</description>
+		<setters>
+			<set name="keywords">fly speed, charges, recharge, dawn</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
+			<set name="slot">onehand</set>
+			<set name="charges">6</set>
+		</setters>
+		<rules>
+			<stat name="innate speed:fly" value="60" bonus="base" />
+		</rules>
+	</element>
+
+	<element name="Tome of the Dragon" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_MAGIC_ITEM_TOME_OF_THE_DRAGON">
+		<description>
+			<p>A heavy dragonhide book holding the ritual that turns a dragon, or a dead dragon’s body, into a dracolich. To use it, you must be a Dragon or a spellcaster with at least two level 5 spell slots. Assistants must meet the same requirement.</p>
+			<p class="indent">The ritual needs an adult or ancient dragon (living or dead) and 80,000 GP of supplies, including the gem that will hold its spirit. It takes 180 days divided by the number of creatures conducting it, with no more than 8 hours of rest a day. If you are a Dragon, the cost and time are halved.</p>
+			<p class="indent">When the ritual ends, the tome explodes, dealing 12d6 Necrotic damage to you and each assistant. Anyone reduced to 0 Hit Points dies and rises at once as a Zombie under the DM’s control. The dragon becomes a Dracolich that owes its makers nothing.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 247</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Legendary</set>
+			<set name="cost" currency="gp">200000</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Windskiff" type="Magic Item" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_MAGIC_ITEM_WINDSKIFF">
+		<description>
+			<p>This small piece of jewelry has 3 charges and regains them all daily at dawn. While holding it, you can take a Magic action and expend 1 charge to turn it into a personal vehicle about the size of a door, with a 10-foot sail. It turns back after 1 hour, or when you use its command word (no action).</p>
+			<p class="indent"><b><i>Statistics.</i></b> Medium object; AC 12; HP 30; Speed 40 ft.</p>
+			<p class="indent">It hovers a few inches above any surface and can glide 5 feet sideways for every 1 foot it descends. The Windskiff and its riders take no falling damage.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 247</i></p>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">misc</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Domestic Wonder" type="Companion" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_COMPANION_DOMESTIC_WONDER">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 245</i></p>
+		</description>
+		<setters>
+			<set name="size">Medium</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">9</set>
+			<set name="hp">5 (1d8 + 1)</set>
+			<set name="speed">30 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">1</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="senses">Passive Perception 9</set>
+			<set name="languages">Understands Common but can’t speak</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+			<set name="traits">ID_FRAF_COMPANION_TRAIT_DOMESTIC_WONDER_MECHANICAL_DETERMINATION,ID_FRAF_COMPANION_TRAIT_DOMESTIC_WONDER_WIND_UP_OPERATION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="9" bonus="base" />
+			<stat name="companion:hp:max" value="5" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<grant type="Companion Trait" id="ID_FRAF_COMPANION_TRAIT_DOMESTIC_WONDER_MECHANICAL_DETERMINATION" />
+			<grant type="Companion Trait" id="ID_FRAF_COMPANION_TRAIT_DOMESTIC_WONDER_WIND_UP_OPERATION" />
+		</rules>
+	</element>
+
+	<element name="Mechanical Determination" type="Companion Trait" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_COMPANION_TRAIT_DOMESTIC_WONDER_MECHANICAL_DETERMINATION">
+		<compendium display="false" />
+		<description>
+			<p>When damage drops it to 0 Hit Points, it makes a Constitution save (DC 5 + the damage taken), dropping to 1 Hit Point instead on a success. This doesn’t work against Lightning damage or a Critical Hit.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 245</i></p>
+		</description>
+		<sheet>
+			<description>When damage drops it to 0 Hit Points, it makes a Constitution save (DC 5 + the damage taken), dropping to 1 Hit Point instead on a success. This doesn’t work against Lightning damage or a Critical Hit. [FRAF]</description>
+		</sheet>
+	</element>
+
+	<element name="Wind-Up Operation" type="Companion Trait" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_COMPANION_TRAIT_DOMESTIC_WONDER_WIND_UP_OPERATION">
+		<compendium display="false" />
+		<description>
+			<p>It is Unconscious until another creature winds it with its own key for 1 minute. It then runs for 10 days, or until a creature touches it with the key as a Utilize action to shut it down.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 245</i></p>
+		</description>
+		<sheet>
+			<description>It is Unconscious until another creature winds it with its own key for 1 minute. It then runs for 10 days, or until a creature touches it with the key as a Utilize action to shut it down. [FRAF]</description>
+		</sheet>
+	</element>
+
+	<element name="Flying Wonder" type="Companion" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_COMPANION_FLYING_WONDER">
+		<compendium display="false" />
+		<description>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 246</i></p>
+		</description>
+		<setters>
+			<set name="size">Tiny</set>
+			<set name="type">Construct</set>
+			<set name="alignment">Unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">2 (1d4)</set>
+			<set name="speed">5 ft., Fly 30 ft.</set>
+			<set name="strength">2</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">10</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">1</set>
+			<set name="immunities">Poison</set>
+			<set name="conditionImmunities">Exhaustion, Poisoned</set>
+			<set name="senses">Blindsight 60 ft.; Passive Perception 10</set>
+			<set name="languages">Understands Common but can’t speak</set>
+			<set name="challenge">0</set>
+			<set name="proficiency">2</set>
+			<set name="traits">ID_FRAF_COMPANION_TRAIT_FLYING_WONDER_INCREASED_CARRYING_CAPACITY,ID_FRAF_COMPANION_TRAIT_FLYING_WONDER_WIND_UP_OPERATION</set>
+			<set name="actions">ID_FRAF_COMPANION_ACTION_FLYING_WONDER_CHIME_BONUS_ACTION,ID_FRAF_COMPANION_ACTION_FLYING_WONDER_SPRINT_BONUS_ACTION</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" bonus="base" />
+			<stat name="companion:hp:max" value="2" bonus="base" />
+			<stat name="companion:speed" value="5" bonus="base" />
+			<stat name="companion:speed:fly" value="30" bonus="base" />
+			<grant type="Companion Trait" id="ID_FRAF_COMPANION_TRAIT_FLYING_WONDER_INCREASED_CARRYING_CAPACITY" />
+			<grant type="Companion Trait" id="ID_FRAF_COMPANION_TRAIT_FLYING_WONDER_WIND_UP_OPERATION" />
+		</rules>
+	</element>
+
+	<element name="Increased Carrying Capacity" type="Companion Trait" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_COMPANION_TRAIT_FLYING_WONDER_INCREASED_CARRYING_CAPACITY">
+		<compendium display="false" />
+		<description>
+			<p>It can carry up to 100 pounds.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 246</i></p>
+		</description>
+		<sheet>
+			<description>It can carry up to 100 pounds. [FRAF]</description>
+		</sheet>
+	</element>
+
+	<element name="Wind-Up Operation" type="Companion Trait" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_COMPANION_TRAIT_FLYING_WONDER_WIND_UP_OPERATION">
+		<compendium display="false" />
+		<description>
+			<p>It is Unconscious until another creature winds it with its own key for 1 minute. It then runs for 24 hours, or until a creature touches it with the key as a Utilize action to shut it down.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 246</i></p>
+		</description>
+		<sheet>
+			<description>It is Unconscious until another creature winds it with its own key for 1 minute. It then runs for 24 hours, or until a creature touches it with the key as a Utilize action to shut it down. [FRAF]</description>
+		</sheet>
+	</element>
+
+	<element name="Chime (Bonus Action)" type="Companion Action" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_COMPANION_ACTION_FLYING_WONDER_CHIME_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>One ally it can see within 60 ft. has Advantage on the next ability check it makes with a Musical Instrument or Tinker’s Tools before the start of the wonder’s next turn.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 246</i></p>
+		</description>
+		<sheet>
+			<description>One ally it can see within 60 ft. has Advantage on the next ability check it makes with a Musical Instrument or Tinker’s Tools before the start of the wonder’s next turn. [FRAF]</description>
+		</sheet>
+	</element>
+
+	<element name="Sprint (Bonus Action)" type="Companion Action" source="Forgotten Realms: Adventures in Faerûn" id="ID_FRAF_COMPANION_ACTION_FLYING_WONDER_SPRINT_BONUS_ACTION">
+		<compendium display="false" />
+		<description>
+			<p>It takes the Dash action.</p>
+			<p><i>Source: Forgotten Realms: Adventures in Faerûn, Chapter 8, p. 246</i></p>
+		</description>
+		<sheet>
+			<description>It takes the Dash action. [FRAF]</description>
+		</sheet>
+	</element>
+</elements>

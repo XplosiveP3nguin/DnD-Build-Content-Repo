@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Backgrounds</name>
+		<description>Personal-use Aurora content for D&amp;D Beyond Drops. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Pact Seeker" type="Background" source="D&amp;D Beyond Drops" id="ID_DROPS_BACKGROUND_PACT_SEEKER">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Constitution, Intelligence, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> One Planar Pact feat of your choice</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Arcana and Persuasion</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Calligrapher’s Supplies</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Book, Calligrapher’s Supplies, Ink, Ink Pen, Parchment (10 sheets), Traveler’s Clothes, 2 GP; or (B) 50 GP</p>
+			<p class="indent">You went looking for power beyond the Material Plane, and something out there answered. Whether you struck the bargain by study, need or accident, its mark is on you.</p>
+			<p><i>Source: D&amp;D Beyond Drops, May 2026 (PDF p. 13)</i></p>
+		</description>
+		<setters>
+			<set name="short">Constitution, Intelligence, Charisma, One Planar Pact feat of your choice Feat, Arcana and Persuasion Skills, and Calligrapher’s Supplies</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_CON_INT_CHA" />
+			<select type="Feat" name="Planar Pact Feat (Pact Seeker)" supports="ID_DROPS_FEAT_FEY_PACT|ID_DROPS_FEAT_INFERNAL_PACT" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ARCANA" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERSUASION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CALLIGRAPHERS_SUPPLIES" />
+		</rules>
+	</element>
+</elements>

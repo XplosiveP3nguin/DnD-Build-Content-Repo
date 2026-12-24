@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Origin Feats</name>
+		<description>Personal-use Aurora content for Astarion’s Book of Hungers. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Tireless Reveler" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_TIRELESS_REVELER">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p class="indent">When an ally you can see within 60 feet spends Heroic Inspiration, you can gain Heroic Inspiration if you don’t have it. You can do this a number of times equal to your Proficiency Bonus, regaining all uses on a Short or Long Rest.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 9</i></p>
+		</description>
+		<sheet usage="{{proficiency}}/Short Rest">
+			<description>When an ally you can see within 60 ft. spends Heroic Inspiration, gain Heroic Inspiration if you lack it. [ABH]</description>
+		</sheet>
+	</element>
+
+	<element name="Vampire Hunter" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_VAMPIRE_HUNTER">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Adroit Escape.</i></b> You have Advantage on checks to escape nonmagical restraints or the Grappled condition.</p>
+			<p class="indent"><b><i>Vitality Ward.</i></b> When you take Necrotic damage, you can take a Reaction to roll a number of d6s equal to your Proficiency Bonus and reduce the damage by the total. This recharges on a Short or Long Rest.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 10</i></p>
+		</description>
+		<sheet action="Reaction" usage="1/Short Rest">
+			<description>When you take Necrotic damage, reduce it by {{proficiency}}d6. You also have Advantage on checks to escape nonmagical restraints or the Grappled condition. [ABH]</description>
+		</sheet>
+	</element>
+
+	<element name="Vampire’s Plaything" type="Feat" source="Astarion’s Book of Hungers" id="ID_ABH_FEAT_VAMPIRES_PLAYTHING">
+		<supports>Origin</supports>
+		<description>
+			<p class="flavor">Origin Feat</p>
+			<p class="indent">You gain the following benefits.</p>
+			<p class="indent"><b><i>Decanting.</i></b> When you finish a Long Rest with an empty vial or flask to hand, you can make one <i>Potion of Healing</i> or Antitoxin. It evaporates when you finish another Long Rest.</p>
+			<p class="indent"><b><i>Timely Retreat.</i></b> You can Dash or Disengage as a Bonus Action a number of times equal to your Proficiency Bonus per Long Rest.</p>
+			<p class="indent"><b><i>Vampiric Connection.</i></b> The DM decides what became of your former vampire master. While you share a plane of existence, the vampire can speak to you telepathically, and you can choose to let it perceive through your senses.</p>
+			<p><i>Source: Astarion’s Book of Hungers, PDF p. 10</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
+			<description>Take the Dash or Disengage action. After each Long Rest you can also make one Potion of Healing or Antitoxin in an empty vial or flask, which lasts until your next Long Rest. [ABH]</description>
+		</sheet>
+	</element>
+</elements>

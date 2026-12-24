@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Backgrounds</name>
+		<description>Personal-use Aurora content for Lorwyn: First Light. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Lorwyn Expert" type="Background" source="Lorwyn: First Light" id="ID_LFL_BACKGROUND_LORWYN_EXPERT">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Strength, Constitution, Wisdom</p>
+			<p class="indent"><b><i>Feat:</i></b> Child of the Sun</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Athletics and Nature</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Cartographer’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Quarterstaff, Cartographer’s Tools, Backpack, Basket, Parchment (4 sheets), Rope, Traveler’s Clothes, 29 GP; or (B) 50 GP</p>
+			<p class="indent">You come from sunlit Lorwyn, or have made a deep study of it. You revere Eirdu as the living sun, love a whimsical quest, and hold your friends close, having seen people come back from Shadowmoor much changed.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 11</i></p>
+			<div class="reference"><div element="ID_LFL_FEAT_CHILD_OF_THE_SUN" /></div>
+		</description>
+		<setters>
+			<set name="short">Strength, Constitution, Wisdom, Child of the Sun Feat, Athletics and Nature Skills, and Cartographer’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_STR_CON_WIS" />
+			<grant type="Feat" id="ID_LFL_FEAT_CHILD_OF_THE_SUN" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ATHLETICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_NATURE" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_CARTOGRAPHERS_TOOLS" />
+		</rules>
+	</element>
+
+	<element name="Shadowmoor Expert" type="Background" source="Lorwyn: First Light" id="ID_LFL_BACKGROUND_SHADOWMOOR_EXPERT">
+		<description>
+			<p><b><i>Ability Scores:</i></b> Dexterity, Intelligence, Charisma</p>
+			<p class="indent"><b><i>Feat:</i></b> Shadowmoor Hexer</p>
+			<p class="indent"><b><i>Skill Proficiencies:</i></b> Acrobatics and Deception</p>
+			<p class="indent"><b><i>Tool Proficiency:</i></b> Glassblower’s Tools</p>
+			<p class="indent"><b><i>Equipment:</i></b> Choose A or B: (A) Dagger, Glassblower’s Tools, Backpack, Hunting Trap, Lamp, Oil (3 flasks), Traveler’s Clothes, Waterskin, 8 GP; or (B) 50 GP</p>
+			<p class="indent">You come from moonlit Shadowmoor, or have spent years studying it. Wit, nerve or muscle kept you alive there, and you learned that knowing whom to trust can decide whether you live.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 12</i></p>
+			<div class="reference"><div element="ID_LFL_FEAT_SHADOWMOOR_HEXER" /></div>
+		</description>
+		<setters>
+			<set name="short">Dexterity, Intelligence, Charisma, Shadowmoor Hexer Feat, Acrobatics and Deception Skills, and Glassblower’s Tools</set>
+		</setters>
+		<rules>
+			<grant type="Ability Score Improvement" id="ID_INTERNAL_ABILITY_SCORE_IMPROVEMENT_COMBINATION_DEX_INT_CHA" />
+			<grant type="Feat" id="ID_LFL_FEAT_SHADOWMOOR_HEXER" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_ACROBATICS" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_DECEPTION" />
+			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_GLASSBLOWERS_TOOLS" />
+		</rules>
+	</element>
+</elements>

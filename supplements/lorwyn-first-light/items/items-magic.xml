@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for Lorwyn: First Light. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Reliquary of Dawn" type="Magic Item" source="Lorwyn: First Light" id="ID_LFL_MAGIC_ITEM_RELIQUARY_OF_DAWN">
+		<description>
+			<p>A talisman holding a shed claw, scale, or fang of Eirdu, whom many call Lorwyn’s living sun. While you wear it, you are immune to Eventide, the change that comes over people crossing from Lorwyn into Shadowmoor.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 9</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+
+	<element name="Reliquary of Twilight" type="Magic Item" source="Lorwyn: First Light" id="ID_LFL_MAGIC_ITEM_RELIQUARY_OF_TWILIGHT">
+		<description>
+			<p>A talisman holding a shed claw, scale, or fang of Isilu, whom many call Shadowmoor’s living moon. While you wear it, you are immune to Morningtide, the change that comes over people crossing from Shadowmoor into Lorwyn.</p>
+			<p><i>Source: Lorwyn: First Light, PDF p. 10</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">neck</set>
+		</setters>
+	</element>
+</elements>

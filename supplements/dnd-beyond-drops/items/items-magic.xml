@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Magic Items</name>
+		<description>Personal-use Aurora content for D&amp;D Beyond Drops. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Alarm Pylon" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_ALARM_PYLON">
+		<description>
+			<p>A stone post 5 feet tall. As a Magic action while touching it, you set one trigger, which applies within 300 feet of the pylon:</p>
+			<ul><li>A creature or item casts a spell of a school you choose.</li><li>A creature takes 5 or more damage.</li><li>An object takes 10 or more damage.</li></ul>
+			<p class="indent">When triggered, it sounds an alarm for 10 seconds that can be heard up to 300 feet away. A Magic action while touching it deactivates it.</p>
+			<p><i>Source: D&amp;D Beyond Drops, August 2026 (PDF p. 1)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Amulet of Retributive Healing" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_AMULET_OF_RETRIBUTIVE_HEALING">
+		<description>
+			<p>The amulet has 3 charges and regains 1d3 daily at dawn. When you restore Hit Points to one creature other than yourself, you can expend 1 charge to regain the same number of Hit Points.</p>
+			<p><i>Source: D&amp;D Beyond Drops, June 2026 (PDF p. 1)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn, healing</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">neck</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Climber’s Ammunition" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_CLIMBERS_AMMUNITION">
+		<description>
+			<p>When this ammunition hits a solid surface, it fixes itself there with a magic rope attached. The rope holds up to 500 pounds, breaking under more, and lasts 1 hour or until you dismiss it, after which the ammunition is no longer magical.</p>
+			<p class="indent">If it hits a creature, it breaks and deals no damage.</p>
+			<p><i>Source: D&amp;D Beyond Drops, July 2026 (PDF p. 1)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">arrow, bolt, bullet, rope</set>
+			<set name="category">Ammunition</set>
+			<set name="type" addition="Any Ammunition">Weapon</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">20</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+
+	<element name="Eternal Chalk" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_ETERNAL_CHALK">
+		<description>
+			<p>This stick of chalk never breaks or wears down. When you write with it, you choose the color and whether the marks glow faintly. For 7 days, nobody but you can erase them.</p>
+			<p><i>Source: D&amp;D Beyond Drops, June 2026 (PDF p. 12)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Goggles of Foe-Finding" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_GOGGLES_OF_FOE_FINDING">
+		<description>
+			<p>While you wear these goggles, your ranged weapon attacks ignore Half Cover and Three-Quarters Cover.</p>
+			<p><i>Source: D&amp;D Beyond Drops, July 2026 (PDF p. 2)</i></p>
+		</description>
+		<sheet>
+			<description>Your ranged weapon attacks ignore Half and Three-Quarters Cover. [DROPS]</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">head</set>
+		</setters>
+	</element>
+
+	<element name="Salubrious Armor" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_SALUBRIOUS_ARMOR">
+		<description>
+			<p>You have +1 AC while wearing this armor. Whenever you regain Hit Points it takes on a reddish tint, and the bonus is +2 until the end of your next turn.</p>
+			<p><i>Source: D&amp;D Beyond Drops, June 2026 (PDF p. 13)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">enhancement, healing</set>
+			<set name="category">Magic Armor</set>
+			<set name="type" addition="Plate or Scale Mail">Armor</set>
+			<set name="armor">Plate||Scale Mail</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="enhancement">1</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">body</set>
+			<set name="name-format">Salubrious {{parent}}</set>
+		</setters>
+		<rules>
+			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
+		</rules>
+	</element>
+
+	<element name="Silencing Satchel" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_SILENCING_SATCHEL">
+		<description>
+			<p>The satchel has 3 charges and regains 1d3 daily at dawn. As a Magic action, expend 1 charge and pick a creature you can see within 60 feet. It must succeed on a DC 15 Charisma save or be cursed for 1 minute.</p>
+			<p class="indent">While cursed, its mouth is sealed: it can’t cast spells with Verbal components, drink, eat or take potions. It repeats the save at the end of each of its turns, ending the curse on a success.</p>
+			<p><i>Source: D&amp;D Beyond Drops, August 2026 (PDF p. 3)</i></p>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn, curse</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">misc</set>
+			<set name="charges">3</set>
+		</setters>
+	</element>
+
+	<element name="Stormwalker’s Cloak" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_STORMWALKERS_CLOAK">
+		<description>
+			<p>While wearing this cloak, you have Resistance to Lightning and Thunder damage.</p>
+			<p class="indent">It has 3 charges and regains them all daily at dawn. While wearing it, you can expend 1 charge to cast <i>Hellish Rebuke</i> (save DC 13), which deals Lightning or Thunder damage (your choice) instead of Fire.</p>
+			<p><i>Source: D&amp;D Beyond Drops, July 2026 (PDF p. 15)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_HELLISH_REBUKE" /></div>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn, resistance</set>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">shoulders</set>
+			<set name="charges">3</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_THUNDER" />
+		</rules>
+	</element>
+
+	<element name="Sync Ring" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_SYNC_RING">
+		<description>
+			<p>When you attune to this ring, choose a blank book. Whatever you write with the ring hand also appears in that book. Copies of magical writing are exact but carry no magic.</p>
+			<p class="indent">Attunement ends if the book is full, or if it is on a different plane from you for more than 24 hours.</p>
+			<p><i>Source: D&amp;D Beyond Drops, August 2026 (PDF p. 10)</i></p>
+		</description>
+		<setters>
+			<set name="category">Rings</set>
+			<set name="type">Ring</set>
+			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
+			<set name="cost" currency="gp">400</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Unraveling Cloak" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_UNRAVELING_CLOAK">
+		<description>
+			<p>As a Magic action, you unbutton the cloak’s hood, and it starts to leave a thread behind you as you travel. Anyone else needs the Search action and a DC 15 Wisdom (Perception) check to notice the thread.</p>
+			<p class="indent">The unraveling stops after 100 miles, or when you rebutton the hood as a Magic action. If you teleport, the unraveled thread is destroyed.</p>
+			<p><i>Source: D&amp;D Beyond Drops, August 2026 (PDF p. 11)</i></p>
+		</description>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="type">Wondrous Item</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
+			<set name="slot">shoulders</set>
+		</setters>
+	</element>
+
+	<element name="Wand of Misdirection" type="Magic Item" source="D&amp;D Beyond Drops" id="ID_DROPS_MAGIC_ITEM_WAND_OF_MISDIRECTION">
+		<description>
+			<p>The wand has 4 charges and regains 1d4 daily at dawn. While holding it, you can expend 1 charge to cast <i>Mislead</i>.</p>
+			<p><i>Source: D&amp;D Beyond Drops, August 2026 (PDF p. 12)</i></p>
+			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_MISLEAD" /></div>
+		</description>
+		<setters>
+			<set name="keywords">charges, recharge, dawn</set>
+			<set name="category">Wands</set>
+			<set name="type">Wand</set>
+			<set name="rarity">Rare</set>
+			<set name="attunement" addition="by a Spellcaster">true</set>
+			<set name="cost" currency="gp">4000</set>
+			<set name="slot">onehand</set>
+			<set name="charges">4</set>
+		</setters>
+	</element>
+</elements>

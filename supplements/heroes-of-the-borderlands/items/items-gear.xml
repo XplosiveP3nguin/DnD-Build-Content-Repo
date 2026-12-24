@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Equipment</name>
+		<description>Personal-use Aurora content for Heroes of the Borderlands. Summarised rules text; see the book for full wording.</description>
+	</info>
+
+	<element name="Borderlands Tabard" type="Item" source="Heroes of the Borderlands" id="ID_HOTB_ITEM_BORDERLANDS_TABARD">
+		<description>
+			<p>While you wear this tabard, NPCs in the Keep on the Borderlands start out Friendly toward you.</p>
+			<p><i>Source: Heroes of the Borderlands, Appendix A (PDF p. 179)</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+
+	<element name="Cultist’s Robe" type="Item" source="Heroes of the Borderlands" id="ID_HOTB_ITEM_CULTISTS_ROBE">
+		<description>
+			<p>While you wear this robe, you have Advantage on ability checks made to pass yourself off as a member of the Cult of Chaos.</p>
+			<p><i>Source: Heroes of the Borderlands, Appendix A (PDF p. 179)</i></p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="slot">misc</set>
+		</setters>
+	</element>
+</elements>
