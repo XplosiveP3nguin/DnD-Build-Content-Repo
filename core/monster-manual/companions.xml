@@ -691,4 +691,1958 @@
 		</description>
 	</element>
 
+	<!-- Beasts from the System Reference Document 5.1 by Wizards of the Coast LLC (CC BY 4.0) -->
+	<element name="Axe Beak" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_AXE_BEAK">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">11</set>
+			<set name="hp">19 (3d10 + 3)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_AXE_BEAK_BEAK</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" />
+			<stat name="companion:hp:max" value="19" bonus="base" />
+			<stat name="companion:speed" value="50" bonus="base" />
+		</rules>
+	</element>
+	<element name="Beak" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_AXE_BEAK_BEAK">
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Brown Bear" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_BROWN_BEAR">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">11 (natural armor)</set>
+			<set name="hp">34 (4d10 + 12)</set>
+			<set name="speed">40 ft., climb 30 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +3</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_BROWN_BEAR_KEEN_SMELL</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_BROWN_BEAR_MULTIATTACK,ID_WOTC_MM_COMPANION_ACTION_BROWN_BEAR_BITE,ID_WOTC_MM_COMPANION_ACTION_BROWN_BEAR_CLAWS</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" />
+			<stat name="companion:hp:max" value="34" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:speed:climb" value="30" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Keen Smell" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_BROWN_BEAR_KEEN_SMELL">
+		<description>
+			<p>The bear has advantage on Wisdom (Perception) checks that rely on smell.</p>
+		</description>
+		<sheet>
+			<description>The bear has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+	<element name="Multiattack" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_BROWN_BEAR_MULTIATTACK">
+		<description>
+			<p>The bear makes two attacks: one with its bite and one with its claws.</p>
+		</description>
+		<sheet>
+			<description>The bear makes two attacks: one with its bite and one with its claws.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_BROWN_BEAR_BITE">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) piercing damage.</description>
+		</sheet>
+	</element>
+	<element name="Claws" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_BROWN_BEAR_CLAWS">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Camel" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_CAMEL">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">9</set>
+			<set name="hp">15 (2d10 + 4)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">8</set>
+			<set name="charisma">5</set>
+			<set name="senses">passive Perception 9</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/8</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_CAMEL_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="9" />
+			<stat name="companion:hp:max" value="15" bonus="base" />
+			<stat name="companion:speed" value="50" bonus="base" />
+		</rules>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_CAMEL_BITE">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 2 (1d4) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Constrictor Snake" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_CONSTRICTOR_SNAKE">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">13 (2d10 + 2)</set>
+			<set name="speed">30 ft., swim 30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="senses">blindsight 10 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_CONSTRICTOR_SNAKE_BITE,ID_WOTC_MM_COMPANION_ACTION_CONSTRICTOR_SNAKE_CONSTRICT</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="13" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:swim" value="30" bonus="base" />
+		</rules>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_CONSTRICTOR_SNAKE_BITE">
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage.</description>
+		</sheet>
+	</element>
+	<element name="Constrict" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_CONSTRICTOR_SNAKE_CONSTRICT">
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 6 (1d8 + 2) bludgeoning damage, and the target is grappled (escape DC 14). Until this grapple ends, the creature is restrained, and the snake can’t constrict another target.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 6 (1d8 + 2) bludgeoning damage, and the target is grappled (escape DC 14). Until this grapple ends, the creature is restrained, and the snake can’t constrict another target.</description>
+		</sheet>
+	</element>
+
+	<element name="Crocodile" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_CROCODILE">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">19 (3d10 + 3)</set>
+			<set name="speed">20 ft., swim 20 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="skills">Stealth +2</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_CROCODILE_HOLD_BREATH</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_CROCODILE_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="19" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:swim" value="20" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Hold Breath" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_CROCODILE_HOLD_BREATH">
+		<description>
+			<p>The crocodile can hold its breath for 15 minutes.</p>
+		</description>
+		<sheet>
+			<description>The crocodile can hold its breath for 15 minutes.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_CROCODILE_BITE">
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 7 (1d10 + 2) piercing damage, and the target is grappled (escape DC 12). Until this grapple ends, the target is restrained, and the crocodile can’t bite another target.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 7 (1d10 + 2) piercing damage, and the target is grappled (escape DC 12). Until this grapple ends, the target is restrained, and the crocodile can’t bite another target.</description>
+		</sheet>
+	</element>
+
+	<element name="Dire Wolf" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_DIRE_WOLF">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">37 (5d10 + 10)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +3, Stealth +4</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_DIRE_WOLF_KEEN_HEARING_AND_SMELL,ID_WOTC_MM_COMPANION_TRAIT_DIRE_WOLF_PACK_TACTICS</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_DIRE_WOLF_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="37" bonus="base" />
+			<stat name="companion:speed" value="50" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Keen Hearing and Smell" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_DIRE_WOLF_KEEN_HEARING_AND_SMELL">
+		<description>
+			<p>The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell.</p>
+		</description>
+		<sheet>
+			<description>The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell.</description>
+		</sheet>
+	</element>
+	<element name="Pack Tactics" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_DIRE_WOLF_PACK_TACTICS">
+		<description>
+			<p>The wolf has advantage on an attack roll against a creature if at least one of the wolf’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</p>
+		</description>
+		<sheet>
+			<description>The wolf has advantage on an attack roll against a creature if at least one of the wolf’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_DIRE_WOLF_BITE">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Draft Horse" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_DRAFT_HORSE">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">10</set>
+			<set name="hp">19 (3d10 + 3)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">7</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_DRAFT_HORSE_HOOVES</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="10" />
+			<stat name="companion:hp:max" value="19" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+		</rules>
+	</element>
+	<element name="Hooves" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_DRAFT_HORSE_HOOVES">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9 (2d4 + 4) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9 (2d4 + 4) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Elephant" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ELEPHANT">
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">76 (8d12 + 24)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">22</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">6</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">4</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_ELEPHANT_TRAMPLING_CHARGE</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_ELEPHANT_GORE,ID_WOTC_MM_COMPANION_ACTION_ELEPHANT_STOMP</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="76" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+		</rules>
+	</element>
+	<element name="Trampling Charge" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_ELEPHANT_TRAMPLING_CHARGE">
+		<description>
+			<p>If the elephant moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the elephant can make one stomp attack against it as a bonus action.</p>
+		</description>
+		<sheet>
+			<description>If the elephant moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the elephant can make one stomp attack against it as a bonus action.</description>
+		</sheet>
+	</element>
+	<element name="Gore" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_ELEPHANT_GORE">
+		<description>
+			<p>Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 19 (3d8 + 6) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 19 (3d8 + 6) piercing damage.</description>
+		</sheet>
+	</element>
+	<element name="Stomp" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_ELEPHANT_STOMP">
+		<description>
+			<p>Melee Weapon Attack: +8 to hit, reach 5 ft., one prone creature. Hit: 22 (3d10 + 6) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +8 to hit, reach 5 ft., one prone creature. Hit: 22 (3d10 + 6) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Elk" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ELK">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">10</set>
+			<set name="hp">13 (2d10 + 2)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">6</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_ELK_CHARGE</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_ELK_RAM,ID_WOTC_MM_COMPANION_ACTION_ELK_HOOVES</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="10" />
+			<stat name="companion:hp:max" value="13" bonus="base" />
+			<stat name="companion:speed" value="50" bonus="base" />
+		</rules>
+	</element>
+	<element name="Charge" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_ELK_CHARGE">
+		<description>
+			<p>If the elk moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 7 (2d6) damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.</p>
+		</description>
+		<sheet>
+			<description>If the elk moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 7 (2d6) damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.</description>
+		</sheet>
+	</element>
+	<element name="Ram" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_ELK_RAM">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) bludgeoning damage.</description>
+		</sheet>
+	</element>
+	<element name="Hooves" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_ELK_HOOVES">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one prone creature. Hit: 8 (2d4 + 3) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one prone creature. Hit: 8 (2d4 + 3) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Ape" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_APE">
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">157 (15d12 + 60)</set>
+			<set name="speed">40 ft., climb 40 ft.</set>
+			<set name="strength">23</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">18</set>
+			<set name="intelligence">7</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="skills">Athletics +9, Perception +4</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">—</set>
+			<set name="challenge">7</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_APE_MULTIATTACK,ID_WOTC_MM_COMPANION_ACTION_GIANT_APE_FIST,ID_WOTC_MM_COMPANION_ACTION_GIANT_APE_ROCK</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="157" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:speed:climb" value="40" bonus="base" />
+			<stat name="companion:athletics:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Multiattack" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_APE_MULTIATTACK">
+		<description>
+			<p>The ape makes two fist attacks.</p>
+		</description>
+		<sheet>
+			<description>The ape makes two fist attacks.</description>
+		</sheet>
+	</element>
+	<element name="Fist" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_APE_FIST">
+		<description>
+			<p>Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 22 (3d10 + 6) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +9 to hit, reach 10 ft., one target. Hit: 22 (3d10 + 6) bludgeoning damage.</description>
+		</sheet>
+	</element>
+	<element name="Rock" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_APE_ROCK">
+		<description>
+			<p>Ranged Weapon Attack: +9 to hit, range 50/100 ft., one target. Hit: 30 (7d6 + 6) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Ranged Weapon Attack: +9 to hit, range 50/100 ft., one target. Hit: 30 (7d6 + 6) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Bat" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_BAT">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13</set>
+			<set name="hp">22 (4d10)</set>
+			<set name="speed">10 ft., fly 60 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="senses">blindsight 60 ft., passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_BAT_ECHOLOCATION,ID_WOTC_MM_COMPANION_TRAIT_GIANT_BAT_KEEN_HEARING</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_BAT_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="22" bonus="base" />
+			<stat name="companion:speed" value="10" bonus="base" />
+			<stat name="companion:speed:fly" value="60" bonus="base" />
+		</rules>
+	</element>
+	<element name="Echolocation" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_BAT_ECHOLOCATION">
+		<description>
+			<p>The bat can’t use its blindsight while deafened.</p>
+		</description>
+		<sheet>
+			<description>The bat can’t use its blindsight while deafened.</description>
+		</sheet>
+	</element>
+	<element name="Keen Hearing" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_BAT_KEEN_HEARING">
+		<description>
+			<p>The bat has advantage on Wisdom (Perception) checks that rely on hearing.</p>
+		</description>
+		<sheet>
+			<description>The bat has advantage on Wisdom (Perception) checks that rely on hearing.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_BAT_BITE">
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Boar" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_BOAR">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">42 (5d10 + 15)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">7</set>
+			<set name="charisma">5</set>
+			<set name="senses">passive Perception 8</set>
+			<set name="languages">—</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_BOAR_CHARGE,ID_WOTC_MM_COMPANION_TRAIT_GIANT_BOAR_RELENTLESS</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_BOAR_TUSK</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="42" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+		</rules>
+	</element>
+	<element name="Charge" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_BOAR_CHARGE">
+		<description>
+			<p>If the boar moves at least 20 feet straight toward a target and then hits it with a tusk attack on the same turn, the target takes an extra 7 (2d6) slashing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.</p>
+		</description>
+		<sheet>
+			<description>If the boar moves at least 20 feet straight toward a target and then hits it with a tusk attack on the same turn, the target takes an extra 7 (2d6) slashing damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.</description>
+		</sheet>
+	</element>
+	<element name="Relentless (Recharges after a Short or Long Rest)" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_BOAR_RELENTLESS">
+		<description>
+			<p>If the boar takes 10 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead.</p>
+		</description>
+		<sheet>
+			<description>If the boar takes 10 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead.</description>
+		</sheet>
+	</element>
+	<element name="Tusk" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_BOAR_TUSK">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Constrictor Snake" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_CONSTRICTOR_SNAKE">
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">60 (8d12 + 8)</set>
+			<set name="speed">30 ft., swim 30 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="skills">Perception +2</set>
+			<set name="senses">blindsight 10 ft., passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="challenge">2</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_CONSTRICTOR_SNAKE_BITE,ID_WOTC_MM_COMPANION_ACTION_GIANT_CONSTRICTOR_SNAKE_CONSTRICT</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="60" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:swim" value="30" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_CONSTRICTOR_SNAKE_BITE">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 10 ft., one creature. Hit: 11 (2d6 + 4) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 10 ft., one creature. Hit: 11 (2d6 + 4) piercing damage.</description>
+		</sheet>
+	</element>
+	<element name="Constrict" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_CONSTRICTOR_SNAKE_CONSTRICT">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 16). Until this grapple ends, the creature is restrained, and the snake can’t constrict another target.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 13 (2d8 + 4) bludgeoning damage, and the target is grappled (escape DC 16). Until this grapple ends, the creature is restrained, and the snake can’t constrict another target.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Crocodile" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_CROCODILE">
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">85 (9d12 + 27)</set>
+			<set name="speed">30 ft., swim 50 ft.</set>
+			<set name="strength">21</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">17</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">7</set>
+			<set name="skills">Stealth +5</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">5</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_CROCODILE_HOLD_BREATH</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_CROCODILE_MULTIATTACK,ID_WOTC_MM_COMPANION_ACTION_GIANT_CROCODILE_BITE,ID_WOTC_MM_COMPANION_ACTION_GIANT_CROCODILE_TAIL</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="85" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:swim" value="50" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="6" bonus="base" />
+		</rules>
+	</element>
+	<element name="Hold Breath" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_CROCODILE_HOLD_BREATH">
+		<description>
+			<p>The crocodile can hold its breath for 30 minutes.</p>
+		</description>
+		<sheet>
+			<description>The crocodile can hold its breath for 30 minutes.</description>
+		</sheet>
+	</element>
+	<element name="Multiattack" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_CROCODILE_MULTIATTACK">
+		<description>
+			<p>The crocodile makes two attacks: one with its bite and one with its tail.</p>
+		</description>
+		<sheet>
+			<description>The crocodile makes two attacks: one with its bite and one with its tail.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_CROCODILE_BITE">
+		<description>
+			<p>Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 21 (3d10 + 5) piercing damage, and the target is grappled (escape DC 16). Until this grapple ends, the target is restrained, and the crocodile can’t bite another target.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 21 (3d10 + 5) piercing damage, and the target is grappled (escape DC 16). Until this grapple ends, the target is restrained, and the crocodile can’t bite another target.</description>
+		</sheet>
+	</element>
+	<element name="Tail" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_CROCODILE_TAIL">
+		<description>
+			<p>Melee Weapon Attack: +8 to hit, reach 10 ft., one target not grappled by the crocodile. Hit: 14 (2d8 + 5) bludgeoning damage. If the target is a creature, it must succeed on a DC 16 Strength saving throw or be knocked prone.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +8 to hit, reach 10 ft., one target not grappled by the crocodile. Hit: 14 (2d8 + 5) bludgeoning damage. If the target is a creature, it must succeed on a DC 16 Strength saving throw or be knocked prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Eagle" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_EAGLE">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13</set>
+			<set name="hp">26 (4d10 + 4)</set>
+			<set name="speed">10 ft., fly 80 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">17</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">10</set>
+			<set name="skills">Perception +4</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_EAGLE_KEEN_SIGHT</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_EAGLE_MULTIATTACK,ID_WOTC_MM_COMPANION_ACTION_GIANT_EAGLE_BEAK,ID_WOTC_MM_COMPANION_ACTION_GIANT_EAGLE_TALONS</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="26" bonus="base" />
+			<stat name="companion:speed" value="10" bonus="base" />
+			<stat name="companion:speed:fly" value="80" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Keen Sight" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_EAGLE_KEEN_SIGHT">
+		<description>
+			<p>The eagle has advantage on Wisdom (Perception) checks that rely on sight.</p>
+		</description>
+		<sheet>
+			<description>The eagle has advantage on Wisdom (Perception) checks that rely on sight.</description>
+		</sheet>
+	</element>
+	<element name="Multiattack" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_EAGLE_MULTIATTACK">
+		<description>
+			<p>The eagle makes two attacks: one with its beak and one with its talons.</p>
+		</description>
+		<sheet>
+			<description>The eagle makes two attacks: one with its beak and one with its talons.</description>
+		</sheet>
+	</element>
+	<element name="Beak" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_EAGLE_BEAK">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage.</description>
+		</sheet>
+	</element>
+	<element name="Talons" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_EAGLE_TALONS">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Elk" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_ELK">
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">42 (5d12 + 10)</set>
+			<set name="speed">60 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">7</set>
+			<set name="wisdom">14</set>
+			<set name="charisma">10</set>
+			<set name="skills">Perception +4</set>
+			<set name="senses">passive Perception 14</set>
+			<set name="languages">—</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_ELK_CHARGE</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_ELK_RAM,ID_WOTC_MM_COMPANION_ACTION_GIANT_ELK_HOOVES</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="42" bonus="base" />
+			<stat name="companion:speed" value="60" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Charge" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_ELK_CHARGE">
+		<description>
+			<p>If the elk moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 7 (2d6) damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be knocked prone.</p>
+		</description>
+		<sheet>
+			<description>If the elk moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 7 (2d6) damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be knocked prone.</description>
+		</sheet>
+	</element>
+	<element name="Ram" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_ELK_RAM">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 10 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.</description>
+		</sheet>
+	</element>
+	<element name="Hooves" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_ELK_HOOVES">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one prone creature. Hit: 22 (4d8 + 4) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one prone creature. Hit: 22 (4d8 + 4) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Goat" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_GOAT">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">11 (natural armor)</set>
+			<set name="hp">19 (3d10 + 3)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_GOAT_CHARGE,ID_WOTC_MM_COMPANION_TRAIT_GIANT_GOAT_SURE_FOOTED</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_GOAT_RAM</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" />
+			<stat name="companion:hp:max" value="19" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+		</rules>
+	</element>
+	<element name="Charge" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_GOAT_CHARGE">
+		<description>
+			<p>If the goat moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 5 (2d4) bludgeoning damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.</p>
+		</description>
+		<sheet>
+			<description>If the goat moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 5 (2d4) bludgeoning damage. If the target is a creature, it must succeed on a DC 13 Strength saving throw or be knocked prone.</description>
+		</sheet>
+	</element>
+	<element name="Sure-Footed" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_GOAT_SURE_FOOTED">
+		<description>
+			<p>The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.</p>
+		</description>
+		<sheet>
+			<description>The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.</description>
+		</sheet>
+	</element>
+	<element name="Ram" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_GOAT_RAM">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Hyena" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_HYENA">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">45 (6d10 + 12)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +3</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_HYENA_RAMPAGE</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_HYENA_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="45" bonus="base" />
+			<stat name="companion:speed" value="50" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Rampage" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_HYENA_RAMPAGE">
+		<description>
+			<p>When the hyena reduces a creature to 0 hit points with a melee attack on its turn, the hyena can take a bonus action to move up to half its speed and make a bite attack.</p>
+		</description>
+		<sheet>
+			<description>When the hyena reduces a creature to 0 hit points with a melee attack on its turn, the hyena can take a bonus action to move up to half its speed and make a bite attack.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_HYENA_BITE">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Lizard" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_LIZARD">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">19 (3d10 + 3)</set>
+			<set name="speed">30 ft., climb 30 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="senses">darkvision 30 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_LIZARD_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="19" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:climb" value="30" bonus="base" />
+		</rules>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_LIZARD_BITE">
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Octopus" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_OCTOPUS">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">11</set>
+			<set name="hp">52 (8d10 + 8)</set>
+			<set name="speed">10 ft., swim 60 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">4</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">4</set>
+			<set name="skills">Perception +4, Stealth +5</set>
+			<set name="senses">darkvision 60 ft., passive Perception 14</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_OCTOPUS_HOLD_BREATH,ID_WOTC_MM_COMPANION_TRAIT_GIANT_OCTOPUS_UNDERWATER_CAMOUFLAGE,ID_WOTC_MM_COMPANION_TRAIT_GIANT_OCTOPUS_WATER_BREATHING</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_OCTOPUS_TENTACLES,ID_WOTC_MM_COMPANION_ACTION_GIANT_OCTOPUS_INK_CLOUD</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" />
+			<stat name="companion:hp:max" value="52" bonus="base" />
+			<stat name="companion:speed" value="10" bonus="base" />
+			<stat name="companion:speed:swim" value="60" bonus="base" />
+			<stat name="companion:perception:proficiency" value="4" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="4" bonus="base" />
+		</rules>
+	</element>
+	<element name="Hold Breath" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_OCTOPUS_HOLD_BREATH">
+		<description>
+			<p>While out of water, the octopus can hold its breath for 1 hour.</p>
+		</description>
+		<sheet>
+			<description>While out of water, the octopus can hold its breath for 1 hour.</description>
+		</sheet>
+	</element>
+	<element name="Underwater Camouflage" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_OCTOPUS_UNDERWATER_CAMOUFLAGE">
+		<description>
+			<p>The octopus has advantage on Dexterity (Stealth) checks made while underwater.</p>
+		</description>
+		<sheet>
+			<description>The octopus has advantage on Dexterity (Stealth) checks made while underwater.</description>
+		</sheet>
+	</element>
+	<element name="Water Breathing" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_OCTOPUS_WATER_BREATHING">
+		<description>
+			<p>The octopus can breathe only underwater.</p>
+		</description>
+		<sheet>
+			<description>The octopus can breathe only underwater.</description>
+		</sheet>
+	</element>
+	<element name="Tentacles" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_OCTOPUS_TENTACLES">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 15 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage. If the target is a creature, it is grappled (escape DC 16). Until this grapple ends, the target is restrained, and the octopus can’t use its tentacles on another target.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 15 ft., one target. Hit: 10 (2d6 + 3) bludgeoning damage. If the target is a creature, it is grappled (escape DC 16). Until this grapple ends, the target is restrained, and the octopus can’t use its tentacles on another target.</description>
+		</sheet>
+	</element>
+	<element name="Ink Cloud" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_OCTOPUS_INK_CLOUD">
+		<description>
+			<p>A 20-foot-radius cloud of ink extends all around the octopus if it is underwater. The area is heavily obscured for 1 minute, although a significant current can disperse the ink. After releasing the ink, the octopus can use the Dash action as a bonus action.</p>
+		</description>
+		<sheet>
+			<description>A 20-foot-radius cloud of ink extends all around the octopus if it is underwater. The area is heavily obscured for 1 minute, although a significant current can disperse the ink. After releasing the ink, the octopus can use the Dash action as a bonus action.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Owl" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_OWL">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">19 (3d10 + 3)</set>
+			<set name="speed">5 ft., fly 60 ft.</set>
+			<set name="strength">13</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">8</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">10</set>
+			<set name="skills">Perception +5, Stealth +4</set>
+			<set name="senses">darkvision 120 ft., passive Perception 15</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_OWL_FLYBY,ID_WOTC_MM_COMPANION_TRAIT_GIANT_OWL_KEEN_HEARING_AND_SIGHT</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_OWL_TALONS</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="19" bonus="base" />
+			<stat name="companion:speed" value="5" bonus="base" />
+			<stat name="companion:speed:fly" value="60" bonus="base" />
+			<stat name="companion:perception:proficiency" value="4" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Flyby" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_OWL_FLYBY">
+		<description>
+			<p>The owl doesn’t provoke opportunity attacks when it flies out of an enemy’s reach.</p>
+		</description>
+		<sheet>
+			<description>The owl doesn’t provoke opportunity attacks when it flies out of an enemy’s reach.</description>
+		</sheet>
+	</element>
+	<element name="Keen Hearing and Sight" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_OWL_KEEN_HEARING_AND_SIGHT">
+		<description>
+			<p>The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight.</p>
+		</description>
+		<sheet>
+			<description>The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight.</description>
+		</sheet>
+	</element>
+	<element name="Talons" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_OWL_TALONS">
+		<description>
+			<p>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 8 (2d6 + 1) slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 8 (2d6 + 1) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Scorpion" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_SCORPION">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">15 (natural armor)</set>
+			<set name="hp">52 (7d10 + 14)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">9</set>
+			<set name="charisma">3</set>
+			<set name="senses">blindsight 60 ft., passive Perception 9</set>
+			<set name="languages">—</set>
+			<set name="challenge">3</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_SCORPION_MULTIATTACK,ID_WOTC_MM_COMPANION_ACTION_GIANT_SCORPION_CLAW,ID_WOTC_MM_COMPANION_ACTION_GIANT_SCORPION_STING</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="15" />
+			<stat name="companion:hp:max" value="52" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+		</rules>
+	</element>
+	<element name="Multiattack" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_SCORPION_MULTIATTACK">
+		<description>
+			<p>The scorpion makes three attacks: two with its claws and one with its sting.</p>
+		</description>
+		<sheet>
+			<description>The scorpion makes three attacks: two with its claws and one with its sting.</description>
+		</sheet>
+	</element>
+	<element name="Claw" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_SCORPION_CLAW">
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage, and the target is grappled (escape DC 12). The scorpion has two claws, each of which can grapple only one target.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 6 (1d8 + 2) bludgeoning damage, and the target is grappled (escape DC 12). The scorpion has two claws, each of which can grapple only one target.</description>
+		</sheet>
+	</element>
+	<element name="Sting" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_SCORPION_STING">
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 7 (1d10 + 2) piercing damage, and the target must make a DC 12 Constitution saving throw, taking 22 (4d10) poison damage on a failed save, or half as much damage on a successful one.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 7 (1d10 + 2) piercing damage, and the target must make a DC 12 Constitution saving throw, taking 22 (4d10) poison damage on a failed save, or half as much damage on a successful one.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Sea Horse" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_SEA_HORSE">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">16 (3d10)</set>
+			<set name="speed">0 ft., swim 40 ft.</set>
+			<set name="strength">12</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">11</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">5</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_SEA_HORSE_CHARGE,ID_WOTC_MM_COMPANION_TRAIT_GIANT_SEA_HORSE_WATER_BREATHING</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_SEA_HORSE_RAM</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="16" bonus="base" />
+			<stat name="companion:speed" value="0" bonus="base" />
+			<stat name="companion:speed:swim" value="40" bonus="base" />
+		</rules>
+	</element>
+	<element name="Charge" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_SEA_HORSE_CHARGE">
+		<description>
+			<p>If the sea horse moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 7 (2d6) bludgeoning damage. If the target is a creature, it must succeed on a DC 11 Strength saving throw or be knocked prone.</p>
+		</description>
+		<sheet>
+			<description>If the sea horse moves at least 20 feet straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 7 (2d6) bludgeoning damage. If the target is a creature, it must succeed on a DC 11 Strength saving throw or be knocked prone.</description>
+		</sheet>
+	</element>
+	<element name="Water Breathing" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_SEA_HORSE_WATER_BREATHING">
+		<description>
+			<p>The sea horse can breathe only underwater.</p>
+		</description>
+		<sheet>
+			<description>The sea horse can breathe only underwater.</description>
+		</sheet>
+	</element>
+	<element name="Ram" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_SEA_HORSE_RAM">
+		<description>
+			<p>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Shark" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_SHARK">
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">126 (11d12 + 55)</set>
+			<set name="speed">0 ft., swim 50 ft.</set>
+			<set name="strength">23</set>
+			<set name="dexterity">11</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">5</set>
+			<set name="skills">Perception +3</set>
+			<set name="senses">blindsight 60 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">5</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_SHARK_BLOOD_FRENZY,ID_WOTC_MM_COMPANION_TRAIT_GIANT_SHARK_WATER_BREATHING</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_SHARK_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="126" bonus="base" />
+			<stat name="companion:speed" value="0" bonus="base" />
+			<stat name="companion:speed:swim" value="50" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Blood Frenzy" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_SHARK_BLOOD_FRENZY">
+		<description>
+			<p>The shark has advantage on melee attack rolls against any creature that doesn’t have all its hit points.</p>
+		</description>
+		<sheet>
+			<description>The shark has advantage on melee attack rolls against any creature that doesn’t have all its hit points.</description>
+		</sheet>
+	</element>
+	<element name="Water Breathing" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_SHARK_WATER_BREATHING">
+		<description>
+			<p>The shark can breathe only underwater.</p>
+		</description>
+		<sheet>
+			<description>The shark can breathe only underwater.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_SHARK_BITE">
+		<description>
+			<p>Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 22 (3d10 + 6) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 22 (3d10 + 6) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Spider" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_SPIDER">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">14 (natural armor)</set>
+			<set name="hp">26 (4d10 + 4)</set>
+			<set name="speed">30 ft., climb 30 ft.</set>
+			<set name="strength">14</set>
+			<set name="dexterity">16</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">4</set>
+			<set name="skills">Stealth +7</set>
+			<set name="senses">blindsight 10 ft., darkvision 60 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_SPIDER_SPIDER_CLIMB,ID_WOTC_MM_COMPANION_TRAIT_GIANT_SPIDER_WEB_SENSE,ID_WOTC_MM_COMPANION_TRAIT_GIANT_SPIDER_WEB_WALKER</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_SPIDER_BITE,ID_WOTC_MM_COMPANION_ACTION_GIANT_SPIDER_WEB</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="14" />
+			<stat name="companion:hp:max" value="26" bonus="base" />
+			<stat name="companion:speed" value="30" bonus="base" />
+			<stat name="companion:speed:climb" value="30" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="4" bonus="base" />
+		</rules>
+	</element>
+	<element name="Spider Climb" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_SPIDER_SPIDER_CLIMB">
+		<description>
+			<p>The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</p>
+		</description>
+		<sheet>
+			<description>The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.</description>
+		</sheet>
+	</element>
+	<element name="Web Sense" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_SPIDER_WEB_SENSE">
+		<description>
+			<p>While in contact with a web, the spider knows the exact location of any other creature in contact with the same web.</p>
+		</description>
+		<sheet>
+			<description>While in contact with a web, the spider knows the exact location of any other creature in contact with the same web.</description>
+		</sheet>
+	</element>
+	<element name="Web Walker" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_SPIDER_WEB_WALKER">
+		<description>
+			<p>The spider ignores movement restrictions caused by webbing.</p>
+		</description>
+		<sheet>
+			<description>The spider ignores movement restrictions caused by webbing.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_SPIDER_BITE">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 7 (1d8 + 3) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 9 (2d8) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 7 (1d8 + 3) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 9 (2d8) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</description>
+		</sheet>
+	</element>
+	<element name="Web" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_SPIDER_WEB">
+		<description>
+			<p>Ranged Weapon Attack: +5 to hit, range 30/60 ft., one creature. Hit: The target is restrained by webbing. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed (AC 10; hp 5; vulnerability to fire damage; immunity to bludgeoning, poison, and psychic damage).</p>
+		</description>
+		<sheet>
+			<description>Ranged Weapon Attack: +5 to hit, range 30/60 ft., one creature. Hit: The target is restrained by webbing. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed (AC 10; hp 5; vulnerability to fire damage; immunity to bludgeoning, poison, and psychic damage).</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Toad" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_TOAD">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">11</set>
+			<set name="hp">39 (6d10 + 6)</set>
+			<set name="speed">20 ft., swim 40 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">3</set>
+			<set name="senses">darkvision 30 ft., passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_TOAD_AMPHIBIOUS,ID_WOTC_MM_COMPANION_TRAIT_GIANT_TOAD_STANDING_LEAP</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_TOAD_BITE,ID_WOTC_MM_COMPANION_ACTION_GIANT_TOAD_SWALLOW</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" />
+			<stat name="companion:hp:max" value="39" bonus="base" />
+			<stat name="companion:speed" value="20" bonus="base" />
+			<stat name="companion:speed:swim" value="40" bonus="base" />
+		</rules>
+	</element>
+	<element name="Amphibious" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_TOAD_AMPHIBIOUS">
+		<description>
+			<p>The toad can breathe air and water.</p>
+		</description>
+		<sheet>
+			<description>The toad can breathe air and water.</description>
+		</sheet>
+	</element>
+	<element name="Standing Leap" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_TOAD_STANDING_LEAP">
+		<description>
+			<p>The toad’s long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start.</p>
+		</description>
+		<sheet>
+			<description>The toad’s long jump is up to 20 feet and its high jump is up to 10 feet, with or without a running start.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_TOAD_BITE">
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (1d10 + 2) piercing damage plus 5 (1d10) poison damage, and the target is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the toad can’t bite another target.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (1d10 + 2) piercing damage plus 5 (1d10) poison damage, and the target is grappled (escape DC 13). Until this grapple ends, the target is restrained, and the toad can’t bite another target.</description>
+		</sheet>
+	</element>
+	<element name="Swallow" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_TOAD_SWALLOW">
+		<description>
+			<p>The toad makes one bite attack against a Medium or smaller target it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed target is blinded and restrained, it has total cover against attacks and other effects outside the toad, and it takes 10 (3d6) acid damage at the start of each of the toad’s turns. The toad can have only one target swallowed at a time.</p>
+			<p>If the toad dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 5 feet of movement, exiting prone.</p>
+		</description>
+		<sheet>
+			<description>The toad makes one bite attack against a Medium or smaller target it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed target is blinded and restrained, it has total cover against attacks and other effects outside the toad, and it takes 10 (3d6) acid damage at the start of each of the toad’s turns. The toad can have only one target swallowed at a time. If the toad dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 5 feet of movement, exiting prone.</description>
+		</sheet>
+	</element>
+
+	<element name="Giant Vulture" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_GIANT_VULTURE">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">10</set>
+			<set name="hp">22 (3d10 + 6)</set>
+			<set name="speed">10 ft., fly 60 ft.</set>
+			<set name="strength">15</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">6</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +3</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_GIANT_VULTURE_KEEN_SIGHT_AND_SMELL,ID_WOTC_MM_COMPANION_TRAIT_GIANT_VULTURE_PACK_TACTICS</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_GIANT_VULTURE_MULTIATTACK,ID_WOTC_MM_COMPANION_ACTION_GIANT_VULTURE_BEAK,ID_WOTC_MM_COMPANION_ACTION_GIANT_VULTURE_TALONS</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="10" />
+			<stat name="companion:hp:max" value="22" bonus="base" />
+			<stat name="companion:speed" value="10" bonus="base" />
+			<stat name="companion:speed:fly" value="60" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Keen Sight and Smell" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_VULTURE_KEEN_SIGHT_AND_SMELL">
+		<description>
+			<p>The vulture has advantage on Wisdom (Perception) checks that rely on sight or smell.</p>
+		</description>
+		<sheet>
+			<description>The vulture has advantage on Wisdom (Perception) checks that rely on sight or smell.</description>
+		</sheet>
+	</element>
+	<element name="Pack Tactics" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_GIANT_VULTURE_PACK_TACTICS">
+		<description>
+			<p>The vulture has advantage on an attack roll against a creature if at least one of the vulture’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</p>
+		</description>
+		<sheet>
+			<description>The vulture has advantage on an attack roll against a creature if at least one of the vulture’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</description>
+		</sheet>
+	</element>
+	<element name="Multiattack" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_VULTURE_MULTIATTACK">
+		<description>
+			<p>The vulture makes two attacks: one with its beak and one with its talons.</p>
+		</description>
+		<sheet>
+			<description>The vulture makes two attacks: one with its beak and one with its talons.</description>
+		</sheet>
+	</element>
+	<element name="Beak" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_VULTURE_BEAK">
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) piercing damage.</description>
+		</sheet>
+	</element>
+	<element name="Talons" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_GIANT_VULTURE_TALONS">
+		<description>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Hunter Shark" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_HUNTER_SHARK">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">45 (6d10 + 12)</set>
+			<set name="speed">0 ft., swim 40 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">13</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">1</set>
+			<set name="wisdom">10</set>
+			<set name="charisma">4</set>
+			<set name="skills">Perception +2</set>
+			<set name="senses">darkvision 30 ft., passive Perception 12</set>
+			<set name="languages">—</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_HUNTER_SHARK_BLOOD_FRENZY,ID_WOTC_MM_COMPANION_TRAIT_HUNTER_SHARK_WATER_BREATHING</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_HUNTER_SHARK_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="45" bonus="base" />
+			<stat name="companion:speed" value="0" bonus="base" />
+			<stat name="companion:speed:swim" value="40" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Blood Frenzy" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_HUNTER_SHARK_BLOOD_FRENZY">
+		<description>
+			<p>The shark has advantage on melee attack rolls against any creature that doesn’t have all its hit points.</p>
+		</description>
+		<sheet>
+			<description>The shark has advantage on melee attack rolls against any creature that doesn’t have all its hit points.</description>
+		</sheet>
+	</element>
+	<element name="Water Breathing" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_HUNTER_SHARK_WATER_BREATHING">
+		<description>
+			<p>The shark can breathe only underwater.</p>
+		</description>
+		<sheet>
+			<description>The shark can breathe only underwater.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_HUNTER_SHARK_BITE">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Killer Whale" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_KILLER_WHALE">
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">90 (12d12 + 12)</set>
+			<set name="speed">0 ft., swim 60 ft.</set>
+			<set name="strength">19</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +3</set>
+			<set name="senses">blindsight 120 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">3</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_KILLER_WHALE_ECHOLOCATION,ID_WOTC_MM_COMPANION_TRAIT_KILLER_WHALE_HOLD_BREATH,ID_WOTC_MM_COMPANION_TRAIT_KILLER_WHALE_KEEN_HEARING</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_KILLER_WHALE_BITE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="90" bonus="base" />
+			<stat name="companion:speed" value="0" bonus="base" />
+			<stat name="companion:speed:swim" value="60" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Echolocation" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_KILLER_WHALE_ECHOLOCATION">
+		<description>
+			<p>The whale can’t use its blindsight while deafened.</p>
+		</description>
+		<sheet>
+			<description>The whale can’t use its blindsight while deafened.</description>
+		</sheet>
+	</element>
+	<element name="Hold Breath" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_KILLER_WHALE_HOLD_BREATH">
+		<description>
+			<p>The whale can hold its breath for 30 minutes.</p>
+		</description>
+		<sheet>
+			<description>The whale can hold its breath for 30 minutes.</description>
+		</sheet>
+	</element>
+	<element name="Keen Hearing" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_KILLER_WHALE_KEEN_HEARING">
+		<description>
+			<p>The whale has advantage on Wisdom (Perception) checks that rely on hearing.</p>
+		</description>
+		<sheet>
+			<description>The whale has advantage on Wisdom (Perception) checks that rely on hearing.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_KILLER_WHALE_BITE">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 21 (5d6 + 4) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 21 (5d6 + 4) piercing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Lion" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_LION">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">26 (4d10 + 4)</set>
+			<set name="speed">50 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">8</set>
+			<set name="skills">Perception +3, Stealth +6</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_LION_KEEN_SMELL,ID_WOTC_MM_COMPANION_TRAIT_LION_PACK_TACTICS,ID_WOTC_MM_COMPANION_TRAIT_LION_POUNCE,ID_WOTC_MM_COMPANION_TRAIT_LION_RUNNING_LEAP</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_LION_BITE,ID_WOTC_MM_COMPANION_ACTION_LION_CLAW</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="26" bonus="base" />
+			<stat name="companion:speed" value="50" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="4" bonus="base" />
+		</rules>
+	</element>
+	<element name="Keen Smell" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_LION_KEEN_SMELL">
+		<description>
+			<p>The lion has advantage on Wisdom (Perception) checks that rely on smell.</p>
+		</description>
+		<sheet>
+			<description>The lion has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+	<element name="Pack Tactics" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_LION_PACK_TACTICS">
+		<description>
+			<p>The lion has advantage on an attack roll against a creature if at least one of the lion’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</p>
+		</description>
+		<sheet>
+			<description>The lion has advantage on an attack roll against a creature if at least one of the lion’s allies is within 5 feet of the creature and the ally isn’t incapacitated.</description>
+		</sheet>
+	</element>
+	<element name="Pounce" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_LION_POUNCE">
+		<description>
+			<p>If the lion moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the lion can make one bite attack against it as a bonus action.</p>
+		</description>
+		<sheet>
+			<description>If the lion moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the lion can make one bite attack against it as a bonus action.</description>
+		</sheet>
+	</element>
+	<element name="Running Leap" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_LION_RUNNING_LEAP">
+		<description>
+			<p>With a 10-foot running start, the lion can long jump up to 25 feet.</p>
+		</description>
+		<sheet>
+			<description>With a 10-foot running start, the lion can long jump up to 25 feet.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_LION_BITE">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) piercing damage.</description>
+		</sheet>
+	</element>
+	<element name="Claw" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_LION_CLAW">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Mammoth" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_MAMMOTH">
+		<setters>
+			<set name="size">Huge</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">13 (natural armor)</set>
+			<set name="hp">126 (11d12 + 55)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">24</set>
+			<set name="dexterity">9</set>
+			<set name="constitution">21</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">6</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">6</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_MAMMOTH_TRAMPLING_CHARGE</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_MAMMOTH_GORE,ID_WOTC_MM_COMPANION_ACTION_MAMMOTH_STOMP</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="13" />
+			<stat name="companion:hp:max" value="126" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+		</rules>
+	</element>
+	<element name="Trampling Charge" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_MAMMOTH_TRAMPLING_CHARGE">
+		<description>
+			<p>If the mammoth moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 18 Strength saving throw or be knocked prone. If the target is prone, the mammoth can make one stomp attack against it as a bonus action.</p>
+		</description>
+		<sheet>
+			<description>If the mammoth moves at least 20 feet straight toward a creature and then hits it with a gore attack on the same turn, that target must succeed on a DC 18 Strength saving throw or be knocked prone. If the target is prone, the mammoth can make one stomp attack against it as a bonus action.</description>
+		</sheet>
+	</element>
+	<element name="Gore" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_MAMMOTH_GORE">
+		<description>
+			<p>Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 25 (4d8 + 7) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +10 to hit, reach 10 ft., one target. Hit: 25 (4d8 + 7) piercing damage.</description>
+		</sheet>
+	</element>
+	<element name="Stomp" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_MAMMOTH_STOMP">
+		<description>
+			<p>Melee Weapon Attack: +10 to hit, reach 5 ft., one prone creature. Hit: 29 (4d10 + 7) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +10 to hit, reach 5 ft., one prone creature. Hit: 29 (4d10 + 7) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Polar Bear" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_POLAR_BEAR">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12 (natural armor)</set>
+			<set name="hp">42 (5d10 + 15)</set>
+			<set name="speed">40 ft., swim 30 ft.</set>
+			<set name="strength">20</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">16</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">13</set>
+			<set name="charisma">7</set>
+			<set name="skills">Perception +3</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_POLAR_BEAR_KEEN_SMELL</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_POLAR_BEAR_MULTIATTACK,ID_WOTC_MM_COMPANION_ACTION_POLAR_BEAR_BITE,ID_WOTC_MM_COMPANION_ACTION_POLAR_BEAR_CLAWS</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="42" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:speed:swim" value="30" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+		</rules>
+	</element>
+	<element name="Keen Smell" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_POLAR_BEAR_KEEN_SMELL">
+		<description>
+			<p>The bear has advantage on Wisdom (Perception) checks that rely on smell.</p>
+		</description>
+		<sheet>
+			<description>The bear has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+	<element name="Multiattack" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_POLAR_BEAR_MULTIATTACK">
+		<description>
+			<p>The bear makes two attacks: one with its bite and one with its claws.</p>
+		</description>
+		<sheet>
+			<description>The bear makes two attacks: one with its bite and one with its claws.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_POLAR_BEAR_BITE">
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (1d8 + 5) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 9 (1d8 + 5) piercing damage.</description>
+		</sheet>
+	</element>
+	<element name="Claws" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_POLAR_BEAR_CLAWS">
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Rhinoceros" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_RHINOCEROS">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">11 (natural armor)</set>
+			<set name="hp">45 (6d10 + 12)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">21</set>
+			<set name="dexterity">8</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">6</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_RHINOCEROS_CHARGE</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_RHINOCEROS_GORE</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" />
+			<stat name="companion:hp:max" value="45" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+		</rules>
+	</element>
+	<element name="Charge" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_RHINOCEROS_CHARGE">
+		<description>
+			<p>If the rhinoceros moves at least 20 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 9 (2d8) bludgeoning damage. If the target is a creature, it must succeed on a DC 15 Strength saving throw or be knocked prone.</p>
+		</description>
+		<sheet>
+			<description>If the rhinoceros moves at least 20 feet straight toward a target and then hits it with a gore attack on the same turn, the target takes an extra 9 (2d8) bludgeoning damage. If the target is a creature, it must succeed on a DC 15 Strength saving throw or be knocked prone.</description>
+		</sheet>
+	</element>
+	<element name="Gore" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_RHINOCEROS_GORE">
+		<description>
+			<p>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 14 (2d8 + 5) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Riding Horse" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_RIDING_HORSE">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">10</set>
+			<set name="hp">13 (2d10 + 2)</set>
+			<set name="speed">60 ft.</set>
+			<set name="strength">16</set>
+			<set name="dexterity">10</set>
+			<set name="constitution">12</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">11</set>
+			<set name="charisma">7</set>
+			<set name="senses">passive Perception 10</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/4</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_RIDING_HORSE_HOOVES</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="10" />
+			<stat name="companion:hp:max" value="13" bonus="base" />
+			<stat name="companion:speed" value="60" bonus="base" />
+		</rules>
+	</element>
+	<element name="Hooves" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_RIDING_HORSE_HOOVES">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (2d4 + 3) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Saber-Toothed Tiger" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_SABER_TOOTHED_TIGER">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">52 (7d10 + 14)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">14</set>
+			<set name="constitution">15</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">8</set>
+			<set name="skills">Perception +3, Stealth +6</set>
+			<set name="senses">passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">2</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_SABER_TOOTHED_TIGER_KEEN_SMELL,ID_WOTC_MM_COMPANION_TRAIT_SABER_TOOTHED_TIGER_POUNCE</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_SABER_TOOTHED_TIGER_BITE,ID_WOTC_MM_COMPANION_ACTION_SABER_TOOTHED_TIGER_CLAW</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="52" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="4" bonus="base" />
+		</rules>
+	</element>
+	<element name="Keen Smell" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_SABER_TOOTHED_TIGER_KEEN_SMELL">
+		<description>
+			<p>The tiger has advantage on Wisdom (Perception) checks that rely on smell.</p>
+		</description>
+		<sheet>
+			<description>The tiger has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+	<element name="Pounce" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_SABER_TOOTHED_TIGER_POUNCE">
+		<description>
+			<p>If the tiger moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the tiger can make one bite attack against it as a bonus action.</p>
+		</description>
+		<sheet>
+			<description>If the tiger moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the tiger can make one bite attack against it as a bonus action.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_SABER_TOOTHED_TIGER_BITE">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (1d10 + 5) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (1d10 + 5) piercing damage.</description>
+		</sheet>
+	</element>
+	<element name="Claw" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_SABER_TOOTHED_TIGER_CLAW">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 12 (2d6 + 5) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Tiger" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TIGER">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">12</set>
+			<set name="hp">37 (5d10 + 10)</set>
+			<set name="speed">40 ft.</set>
+			<set name="strength">17</set>
+			<set name="dexterity">15</set>
+			<set name="constitution">14</set>
+			<set name="intelligence">3</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">8</set>
+			<set name="skills">Perception +3, Stealth +6</set>
+			<set name="senses">darkvision 60 ft., passive Perception 13</set>
+			<set name="languages">—</set>
+			<set name="challenge">1</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_TIGER_KEEN_SMELL,ID_WOTC_MM_COMPANION_TRAIT_TIGER_POUNCE</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_TIGER_BITE,ID_WOTC_MM_COMPANION_ACTION_TIGER_CLAW</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="12" />
+			<stat name="companion:hp:max" value="37" bonus="base" />
+			<stat name="companion:speed" value="40" bonus="base" />
+			<stat name="companion:perception:proficiency" value="companion:proficiency" bonus="base" />
+			<stat name="companion:stealth:proficiency" value="4" bonus="base" />
+		</rules>
+	</element>
+	<element name="Keen Smell" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_TIGER_KEEN_SMELL">
+		<description>
+			<p>The tiger has advantage on Wisdom (Perception) checks that rely on smell.</p>
+		</description>
+		<sheet>
+			<description>The tiger has advantage on Wisdom (Perception) checks that rely on smell.</description>
+		</sheet>
+	</element>
+	<element name="Pounce" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_TIGER_POUNCE">
+		<description>
+			<p>If the tiger moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the tiger can make one bite attack against it as a bonus action.</p>
+		</description>
+		<sheet>
+			<description>If the tiger moves at least 20 feet straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 13 Strength saving throw or be knocked prone. If the target is prone, the tiger can make one bite attack against it as a bonus action.</description>
+		</sheet>
+	</element>
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_TIGER_BITE">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 8 (1d10 + 3) piercing damage.</description>
+		</sheet>
+	</element>
+	<element name="Claw" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_TIGER_CLAW">
+		<description>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage.</description>
+		</sheet>
+	</element>
+
+	<element name="Warhorse" type="Companion" source="Monster Manual" id="ID_WOTC_MM_COMPANION_WARHORSE">
+		<setters>
+			<set name="size">Large</set>
+			<set name="type">Beast</set>
+			<set name="alignment">unaligned</set>
+			<set name="ac">11</set>
+			<set name="hp">19 (3d10 + 3)</set>
+			<set name="speed">60 ft.</set>
+			<set name="strength">18</set>
+			<set name="dexterity">12</set>
+			<set name="constitution">13</set>
+			<set name="intelligence">2</set>
+			<set name="wisdom">12</set>
+			<set name="charisma">7</set>
+			<set name="senses">passive Perception 11</set>
+			<set name="languages">—</set>
+			<set name="challenge">1/2</set>
+			<set name="traits">ID_WOTC_MM_COMPANION_TRAIT_WARHORSE_TRAMPLING_CHARGE</set>
+			<set name="actions">ID_WOTC_MM_COMPANION_ACTION_WARHORSE_HOOVES</set>
+		</setters>
+		<rules>
+			<stat name="companion:ac" value="11" />
+			<stat name="companion:hp:max" value="19" bonus="base" />
+			<stat name="companion:speed" value="60" bonus="base" />
+		</rules>
+	</element>
+	<element name="Trampling Charge" type="Companion Trait" source="Monster Manual" id="ID_WOTC_MM_COMPANION_TRAIT_WARHORSE_TRAMPLING_CHARGE">
+		<description>
+			<p>If the horse moves at least 20 feet straight toward a creature and then hits it with a hooves attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the horse can make another attack with its hooves against it as a bonus action.</p>
+		</description>
+		<sheet>
+			<description>If the horse moves at least 20 feet straight toward a creature and then hits it with a hooves attack on the same turn, that target must succeed on a DC 14 Strength saving throw or be knocked prone. If the target is prone, the horse can make another attack with its hooves against it as a bonus action.</description>
+		</sheet>
+	</element>
+	<element name="Hooves" type="Companion Action" source="Monster Manual" id="ID_WOTC_MM_COMPANION_ACTION_WARHORSE_HOOVES">
+		<description>
+			<p>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.</p>
+		</description>
+		<sheet>
+			<description>Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.</description>
+		</sheet>
+	</element>
+
 </elements>
