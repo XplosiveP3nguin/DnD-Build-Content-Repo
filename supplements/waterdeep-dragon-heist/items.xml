@@ -70,21 +70,21 @@
             <set name="weight" lb="0">0 lb.</set>
         </setters>
     </element>    
-	<!-- <element name="Oversized Longbow" type="Weapon" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_WEAPON_OVERSIZED_LONGBOW">
+	<element name="Oversized Longbow" type="Weapon" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_WEAPON_OVERSIZED_LONGBOW">
 		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED, ID_INTERNAL_DAMAGE_TYPE_PIERCING, ID_INTERNAL_WEAPON_PROPERTY_AMMUNITION, ID_INTERNAL_WEAPON_PROPERTY_HEAVY, ID_INTERNAL_WEAPON_PROPERTY_TWOHANDED, ID_INTERNAL_WEAPON_GROUP_BOWS</supports>
 		<description>
 			<p>This unique weapon can be used only by a Medium or larger creature that has a Strength of 18 or higher. The bow shoots oversized arrows that deal piercing damage equal to 2d6 + the wielder’s Strength modifier.</p>
 		</description>
 		<setters>
 			<set name="category">Weapons</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">0</set>
 			<set name="weight" lb="2">2 lb.</set>
 			<set name="slot">twohand</set>
 			<set name="range">150/600</set>
 			<set name="damage" type="piercing" modifier="strength">2d6</set>
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGBOW</set>
 		</setters>
-	</element>     -->
+	</element>
     <element name="Teleporter Ring" type="Magic Item" source="Waterdeep: Dragon Heist" id="ID_WOTC_WDH_MAGIC_ITEM_TELEPORTER_RING">
         <description>
             <p>A brass signet ring bearing a stylized M, and which emanates an aura of conjuration magic when targeted by a detect magic spell or similar magic. Manshoon gives these rings to his most trusted servants.</p>
