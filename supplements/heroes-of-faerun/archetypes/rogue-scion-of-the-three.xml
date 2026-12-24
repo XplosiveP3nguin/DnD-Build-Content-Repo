@@ -62,8 +62,11 @@ You can do this a number of times equal to your Intelligence modifier (minimum o
 			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 23-24</i></p>
 		</description>
 		<sheet alt="Strike Fear">
-			<description>Terrify (1d6): the target makes a Wisdom save or is Frightened for 1 min; you have Advantage on attack rolls against it. It repeats the save at the end of each of its turns. [FRHF]</description>
+			<description>Terrify (1d6): the target makes a DC {{cunning strike:dc}} Wisdom save or is Frightened for 1 min; you have Advantage on attack rolls against it. It repeats the save at the end of each of its turns. [FRHF]</description>
 		</sheet>
+		<app>
+			<switch name="Terrify" minutes="1" target="true" advantage="attacks">On attack rolls against the target you Frightened. It ends early if the target saves at the end of its turn.</switch>
+		</app>
 	</element>
 
 	<element name="Level 13: Aura of Malevolence" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_ROGUE_SCION_OF_THE_THREE_AURA_OF_MALEVOLENCE">
