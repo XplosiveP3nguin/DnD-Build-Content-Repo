@@ -39,7 +39,7 @@
 			<set name="keywords">cube, portals, upcasting</set>
 			<set name="level">4</set>
 			<set name="school">Abjuration</set>
-			<set name="time">1 action</set>
+			<set name="time">1 minute</set>
 			<set name="range">60 feet</set>
 			<set name="duration">24 hours</set>
 			<set name="hasVerbalComponent">true</set>

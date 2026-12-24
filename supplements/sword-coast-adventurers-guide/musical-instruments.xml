@@ -51,7 +51,7 @@
 	<element name="Longhorn" type="Item" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_INSTRUMENT_LONGHORN">
 		<supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
 		<description>
-			<p>A Faerilnian flute of sophisticated make, found only in areas with skilled artisans, as in great cities or elven enclaves.</p>
+			<p>A Faerûnian flute of sophisticated make, found only in areas with skilled artisans, as in great cities or elven enclaves.</p>
 		</description>
 		<setters>
 			<set name="category">Musical Instruments</set>
@@ -142,7 +142,7 @@
 	<element name="Yarting" type="Item" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_INSTRUMENT_YARTING">
 		<supports>ID_INTERNAL_TOOL_MUSICAL_INSTRUMENT</supports>
 		<description>
-			<p>A southern instrument from Arnn and Calimshan that is a Faerilnian analog to the guitar. Numerous variations have spread across the continent.</p>
+			<p>A southern instrument from Amn and Calimshan that is a Faerûnian analog to the guitar. Numerous variations have spread across the continent.</p>
 		</description>
 		<setters>
 			<set name="category">Musical Instruments</set>
@@ -187,7 +187,7 @@
 	<element name="Tool Proficiency (Longhorn)" type="Proficiency" source="Sword Coast Adventurer’s Guide" id="ID_SCAG_PROFICIENCY_TOOL_PROFICIENCY_LONGHORN">
 		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
 		<description>
-			<p>A Faerilnian flute of sophisticated make, found only in areas with skilled artisans, as in great cities or elven enclaves.</p>
+			<p>A Faerûnian flute of sophisticated make, found only in areas with skilled artisans, as in great cities or elven enclaves.</p>
 		</description>
 	</element>
 	<element name="Tool Proficiency (Shawm)" type="Proficiency" source="Sword Coast Adventurer’s Guide" id="ID_SCAG_PROFICIENCY_TOOL_PROFICIENCY_SHAWM">
@@ -229,7 +229,7 @@
 	<element name="Tool Proficiency (Yarting)" type="Proficiency" source="Sword Coast Adventurer’s Guide" id="ID_SCAG_PROFICIENCY_TOOL_PROFICIENCY_YARTING">
 		<supports>Tool, Musical Instrument, ID_PROFICIENCY_MUSICAL_INSTRUMENT</supports>
 		<description>
-			<p>A southern instrument from Arnn and Calimshan that is a Faerilnian analog to the guitar. Numerous variations have spread across the continent.</p>
+			<p>A southern instrument from Amn and Calimshan that is a Faerûnian analog to the guitar. Numerous variations have spread across the continent.</p>
 		</description>
 	</element>
 	<element name="Tool Proficiency (Zulkoon)" type="Proficiency" source="Sword Coast Adventurer’s Guide" id="ID_SCAG_PROFICIENCY_TOOL_PROFICIENCY_ZULKOON">

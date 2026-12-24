@@ -143,7 +143,7 @@
 			<set name="senses">darkvision 60 ft., passive Perception 12</set>
 			<set name="languages">understands the languages you speak</set>
 			<set name="alignment">unaligned</set>
-			<set name="challenge">1/4</set>
+			<set name="challenge">—</set>
 			<set name="actions">ID_WOTC_TCOE_COMPANION_ACTION_WILDFIRE_SPIRIT_FLAME_SEED,ID_WOTC_TCOE_COMPANION_ACTION_WILDFIRE_SPIRIT_FIERY_TELEPORTATION</set>
 		</setters>
 		<rules>
@@ -183,7 +183,7 @@
 			<h4 style="margin-top:5px" />
 			<ul class="unstyled">
 				<li><strong>Armor Class</strong> 13 (natural armor)</li>
-				<li><strong>Hit Points</strong> 5 + five times your level in this class</li>
+				<li><strong>Hit Points</strong> 5 + five times your druid level in this class</li>
 				<li><strong>Speed</strong> 30 ft., fly 30 ft. (hover)</li>
 			</ul>
 			<table style="text-align:center;margin-top:10px;margin-bottom:10px">

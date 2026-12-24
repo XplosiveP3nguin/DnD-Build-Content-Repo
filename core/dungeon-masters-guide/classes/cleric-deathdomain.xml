@@ -11,7 +11,7 @@
 	<element name="Death Domain" type="Archetype" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_ARCHETYPE_DEATHDOMAIN">
 		<supports>Divine Domain</supports>
 		<description>
-			<p>The Death domain is concerned with the forces that cause death, as well as the negative energy that gives rise to undead creatures. Deities such as Chemosh, Myrkul, and WeeJas are patrons of necromancers, death knights, liches, mummy lords, and vampires. Gods of the Death domain also embody murder (Anubis, Bhaal, and Pyremius), pain (Iuz or Loviatar), disease or poison (Incabulos, Talona, or Morgion), and the underworld (Hades and Hel).</p>
+			<p>The Death domain is concerned with the forces that cause death, as well as the negative energy that gives rise to undead creatures. Deities such as Chemosh, Myrkul, and Wee Jas are patrons of necromancers, death knights, liches, mummy lords, and vampires. Gods of the Death domain also embody murder (Anubis, Bhaal, and Pyremius), pain (Iuz or Loviatar), disease or poison (Incabulos, Talona, or Morgion), and the underworld (Hades and Hel).</p>
 			<div element="ID_WOTC_DMG_ARCHETYPE_FEATURE_DEATH_DOMAIN_DOMAIN_SPELLS" />
 			<div element="ID_WOTC_DMG_ARCHETYPE_FEATURE_DEATH_DOMAIN_BONUS_PROFICIENCY" />
 			<div element="ID_WOTC_DMG_ARCHETYPE_FEATURE_DEATH_DOMAIN_REAPER" />
@@ -115,7 +115,7 @@
 	<element name="Divine Strike" type="Archetype Feature" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_ARCHETYPE_FEATURE_DEATH_DOMAIN_DIVINE_STRIKE">
 		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_CLERIC_DIVINE_STRIKE_OR_POTENT_SPELLCASTING</requirements>
 		<description>
-			<p>At 8th level, the cleric gains the ability to infuse his or weapon strikes with necrotic energy. Once on each of the cleric's turns when he or she hits a creature with a weapon attack, the cleric can cause the attack to deal an extra 1d8 necrotic damage to the target. When the cleric reaches 14th level, the extra damage increases to 2d8.</p>
+			<p>At 8th level, the cleric gains the ability to infuse his or her weapon strikes with necrotic energy. Once on each of the cleric's turns when he or she hits a creature with a weapon attack, the cleric can cause the attack to deal an extra 1d8 necrotic damage to the target. When the cleric reaches 14th level, the extra damage increases to 2d8.</p>
 		</description>
 		<sheet usage="1/Turn">
 			<description>Deal an extra 1d8 damage on a hit with a weapon.</description>

@@ -239,7 +239,7 @@
 	<element name="Potion of Hill Giant Strength" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_POTION_OF_HILL_GIANT_STRENGTH">
 		<description>
 			<p>When you drink this potion, your Strength score changes to 21 for 1 hour. The potion has no effect on you if your Strength is equal to or greater than that score.</p>
-			<p class="indent">This potion's transparent liquid has floating in it a sliver of fingernail from a hill giant.</p>
+			<p class="indent">This potion's transparent liquid has floating in it a sliver of light resembling a giant’s fingernail.</p>
 		</description>
 		<setters>
 			<set name="keywords">strength, ability score set, ability score change</set>
@@ -255,7 +255,7 @@
 	<element name="Potion of Frost Giant Strength" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_POTION_OF_FROST_GIANT_STRENGTH">
 		<description>
 			<p>When you drink this potion, your Strength score changes to 23 for 1 hour. The potion has no effect on you if your Strength is equal to or greater than that score.</p>
-			<p class="indent">This potion's transparent liquid has floating in it a sliver of fingernail from a frost giant.</p>
+			<p class="indent">This potion's transparent liquid has floating in it a sliver of light resembling a giant’s fingernail.</p>
 		</description>
 		<setters>
 			<set name="keywords">strength, ability score set, ability score change</set>
@@ -271,7 +271,7 @@
 	<element name="Potion of Stone Giant Strength" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_POTION_OF_STONE_GIANT_STRENGTH">
 		<description>
 			<p>When you drink this potion, your Strength score changes to 23 for 1 hour. The potion has no effect on you if your Strength is equal to or greater than that score.</p>
-			<p class="indent">This potion's transparent liquid has floating in it a sliver of fingernail from a stone giant.</p>
+			<p class="indent">This potion's transparent liquid has floating in it a sliver of light resembling a giant’s fingernail.</p>
 		</description>
 		<setters>
 			<set name="keywords">strength, ability score set, ability score change</set>
@@ -287,7 +287,7 @@
 	<element name="Potion of Fire Giant Strength" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_POTION_OF_FIRE_GIANT_STRENGTH">
 		<description>
 			<p>When you drink this potion, your Strength score changes to 25 for 1 hour. The potion has no effect on you if your Strength is equal to or greater than that score.</p>
-			<p class="indent">This potion's transparent liquid has floating in it a sliver of fingernail from a fire giant.</p>
+			<p class="indent">This potion's transparent liquid has floating in it a sliver of light resembling a giant’s fingernail.</p>
 		</description>
 		<setters>
 			<set name="keywords">strength, ability score set, ability score change</set>
@@ -303,7 +303,7 @@
 	<element name="Potion of Cloud Giant Strength" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_POTION_OF_CLOUD_GIANT_STRENGTH">
 		<description>
 			<p>When you drink this potion, your Strength score changes to 27 for 1 hour. The potion has no effect on you if your Strength is equal to or greater than that score.</p>
-			<p class="indent">This potion's transparent liquid has floating in it a sliver of fingernail from a cloud giant.</p>
+			<p class="indent">This potion's transparent liquid has floating in it a sliver of light resembling a giant’s fingernail.</p>
 		</description>
 		<setters>
 			<set name="keywords">strength, ability score set, ability score change</set>
@@ -319,7 +319,7 @@
 	<element name="Potion of Storm Giant Strength" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_POTION_OF_STORM_GIANT_STRENGTH">
 		<description>
 			<p>When you drink this potion, your Strength score changes to 29 for 1 hour. The potion has no effect on you if your Strength is equal to or greater than that score.</p>
-			<p class="indent">This potion's transparent liquid has floating in it a sliver of fingernail from a storm giant.</p>
+			<p class="indent">This potion's transparent liquid has floating in it a sliver of light resembling a giant’s fingernail.</p>
 		</description>
 		<setters>
 			<set name="keywords">strength, ability score set, ability score change</set>
@@ -538,8 +538,8 @@
 			<set name="keywords">unarmed strike, force, damage</set>
 			<set name="category">Potions</set>
 			<set name="type">Potion</set>
-			<set name="rarity">Very Rare</set>
-			<set name="cost" currency="gp">20000</set>
+			<set name="rarity">Uncommon</set>
+			<set name="cost" currency="gp">200</set>
 			<set name="weight" lb="0.5">½ lb.</set>
 			<set name="stackable">true</set>
 		</setters>

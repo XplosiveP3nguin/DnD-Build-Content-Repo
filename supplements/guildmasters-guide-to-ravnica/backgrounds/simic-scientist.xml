@@ -11,7 +11,7 @@
     
 	<element name="Simic Scientist" type="Background" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_BACKGROUND_SIMIC_SCIENTIST">
 		<description>
-			<p>Imagine a perfect world: one in which nature and civilization exist in harmony, adapted to each other; one in which life is shaped to match its environment and the environment is shaped to match life. That’s the world you have been trying to grow in the laboratories of the Simic Combine. Nature is all about adaptation, evolution, and balance- but for it to keep up with the pace of advancing civil ization, nature needs some help from biomancers and ter raformers. If, along the way, you happen to create super-soldiers and mutant monsters that can bolster the combine’s defenses against the schemes and ambitions of the other guilds, so much the better.</p>
+			<p>Imagine a perfect world: one in which nature and civilization exist in harmony, adapted to each other; one in which life is shaped to match its environment and the environment is shaped to match life. That’s the world you have been trying to grow in the laboratories of the Simic Combine. Nature is all about adaptation, evolution, and balance- but for it to keep up with the pace of advancing civilization, nature needs some help from biomancers and terraformers. If, along the way, you happen to create super-soldiers and mutant monsters that can bolster the combine’s defenses against the schemes and ambitions of the other guilds, so much the better.</p>
 			<ul class="unstyled">
 				<li><strong>Skill Proficiencies:</strong> Arcana, Medicine</li>
 				<li><strong>Languages:</strong> Two of your choice</li>
@@ -65,7 +65,7 @@
 				<item id="6">Superiority. My vast intellect and strength are directed toward increasing my sway over others. (Evil)</item>
 			</select>
 			<select name="Bond" type="List">
-				<item id="1">I helped create a kras is that I love like a pet and would carry with me everywhere... except it’s the size of a building, and it might eat me.</item>
+				<item id="1">I helped create a krasis that I love like a pet and would carry with me everywhere... except it’s the size of a building, and it might eat me.</item>
 				<item id="2">In my laboratory, I discovered something that I think could eliminate half the life on Ravnica.</item>
 				<item id="3">The other researchers in my clade are my family-a big, eccentric family including members and parts of many species.</item>
 				<item id="4">The laboratory where I did my research contains everything that is precious to me.</item>
@@ -74,7 +74,7 @@
 			</select>
 			<select name="Flaw" type="List">
 				<item id="1">I have a rather embarrassing mutation that I do everything I can to keep hidden.</item>
-				<item id="2">I’m more interested in taking notes on monstrous anatomy than in lighting monsters.</item>
+				<item id="2">I’m more interested in taking notes on monstrous anatomy than in fighting monsters.</item>
 				<item id="3">Every social situation I’m in seems to lead to my asking rude personal questions.</item>
 				<item id="4">I’m supremely confident in my ability to adapt to any situation and handle any danger.</item>
 				<item id="5">I’ll take any risk to earn recognition for my scientific brilliance.</item>
@@ -85,11 +85,11 @@
 	<element name="Feature: Researcher" type="Background Feature" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_BACKGROUND_FEATURE_SIMIC_SCIENTIST_RESEARCHER">
 		<supports>Background Feature</supports>
 		<description>
-			<p>When you attempt to learn or recall a magical or scientific fact, if you don’t know that information, you know where and from whom you can obtain it. Usually, this in formation comes from a Simic laboratory, or sometimes from an Izzet facility, a library, a university, or an independent scholar or other learned person or creature. Knowing where the information can be found doesn’t automatically enable you to learn it; you might need to offer bribes, favors, or other incentives to induce people to reveal their secrets.</p>
+			<p>When you attempt to learn or recall a magical or scientific fact, if you don’t know that information, you know where and from whom you can obtain it. Usually, this information comes from a Simic laboratory, or sometimes from an Izzet facility, a library, a university, or an independent scholar or other learned person or creature. Knowing where the information can be found doesn’t automatically enable you to learn it; you might need to offer bribes, favors, or other incentives to induce people to reveal their secrets.</p>
 			<p class="indent">Your DM might rule that the knowledge you seek is secreted away in an inaccessible place, or that it simply can’t be found. Unearthing the deepest secrets of the multiverse can require an adventure or even a whole campaign.</p>
 		</description>
 		<sheet alt="Researcher">
-			<description>When you attempt to learn or recall a magical or scientific fact, if you don’t know that information, you know where and from whom you can obtain it. Usually, this in formation comes from a Simic laboratory, or sometimes from an Izzet facility, a library, a university, or an independent scholar or other learned person or creature. Knowing where the information can be found doesn’t automatically enable you to learn it; you might need to offer bribes, favors, or other incentives to induce people to reveal their secrets.</description>
+			<description>When you attempt to learn or recall a magical or scientific fact, if you don’t know that information, you know where and from whom you can obtain it. Usually, this information comes from a Simic laboratory, or sometimes from an Izzet facility, a library, a university, or an independent scholar or other learned person or creature. Knowing where the information can be found doesn’t automatically enable you to learn it; you might need to offer bribes, favors, or other incentives to induce people to reveal their secrets.</description>
 		</sheet>
 	</element>
 	<element name="Simic Guild Spells" type="Background Feature" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_BACKGROUND_FEATURE_SIMIC_SCIENTIST_SIMIC_GUILD_SPELLS">

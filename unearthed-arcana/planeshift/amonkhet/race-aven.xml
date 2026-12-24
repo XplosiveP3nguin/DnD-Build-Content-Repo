@@ -72,7 +72,7 @@
 	<element name="Hawk-Headed Aven" type="Sub Race" source="Plane Shift: Amonkhet" id="ID_WOTC_PSA_AVEN_SUBRACE_HAWK">
 		<supports>Aven Subrace</supports>
 		<description>
-			<p>Following the example of Oketra, hawkheaded aven often focus on the techniques of long-range combat. Most prefer javelins, but some are skilled with bows, spears, and throwing axes.</p>
+			<p>Following the example of Oketra, hawk-headed aven often focus on the techniques of long-range combat. Most prefer javelins, but some are skilled with bows, spears, and throwing axes.</p>
 			<p class="indent"><b><i>Ability Score Increase. </i></b>Your Wisdom score increases by 2.</p>
 			<p class="indent"><b><i>Hawkeyed. </i></b>You have proficiency in the Perception skill. In addition, attacking at long range doesn’t impose disadvantage on your ranged weapon attack rolls.</p>
 		</description>

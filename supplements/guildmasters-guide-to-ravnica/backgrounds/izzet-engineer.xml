@@ -21,7 +21,7 @@
 			<div element="ID_WOTC_GGTR_BACKGROUND_FEATURE_IZZET_ENGINEER_URBAN_INFRASTRUCTURE" />
 			<div element="ID_WOTC_GGTR_BACKGROUND_FEATURE_IZZET_ENGINEER_IZZET_GUILD_SPELLS" />
 			<h5>SUGGESTED CHARACTERISTICS</h5>
-			<p>Members of the Izzet League embody some combination of chaotic, frenetic energy with intellectual curiosity, in varying proportions. Some are comm itted to academic pursuits, and others just like explosions.</p>
+			<p>Members of the Izzet League embody some combination of chaotic, frenetic energy with intellectual curiosity, in varying proportions. Some are committed to academic pursuits, and others just like explosions.</p>
 		</description>
 		<setters>
 			<set name="short">Arcana, Investigation, Artisan’s Tool, Language</set>
@@ -45,7 +45,7 @@
 				<item id="8">If you can guess what I’m about to do, that means I’ve run out of imagination.</item>
 			</select>
 			<select name="Ideal" type="List">
-				<item id="1">Guild. My guild is all that real ly matters. (Any)</item>
+				<item id="1">Guild. My guild is all that really matters. (Any)</item>
 				<item id="2">Creativity. Half the world’s troubles come from stodgy thinking, stuck in the past. We need innovative solutions. (Chaotic)</item>
 				<item id="3">Discovery. Every experiment has the potential to reveal more secrets of the multiverse. (Any)</item>
 				<item id="4">Science. A rigorous application of logical principles and protocols will lead us toward progress more surely than any belief system. (Lawful)</item>
@@ -57,7 +57,7 @@
 				<item id="2">I’ll never forget the laboratory where I learned my skills, or the other attendants who learned alongside me.</item>
 				<item id="3">I’m convinced it was sabotage that destroyed my first laboratory and killed many of my friends, and I seek revenge against whoever did it.</item>
 				<item id="4">I have the schematics for an invention that I hope to build one day, once I have the necessary resources.</item>
-				<item id="5">A fellow student and I are racing to solve the same scient ific puzzle.</item>
+				<item id="5">A fellow student and I are racing to solve the same scientific puzzle.</item>
 				<item id="6">I would do anything the guildmaster told me to do.</item>
 			</select>
 			<select name="Flaw" type="List">

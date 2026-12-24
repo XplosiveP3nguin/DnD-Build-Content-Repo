@@ -55,6 +55,8 @@
 			<set name="names" type="female">Aletha, Atagone, Demne, Doxia, Ecate, Eriz, Gragonde, Iadma, Koila, Oramne, Seza, Ziore</set>
 			<set name="names" type="pride">Embereye, Flintclaw, Goldenfield, Ironmane, Starfeller, Sunguides</set>
 			<set name="names-format">{{name}} of the {{pride}}</set>
+			<set name="height" modifier="2d10">5'6"</set>
+			<set name="weight" modifier="2d6">180 lb.</set>
 		</setters>
 		<sheet display="false" />
 		<rules>

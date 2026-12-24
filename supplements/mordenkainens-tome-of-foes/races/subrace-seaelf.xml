@@ -21,6 +21,10 @@
 			<p class="indent"><b><i>Languages. </i></b>You can speak, read, and write Aquan.</p>
 		</description>
 		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d8">4'6"</set>
+			<set name="weight" modifier="1d4">90 lb.</set>
+		</setters>
 		<rules>
 			<stat name="constitution" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
 			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Sea Elf)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />

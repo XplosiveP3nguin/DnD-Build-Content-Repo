@@ -11,7 +11,7 @@
 	<element name="Gith" type="Race" source="Mordenkainen’s Tome of Foes" id="ID_WOTC_MTOF_RACE_GITH">
 		<description>
 			<p>The story of the gith is rooted in a cruel twist of cosmic fate. Inspired by the great leader for whom the race is named, the gith rose up to overthrow the mind flayers that held them in servitude. But after they won their freedom, two factions among the gith disagreed on what kind of civilization they would forge. That disagreement quickly flared into open hostility, and the two groups distanced themselves from one another to pursue their separate agendas. They remain bitter enemies today, each side willing to fight to the death whenever they cross paths.</p>
-			<p class="indent">The githyanki were motivated by revenge and convinced that they deserved to take whatever they wanted from the worlds they traveled. Ranging out from the titanic city of Tu’narath on the Astral Plane, they send raiders out to plunder the Material Plane and other worlds, bringing treasures and slaves back to their ageless realm. At the same time, they hunt down and kill mind flayers when ever possible, as recompense for what the illithids did to them.</p>
+			<p class="indent">The githyanki were motivated by revenge and convinced that they deserved to take whatever they wanted from the worlds they traveled. Ranging out from the titanic city of Tu’narath on the Astral Plane, they send raiders out to plunder the Material Plane and other worlds, bringing treasures and slaves back to their ageless realm. At the same time, they hunt down and kill mind flayers whenever possible, as recompense for what the illithids did to them.</p>
 			<p class="indent">The githzerai believed that the path to an enlightened civilization lay in seclusion, not conflict. Their dedication to the principles of order is so strong that they can manipulate the stuff of chaos and use it to their benefit; thus, they have carved out a stronghold for themselves on the plane of Limbo that is virtually impervious. Though the githzerai are pacifists by nature, they share the githyanki’s racial hatred for mind flayers, and from time to time they send out squads to destroy illithid outposts.</p>
 			<p class="indent">If the two races were ever to team up against the illithids, a combined force of gith could conceivably tip the balance in their favor. But as long as the githyanki and githzerai stay at each other’s throats, their goal of ultimate victory over their original common enemy will likely remain unachieved.</p>
 			<h4>GITH TRAITS</h4>
@@ -20,7 +20,7 @@
 			<p class="indent"><b><i>Age. </i></b>Gith reach adulthood in their late teens and live for about a century.</p>
 			<p class="indent"><b><i>Size. </i></b>Gith are taller and leaner than humans, with most a slender 6 feet in height.</p>
 			<p class="indent"><b><i>Speed. </i></b>Your base walking speed is 30 feet.</p>
-			<p class="indent"><b><i>Language. </i></b>You can speak, read, and write Common and Gith.</p>
+			<p class="indent"><b><i>Languages. </i></b>You can speak, read, and write Common and Gith.</p>
 			<p class="indent"><b><i>Subrace. </i></b>There are two kinds of gith, githyanki and githzerai. Choose one of these subraces.</p>
 		</description>
 		<sheet display="false"/>
@@ -29,7 +29,7 @@
 			<set name="names" type="female">Yanki, Zerai</set>
 			<set name="names-format">{{name}}</set>
 			<set name="height" modifier="2d12">5'0"</set>
-			<set name="weight" modifier="2d12">100 lb.</set>
+			<set name="weight" modifier="2d4">100 lb.</set>
 		</setters>
 		<rules>
 			<stat name="intelligence" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
@@ -49,7 +49,7 @@
 		<description>
 			<p class="flavor">The brutal githyanki are trained from birth as warriors.</p>
 			<p>Since winning their freedom from the mind flayers, the githyanki have become corrupt raiders and destroyers under the rulership of their dread lich-queen, Vlaakith. They dwell on the Astral Plane in the city of Tu'narath, a metropolis built on and in the corpse of a deity</p>
-			<p class="indent">Vlaakith commands the loyalty of the githyanki from her personal stronghold, Susurrus, also called the Palace of Whispers, which is located deep ins ide the floating city. She sits on her Throne of Bones, a mighty artifact fueled by the intellects of mind flayers and elder brains that were defeated by her minions. It is crafted from mind flayer skulls and extremities, and the cushion she sits on is made of leather produced from the cured remains of an elder brain. A grand statue of Gith, an obsidian monument over 100 feet tall, stands beside the palace.</p>
+			<p class="indent">Vlaakith commands the loyalty of the githyanki from her personal stronghold, Susurrus, also called the Palace of Whispers, which is located deep inside the floating city. She sits on her Throne of Bones, a mighty artifact fueled by the intellects of mind flayers and elder brains that were defeated by her minions. It is crafted from mind flayer skulls and extremities, and the cushion she sits on is made of leather produced from the cured remains of an elder brain. A grand statue of Gith, an obsidian monument over 100 feet tall, stands beside the palace.</p>
 			<h4>GITHYANKI TRAITS</h4>
 			<p>Githyanki have the following traits in common, in addition to the traits they share with other gith.</p>
 			<p class="indent"><b><i>Ability Score Increase. </i></b>Your Strength score increases by 2.</p>
@@ -117,9 +117,9 @@
 			<description level="5">You know the mage hand cantrip, and the hand is invisible when you cast the cantrip with this trait. You can cast the jump spell with this trait. (1/LR) You can cast the misty step spell with this trait (1/LR). Intelligence is your spellcasting ability for these spells and you don't require components.</description>
 		</sheet>
 		<rules>
-			<grant type="Spell" name="ID_PHB_SPELL_MAGE_HAND" />
-			<grant type="Spell" name="ID_PHB_SPELL_JUMP" level="3" />
-			<grant type="Spell" name="ID_PHB_SPELL_MISTY_STEP" level="5" />
+			<grant type="Spell" id="ID_PHB_SPELL_MAGE_HAND" />
+			<grant type="Spell" id="ID_PHB_SPELL_JUMP" level="3" />
+			<grant type="Spell" id="ID_PHB_SPELL_MISTY_STEP" level="5" />
 		</rules>
 	</element>
 	<element name="Githzerai" type="Sub Race" source="Mordenkainen’s Tome of Foes" id="ID_WOTC_MTOF_SUB_RACE_GITHZERAI">
@@ -139,6 +139,10 @@
 			<p class="indent">Wisdom is your spellcasting ability for these spells. When you cast them with this trait, they don't require components.</p>
 		</description>
 		<sheet display="false"/>
+		<setters>
+			<set name="height" modifier="2d12">4'11"</set>
+			<set name="weight" modifier="1d4">90 lb.</set>
+		</setters>
 		<rules>
 			<stat name="wisdom" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
 			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Githzerai)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
@@ -167,9 +171,9 @@
 			<description level="5">You know the mage hand cantrip, and the hand is invisible when you cast the cantrip with this trait. You can cast the shield spell with this trait (1/LR). You can cast the detect thoughts spell with this trait (1/LR). Wisdom is your spellcasting ability for these spells and you don't require components.</description>
 		</sheet>
 		<rules>
-			<grant type="Spell" name="ID_PHB_SPELL_MAGE_HAND" />
-			<grant type="Spell" name="ID_PHB_SPELL_SHIELD" level="3" />
-			<grant type="Spell" name="ID_PHB_SPELL_DETECT_THOUGHTS" level="5" />
+			<grant type="Spell" id="ID_PHB_SPELL_MAGE_HAND" />
+			<grant type="Spell" id="ID_PHB_SPELL_SHIELD" level="3" />
+			<grant type="Spell" id="ID_PHB_SPELL_DETECT_THOUGHTS" level="5" />
 		</rules>
 	</element>
 	<element name="Gith" type="Language" source="Mordenkainen’s Tome of Foes" id="ID_LANGUAGE_GITH">

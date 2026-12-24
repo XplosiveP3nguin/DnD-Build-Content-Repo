@@ -99,7 +99,7 @@
 			<select type="List" name="Flaw">
 				<item id="1">I’m fixated on following official protocols.</item>
 				<item id="2">I’m obsessed with conspiracy theories and worried about secret societies and hidden demons.</item>
-				<item id="3">My house and blood line make me the best!</item>
+				<item id="3">My house and bloodline make me the best!</item>
 				<item id="4">My secret could get me expelled from my house.</item>
 				<item id="5">My religious beliefs aren’t widespread in my house.</item>
 				<item id="6">I’m working for a hidden faction in my house that gives me secret assignments.</item>
@@ -257,7 +257,7 @@
 		</description>
 		<sheet display="false"/>
 		<rules>
-			<select type="Proficiency" name="Musical Instrument, House Phiarlan" supports="Musical Instrument" />
+			<select type="Proficiency" name="Musical Instrument, House Thuranni" supports="Musical Instrument" />
 			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_POISONERS_KIT" />
 		</rules>
 	</element>

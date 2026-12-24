@@ -18,10 +18,10 @@
 			<p class="indent">To members of other races, vedalken often seem cold, even emotionless. That assessment isn't fair-they feel emotion every bit as intensely as other folk do, but they are skilled at not displaying it. Cool rationality guides their actions, they make and follow careful plans, and they are patient enough to do nothing when the ideal outcome relies on such inaction.</p>
 			<h4>REASONING TOWARD PERFECTION</h4>
 			<p>Their curious intellects and rational minds incline vedalken toward membership in the Azorius Senate, the Simic Combine, and (less often) the Izzet League. Whatever their guild affiliation, they put their intelligence to use in crafting and improving things, whether those things are laws, procedures, or magical sciences.</p>
-			<p class="indent">Vedalken believe that the path toward the impossible goal of perfect ion is paved with bricks of education, careful deliberation, and controlled experimentation. Some vedalken direct their energy toward perfecting themselves, whether by means of Simic bioengineering or through extensive study, and others concentrate on perfecting society through the careful drafting and application of laws.</p>
+			<p class="indent">Vedalken believe that the path toward the impossible goal of perfection is paved with bricks of education, careful deliberation, and controlled experimentation. Some vedalken direct their energy toward perfecting themselves, whether by means of Simic bioengineering or through extensive study, and others concentrate on perfecting society through the careful drafting and application of laws.</p>
 			<h4>VEDALKEN NAMES</h4>
 			<p>Vedalken are given names at birth, but usually choose new names for themselves as part of their transition into adulthood. They rarely use family names.</p>
-			<p><strong>Male Names:</strong> Aglar, Bellin, DaHid, Firellan, Kavin, Koplony, Lomar, Mathvan, Modar, Nebun, Nhillosh, Nitt, Otrovac, Ovlan, Pelener, Rill, Trivaz, Uldin, Yolov, Zataz<br/>
+			<p><strong>Male Names:</strong> Aglar, Bellin, Dallid, Firellan, Kavin, Koplony, Lomar, Mathvan, Modar, Nebun, Nhillosh, Nitt, Otrovac, Ovlan, Pelener, Rill, Trivaz, Uldin, Yolov, Zataz<br/>
 			<strong>Female Names:</strong> Azi, Barvisa, Brazia, Direll, Fainn, Griya, Hallia, Katrille, Kovel, Lilla, Mirela, Morai, Nedress, Ossya, Pierenn, Roya, Sestri, Triel, Uzana, Yaraghiya, Zlovol</p>
 			<h4>VEDALKEN TRAITS</h4>
 			<p>Your vedalken character has the following racial traits.</p>
@@ -37,7 +37,7 @@
 			<p class="indent"><strong><em>Languages.</em></strong> You can speak, read, and write Common, Vedalken, and one other language of your choice.</p>
 		</description>
 		<setters>
-			<set name="names" type="male">Aglar, Bellin, DaHid, Firellan, Kavin, Koplony, Lomar, Mathvan, Modar, Nebun, Nhillosh, Nitt, Otrovac, Ovlan, Pelener, Rill, Trivaz, Uldin, Yolov, Zataz</set>
+			<set name="names" type="male">Aglar, Bellin, Dallid, Firellan, Kavin, Koplony, Lomar, Mathvan, Modar, Nebun, Nhillosh, Nitt, Otrovac, Ovlan, Pelener, Rill, Trivaz, Uldin, Yolov, Zataz</set>
 			<set name="names" type="female">Azi, Barvisa, Brazia, Direll, Fainn, Griya, Hallia, Katrille, Kovel, Lilla, Mirela, Morai, Nedress, Ossya, Pierenn, Roya, Sestri, Triel, Uzana, Yaraghiya, Zlovol</set>
 			<set name="names-format">{{name}}</set>
 			<set name="height" modifier="2d10">5'4"</set>

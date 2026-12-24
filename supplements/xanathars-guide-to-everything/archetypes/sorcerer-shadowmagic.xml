@@ -61,7 +61,7 @@
 			<p class="indent">After the saving throw succeeds, you can’t use this feature again until you finish a long rest.</p>
 		</description>
 		<sheet>
-			<description>When damage reduces you to 0 hit points, make a Charisma saving throw (DC5 + damage taken). On a success, you drop to 1 hit point and cannot use this feature again until you finish a long rest.</description>
+			<description>When damage reduces you to 0 hit points, make a Charisma saving throw (DC 5 + damage taken). You can’t use this feature if you are reduced to 0 hit points by radiant damage or by a critical hit. On a success, you drop to 1 hit point and cannot use this feature again until you finish a long rest.</description>
 		</sheet>
 	</element>
 

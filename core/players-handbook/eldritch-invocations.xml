@@ -46,7 +46,7 @@
 
 	<element name="Ascendant Step" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_ASCENDANT_STEP">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:9],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_ASCENDANT_STEP</requirements>
+		<requirements>[level:warlock:9],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_ASCENDANT_STEP</requirements>
 		<prerequisite>9th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 9th level</em></p>
@@ -95,7 +95,7 @@
 
 	<element name="Bewitching Whispers" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_BEWITCHING_WHISPERS">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:7]</requirements>
+		<requirements>[level:warlock:7]</requirements>
 		<prerequisite>7th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 7th level</em></p>
@@ -132,7 +132,7 @@
 
 	<element name="Chains of Carceri" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_CHAINS_OF_CARCERI">
 		<supports>Eldritch Invocation, Pact of the Chain</supports>
-		<requirements>[level:15],(ID_WOTC_PHB_CLASS_FEATURE_WARLOCK_PACT_BOON_PACT_OF_THE_CHAIN||ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_PACT_OF_THE_CHAIN)</requirements>
+		<requirements>[level:warlock:15],(ID_WOTC_PHB_CLASS_FEATURE_WARLOCK_PACT_BOON_PACT_OF_THE_CHAIN||ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_PACT_OF_THE_CHAIN)</requirements>
 		<prerequisite>15th level, Pact of the Chain feature</prerequisite>
 		<description>
 			<p><em>Prerequisite: 15th level, Pact of the Chain feature</em></p>
@@ -162,7 +162,7 @@
 
 	<element name="Dreadful Word" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_DREADFUL_WORD">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:7]</requirements>
+		<requirements>[level:warlock:7]</requirements>
 		<prerequisite>7th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 7th level</em></p>
@@ -251,7 +251,7 @@
 
 	<element name="Lifedrinker" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_LIFEDRINKER">
 		<supports>Eldritch Invocation, Pact of the Blade</supports>
-		<requirements>([level:12],(ID_WOTC_PHB_CLASS_FEATURE_WARLOCK_PACT_BOON_PACT_OF_THE_BLADE||ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_PACT_OF_THE_BLADE)),!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_LIFEDRINKER</requirements>
+		<requirements>([level:warlock:12],(ID_WOTC_PHB_CLASS_FEATURE_WARLOCK_PACT_BOON_PACT_OF_THE_BLADE||ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_PACT_OF_THE_BLADE)),!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_LIFEDRINKER</requirements>
 		<prerequisite>12th level, Pact of the Blade feature</prerequisite>
 		<description>
 			<p><em>Prerequisite: 12th level, Pact of the Blade feature</em></p>
@@ -285,7 +285,7 @@
 
 	<element name="Master of Myriad Forms" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_MASTER_OF_MYRIAD_FORMS">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:15],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_MASTER_OF_MYRIAD_FORMS</requirements>
+		<requirements>[level:warlock:15],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_MASTER_OF_MYRIAD_FORMS</requirements>
 		<prerequisite>15th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 15th level</em></p>
@@ -304,7 +304,7 @@
 
 	<element name="Minions of Chaos" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_MINIONS_OF_CHAOS">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:9]</requirements>
+		<requirements>[level:warlock:9]</requirements>
 		<prerequisite>9th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 9th level</em></p>
@@ -323,7 +323,7 @@
 
 	<element name="Mire the Mind" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_MIRE_THE_MIND">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:5]</requirements>
+		<requirements>[level:warlock:5]</requirements>
 		<prerequisite>5th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 5th level</em></p>
@@ -359,7 +359,7 @@
 
 	<element name="One with Shadows" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_ONE_WITH_SHADOWS">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:5],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_ONE_WITH_SHADOWS</requirements>
+		<requirements>[level:warlock:5],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_ONE_WITH_SHADOWS</requirements>
 		<prerequisite>5th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 5th level</em></p>
@@ -372,7 +372,7 @@
 
 	<element name="Otherworldly Leap" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_OTHERWORLDLY_LEAP">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:9],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_OTHERWORLDLY_LEAP</requirements>
+		<requirements>[level:warlock:9],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_OTHERWORLDLY_LEAP</requirements>
 		<prerequisite>9th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 9th level</em></p>
@@ -407,7 +407,7 @@
 
 	<element name="Sculptor of Flesh" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_SCULPTOR_OF_FLESH">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:7]</requirements>
+		<requirements>[level:warlock:7]</requirements>
 		<prerequisite>7th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 7th level</em></p>
@@ -426,7 +426,7 @@
 
 	<element name="Sign of Ill Omen" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_SIGN_OF_ILL_OMEN">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:5]</requirements>
+		<requirements>[level:warlock:5]</requirements>
 		<prerequisite>5th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 5th level</em></p>
@@ -461,7 +461,7 @@
 
 	<element name="Thirsting Blade" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_THIRSTING_BLADE">
 		<supports>Eldritch Invocation, Pact of the Blade</supports>
-		<requirements>([level:5],(ID_WOTC_PHB_CLASS_FEATURE_WARLOCK_PACT_BOON_PACT_OF_THE_BLADE||ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_PACT_OF_THE_BLADE)),!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_THIRSTING_BLADE</requirements>
+		<requirements>([level:warlock:5],(ID_WOTC_PHB_CLASS_FEATURE_WARLOCK_PACT_BOON_PACT_OF_THE_BLADE||ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_PACT_OF_THE_BLADE)),!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_THIRSTING_BLADE</requirements>
 		<prerequisite>5th level, Pact of the Blade feature</prerequisite>
 		<description>
 			<p><em>Prerequisite: 5th level, Pact of the Blade feature</em></p>
@@ -474,7 +474,7 @@
 
 	<element name="Visions of Distant Realms" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_VISIONS_OF_DISTANT_REALMS">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:15],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_VISIONS_OF_DISTANT_REALMS</requirements>
+		<requirements>[level:warlock:15],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_VISIONS_OF_DISTANT_REALMS</requirements>
 		<prerequisite>15th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 15th level</em></p>
@@ -506,7 +506,7 @@
 
 	<element name="Whispers of the Grave" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_WHISPERS_OF_THE_GRAVE">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:9],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_WHISPERS_OF_THE_GRAVE</requirements>
+		<requirements>[level:warlock:9],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_WHISPERS_OF_THE_GRAVE</requirements>
 		<prerequisite>9th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 9th level</em></p>
@@ -525,7 +525,7 @@
 
 	<element name="Witch Sight" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_WITCH_SIGHT">
 		<supports>Eldritch Invocation</supports>
-		<requirements>[level:15],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_WITCH_SIGHT</requirements>
+		<requirements>[level:warlock:15],!ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_WITCH_SIGHT</requirements>
 		<prerequisite>15th level</prerequisite>
 		<description>
 			<p><em>Prerequisite: 15th level</em></p>

@@ -495,7 +495,7 @@
 		<description>
 			<p>Choose a class: bard, cleric, druid, sorcerer, warlock, or wizard. You learn two cantrips of your choice from that class’s spell list.</p>
 			<p class="indent">In addition, choose one 1st-level spell to learn from that same list. Using this feat, you can cast the spell once at its lowest level, and you must finish a long rest before you can cast it in this way again.</p>
-			<p class="indent">Your spellcasting ability for these spells depends on the class you chose: Charisma for bard, sorcerer, or warlock; Wisdom for cleric or druid: or Intelligence for wizard.</p>
+			<p class="indent">Your spellcasting ability for these spells depends on the class you chose: Charisma for bard, sorcerer, or warlock; Wisdom for cleric or druid; or Intelligence for wizard.</p>
 		</description>
 		<sheet />
 		<rules>
@@ -506,7 +506,7 @@
 		<supports>Magic Initiate</supports>
 		<description>
 			<p>You learn two cantrips of your choice from the bard’s spell list.</p>
-			<p class="indent">In addition, choose one 1st-level spell from that same list. You learn that spell and can cast it at its lowest level. Once you cast it, you must finish a long rest before you can cast it again.</p>
+			<p class="indent">In addition, choose one 1st-level spell to learn from that same list. Using this feat, you can cast the spell once at its lowest level, and you must finish a long rest before you can cast it in this way again.</p>
 			<p class="indent">Your spellcasting ability for these spells is charisma.</p>
 		</description>
 		<sheet>
@@ -521,7 +521,7 @@
 		<supports>Magic Initiate</supports>
 		<description>
 			<p>You learn two cantrips of your choice from the cleric’s spell list.</p>
-			<p class="indent">In addition, choose one 1st-level spell from that same list. You learn that spell and can cast it at its lowest level. Once you cast it, you must finish a long rest before you can cast it again.</p>
+			<p class="indent">In addition, choose one 1st-level spell to learn from that same list. Using this feat, you can cast the spell once at its lowest level, and you must finish a long rest before you can cast it in this way again.</p>
 			<p class="indent">Your spellcasting ability for these spells is wisdom.</p>
 		</description>
 		<sheet>
@@ -536,7 +536,7 @@
 		<supports>Magic Initiate</supports>
 		<description>
 			<p>You learn two cantrips of your choice from the druid spell list.</p>
-			<p class="indent">In addition, choose one 1st-level spell from that same list. You learn that spell and can cast it at its lowest level. Once you cast it, you must finish a long rest before you can cast it again.</p>
+			<p class="indent">In addition, choose one 1st-level spell to learn from that same list. Using this feat, you can cast the spell once at its lowest level, and you must finish a long rest before you can cast it in this way again.</p>
 			<p class="indent">Your spellcasting ability for these spells is wisdom.</p>
 		</description>
 		<sheet>
@@ -551,7 +551,7 @@
 		<supports>Magic Initiate</supports>
 		<description>
 			<p>You learn two cantrips of your choice from the sorcerer’s spell list.</p>
-			<p class="indent">In addition, choose one 1st-level spell from that same list. You learn that spell and can cast it at its lowest level. Once you cast it, you must finish a long rest before you can cast it again.</p>
+			<p class="indent">In addition, choose one 1st-level spell to learn from that same list. Using this feat, you can cast the spell once at its lowest level, and you must finish a long rest before you can cast it in this way again.</p>
 			<p class="indent">Your spellcasting ability for these spells is charisma.</p>
 		</description>
 		<sheet>
@@ -566,7 +566,7 @@
 		<supports>Magic Initiate</supports>
 		<description>
 			<p>You learn two cantrips of your choice from the warlock’s spell list.</p>
-			<p class="indent">In addition, choose one 1st-level spell from that same list. You learn that spell and can cast it at its lowest level. Once you cast it, you must finish a long rest before you can cast it again.</p>
+			<p class="indent">In addition, choose one 1st-level spell to learn from that same list. Using this feat, you can cast the spell once at its lowest level, and you must finish a long rest before you can cast it in this way again.</p>
 			<p class="indent">Your spellcasting ability for these spells is charisma.</p>
 		</description>
 		<sheet>
@@ -581,7 +581,7 @@
 		<supports>Magic Initiate</supports>
 		<description>
 			<p>You learn two cantrips of your choice from the wizard’s spell list.</p>
-			<p class="indent">In addition, choose one 1st-level spell from that same list. You learn that spell and can cast it at its lowest level. Once you cast it, you must finish a long rest before you can cast it again.</p>
+			<p class="indent">In addition, choose one 1st-level spell to learn from that same list. Using this feat, you can cast the spell once at its lowest level, and you must finish a long rest before you can cast it in this way again.</p>
 			<p class="indent">Your spellcasting ability for these spells is intelligence.</p>
 		</description>
 		<sheet>
@@ -935,10 +935,10 @@
 	<element name="Savage Attacker" type="Feat" source="Player’s Handbook" id="ID_PHB_FEAT_SAVAGEATTACKER">
 		<requirements>!ID_WOTC_PHB24_FEAT_SAVAGE_ATTACKER||ID_WOTC_PHB_GRANTS_FEAT_UNLOCKER</requirements>
 		<description>
-			<p>Once per turn when you roll damage for a melee weapon attack, you can reroll the weapon's damage dice as use either total.</p>
+			<p>Once per turn when you roll damage for a melee weapon attack, you can reroll the weapon's damage dice and use either total.</p>
 		</description>
 		<sheet>
-			<description>Once per turn when you roll damage for a melee weapon attack, you can reroll the weapon's damage dice as use either total.</description>
+			<description>Once per turn when you roll damage for a melee weapon attack, you can reroll the weapon's damage dice and use either total.</description>
 		</sheet>
 	</element>
 
@@ -1069,10 +1069,10 @@
 	<element name="Tough" type="Feat" source="Player’s Handbook" id="ID_PHB_FEAT_TOUGH">
 		<requirements>!ID_WOTC_PHB24_FEAT_TOUGH||ID_WOTC_PHB_GRANTS_FEAT_UNLOCKER</requirements>
 		<description>
-			<p>Your hit points maximum increases by an amount equal to twice your level when you gain this feat. Whenever you gain a level thereafter, your hit points maximum increases by an additional 2 hit points.</p>
+			<p>Your hit point maximum increases by an amount equal to twice your level when you gain this feat. Whenever you gain a level thereafter, your hit point maximum increases by an additional 2 hit points.</p>
 		</description>
 		<sheet>
-			<description>Your hit points maximum increases by {{tough:hp}}.</description>
+			<description>Your hit point maximum increases by {{tough:hp}}.</description>
 		</sheet>
 		<rules>
 			<stat name="tough:hp" value="level" />

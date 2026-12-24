@@ -123,18 +123,18 @@
 	</element>
 	<element name="Bite" type="Companion Action" source="Adventure with Muk" id="ID_WOTC_AWM_COMPANION_ACTION_BIRDSQUIRREL_BITE">
 		<description>
-			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 3 (1d6 + 2) piercing damage.</p>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.</p>
 		</description>
 		<sheet>
-			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 3 (1d6 + 2) piercing damage.</description>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.</description>
 		</sheet>
 	</element>
 	<element name="Claws" type="Companion Action" source="Adventure with Muk" id="ID_WOTC_AWM_COMPANION_ACTION_BIRDSQUIRREL_CLAWS">
 		<description>
-			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 1 (1d4 + 2) slashing damage.</p>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) slashing damage.</p>
 		</description>
 		<sheet>
-			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 1 (1d4 + 2) slashing damage.</description>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) slashing damage.</description>
 		</sheet>
 	</element>
 
@@ -170,10 +170,10 @@
 	</element>
 	<element name="Pack Tactics" type="Companion Trait" source="Adventure with Muk" id="ID_WOTC_AWM_COMPANION_TRAIT_BOONTU_MONKEY_PACK_TACTICS">
 		<description>
-			<p>The boontu monkey has advantage on an attack roll against a creature if at least one of the boontu monkey's allies is within 5 feet of the creature and the ally isn't incapacitated.</p>
+			<p>The boontu monkey has advantage on an attack roll against a creature if at least one of the monkey's allies is within 5 feet of the creature and the ally isn't incapacitated.</p>
 		</description>
 		<sheet>
-			<description>The boontu monkey has advantage on an attack roll against a creature if at least one of the boontu monkey's allies is within 5 feet of the creature and the ally isn't incapacitated.</description>
+			<description>The boontu monkey has advantage on an attack roll against a creature if at least one of the monkey's allies is within 5 feet of the creature and the ally isn't incapacitated.</description>
 		</sheet>
 	</element>
 	<element name="Bite" type="Companion Action" source="Adventure with Muk" id="ID_WOTC_AWM_COMPANION_ACTION_BOONTU_MONKEY_BITE">

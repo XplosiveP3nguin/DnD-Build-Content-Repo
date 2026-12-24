@@ -269,7 +269,7 @@
 		</sheet>
 	</element>
 
-	<element name="Draconic Resistance" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DAMAGE_RESISTANCE">
+	<element name="Damage Resistance" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DAMAGE_RESISTANCE">
 		<requirements>!ID_INTERNAL_PHB24_RACIAL_TRAIT_REPLACEMENT_DRAGONBORN_DAMAGE_RESISTANCE</requirements>
 		<description>
 			<p>You have Resistance to the damage type determined by your Draconic Ancestry trait.</p>
@@ -292,7 +292,7 @@
 	<element name="Draconic Flight" type="Racial Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_RACIAL_TRAIT_DRAGONBORN_DRACONIC_FLIGHT">
 		<requirements>!ID_INTERNAL_PHB24_RACIAL_TRAIT_REPLACEMENT_DRAGONBORN_DRACONIC_FLIGHT</requirements>
 		<description>
-			<p>When you reach character level 5, you can channel draconic magic to give yourself temporary flight. As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract the wings or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your wings appear to be made of the same energy as your Breath Weapon. Once you use this trait, you can’t use it again until you finish a Long Rest.</p>
+			<p>When you reach character level 5, you can channel draconic magic to give yourself temporary flight. As a Bonus Action, you sprout spectral wings on your back that last for 10 minutes or until you retract the wings (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed equal to your Speed. Your wings appear to be made of the same energy as your Breath Weapon. Once you use this trait, you can’t use it again until you finish a Long Rest.</p>
 		</description>
 		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
 			<description>You sprout spectral wings on your back that last for 10 minutes or until you retract the wings (no action required) or have the Incapacitated condition. During that time, you have a Fly Speed of {{speed}}.</description>

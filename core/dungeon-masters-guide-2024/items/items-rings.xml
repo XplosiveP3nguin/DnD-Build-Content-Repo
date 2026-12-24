@@ -273,7 +273,7 @@
 
 	<element name="Ring of Jumping" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_RING_OF_JUMPING">
 		<description>
-			<p>While wearing this ring, you can cast the <i>Jump</i> spell from it, but can target only yourself when you do so.</p>
+			<p>While wearing this ring, you can cast <i>Jump</i> from it, but can target only yourself when you do so.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_SPELL_JUMP" />
 			</div>

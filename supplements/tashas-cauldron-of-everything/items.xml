@@ -14,7 +14,7 @@
 			<p class="indent"><strong><em>Tattoo Attunement.</em></strong> To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.</p>
 			<p class="indent">If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.</p>
 			<p class="indent"><strong><em>Damage Resistance.</em></strong> While the tattoo is on your skin, you have resistance to acid damage.</p>
-			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take acid damage, you can use your reaction to gain immunity against the acid damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
+			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take acid damage, you can use your reaction to gain immunity against that instance of the acid damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="keywords">tattoo, acid, resistance</set>
@@ -33,7 +33,7 @@
 			<p class="indent"><strong><em>Tattoo Attunement.</em></strong> To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.</p>
 			<p class="indent">If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.</p>
 			<p class="indent"><strong><em>Damage Resistance.</em></strong> While the tattoo is on your skin, you have resistance to cold damage.</p>
-			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take cold damage, you can use your reaction to gain immunity against the cold damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
+			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take cold damage, you can use your reaction to gain immunity against that instance of the cold damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="keywords">tattoo, cold, resistance</set>
@@ -52,7 +52,7 @@
 			<p class="indent"><strong><em>Tattoo Attunement.</em></strong> To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.</p>
 			<p class="indent">If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.</p>
 			<p class="indent"><strong><em>Damage Resistance.</em></strong> While the tattoo is on your skin, you have resistance to fire damage.</p>
-			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take fire damage, you can use your reaction to gain immunity against the fire damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
+			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take fire damage, you can use your reaction to gain immunity against that instance of the fire damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="keywords">tattoo, fire, resistance</set>
@@ -71,7 +71,7 @@
 			<p class="indent"><strong><em>Tattoo Attunement.</em></strong> To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.</p>
 			<p class="indent">If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.</p>
 			<p class="indent"><strong><em>Damage Resistance.</em></strong> While the tattoo is on your skin, you have resistance to force damage.</p>
-			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take force damage, you can use your reaction to gain immunity against the force damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
+			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take force damage, you can use your reaction to gain immunity against that instance of the force damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="keywords">tattoo, force, resistance</set>
@@ -90,7 +90,7 @@
 			<p class="indent"><strong><em>Tattoo Attunement.</em></strong> To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.</p>
 			<p class="indent">If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.</p>
 			<p class="indent"><strong><em>Damage Resistance.</em></strong> While the tattoo is on your skin, you have resistance to lightning damage.</p>
-			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take lightning damage, you can use your reaction to gain immunity against the lightning damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
+			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take lightning damage, you can use your reaction to gain immunity against that instance of the lightning damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="keywords">tattoo, lightning, resistance</set>
@@ -109,7 +109,7 @@
 			<p class="indent"><strong><em>Tattoo Attunement.</em></strong> To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.</p>
 			<p class="indent">If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.</p>
 			<p class="indent"><strong><em>Damage Resistance.</em></strong> While the tattoo is on your skin, you have resistance to necrotic damage.</p>
-			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take necrotic damage, you can use your reaction to gain immunity against the necrotic damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
+			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take necrotic damage, you can use your reaction to gain immunity against that instance of the necrotic damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="keywords">tattoo, necrotic, resistance</set>
@@ -128,7 +128,7 @@
 			<p class="indent"><strong><em>Tattoo Attunement.</em></strong> To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.</p>
 			<p class="indent">If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.</p>
 			<p class="indent"><strong><em>Damage Resistance.</em></strong> While the tattoo is on your skin, you have resistance to poison damage.</p>
-			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take poison damage, you can use your reaction to gain immunity against the poison damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
+			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take poison damage, you can use your reaction to gain immunity against that instance of the poison damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="keywords">tattoo, poison, resistance</set>
@@ -147,7 +147,7 @@
 			<p class="indent"><strong><em>Tattoo Attunement.</em></strong> To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.</p>
 			<p class="indent">If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.</p>
 			<p class="indent"><strong><em>Damage Resistance.</em></strong> While the tattoo is on your skin, you have resistance to psychic damage.</p>
-			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take psychic damage, you can use your reaction to gain immunity against the psychic damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
+			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take psychic damage, you can use your reaction to gain immunity against that instance of the psychic damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="keywords">tattoo, psychic, resistance</set>
@@ -166,7 +166,7 @@
 			<p class="indent"><strong><em>Tattoo Attunement.</em></strong> To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.</p>
 			<p class="indent">If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.</p>
 			<p class="indent"><strong><em>Damage Resistance.</em></strong> While the tattoo is on your skin, you have resistance to radiant damage.</p>
-			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take radiant damage, you can use your reaction to gain immunity against the radiant damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
+			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take radiant damage, you can use your reaction to gain immunity against that instance of the radiant damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="keywords">tattoo, radiant, resistance</set>
@@ -185,7 +185,7 @@
 			<p class="indent"><strong><em>Tattoo Attunement.</em></strong> To attune to this item, you hold the needle to your skin where you want the tattoo to appear, pressing the needle there throughout the attunement process. When the attunement is complete, the needle turns into the ink that becomes the tattoo, which appears on the skin.</p>
 			<p class="indent">If your attunement to the tattoo ends, the tattoo vanishes, and the needle reappears in your space.</p>
 			<p class="indent"><strong><em>Damage Resistance.</em></strong> While the tattoo is on your skin, you have resistance to thunder damage.</p>
-			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take thunder damage, you can use your reaction to gain immunity against the thunder damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
+			<p class="indent"><strong><em>Damage Absorption.</em></strong> When you take thunder damage, you can use your reaction to gain immunity against that instance of the thunder damage, and you regain a number of hit points equal to half the damage you would have taken. Once this reaction is used, it can’t be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="keywords">tattoo, thunder, resistance</set>
@@ -691,7 +691,7 @@
 				<tr><td>26-45</td><td>2d4 <b>imps</b> and 2d4 <b>quasits</b> appear.</td></tr>
 				<tr><td>46-60</td><td>1d8 <b>succubi/incubi</b> appear.</td></tr>
 				<tr><td>61-70</td><td>1d10 <b>barbed devils</b> and 1d10 <b>vrocks</b> appear.</td></tr>
-				<tr><td>71-80</td><td>1 <b>arcanoloth</b>, 1 <b>night hag</b>, and 1 <b>rakshasa</b> appear.</td></tr>
+				<tr><td>71-80</td><td>1 <b>arcanaloth</b>, 1 <b>night hag</b>, and 1 <b>rakshasa</b> appear.</td></tr>
 				<tr><td>81-85</td><td>1 <b>ice devil</b> and 1 <b>marilith</b> appear.</td></tr>
 				<tr><td>86-90</td><td>1 <b>balor</b> and 1 <b>pit fiend</b> appear. At the DM’s discretion, a portal opens into the presence of an archdevil or demon lord instead, then closes after 5 minutes.</td></tr>
 				<tr><td>91-00</td><td>Iggwilv’s Curse (see the Iggwilv’s Curse property).</td></tr>
@@ -705,6 +705,7 @@
 			<set name="type">Wondrous Item</set>
 			<set name="slot">onehand</set>
 			<set name="rarity">Artifact</set>
+			<set name="attunement">true</set>
 		</setters>
 	</element>
 	<element name="Crystalline Chronicle" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_CRYSTALLINE_CHRONICLE">
@@ -744,7 +745,7 @@
 			<p class="indent"><strong><em>Containment.</em></strong> The first 10 pages of the <i>Demonomicon</i> are blank. As an action while holding the book, you can target a fiend that you can see that is trapped within a magic circle. The fiend must succeed on a DC 20 Charisma saving throw with disadvantage or become trapped within one of the <i>Demonomicon</i>’s empty blank pages, which fills with writing detailing the trapped creature’s widely known name and depravities. Once used, this action can’t be used again until the next dawn.</p>
 			<p class="indent">When you finish a long rest, if you and the <i>Demonomicon</i> are on the same plane of existence, the trapped creature of the highest challenge rating within the book can attempt to possess you. You must make a DC 20 Charisma saving throw. On a failure, you are possessed by the creature, which controls you like a puppet. The possessing creature can release you as an action, appearing in the closest unoccupied space. On a successful save, the fiend can’t try to possess you again for 7 days.</p>
 			<p class="indent">When the tome is discovered, it has 1d4 fiends occupying its pages, typically an assortment of demons.</p>
-			<p class="indent"><strong><em>Destroying the <i>Demonomicon</i>.</em></strong> To destroy the book, six different demon lords must each tear out a sixth of the book’s pages. If this occurs, the pages reappear after 24 hours. Before all those hours pass, anyone who opens the book’s remaining binding is transported to a nascent layer of the Abyss that lies hidden within the book. At the heart of this deadly, semi-sentient domain lies a long-lost artifact, <i>Fraz-Urb’luu’s Staff</i>. If the staff is dragged from the pocket plane, the tome is reduced to a mundane and quite out-of-date copy of the <i>Tome of Zyx</i>, the work that served as the foundation for the <i>Demonomicon</i>. Once the staff emerges, the demon lord FrazUrb’luu instantly knows.</p>			
+			<p class="indent"><strong><em>Destroying the <i>Demonomicon</i>.</em></strong> To destroy the book, six different demon lords must each tear out a sixth of the book’s pages. If this occurs, the pages reappear after 24 hours. Before all those hours pass, anyone who opens the book’s remaining binding is transported to a nascent layer of the Abyss that lies hidden within the book. At the heart of this deadly, semi-sentient domain lies a long-lost artifact, <i>Fraz-Urb’luu’s Staff</i>. If the staff is dragged from the pocket plane, the tome is reduced to a mundane and quite out-of-date copy of the <i>Tome of Zyx</i>, the work that served as the foundation for the <i>Demonomicon</i>. Once the staff emerges, the demon lord Fraz-Urb’luu instantly knows.</p>			
 		</description>
 		<setters>
 			<set name="keywords"></set>
@@ -898,7 +899,7 @@
 			<set name="category">Wondrous Items</set>
 			<set name="weight" lb="1">1 lb.</set>
 			<set name="type">Wondrous Item</set>
-			<set name="rarity">Rare</set>
+			<set name="rarity">Uncommon</set>
 			<set name="attunement" addition="by a sorcerer">true</set>
 		</setters>
 	</element>
@@ -1066,7 +1067,7 @@
 			<p>Not all lingering spirits are tragic souls, lost on their way to the hereafter. Some languish as prisoners, souls so wicked mortals dare not free them upon an unsuspecting afterlife.</p>
 			<p class="indent">Created by a figure of Vistani legend, <i>Luba’s Tarokka of Souls</i> shaped the destiny of countless heroes. The prophecies of this deck of cards also revealed great evils and guided its creator into the path of nefarious forces. Untold times the deck’s creator, Mother Luba, narrowly escaped doom, spared only by her keen insights. But even for her, not all wickedness could be escaped. In the most dire cases, Mother Luba managed to ensnare beings of pure evil amid the strands of fate, imprisoning them within her tarroka deck. There these foul spirits dwell still, trapped within a nether-realm hidden amid shuffling cards, waiting for fate to turn foul—as it inevitably will.</p>
 			<p class="indent">Like all tarokka decks, the <i>Tarokka of Souls</i> is a lavishly illustrated collection of fifty-four cards, comprising the fourteen cards of the high deck and forty other cards divided into four suits: coins, glyphs, stars, and swords.</p>
-			<p class="indent"><strong><em>Random Properties.</em></strong> This artifact has the following random properties, which you can determine by rolling on the tables in the "Artifacts" section of the Dungeon Master’s Guide:</p>
+			<p class="indent"><strong><em>Random Properties.</em></strong> The artifact has the following random properties, which you can determine by rolling on the tables in the "Artifacts" section of the Dungeon Master’s Guide:</p>
 			<ul>
 				<li>2 minor detrimental properties</li>
 				<li>2 minor beneficial properties</li>
@@ -1085,7 +1086,7 @@
 				</thead>
 				<tr><td>1</td><td>Artifact</td><td>Flameskull</td></tr>
 				<tr><td>2</td><td>Beast</td><td>Wraith</td></tr>
-				<tr><td>3</td><td>Broken</td><td>Banshee</td></tr>
+				<tr><td>3</td><td>Broken One</td><td>Banshee</td></tr>
 				<tr><td>4</td><td>Darklord</td><td>Vampire</td></tr>
 				<tr><td>5</td><td>Donjon</td><td>Mummy</td></tr>
 				<tr><td>6</td><td>Executioner</td><td>Death knight</td></tr>
@@ -1188,7 +1189,7 @@
 	</element>
 	<element name="Moon Sickle, +1" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_MOON_SICKLE_UNCOMMON">
 		<description>
-			<p>This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a bonus to attack and damage rolls made with it, and you gain a +1 bonus to spell attack rolls and the saving throw DCs of your druid and ranger spells. In addition, you can use the sickle as a spellcasting focus for your druid and ranger spells.</p>
+			<p>This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a +1 bonus to attack and damage rolls made with it, and you gain a +1 bonus to spell attack rolls and the saving throw DCs of your druid and ranger spells. In addition, you can use the sickle as a spellcasting focus for your druid and ranger spells.</p>
 			<p class="indent">When you cast a spell that restores hit points, you can roll a d4 and add the number rolled to the amount of hit points restored, provided you are holding the sickle.</p>
 		</description>
 		<setters>
@@ -1209,7 +1210,7 @@
 	</element>
 	<element name="Moon Sickle, +2" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_MOON_SICKLE_RARE">
 		<description>
-			<p>This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a bonus to attack and damage rolls made with it, and you gain a +2 bonus to spell attack rolls and the saving throw DCs of your druid and ranger spells. In addition, you can use the sickle as a spellcasting focus for your druid and ranger spells.</p>
+			<p>This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a +2 bonus to attack and damage rolls made with it, and you gain a +2 bonus to spell attack rolls and the saving throw DCs of your druid and ranger spells. In addition, you can use the sickle as a spellcasting focus for your druid and ranger spells.</p>
 			<p class="indent">When you cast a spell that restores hit points, you can roll a d4 and add the number rolled to the amount of hit points restored, provided you are holding the sickle.</p>
 		</description>
 		<setters>
@@ -1230,7 +1231,7 @@
 	</element>
 	<element name="Moon Sickle, +3" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_MOON_SICKLE_VERY_RARE">
 		<description>
-			<p>This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a bonus to attack and damage rolls made with it, and you gain a +3 bonus to spell attack rolls and the saving throw DCs of your druid and ranger spells. In addition, you can use the sickle as a spellcasting focus for your druid and ranger spells.</p>
+			<p>This silver-bladed sickle glimmers softly with moonlight. While holding this magic weapon, you gain a +3 bonus to attack and damage rolls made with it, and you gain a +3 bonus to spell attack rolls and the saving throw DCs of your druid and ranger spells. In addition, you can use the sickle as a spellcasting focus for your druid and ranger spells.</p>
 			<p class="indent">When you cast a spell that restores hit points, you can roll a d4 and add the number rolled to the amount of hit points restored, provided you are holding the sickle.</p>
 		</description>
 		<setters>
@@ -1264,7 +1265,7 @@
 			<set name="attunement" addition="by a druid or ranger">true</set>
 		</setters>
 	</element>
-	<element name="Outer Essense Shard, Chaotic" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_OUTER_ESSENSE_SHARD_CHAOTIC">
+	<element name="Outer Essence Shard, Chaotic" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_OUTER_ESSENSE_SHARD_CHAOTIC">
 		<description>
 			<p>This flickering crystal holds the essence of an Outer Plane. As an action, you can attach the shard to a Tiny object (such as a weapon or a piece of jewelry) or detach it. It falls off if your attunement to it ends. You can use the shard as a spellcasting focus while you hold or wear it.</p>
 			<p class="indent">When you use a Metamagic option on a spell while you are holding or wearing the shard, choose one creature who takes damage from the spell. That target has disadvantage on attack rolls and ability checks made before the start of your next turn.</p>
@@ -1278,7 +1279,7 @@
 			<set name="attunement" addition="by a sorcerer">true</set>
 		</setters>
 	</element>
-	<element name="Outer Essense Shard, Evil" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_OUTER_ESSENSE_SHARD_EVIL">
+	<element name="Outer Essence Shard, Evil" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_OUTER_ESSENSE_SHARD_EVIL">
 		<description>
 			<p>This flickering crystal holds the essence of an Outer Plane. As an action, you can attach the shard to a Tiny object (such as a weapon or a piece of jewelry) or detach it. It falls off if your attunement to it ends. You can use the shard as a spellcasting focus while you hold or wear it.</p>
 			<p class="indent">When you use a Metamagic option on a spell while you are holding or wearing the shard, choose one creature who takes damage from the spell. That target takes an extra 3d6 necrotic damage.</p>
@@ -1292,7 +1293,7 @@
 			<set name="attunement" addition="by a sorcerer">true</set>
 		</setters>
 	</element>
-	<element name="Outer Essense Shard, Good" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_OUTER_ESSENSE_SHARD_GOOD">
+	<element name="Outer Essence Shard, Good" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_OUTER_ESSENSE_SHARD_GOOD">
 		<description>
 			<p>This flickering crystal holds the essence of an Outer Plane. As an action, you can attach the shard to a Tiny object (such as a weapon or a piece of jewelry) or detach it. It falls off if your attunement to it ends. You can use the shard as a spellcasting focus while you hold or wear it.</p>
 			<p class="indent">When you use a Metamagic option on a spell while you are holding or wearing the shard, you or one creature of your choice that you can see within 30 feet of you gains 3d6 temporary hit points.</p>
@@ -1306,7 +1307,7 @@
 			<set name="attunement" addition="by a sorcerer">true</set>
 		</setters>
 	</element>
-	<element name="Outer Essense Shard, Lawful" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_OUTER_ESSENSE_SHARD_LAWFUL">
+	<element name="Outer Essence Shard, Lawful" type="Magic Item" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_MAGIC_ITEM_OUTER_ESSENSE_SHARD_LAWFUL">
 		<description>
 			<p>This flickering crystal holds the essence of an Outer Plane. As an action, you can attach the shard to a Tiny object (such as a weapon or a piece of jewelry) or detach it. It falls off if your attunement to it ends. You can use the shard as a spellcasting focus while you hold or wear it.</p>
 			<p class="indent">When you use a Metamagic option on a spell while you are holding or wearing the shard, you can end one of the following conditions affecting yourself or one creature you can see within 30 feet of you: charmed, blinded, deafened, frightened, poisoned, or stunned.</p>

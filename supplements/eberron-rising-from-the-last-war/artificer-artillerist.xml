@@ -82,7 +82,7 @@
 				</thead>
 				<tr><td>Flamethrower</td><td>The cannon exhales fire in an adjacent 15-foot cone that you designate. Each creature in that area must make a Dexterity saving throw against your spell save DC, taking 2d8 fire damage on a failed save or half as much damage on a successful one. The fire ignites any flammable objects in the area that aren’t being worn or carried.</td></tr>
 				<tr><td>Force Ballista</td><td>Make a ranged spell attack, originating from the cannon, at one creature or object within 120 feet of it. On a hit, the target takes 2d8 force damage, and if the target is a creature, it is pushed up to 5 feet away from the cannon.</td></tr>
-				<tr><td>Protector</td><td>The cannon emits a burst of positive energy that grants itself and each creature of your choice with in 10 feet of it a number of temporary hit points equal to 1d8 + your Intelligence modifier (minimum of +1).</td></tr>
+				<tr><td>Protector</td><td>The cannon emits a burst of positive energy that grants itself and each creature of your choice within 10 feet of it a number of temporary hit points equal to 1d8 + your Intelligence modifier (minimum of +1).</td></tr>
 			</table>
 		</description>
 		<sheet action="Action">
@@ -131,10 +131,10 @@
 	<element name="Protector" type="Archetype Feature" source="Eberron: Rising from the Last War" id="ID_WOTC_ERLW_ARCHETYPE_FEATURE_ARTILLERIST_ELDRITCH_CANNON_PROTECTOR">
 		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_ERLW_ARTIFICER_ARTILLERIST_ELDRITCH_CANNON_PROTECTOR</requirements>
 		<description>
-			<p>The cannon emits a burst of positive energy that grants itself and each creature of your choice with in 10 feet of it a number of temporary hit points equal to 1d8 + your Intelligence modifier (minimum of +1).</p>
+			<p>The cannon emits a burst of positive energy that grants itself and each creature of your choice within 10 feet of it a number of temporary hit points equal to 1d8 + your Intelligence modifier (minimum of +1).</p>
 		</description>
 		<sheet usage="Eldritch Cannon">
-			<description>The cannon emits a burst of positive energy that grants itself and each creature of your choice with in 10 feet of it {{protector cannon:dice:amount}}d8+{{protector cannon:temporary hp}} temporary hit points.</description>
+			<description>The cannon emits a burst of positive energy that grants itself and each creature of your choice within 10 feet of it {{protector cannon:dice:amount}}d8+{{protector cannon:temporary hp}} temporary hit points.</description>
 		</sheet>
 		<rules>
 			<stat name="protector cannon:temporary hp" value="1" bonus="base" />

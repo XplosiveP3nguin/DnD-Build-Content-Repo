@@ -302,7 +302,7 @@
 	</element>
 	<element name="Ring of Spell Storing" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_RING_OF_SPELL_STORING">
 		<description>
-			<p>This ring stores spells cast into it, holding them until the attuned wearer uses them. The ring can store up to 5 levels worth of spells at a time. When found, it contains 1d6 - 1 levels of stored spells chosen by the GM.</p>
+			<p>This ring stores spells cast into it, holding them until the attuned wearer uses them. The ring can store up to 5 levels worth of spells at a time. When found, it contains 1d6 - 1 levels of stored spells chosen by the DM.</p>
 			<p class="indent">Any creature can cast a spell of 1st through 5th level into the ring by touching the ring as the spell is cast. The spell has no effect, other than to be stored in the ring. If the ring can't hold the spell, the spell is expended without effect. The level of the slot used to cast the spell determines how much space it uses.</p>
 			<p class="indent">While wearing this ring, you can cast any spell stored in it. The spell uses the slot level, spell save DC, spell attack bonus, and spellcasting ability of the original caster, but is otherwise treated as if you cast the spell. The spell cast from the ring is no longer stored in it, freeing up space.</p>
 		</description>
@@ -378,7 +378,7 @@
 			<set name="category">Rings</set>
 			<set name="slot">ring</set>
 			<set name="type">Ring</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="outdoors at night">true</set>
 			<set name="rarity">Very Rare</set>
 			<set name="charges">6</set>
 		</setters>
@@ -397,7 +397,7 @@
 	</element>
 	<element name="Ring of Air Elemental Command" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_RING_OF_AIR_ELEMENTAL_COMMAND">
 		<description>
-			<p>This ring is linked to one of the four Elemental Planes. The GM chooses or randomly determines the linked plane.</p>
+			<p>This ring is linked to one of the four Elemental Planes. The DM chooses or randomly determines the linked plane.</p>
 			<p class="indent">While wearing this ring, you have advantage on attack rolls against elementals from the linked plane, and they have disadvantage on attack rolls against you. In addition, you have access to properties based on the linked plane.</p>
 			<p class="indent">The ring has 5 charges. It regains 1d4 + 1 expended charges daily at dawn. Spells cast from the ring have a save DC of 17.</p>
 			<p class="indent"><strong><em>Ring of Air Elemental Command.</em></strong> You can expend 2 of the ring's charges to cast <em>dominate monster</em> on an air elemental. In addition, when you fall, you descend 60 feet per round and take no damage from falling. You can also speak and understand Auran.</p>
@@ -438,7 +438,7 @@
 	</element>
 	<element name="Ring of Earth Elemental Command" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_RING_OF_EARTH_ELEMENTAL_COMMAND">
 		<description>
-			<p>This ring is linked to one of the four Elemental Planes. The GM chooses or randomly determines the linked plane.</p>
+			<p>This ring is linked to one of the four Elemental Planes. The DM chooses or randomly determines the linked plane.</p>
 			<p class="indent">While wearing this ring, you have advantage on attack rolls against elementals from the linked plane, and they have disadvantage on attack rolls against you. In addition, you have access to properties based on the linked plane.</p>
 			<p class="indent">The ring has 5 charges. It regains 1d4 + 1 expended charges daily at dawn. Spells cast from the ring have a save DC of 17.</p>
 			<p class="indent"><strong><em>Ring of Earth Elemental Command.</em></strong> You can expend 2 of the ring's charges to cast <em>dominate monster</em> on an earth elemental. In addition, you can move in difficult terrain that is composed of rubble, rocks, or dirt as if it were normal terrain. You can also speak and understand Terran.</p>
@@ -463,7 +463,7 @@
 	</element>
 	<element name="Ring of Fire Elemental Command" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_RING_OF_FIRE_ELEMENTAL_COMMAND">
 		<description>
-			<p>This ring is linked to one of the four Elemental Planes. The GM chooses or randomly determines the linked plane.</p>
+			<p>This ring is linked to one of the four Elemental Planes. The DM chooses or randomly determines the linked plane.</p>
 			<p class="indent">While wearing this ring, you have advantage on attack rolls against elementals from the linked plane, and they have disadvantage on attack rolls against you. In addition, you have access to properties based on the linked plane.</p>
 			<p class="indent">The ring has 5 charges. It regains 1d4 + 1 expended charges daily at dawn. Spells cast from the ring have a save DC of 17.</p>
 			<p class="indent"><strong><em>Ring of Fire Elemental Command.</em></strong> You can expend 2 of the ring's charges to cast <em>dominate monster</em> on a fire elemental. In addition, you have resistance to fire damage. You can also speak and understand Ignan.</p>
@@ -523,7 +523,7 @@
 	</element>
 	<element name="Ring of Water Elemental Command" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_RING_OF_WATER_ELEMENTAL_COMMAND">
 		<description>
-			<p>This ring is linked to one of the four Elemental Planes. The GM chooses or randomly determines the linked plane.</p>
+			<p>This ring is linked to one of the four Elemental Planes. The DM chooses or randomly determines the linked plane.</p>
 			<p class="indent">While wearing this ring, you have advantage on attack rolls against elementals from the linked plane, and they have disadvantage on attack rolls against you. In addition, you have access to properties based on the linked plane.</p>
 			<p class="indent">The ring has 5 charges. It regains 1d4 + 1 expended charges daily at dawn. Spells cast from the ring have a save DC of 17.</p>
 			<p class="indent"><strong><em>Ring of Water Elemental Command.</em></strong> You can expend 2 of the ring's charges to cast <em>dominate monster</em> on a water elemental. In addition, you can stand on and walk across liquid surfaces as if they were solid ground. You can also speak and understand Aquan.</p>

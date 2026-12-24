@@ -115,7 +115,7 @@
 			<grant type="Archetype Feature" id="ID_WOTC_UA20160104_ARCHETYPE_FEATURE_SCOUT_RELENTLESS" level="15"/>
 		</rules>
 	</element>
-	<element name="Bonus Profciencies" type="Archetype Feature" source="Unearthed Arcana: Kits of Old" id="ID_WOTC_UA20160104_ARCHETYPE_FEATURE_SCOUT_BONUS_PROFICIENCIES">
+	<element name="Bonus Proficiencies" type="Archetype Feature" source="Unearthed Arcana: Kits of Old" id="ID_WOTC_UA20160104_ARCHETYPE_FEATURE_SCOUT_BONUS_PROFICIENCIES">
 		<description>
 			<p>When you choose this archetype at 3rd level, you gain proficiency in three of the following skills of your choice: Acrobatics, Athletics, Investigation, Medicine, Nature, Perception, Stealth, or Survival. You can choose to gain proficiency with thieves’ tools in place of one skill choice.</p>
 		</description>

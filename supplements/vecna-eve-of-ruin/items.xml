@@ -27,7 +27,7 @@
 
 	<element name="Crown of Lies" type="Magic Item" source="Vecna: Eve of Ruin" id="ID_WOTC_VER_MAGIC_ITEM_CROWN_OF_LIES">
 		<description>
-			<p>After betraying and neariy destroying the lich Vecna, the warrior Kas found himself trapped in the Shadowfell, imprisoned in a Domain of Dread called Tovag. There, he languished as a vampire. In time, the Dark Powers of the Shadowfell lured Kas to a hidden forge, where he found the <i>Crown of Lies</i>. Once Kas vowed to deliver Vecna into the Dark Powers' clutches and donned the crown, the Dark Powers released Kas. From there, Kas set out to ruin his former master. Should Kas fai1, the Dark Powers will reclaim him.</p>
+			<p>After betraying and nearly destroying the lich Vecna, the warrior Kas found himself trapped in the Shadowfell, imprisoned in a Domain of Dread called Tovag. There, he languished as a vampire. In time, the Dark Powers of the Shadowfell lured Kas to a hidden forge, where he found the <i>Crown of Lies</i>. Once Kas vowed to deliver Vecna into the Dark Powers' clutches and donned the crown, the Dark Powers released Kas. From there, Kas set out to ruin his former master. Should Kas fail, the Dark Powers will reclaim him.</p>
 			<p class="indent">The crown is made of burnished and entwined metal rods. To attune to it, you must place it on your head and speak a true desire of your heart. You know how to attune to the crown when you touch it.</p>
 			<p class="indent"><b><i>Random Properties.</i></b> The <i>Crown of Lies</i> has the following random properties (see the <i>Dungeon Master's Guide</i> for options):</p>
 			<ul>
@@ -76,7 +76,7 @@
 			<p class="indent" style="margin-bottom: 0.25em"><strong><em>Possessing the Whole Rod.</em></strong> Once all seven pieces are reassembled, a creature can attune to the <i>Rod of Seven Parts</i>. While attuned to the rod, you gain the following benefits:</p>
 			<ul class="unstyled" style="margin-bottom: 1em">
 				<li style="text-indent: -1em; margin-left: 1em"><b><i>Magic Weapon.</i></b> The <i>Rod of Seven Parts</i> functions for you as a magic quarterstaff that grants a +3 bonus to attack and damage rolls made with it.</li>
-				<li style="text-indent: -1em; margin-left: 1em"><b><i>Rod Spellcasting.</i></b> The <i>Rod of Seven Parts</i> has 7 charges and regains 1d4 + 3 expended charges daily at dawn. While holding the rod, you can use an action to expend 1 charge and cast any of the spells in the Rod Pieces table. You can also use an action to cast <i>Detect Evil and Good</i> spell from the rod without using any charges.</li>
+				<li style="text-indent: -1em; margin-left: 1em"><b><i>Rod Spellcasting.</i></b> The <i>Rod of Seven Parts</i> has 7 charges and regains 1d4 + 3 expended charges daily at dawn. While holding the rod, you can use an action to expend 1 charge and cast any of the spells in the Rod Pieces table. You can also use an action to cast <i>Detect Evil and Good</i> from the rod without using any charges.</li>
 				<li style="text-indent: -1em; margin-left: 1em"><b><i>Ultimate Law.</i></b> If you are not of a lawful alignment, you find your worldview shifting toward keeping a personal code. You are more apt to keep your promises, follow through on your declarations, and adhere to your beliefs.</li>
 			</ul>
 			<p class="indent"><strong><em>Destroying the Rod.</em></strong> The only way to destroy the Rod of Seven Parts is to immerse the assembled rod in lava in the Abyss. It must remain in the lava for fifty years before it finally is consumed.</p>
@@ -113,8 +113,9 @@
 		</description>
 		<setters>
 			<set name="keywords">action, commune, dawn</set>
-			<set name="category">Wondrous Items</set>
-			<set name="type">Wondrous Item</set>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Artifact</set>
 		</setters>
 	</element>
 
@@ -132,8 +133,9 @@
 		</description>
 		<setters>
 			<set name="keywords">action, arcane gate, dawn</set>
-			<set name="category">Wondrous Items</set>
-			<set name="type">Wondrous Item</set>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Artifact</set>
 		</setters>
 	</element>
 
@@ -151,8 +153,9 @@
 		</description>
 		<setters>
 			<set name="keywords">action, reverse gravity, dawn</set>
-			<set name="category">Wondrous Items</set>
-			<set name="type">Wondrous Item</set>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Artifact</set>
 		</setters>
 	</element>
 
@@ -170,8 +173,9 @@
 		</description>
 		<setters>
 			<set name="keywords">action, regenerate, dawn</set>
-			<set name="category">Wondrous Items</set>
-			<set name="type">Wondrous Item</set>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Artifact</set>
 		</setters>
 	</element>
 
@@ -189,8 +193,9 @@
 		</description>
 		<setters>
 			<set name="keywords">action, find the path, dawn</set>
-			<set name="category">Wondrous Items</set>
-			<set name="type">Wondrous Item</set>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Artifact</set>
 		</setters>
 	</element>
 
@@ -208,8 +213,9 @@
 		</description>
 		<setters>
 			<set name="keywords">action, mirage arcane, dawn</set>
-			<set name="category">Wondrous Items</set>
-			<set name="type">Wondrous Item</set>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Artifact</set>
 		</setters>
 	</element>
 
@@ -227,8 +233,9 @@
 		</description>
 		<setters>
 			<set name="keywords">action, simulacrum, dawn</set>
-			<set name="category">Wondrous Items</set>
-			<set name="type">Wondrous Item</set>
+			<set name="category">Rods</set>
+			<set name="type">Rod</set>
+			<set name="rarity">Artifact</set>
 		</setters>
 	</element>
 

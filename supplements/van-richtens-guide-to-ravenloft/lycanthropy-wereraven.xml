@@ -13,7 +13,7 @@
 			<p>Wereravens are secretive, cautious lycanthropes that seek to blend into society and subtly oppose evil. As avowed foes of malevolent beings, wereravens are stalked by wicked forces. Knowing this, wereravens rarely reveal their hybrid forms. Nevertheless, folktales tell of eerie, raven-winged figures who appear prior to disasters and share mysterious prophecies. Such stories are true, in a way, as where wereravens tread, evil pursues.</p>
 			<p class="indent">Wereraven employ light weapons to avoid spreading their curse to those who would abuse it.</p>
 			<h4>WERERAVEN LYCANTHROPY</h4>
-			<p>The lycanthropes entry in the <i>Monster Manual</i> has rules for characters afflicted with different forms of lycanthropy. A player character who becomes a werebat gains the following traits:</p>
+			<p>The lycanthropes entry in the <i>Monster Manual</i> has rules for characters afflicted with different forms of lycanthropy. A player character who becomes a wereraven gains the following traits:</p>
 			<p class="indent"><b><i>Dexterity.</i></b> A character cursed with wereraven lycanthropy gains a Dexterity of 15 if their score isn't already higher.</p>
 			<p class="indent"><b><i>Speed (Raven or Hybrid Form Only).</i></b> You have 10 feet walking speed, 50 feet flying speed in raven form; and 30 feet walking speed, 50 feet flying speed in hybrid form.</p>
 			<p class="indent"><b><i>Mimicry.</i></b> You can mimic simple sounds you heard, such as a person whispering, a baby crying, or an animal chattering. A creature that hears the sounds can tell they are imitations with a successful DC 10 Wisdom (Insight) check.</p>
@@ -121,7 +121,7 @@
 			<ul class="unstyled">
 				<li><strong><em>Multiattack (Humanoid or Hybrid Form Only).</em></strong> The wereraven makes two weapon attacks, one of which can be with its hand crossbow.</li>
 				<p></p>
-				<li><strong><em>Beak (Raven or Hybrid Form Only).</em></strong><em> Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one creature. <em>Hit:</em> 1 piercing damage in raven form, or 4 (1d4 + 2) piercing damage in hybrid form. If the target is a humanoid, it must succeed on a DC 10 Constitution saving throw or be cursed with wereraven lycanthropy.</li>
+				<li><strong><em>Beak (Raven or Hybrid Form Only).</em></strong><em> Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. <em>Hit:</em> 1 piercing damage in raven form, or 4 (1d4 + 2) piercing damage in hybrid form. If the target is a humanoid, it must succeed on a DC 10 Constitution saving throw or be cursed with wereraven lycanthropy.</li>
 				<p></p>
 				<li><strong><em>Shortsword (Humanoid or Hybrid Form Only).</em></strong><em> Melee Weapon Attack:</em> +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.</li>
 				<p></p>

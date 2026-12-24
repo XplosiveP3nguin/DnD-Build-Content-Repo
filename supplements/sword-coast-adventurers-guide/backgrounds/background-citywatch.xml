@@ -13,7 +13,7 @@
 		<description>
 			<p>You have served the community where you grew up, standing as its first line of defense against crime. You aren’t a soldier, directing your gaze outward at possible enemies. Instead, your service to your hometown was to help police its populace, protecting the citizenry from lawbreakers and malefactors of every stripe.</p>
 			<p class="indent">You might have been part of the City Watch of Waterdeep, the baton-wielding police force of the City of Splendors, protecting the common folk from thieves and rowdy nobility alike. Or you might have been one of the valiant defenders of Silverymoon, a member of the Silverwatch or even one of the magic-wielding Spellguard.</p>
-			<p class="indent">Perhaps you hail from Neverwinter and have served as one of its Winters hield watchmen, the newly founded branch of guards who vow to keep safe the City of Skilled Hands.</p>
+			<p class="indent">Perhaps you hail from Neverwinter and have served as one of its Wintershield watchmen, the newly founded branch of guards who vow to keep safe the City of Skilled Hands.</p>
 			<p class="indent">Even if you’re not city-born or city-bred, this background can describe your early years as a member of law enforcement. Most settlements of any size have their own constables and police forces, and even smaller communities have sheriffs and bailiffs who stand ready to protect their community.</p>
 			<ul class="unstyled">
 				<li> <strong>Skill Proficiencies:</strong> Athletics, Insight</li>
@@ -24,7 +24,7 @@
 			<div element="ID_SCAG_BACKGROUND_CITY_WATCH_VARIANT_INVESTIGATOR" />
 			<h5>SUGGESTED CHARACTERISTICS</h5>
 			<p>Use the tables for the soldier background in the Player’s Handbook as the basis for your traits and motivations, modifying the entries when appropriate to suit your identity as a member of the city watch.</p>
-			<p class="indent">Your bond is likely associated with your fellow watch members or the watch organization itself and almost certainly concerns your community. Your ideal probably involves the fos tering of peace and safety. An investigator is likely to have an ideal connected to achieving justice by successfully solving crimes.</p>
+			<p class="indent">Your bond is likely associated with your fellow watch members or the watch organization itself and almost certainly concerns your community. Your ideal probably involves the fostering of peace and safety. An investigator is likely to have an ideal connected to achieving justice by successfully solving crimes.</p>
 		</description>
 		<setters>
 			<set name="short">Athletics, Insight, 2 Languages</set>

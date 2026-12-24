@@ -172,7 +172,7 @@
             <p class="indent">You complete another item of your choice when you reach certain levels in this class: 5th, 10th, 15th, and 20th level. The item you choose must be on the list for your current artificer level or a lower level.</p>
             <p class="indent">These magic items are detailed in the <em>Dungeon Master's Guide.</em></p>
             <p><strong>2nd Level: </strong><em>bag of holding, cap of water breathing, driftglobe, goggles of night, sending stones</em></p>
-            <p><strong>5th Level: </strong><em>alchemy jug, helm of comprehending languages, lantern of revealing, ring ofswimming, robe of useful items, rope of climbing, wand of magic detection, wand of secrets</em></p>
+            <p><strong>5th Level: </strong><em>alchemy jug, helm of comprehending languages, lantern of revealing, ring of swimming, robe of useful items, rope of climbing, wand of magic detection, wand of secrets</em></p>
             <p><strong>10th Level: </strong><em>bag of beans, chime of opening, decanter of endless water, eyes of minute seeing, folding boat, Heward's handy haversack</em></p>
             <p><strong>15th Level: </strong><em>boots of striding and springing, bracers of archery, brooch of shielding, broom of flying, hat of disguise, slippers of spider climbing</em></p>
             <p><strong>20th Level: </strong><em>eyes of the eagle, gem of brightness, gloves of missile snaring, gloves of swimming and climbing, ring of jumping, ring of mind shielding, wings of flying</em></p>
@@ -372,7 +372,7 @@
     </element>
     <element name="Alchemist's Satchel" type="Archetype Feature" source="Unearthed Arcana: Artificer" id="ID_WOTC_UA_ARCHETYPE_FEATURE_ALCHEMIST_ALCHEMISTS_SATCHEL">
         <description>
-            <p>At 1st level, you craft an Alchemist's Satchel, abag of reagents that you use to create a variety of concoctions. The bag and its contents are both magical, and this magic allows you to pull out exactly the right materials you need for your Alchemical Formula options, described below. After you use one of those options, the bag reclaims the materials.</p>
+            <p>At 1st level, you craft an Alchemist's Satchel, a bag of reagents that you use to create a variety of concoctions. The bag and its contents are both magical, and this magic allows you to pull out exactly the right materials you need for your Alchemical Formula options, described below. After you use one of those options, the bag reclaims the materials.</p>
             <p class="indent">If you lose this satchel, you can create a new one over the course of three days of work (eight hours each day) by expending 100 gp worth of leather, glass, and other raw materials.</p>
         </description>
         <sheet>

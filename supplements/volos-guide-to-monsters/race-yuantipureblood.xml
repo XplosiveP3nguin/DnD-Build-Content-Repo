@@ -33,6 +33,8 @@
 			<!-- names taken from online generator to have at least a few names in here -->
 			<set name="names" type="custom">Mektla, Zsolshih, Netstlia, Simal, Zsazshi, Zsoamish, Zhaktlishu, Hozsehsass, Zukholli, Yilshashlu, Yala, Totsziss</set>
 			<set name="names-format">{{custom}}</set>
+			<set name="height" modifier="2d10">4'8"</set>
+			<set name="weight" modifier="2d4">110 lb.</set>
 		</setters>
 		<rules>
 			<stat name="charisma" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />

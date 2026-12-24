@@ -33,7 +33,7 @@
 			</table>
 			<h5>WHERE ARE YOU FROM?</h5>
 			<p>The most important decision in creating a far traveler background is determining your homeland. The places discussed here are all sufficiently distant from the North and the Sword Coast to justify the use of this background.</p>
-			<p class="indent"> <strong><em>Evermeet.</em></strong> The fabled elven is lands far to the west are home to elves who have never been to Faerûn. They often find it a harsher place than they expected when they do make the trip. If you are an elf, Evermeet is a logical (though not mandatory) choice for your homeland.</p>
+			<p class="indent"> <strong><em>Evermeet.</em></strong> The fabled elven islands far to the west are home to elves who have never been to Faerûn. They often find it a harsher place than they expected when they do make the trip. If you are an elf, Evermeet is a logical (though not mandatory) choice for your homeland.</p>
 			<p class="indent">Most of those who emigrate from Evermeet are either exiles, forced out for committing some infraction of elven law, or emissaries who come to Faerûn for a purpose that benefits elven culture or society.</p>
 			<p class="indent"> <strong><em>Halruaa.</em></strong> Located on the southern edges of the Shining South, and hemmed in by mountains all around, the magocracy of Halruaa is a bizarre land to most in Faerûn who know about it. Many folk have heard of the strange skyships the Halruaans sail, and a few know of the tales that even the least of their people can work magic.</p>
 			<p class="indent">Halruaans usually make their journeys into Faerûn for personal reasons, since their government has a strict stance against unauthorized involvement with other nations and organizations. You might have been exiled for breaking one of Halruaa's many byzantine laws, or you could be a pilgrim who seeks the shrines of the gods of magic.</p>
@@ -45,7 +45,7 @@
 			<p class="indent">Sossal exists far to the northeast, hard up against the endless ice to the north and bounded on its other sides by hundreds of miles of the Great Glacier and the Great Ice Sea. No one from your nation makes the effort to cross such colossal barriers without a convincing reason. You must fear something truly terrible or seek something incredibly important.</p>
 			<p class="indent"> <strong><em>Zakhara.</em></strong> As the saying goes among those in Faerûn who know of the place, "To get to Zakhara, go south. Then go south some more." Of course, you followed an equally long route when you came north from your place of birth. Though it isn't unusual for Zakharans to visit the southern extremes of Faerûn for trading purposes, few of them stray as far from home as you have.</p>
 			<p class="indent">You might be traveling to discover what wonders are to be found outside the deserts and sword-like mountains of your homeland, or perhaps you are on a pilgrimage to understand the gods that others worship, so that you might better appreciate your own deities.</p>
-			<p class="indent"> <strong><em>The Underdark.</em></strong> Though your home is physically closer to the Sword Coast than the other locations discussed here, it is far more unnatural. You hail from one of the settlements in the Underdark, each of which has its own strange customs and laws. If you are a native of one of the great subterranean cities or settlements, you are probably a member of the race that occupies the placebut place but you might also have grown up there after being captured and brought below when you were a child.</p>
+			<p class="indent"> <strong><em>The Underdark.</em></strong> Though your home is physically closer to the Sword Coast than the other locations discussed here, it is far more unnatural. You hail from one of the settlements in the Underdark, each of which has its own strange customs and laws. If you are a native of one of the great subterranean cities or settlements, you are probably a member of the race that occupies the place—but you might also have grown up there after being captured and brought below when you were a child.</p>
 			<p class="indent">If you are a true Underdark native, you might have come to the surface as an emissary of your people, or perhaps to escape accusations of criminal behavior (whether warranted or not). If you aren't a native, your reason for leaving "home" probably has something to do with getting away from a bad situation.</p>
 			<div element="ID_SCAG_BACKGROUND_FEATURE_FAR_TRAVELER_ALLEYESONYOU" />
 		</description>
@@ -55,7 +55,7 @@
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_INSIGHT" />
 			<grant type="Proficiency" id="ID_PROFICIENCY_SKILL_PERCEPTION" />
-			<select type="Proficiency" name="Mustical Instrument or Gaming Set (Far Traveler)" supports="Musical Instrument||Gaming Set" />
+			<select type="Proficiency" name="Musical Instrument or Gaming Set (Far Traveler)" supports="Musical Instrument||Gaming Set" />
 			<select type="Language" name="Language (Far Traveler)" supports="Standard||Exotic" />
 			<grant type="Background Feature" id="ID_SCAG_BACKGROUND_FEATURE_FAR_TRAVELER_ALLEYESONYOU" requirements="!ID_INTERNAL_GRANT_OPTIONAL_BACKGROUND_FEATURE" />
 			<select type="Background Feature" name="Variant Feature" supports="Optional Background Feature" optional="true" />
@@ -115,7 +115,7 @@
 	<element name="Evermeet" type="Background Feature" source="Sword Coast Adventurer’s Guide" id="ID_SCAG_BACKGROUND_FEATURE_FAR_TRAVELER_HOMELAND_EVERMEET">
 		<supports>Far Traveler Homeland</supports>
 		<description>
-			<p>The fabled elven is lands far to the west are home to elves who have never been to Faerûn. They often find it a harsher place than they expected when they do make the trip. If you are an elf, Evermeet is a logical (though not mandatory) choice for your homeland.</p>
+			<p>The fabled elven islands far to the west are home to elves who have never been to Faerûn. They often find it a harsher place than they expected when they do make the trip. If you are an elf, Evermeet is a logical (though not mandatory) choice for your homeland.</p>
 			<p class="indent">Most of those who emigrate from Evermeet are either exiles, forced out for committing some infraction of elven law, or emissaries who come to Faerûn for a purpose that benefits elven culture or society.</p>
 		</description>
 	</element>
@@ -157,7 +157,7 @@
 	<element name="The Underdark" type="Background Feature" source="Sword Coast Adventurer’s Guide" id="ID_SCAG_BACKGROUND_FEATURE_FAR_TRAVELER_HOMELAND_THE_UNDERDARK">
 		<supports>Far Traveler Homeland</supports>
 		<description>
-			<p>Though your home is physically closer to the Sword Coast than the other locations discussed here, it is far more unnatural. You hail from one of the settlements in the Underdark, each of which has its own strange customs and laws. If you are a native of one of the great subterranean cities or settlements, you are probably a member of the race that occupies the placebut place but you might also have grown up there after being captured and brought below when you were a child.</p>
+			<p>Though your home is physically closer to the Sword Coast than the other locations discussed here, it is far more unnatural. You hail from one of the settlements in the Underdark, each of which has its own strange customs and laws. If you are a native of one of the great subterranean cities or settlements, you are probably a member of the race that occupies the place—but you might also have grown up there after being captured and brought below when you were a child.</p>
 			<p class="indent">If you are a true Underdark native, you might have come to the surface as an emissary of your people, or perhaps to escape accusations of criminal behavior (whether warranted or not). If you aren't a native, your reason for leaving "home" probably has something to do with getting away from a bad situation.</p>
 		</description>
 	</element>

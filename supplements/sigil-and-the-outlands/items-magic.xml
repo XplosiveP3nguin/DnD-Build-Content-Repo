@@ -19,8 +19,9 @@
 			<set name="category">Wondrous Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
 			<set name="cost" currency="gp">0</set>
-			<set name="weight" lb="0">0 lb.</set>
+			<set name="weight" lb="5">5 lb.</set>
 		</setters>
 	</element>
 

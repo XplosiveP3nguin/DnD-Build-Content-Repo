@@ -55,7 +55,7 @@
 				<item id="1">Order. The will of the crown is absolute. (Law)</item>
 				<item id="2">True Loyalty. The Cerberus Assembly is greater than any power, even the crown. (Law)</item>
 				<item id="3">Death. The penalty for disloyalty is death. (Evil)</item>
-				<item id="4">Determination. I cannot fall. Not ever. (Neutral)</item>
+				<item id="4">Determination. I cannot fail. Not ever. (Neutral)</item>
 				<item id="5">Fear. People should not respect power. They should fear it. (Evil)</item>
 				<item id="6">Escape. The Volstrucker are pure evil! I can’t atone for what I’ve done for them, but I can escape with my life. (Any)</item>
 			</select>
@@ -76,7 +76,7 @@
 	<element name="Feature: Shadow Network" type="Background Feature" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_BACKGROUND_FEATURE_SHADOW_NETWORK">
 		<supports>Background Feature</supports>
 		<description>
-			<p>You have access to the Volstrucker shadow network, which allows you to communicate with other members of the order over long distances. If you write a letter in a special arcane ink, address it to a member of the Volstrucker, and cast it into a fire, the letter with burn to cinders and materialize whole again on the person of the agent you addressed it to.</p>
+			<p>You have access to the Volstrucker shadow network, which allows you to communicate with other members of the order over long distances. If you write a letter in a special arcane ink, address it to a member of the Volstrucker, and cast it into a fire, the letter will burn to cinders and materialize whole again on the person of the agent you addressed it to.</p>
 			<p class="indent">The ink used to send a letter across the shadow network is the same as that used by a wizard to scribe spells in a spellbook. Writing a letter in this ink costs 10 gp per page.</p>
 		</description>
 		<sheet alt="Shadow Network" />

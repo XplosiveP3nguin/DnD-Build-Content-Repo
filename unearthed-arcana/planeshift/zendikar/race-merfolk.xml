@@ -68,7 +68,7 @@
 			<p>Merfolk who followed Emeria’s creed seek wisdom and truth in the Wind Realm, exploring the mystical forces—rather than natural causes—behind historical events. They are evasive and intentionally enigmatic in their interactions with others, and are often described as manipulative and deceptive.</p>
 			<p class="indent"><b><i>Ability Score Increase. </i></b>Your Wisdom score increases by 2.</p>
 			<p class="indent"><b><i>Wind Creed Manipulation. </i></b>You have proficiency in the Deception and Persuasion skills.</p>
-			<p class="indent"><b><i>Cantrip.</i></b>You know one cantrip of your choice from the druid spell list. Wisdom is your spellcasting ability for it.</p>
+			<p class="indent"><b><i>Cantrip.</i></b> You know one cantrip of your choice from the druid spell list. Wisdom is your spellcasting ability for it.</p>
 		</description>
 		<sheet display="false"/>
 		<rules>
@@ -108,7 +108,7 @@
 		<supports>Merfolk Creed</supports>
 		<description>
 			<p>Ula-creed merfolk emphasize intellectual pursuits, stressing hard evidence and reason over passion. They are analytical scholars, chroniclers, explorers, and navigators who pride themselves on being blunt and straightforward.</p>
-			<p class="indent"><b><i>Ability Score Increase.</i></b>Your Intelligence increases by 2.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Intelligence increases by 2.</p>
 			<p class="indent"><b><i>Water Creed Navigation.</i></b>You have proficiency with navigator’s tools and in the Survival skill.</p>
 			<p class="indent"><b><i>Cantrip.</i></b>You know one cantrip of your choice from the wizard spell list. Intelligence is your spellcasting ability for it.</p>
 		</description>
@@ -151,7 +151,7 @@
 		<supports>Merfolk Creed</supports>
 		<description>
 			<p>No merfolk will openly admit to following the creed of the trickster, but those who do view Cosi as an ally who can grant them control over the chaotic forces of the world.</p>
-			<p class="indent"><b><i>Ability Score Increase.</i></b>Your Charisma score increases by an additional 1 (for a total of 2), and your Intelligence score increases by 1.</p>
+			<p class="indent"><b><i>Ability Score Increase.</i></b> Your Charisma score increases by an additional 1 (for a total of 2), and your Intelligence score increases by 1.</p>
 			<p class="indent"><b><i>Creed of the Trickster.</i></b>You have proficiency in the Sleight of Hand and Stealth skills.</p>
 			<p class="indent"><b><i>Cantrip.</i></b>You know one cantrip of your choice from the bard spell list. Charisma is your spellcasting ability for it.</p>
 		</description>

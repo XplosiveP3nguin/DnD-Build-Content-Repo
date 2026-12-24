@@ -72,7 +72,7 @@
 			<p>Beginning at 14th level, the divine power that fuels your rage allows you to shrug off fatal blows. While you’re raging, having 0 hit points doesn’t knock you unconscious. You still must make death saving throws, and you suffer the normal effects of taking damage while at 0 hit points. However, if you would die due to failing death saving throws, you don't die until your rage ends, and you die then only if you still have 0 hit points.</p>
 		</description>
 		<sheet>
-			<description>While raging, if you drop to 0HP, you don't fall unconscious. You do make death saves, and taking damage counts as a failed save, as normal. If you would die from failing saves, you instead die only if your rage ends and you have't gone above 0HP.</description>
+			<description>While raging, if you drop to 0HP, you don't fall unconscious. You do make death saves, and taking damage counts as a failed save, as normal. If you would die from failing saves, you instead die only if your rage ends and you haven't gone above 0HP.</description>
 		</sheet>
 	</element>
 

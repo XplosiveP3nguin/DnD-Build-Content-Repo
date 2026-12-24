@@ -32,7 +32,7 @@
 			<h5>BUILDING A RUINED CHARACTER</h5>
 			<p>Ruined characters were on top of the world before misfortune struck. Many were wealthy. Others come from modest backgrounds, but they were surrounded by friends, family, and loved ones. They might have been famous, or simply never encountered serious hardship before. Some were born to privilege or rose to prominence through trickery or a false reputation. Now a Deck of Many Things—or another calamity—has knocked them down like a house of cards.</p>
 			<p class="indent">If your character's life was ruined by a Deck of Many Things, consider which card was responsible. Perhaps your character was imprisoned for years by the Donjon or Void card, and now everyone they knew has died. Maybe your character drew the Rogue card, and the person closest to them—a spouse, child, or parent—turned against them. A devil unleashed by the Flames card might have destroyed their life. The Ruin or Talons card might have stolen the character's material goods or saddled them with vast debt.</p>
-			<h5>REWARDED TRINKETS</h5>
+			<h5>RUINED TRINKETS</h5>
 			<p>When you make your character, you can roll once on the Ruined Trinkets table instead of on the Trinkets table in the Player's Handbook.</p>
 			<table>
 				<thead>
@@ -72,11 +72,11 @@
 		<description>
 			<p>You have weathered ruinous misfortune, and you possess hidden reserves others don't expect. You gain the Alert, Skilled, or Tough feat (your choice). Your choice of feat reflects how you've dealt with the terrible loss that changed your life forever. If you've kept your senses sharp for every opportunity and climbed your way out of misery by seizing the tiniest scrap of hope, choose Alert. If you've redoubled your efforts to reclaim what was once yours, choose Skilled. If you've stoically persevered through your misfortune, select Tough.</p>
 		</description>
-		<sheet alt="Fortune's Favor">
+		<sheet alt="Still Standing">
 			<description>You have weathered ruinous misfortune, and you possess hidden reserves others don't expect. You gain the Alert, Skilled, or Tough feat (your choice).</description>
 		</sheet>
 		<rules>
-			<select type="Feat" name="Background Feat (Fortune's Favor)" supports="ID_PHB_FEAT_ALERT|ID_PHB_FEAT_SKILLED|ID_PHB_FEAT_TOUGH" />
+			<select type="Feat" name="Background Feat (Still Standing)" supports="ID_PHB_FEAT_ALERT|ID_PHB_FEAT_SKILLED|ID_PHB_FEAT_TOUGH" />
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_BACKGROUND_WITH_A_FEAT" />
 		</rules>
 	</element>

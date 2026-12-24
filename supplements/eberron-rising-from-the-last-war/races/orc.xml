@@ -49,7 +49,7 @@
 			<p class="indent"><strong><em>Aggressive.</em></strong> As a bonus action, you can move up to your speed toward an enemy of your choice that you can see or hear. You must end this move closer to the enemy than you started.</p>
 			<p class="indent"><strong><em>Powerful Build.</em></strong> You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.</p>
 			<p class="indent"><strong><em>Primal Intuition.</em></strong> You have proficiency in two of the following skills of your choice: Animal Handling, Insight, Intimidation, Medicine, Nature, Perception, and Survival.</p>
-			<p class="indent"><strong><em>Languages.</em></strong> You can speak, read, and write Common and Ore.</p>
+			<p class="indent"><strong><em>Languages.</em></strong> You can speak, read, and write Common and Orc.</p>
 		</description>
 		<setters>
 			<!-- todo: orc names -->

@@ -11,10 +11,10 @@
 
 	<element name="Autognome" type="Race" source="Astral Adventurer's Guide" id="ID_WOTC_AAG_RACE_AUTOGNOME">
 		<description>
-			<p>Autognomes are mechanical beings built by rock gnomes in their image, usually with a particular purpose in mind. For example, a gnome might build an autognome to be a steadfast colleague or a loyal companion. Sometimes, because of a malfunction or a unique circumstance, an autognome becomes separated from its creator and strikes out on its own.</p>
+			<p>Autognomes are mechanical beings built by rock gnomes. Sometimes, because of a malfunction or a unique circumstance, an autognome becomes separated from its creator and strikes out on its own.</p>
 			<p class="indent">An autognome bears a resemblance to its creator, and most autognomes are programmed to speak and understand Gnomish. The internal components used in an autognome’s manufacture can vary wildly; one autognome might have an actual beating heart in its chest cavity, while another might be powered by stardust or intricate clockwork gears.</p>
-			<p class="indent">Roll on the Autognome History table or choose an entry to determine what event set your autognome on the path to adventure. If nothing on the table appeals to you, work with your DM to create an origin story for your autognome.</p>
-			<p class="indent">Like gnomes, autognomes can live for centuries, up to 500 years.</p>
+			<p class="indent">Roll on the Autognome History table or choose an entry that you like to identify what event set you on the path to adventure. If nothing on the table appeals to you, work with your DM to create an origin story for your autognome.</p>
+			<p class="indent">Like gnomes, autognomes can live for centuries, typically up to 500 years.</p>
 			<h5>Autognome History</h5>
 			<table>
 				<thead>
@@ -33,11 +33,11 @@
 			<p class="indent"><strong><em>Size.</em></strong> You are Small.</p>
 			<p class="indent"><strong><em>Speed.</em></strong> Your walking speed is 30 feet.</p>
 			<p class="indent"><strong><em>Armored Casing.</em></strong> You are encased in thin metal or some other durable material. While you aren’t wearing armor, your base Armor Class is 13 + your Dexterity modifier.</p>
-			<p class="indent"><strong><em>Built for Success.</em></strong> You can add a d4 to one attack roll, ability check, or saving throw you make, and you can do so after seeing the d20 but before the effects of the roll are resolved. You can use this trait a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
-			<p class="indent"><strong><em>Healing Machine.</em></strong> If the <i>mending spell</i> is cast on you, you can expend a Hit Die, roll it, and regain a number of hit points equal to the roll plus your Constitution modifier (minimum of 1 hit point).</p>
-			<p class="indent">In addition, your creator designed you to benefit from common spells that preserve life but that normally don’t affect Constructs: <i>cure wounds, healing word,</i> and <i>spare the dying.</i></p>
+			<p class="indent"><strong><em>Built for Success.</em></strong> You can add a d4 to one attack roll, ability check, or saving throw you make, and you can do so after seeing the d20 roll but before the effects of the roll are resolved. You can use this trait a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
+			<p class="indent"><strong><em>Healing Machine.</em></strong> If the <i>mending spell</i> is cast on you, you can spend a Hit Die, roll it, and regain a number of hit points equal to the roll plus your Constitution modifier (minimum of 1 hit point).</p>
+			<p class="indent">In addition, your creator designed you to benefit from common spells that preserve life but that normally don’t affect Constructs: <i>cure wounds, healing word, mass cure wounds, mass healing word,</i> and <i>spare the dying.</i></p>
 			<p class="indent"><strong><em>Mechanical Nature.</em></strong> You have resistance to poison damage and immunity to disease, and you have advantage on saving throws against being paralyzed or poisoned. You don’t need to eat, drink, or breathe.</p>
-			<p class="indent"><strong><em>Sentry’s Rest.</em></strong> When you take a long rest, you spend at least 6 hours in an inactive, motionless state, instead of sleeping. In this state, you appear inert, but you aren’t unconscious.</p>
+			<p class="indent"><strong><em>Sentry’s Rest.</em></strong> When you take a long rest, you spend at least 6 hours in an inactive, motionless state, instead of sleeping. In this state, you appear inert, but you remain conscious.</p>
 			<p class="indent"><strong><em>Specialized Design.</em></strong> You gain two tool proficiencies of your choice, selected from the <i>Player’s Handbook</i>.</p>
 		</description>
 		<sheet display="false" />
@@ -74,21 +74,21 @@
 
 	<element name="Built for Success" type="Racial Trait" source="Astral Adventurer's Guide" id="ID_WOTC_AAG_RACIAL_TRAIT_AUTOGNOME_BUILT_FOR_SUCCESS">
 		<description>
-			<p>You can add a d4 to one attack roll, ability check, or saving throw you make, and you can do so after seeing the d20 but before the effects of the roll are resolved. You can use this trait a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
+			<p>You can add a d4 to one attack roll, ability check, or saving throw you make, and you can do so after seeing the d20 roll but before the effects of the roll are resolved. You can use this trait a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
 		</description>
 		<sheet usage="{{proficiency}}/Long Rest">
-			<description>You can add a d4 to one attack roll, ability check, or saving throw you make, and you can do so after seeing the d20 but before the effects of the roll are resolved.</description>
+			<description>You can add a d4 to one attack roll, ability check, or saving throw you make, and you can do so after seeing the d20 roll but before the effects of the roll are resolved.</description>
 		</sheet>
 	</element>
 
 	<element name="Healing Machine" type="Racial Trait" source="Astral Adventurer's Guide" id="ID_WOTC_AAG_RACIAL_TRAIT_AUTOGNOME_HEALING_MACHINE">
 		<description>
-			<p>If the <i>mending</i> spell is cast on you, you can expend a Hit Die, roll it, and regain a number of hit points equal to the roll plus your Constitution modifier (minimum of 1 hit point).</p>
-			<p class="indent">In addition, your creator designed you to benefit from common spells that preserve life but that normally don’t affect Constructs: <i>cure wounds, healing word,</i> and <i>spare the dying.</i></p>
+			<p>If the <i>mending</i> spell is cast on you, you can spend a Hit Die, roll it, and regain a number of hit points equal to the roll plus your Constitution modifier (minimum of 1 hit point).</p>
+			<p class="indent">In addition, your creator designed you to benefit from common spells that preserve life but that normally don’t affect Constructs: <i>cure wounds, healing word, mass cure wounds, mass healing word,</i> and <i>spare the dying.</i></p>
 		</description>
 		<sheet>
-			<description>If the mending spell is cast on you, you can expend a Hit Die, roll it, and regain a number of hit points equal to the roll plus {{constitution:modifier}} (minimum of 1 hit point). &#13;
-			In addition, you're able to gain benefit from cure wounds, healing word, and spare the dying spells.</description>
+			<description>If the mending spell is cast on you, you can spend a Hit Die, roll it, and regain a number of hit points equal to the roll plus {{constitution:modifier}} (minimum of 1 hit point). &#13;
+			In addition, you're able to gain benefit from cure wounds, healing word, mass cure wounds, mass healing word, and spare the dying spells.</description>
 		</sheet>
 	</element>
 
@@ -106,10 +106,10 @@
 
 	<element name="Sentry’s Rest" type="Racial Trait" source="Astral Adventurer's Guide" id="ID_WOTC_AAG_RACIAL_TRAIT_AUTOGNOME_SENTRYS_REST">
 		<description>
-			<p>When you take a long rest, you spend at least 6 hours in an inactive, motionless state, instead of sleeping. In this state, you appear inert, but you aren’t unconscious.</p>
+			<p>When you take a long rest, you spend at least 6 hours in an inactive, motionless state, instead of sleeping. In this state, you appear inert, but you remain conscious.</p>
 		</description>
 		<sheet>
-			<description>When you take a long rest, you spend at least 6 hours in an inactive, motionless state, instead of sleeping. In this state, you appear inert, but you aren’t unconscious.</description>
+			<description>When you take a long rest, you spend at least 6 hours in an inactive, motionless state, instead of sleeping. In this state, you appear inert, but you remain conscious.</description>
 		</sheet>
 	</element>
 

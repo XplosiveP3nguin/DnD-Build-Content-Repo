@@ -40,7 +40,7 @@
 					<tr><td>Ranger Level</td><td>Spells</td></tr>
 				</thead>
 				<tr><td>3rd</td><td><em>disguise self</em></td></tr>
-				<tr><td>5rd</td><td><em>rope trick</em></td></tr>
+				<tr><td>5th</td><td><em>rope trick</em></td></tr>
 				<tr><td>9th</td><td><em>fear</em></td></tr>
 				<tr><td>13th</td><td><em>greater invisibility</em></td></tr>
 				<tr><td>17th</td><td><em>seeming</em></td></tr>
@@ -59,7 +59,7 @@
 	<element name="Dread Ambusher" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_RANGER_GLOOM_DREAD_AMBUSHER">
 		<description>
 			<p>At 3rd level, you master the art of the ambush. You can give yourself a bonus to your initiative rolls equal to your Wisdom modifier.</p>
-			<p class="indent">At the start of your first turn of each combat, your walking speed increases by 10 feet, which lasts until the end of that turn. If you take the Attack action on that turn, you can make one additional weapon attack as part of that action. If that attack hits, the target takes an extra 1d8 damage of the weapons damage type.</p>
+			<p class="indent">At the start of your first turn of each combat, your walking speed increases by 10 feet, which lasts until the end of that turn. If you take the Attack action on that turn, you can make one additional weapon attack as part of that action. If that attack hits, the target takes an extra 1d8 damage of the weapon’s damage type.</p>
 		</description>
 		<sheet>
 			<description>At the start of your first turn, your walking speed increases by 10ft until the end of that turn. If you attack that turn, make one additional weapon attack. If it hits, the target takes an extra 1d8 damage.</description>

@@ -77,7 +77,7 @@
 		<setters>
 			<set name="exotic">true</set>
 			<set name="speakers">Ancient Istarians</set>
-			<set name="script">Istarians</set>
+			<set name="script">Istarian</set>
 		</setters>
 	</element>
 

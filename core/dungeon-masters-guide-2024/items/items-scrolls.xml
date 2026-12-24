@@ -25,7 +25,7 @@
 
 	<element name="Scroll of Protection (Beasts)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SCROLL_OF_PROTECTION_BEASTS">
 		<description>
-			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Beasts can't enter or affect anything in the area. However, if you move in such a way that an Beast would be inside the area, the effect ends.</p>
+			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Beasts can't enter or affect anything in the area. However, if you move in such a way that a Beast would be inside the area, the effect ends.</p>
 			<p class="indent">As a Magic action, a creature within 5 feet of the Emanation can attempt to overcome it, which forces the creature to make a DC 15 Charisma saving throw. On a successful save, the creature ceases to be affected by the Emanation.</p>
 		</description>
 		<setters>
@@ -40,7 +40,7 @@
 
 	<element name="Scroll of Protection (Celestials)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SCROLL_OF_PROTECTION_CELESTIALS">
 		<description>
-			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Celestials can't enter or affect anything in the area. However, if you move in such a way that an Celestial would be inside the area, the effect ends.</p>
+			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Celestials can't enter or affect anything in the area. However, if you move in such a way that a Celestial would be inside the area, the effect ends.</p>
 			<p class="indent">As a Magic action, a creature within 5 feet of the Emanation can attempt to overcome it, which forces the creature to make a DC 15 Charisma saving throw. On a successful save, the creature ceases to be affected by the Emanation.</p>
 		</description>
 		<setters>
@@ -55,7 +55,7 @@
 
 	<element name="Scroll of Protection (Constructs)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SCROLL_OF_PROTECTION_CONSTRUCTS">
 		<description>
-			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Constructs can't enter or affect anything in the area. However, if you move in such a way that an Construct would be inside the area, the effect ends.</p>
+			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Constructs can't enter or affect anything in the area. However, if you move in such a way that a Construct would be inside the area, the effect ends.</p>
 			<p class="indent">As a Magic action, a creature within 5 feet of the Emanation can attempt to overcome it, which forces the creature to make a DC 15 Charisma saving throw. On a successful save, the creature ceases to be affected by the Emanation.</p>
 		</description>
 		<setters>
@@ -70,7 +70,7 @@
 
 	<element name="Scroll of Protection (Dragons)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SCROLL_OF_PROTECTION_DRAGONS">
 		<description>
-			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Dragons can't enter or affect anything in the area. However, if you move in such a way that an Dragon would be inside the area, the effect ends.</p>
+			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Dragons can't enter or affect anything in the area. However, if you move in such a way that a Dragon would be inside the area, the effect ends.</p>
 			<p class="indent">As a Magic action, a creature within 5 feet of the Emanation can attempt to overcome it, which forces the creature to make a DC 15 Charisma saving throw. On a successful save, the creature ceases to be affected by the Emanation.</p>
 		</description>
 		<setters>
@@ -100,7 +100,7 @@
 
 	<element name="Scroll of Protection (Fey)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SCROLL_OF_PROTECTION_FEY">
 		<description>
-			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Fey can't enter or affect anything in the area. However, if you move in such a way that an Fey would be inside the area, the effect ends.</p>
+			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Fey can't enter or affect anything in the area. However, if you move in such a way that a Fey would be inside the area, the effect ends.</p>
 			<p class="indent">As a Magic action, a creature within 5 feet of the Emanation can attempt to overcome it, which forces the creature to make a DC 15 Charisma saving throw. On a successful save, the creature ceases to be affected by the Emanation.</p>
 		</description>
 		<setters>
@@ -115,7 +115,7 @@
 
 	<element name="Scroll of Protection (Fiends)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SCROLL_OF_PROTECTION_FIENDS">
 		<description>
-			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Fiends can't enter or affect anything in the area. However, if you move in such a way that an Fiend would be inside the area, the effect ends.</p>
+			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Fiends can't enter or affect anything in the area. However, if you move in such a way that a Fiend would be inside the area, the effect ends.</p>
 			<p class="indent">As a Magic action, a creature within 5 feet of the Emanation can attempt to overcome it, which forces the creature to make a DC 15 Charisma saving throw. On a successful save, the creature ceases to be affected by the Emanation.</p>
 		</description>
 		<setters>
@@ -130,7 +130,7 @@
 
 	<element name="Scroll of Protection (Giants)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SCROLL_OF_PROTECTION_GIANTS">
 		<description>
-			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Giants can't enter or affect anything in the area. However, if you move in such a way that an Giant would be inside the area, the effect ends.</p>
+			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Giants can't enter or affect anything in the area. However, if you move in such a way that a Giant would be inside the area, the effect ends.</p>
 			<p class="indent">As a Magic action, a creature within 5 feet of the Emanation can attempt to overcome it, which forces the creature to make a DC 15 Charisma saving throw. On a successful save, the creature ceases to be affected by the Emanation.</p>
 		</description>
 		<setters>
@@ -190,7 +190,7 @@
 
 	<element name="Scroll of Protection (Plants)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SCROLL_OF_PROTECTION_PLANTS">
 		<description>
-			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Plants can't enter or affect anything in the area. However, if you move in such a way that an Plant would be inside the area, the effect ends.</p>
+			<p>Using a Magic action to read the scroll creates a 5-foot Emanation originating from you. For 5 minutes, Plants can't enter or affect anything in the area. However, if you move in such a way that a Plant would be inside the area, the effect ends.</p>
 			<p class="indent">As a Magic action, a creature within 5 feet of the Emanation can attempt to overcome it, which forces the creature to make a DC 15 Charisma saving throw. On a successful save, the creature ceases to be affected by the Emanation.</p>
 		</description>
 		<setters>
@@ -349,7 +349,7 @@
 			<p>A <i>Spell Scroll</i> bears the words of a single spell, written in a mystical cipher. If the spell is on your spell list, you can read the scroll and cast its spell without Material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell's normal casting time. Once the spell is cast, the scroll crumbles to dust. If the casting is interrupted, the scroll isn't lost.</p>
 			<p class="indent">If the spell is on your spell list but of a higher level than you can normally cast, you make a DC 10 ability check using your spellcasting ability to determine whether you cast the spell. On a failed check, the spell disappears from the scroll with no other effect.</p>
 			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5.</p>
-			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a cantrip is copied in this way, the copier must succeed on a DC 10 Intelligence (Arcana). On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
+			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a cantrip is copied in this way, the copier must succeed on a DC 10 Intelligence (Arcana) check. On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
 		</description>
 		<setters>
 			<set name="category">Scrolls</set>
@@ -365,7 +365,7 @@
 			<p>A <i>Spell Scroll</i> bears the words of a single spell, written in a mystical cipher. If the spell is on your spell list, you can read the scroll and cast its spell without Material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell's normal casting time. Once the spell is cast, the scroll crumbles to dust. If the casting is interrupted, the scroll isn't lost.</p>
 			<p class="indent">If the spell is on your spell list but of a higher level than you can normally cast, you make a DC 11 ability check using your spellcasting ability to determine whether you cast the spell. On a failed check, the spell disappears from the scroll with no other effect.</p>
 			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5.</p>
-			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 1 spell is copied in this way, the copier must succeed on a DC 11 Intelligence (Arcana). On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
+			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 1 spell is copied in this way, the copier must succeed on a DC 11 Intelligence (Arcana) check. On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
 		</description>
 		<setters>
 			<set name="category">Scrolls</set>
@@ -381,7 +381,7 @@
 			<p>A <i>Spell Scroll</i> bears the words of a single spell, written in a mystical cipher. If the spell is on your spell list, you can read the scroll and cast its spell without Material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell's normal casting time. Once the spell is cast, the scroll crumbles to dust. If the casting is interrupted, the scroll isn't lost.</p>
 			<p class="indent">If the spell is on your spell list but of a higher level than you can normally cast, you make a DC 12 ability check using your spellcasting ability to determine whether you cast the spell. On a failed check, the spell disappears from the scroll with no other effect.</p>
 			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5.</p>
-			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 2 spell is copied in this way, the copier must succeed on a DC 12 Intelligence (Arcana). On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
+			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 2 spell is copied in this way, the copier must succeed on a DC 12 Intelligence (Arcana) check. On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
 		</description>
 		<setters>
 			<set name="category">Scrolls</set>
@@ -397,7 +397,7 @@
 			<p>A <i>Spell Scroll</i> bears the words of a single spell, written in a mystical cipher. If the spell is on your spell list, you can read the scroll and cast its spell without Material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell's normal casting time. Once the spell is cast, the scroll crumbles to dust. If the casting is interrupted, the scroll isn't lost.</p>
 			<p class="indent">If the spell is on your spell list but of a higher level than you can normally cast, you make a DC 13 ability check using your spellcasting ability to determine whether you cast the spell. On a failed check, the spell disappears from the scroll with no other effect.</p>
 			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 15, and the attack bonus is +7.</p>
-			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 3 spell is copied in this way, the copier must succeed on a DC 13 Intelligence (Arcana). On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
+			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 3 spell is copied in this way, the copier must succeed on a DC 13 Intelligence (Arcana) check. On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
 		</description>
 		<setters>
 			<set name="category">Scrolls</set>
@@ -413,7 +413,7 @@
 			<p>A <i>Spell Scroll</i> bears the words of a single spell, written in a mystical cipher. If the spell is on your spell list, you can read the scroll and cast its spell without Material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell's normal casting time. Once the spell is cast, the scroll crumbles to dust. If the casting is interrupted, the scroll isn't lost.</p>
 			<p class="indent">If the spell is on your spell list but of a higher level than you can normally cast, you make a DC 14 ability check using your spellcasting ability to determine whether you cast the spell. On a failed check, the spell disappears from the scroll with no other effect.</p>
 			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 15, and the attack bonus is +7.</p>
-			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 4 spell is copied in this way, the copier must succeed on a DC 14 Intelligence (Arcana). On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
+			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 4 spell is copied in this way, the copier must succeed on a DC 14 Intelligence (Arcana) check. On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
 		</description>
 		<setters>
 			<set name="category">Scrolls</set>
@@ -429,7 +429,7 @@
 			<p>A <i>Spell Scroll</i> bears the words of a single spell, written in a mystical cipher. If the spell is on your spell list, you can read the scroll and cast its spell without Material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell's normal casting time. Once the spell is cast, the scroll crumbles to dust. If the casting is interrupted, the scroll isn't lost.</p>
 			<p class="indent">If the spell is on your spell list but of a higher level than you can normally cast, you make a DC 15 ability check using your spellcasting ability to determine whether you cast the spell. On a failed check, the spell disappears from the scroll with no other effect.</p>
 			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 17, and the attack bonus is +9.</p>
-			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 5 spell is copied in this way, the copier must succeed on a DC 15 Intelligence (Arcana). On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
+			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 5 spell is copied in this way, the copier must succeed on a DC 15 Intelligence (Arcana) check. On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
 		</description>
 		<setters>
 			<set name="category">Scrolls</set>
@@ -445,7 +445,7 @@
 			<p>A <i>Spell Scroll</i> bears the words of a single spell, written in a mystical cipher. If the spell is on your spell list, you can read the scroll and cast its spell without Material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell's normal casting time. Once the spell is cast, the scroll crumbles to dust. If the casting is interrupted, the scroll isn't lost.</p>
 			<p class="indent">If the spell is on your spell list but of a higher level than you can normally cast, you make a DC 16 ability check using your spellcasting ability to determine whether you cast the spell. On a failed check, the spell disappears from the scroll with no other effect.</p>
 			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 17, and the attack bonus is +9.</p>
-			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 6 spell is copied in this way, the copier must succeed on a DC 16 Intelligence (Arcana). On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
+			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 6 spell is copied in this way, the copier must succeed on a DC 16 Intelligence (Arcana) check. On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
 		</description>
 		<setters>
 			<set name="category">Scrolls</set>
@@ -461,7 +461,7 @@
 			<p>A <i>Spell Scroll</i> bears the words of a single spell, written in a mystical cipher. If the spell is on your spell list, you can read the scroll and cast its spell without Material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell's normal casting time. Once the spell is cast, the scroll crumbles to dust. If the casting is interrupted, the scroll isn't lost.</p>
 			<p class="indent">If the spell is on your spell list but of a higher level than you can normally cast, you make a DC 17 ability check using your spellcasting ability to determine whether you cast the spell. On a failed check, the spell disappears from the scroll with no other effect.</p>
 			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 18, and the attack bonus is +10.</p>
-			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 7 spell is copied in this way, the copier must succeed on a DC 17 Intelligence (Arcana). On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
+			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 7 spell is copied in this way, the copier must succeed on a DC 17 Intelligence (Arcana) check. On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
 		</description>
 		<setters>
 			<set name="category">Scrolls</set>
@@ -477,7 +477,7 @@
 			<p>A <i>Spell Scroll</i> bears the words of a single spell, written in a mystical cipher. If the spell is on your spell list, you can read the scroll and cast its spell without Material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell's normal casting time. Once the spell is cast, the scroll crumbles to dust. If the casting is interrupted, the scroll isn't lost.</p>
 			<p class="indent">If the spell is on your spell list but of a higher level than you can normally cast, you make a DC 18 ability check using your spellcasting ability to determine whether you cast the spell. On a failed check, the spell disappears from the scroll with no other effect.</p>
 			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 18, and the attack bonus is +10.</p>
-			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 8 spell is copied in this way, the copier must succeed on a DC 18 Intelligence (Arcana). On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
+			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 8 spell is copied in this way, the copier must succeed on a DC 18 Intelligence (Arcana) check. On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
 		</description>
 		<setters>
 			<set name="category">Scrolls</set>
@@ -493,7 +493,7 @@
 			<p>A <i>Spell Scroll</i> bears the words of a single spell, written in a mystical cipher. If the spell is on your spell list, you can read the scroll and cast its spell without Material components. Otherwise, the scroll is unintelligible. Casting the spell by reading the scroll requires the spell's normal casting time. Once the spell is cast, the scroll crumbles to dust. If the casting is interrupted, the scroll isn't lost.</p>
 			<p class="indent">If the spell is on your spell list but of a higher level than you can normally cast, you make a DC 19 ability check using your spellcasting ability to determine whether you cast the spell. On a failed check, the spell disappears from the scroll with no other effect.</p>
 			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 19, and the attack bonus is +11.</p>
-			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 9 spell is copied in this way, the copier must succeed on a DC 19 Intelligence (Arcana). On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
+			<p class="indent"><b><i>Copying a Scroll into a Spellbook.</i></b> A Wizard spell on a <i>Spell Scroll</i> can be copied into a spellbook. When a level 9 spell is copied in this way, the copier must succeed on a DC 19 Intelligence (Arcana) check. On a successful check, the spell is copied. Whether the check succeeds or fails, the <i>Spell Scroll</i> is destroyed.</p>
 		</description>
 		<setters>
 			<set name="category">Scrolls</set>

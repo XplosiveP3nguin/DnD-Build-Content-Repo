@@ -210,7 +210,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 3: Roguish Archetype" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_ROGUE_SUBCLASS">
+	<element name="Level 3: Rogue Subclass" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_ROGUE_ROGUE_SUBCLASS">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_ROGUE_SUBCLASS</requirements>
 		<description>
 			<p>You gain a Rogue subclass of your choice. A subclass is a specialization that grants you features at certain Rogue levels. For the rest of your career, you gain each of your subclass’s features that are of your Rogue level or lower.</p>

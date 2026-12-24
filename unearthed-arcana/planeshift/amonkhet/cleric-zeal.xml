@@ -70,7 +70,7 @@
 	</element>
 	<element name="Bonus Proficiencies" type="Archetype Feature" source="Plane Shift: Amonkhet" id="ID_WOTC_PSA_ARCHETYPE_FEATURE_ZEAL_DOMAIN_BONUS_PROFICIENCIES">
 		<description>
-			<p>When you choose this domain at 1st level, you gain proficiency with matial weapons and heavy armor.</p>
+			<p>When you choose this domain at 1st level, you gain proficiency with martial weapons and heavy armor.</p>
 		</description>
 		<sheet display="false">
 			<description>You gain proficiency with martial weapons and heavy armor.</description>

@@ -137,7 +137,7 @@
 	<!-- Hobgoblin of the Feywild -->
 	<element name="Hobgoblin of the Feywild" type="Race" source="Unearthed Arcana: Folk of the Feywild" id="ID_WOTC_UA20210311_RACE_HOBGOBLIN_OF_THE_FEYWILD">
 		<description>
-			<p>Hobgoblins trace their origins to the Feywild, where they first appeared with their goblin and bugbear kin. That history has left its mark, for though hobgoblins are found throughout theMaterial Plane, they continue to channel an aspect of the Feywild’s rule of reciprocity, which creates a mystical bond between the giver and the receiver of a gift.</p>
+			<p>Hobgoblins trace their origins to the Feywild, where they first appeared with their goblin and bugbear kin. That history has left its mark, for though hobgoblins are found throughout the Material Plane, they continue to channel an aspect of the Feywild’s rule of reciprocity, which creates a mystical bond between the giver and the receiver of a gift.</p>
 			<p class="indent">On some worlds, such bonds lead hobgoblins to form communities with deep ties to each other. In the Forgotten Realms, vast hobgoblin legions have emerged, with ranks upon ranks of devoted soldiers noteworthy for how effective they are at fighting as a unit.</p>
 			<p class="indent">Hobgoblins are generally taller than their goblin cousins but not quite as big as bugbears. They have curved, pointed ears and noses that turn red or blue during displays of emotion.</p>
 			<h4>HOBGOBLIN TRAITS</h4>

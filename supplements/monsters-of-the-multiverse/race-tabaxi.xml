@@ -45,7 +45,7 @@
 			<p>You can use your claws to make unarmed strikes. When you hit with them, the strike deals 1d6 + your Strength modifier slashing damage, instead of the bludgeoning damage normal for an unarmed strike.</p>
 		</description>
 		<sheet>
-			<description>You can use your claws to make unarmed strikes. When you hit with them, the strike deals 1d6 + {{strength:modifier}}.</description>
+			<description>You can use your claws to make unarmed strikes. When you hit with them, the strike deals 1d6 + {{strength:modifier}} slashing damage.</description>
 		</sheet>
 	</element>
 

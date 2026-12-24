@@ -252,7 +252,7 @@
 	</element>
 	<element name="Primal Bond" type="Companion Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_COMPANION_TRAIT_PRIMAL_COMPANION_BEAST_OF_THE_SKY_PRIMAL_BOND">
 		<description>
-			<p>You can add your Proficiency Bonus to any ability check or saving throw that the beast makes.</p>
+			<p>You can add your Proficiency Bonus to any ability check or saving throw the beast makes.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -364,7 +364,7 @@
 	</element>
 	<element name="Primal Bond" type="Companion Trait" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_COMPANION_TRAIT_PRIMAL_COMPANION_BEAST_OF_THE_SEA_PRIMAL_BOND">
 		<description>
-			<p>You can add your Proficiency Bonus to any ability check or saving throw that the beast makes.</p>
+			<p>You can add your Proficiency Bonus to any ability check or saving throw the beast makes.</p>
 		</description>
 		<sheet display="false" />
 		<rules>

@@ -355,7 +355,7 @@
 		<requirements>ID_WOTC_UA_ARCHETYPE_WARLOCK_THE_SEEKER</requirements>
 		<description>
 			<p><em>Prerequisite: The Seeker patron</em></p>
-			<p>The Seeker bids you to travel in search of knowledge, and little can prevent you from waling this path. You ignore difficult terrain, have advantage on all checks to escape a grapple, manacles, or rope bindings, and advantage on saving throws against being paralyzed.</p>
+			<p>The Seeker bids you to travel in search of knowledge, and little can prevent you from walking this path. You ignore difficult terrain, have advantage on all checks to escape a grapple, manacles, or rope bindings, and advantage on saving throws against being paralyzed.</p>
 		</description>
 		<sheet>
 			<description>You ignore difficult terrain, have advantage on all checks to escape a grapple, manacles, or rope bindings, and advantage on saving throws against being paralyzed.</description>
@@ -482,7 +482,7 @@
 	<element name="Lore Mastery" type="Archetype" source="Unearthed Arcana: Warlock and Wizard" id="ID_WOTC_UA_ARCHETYPE_LORE_MASTERY">
 		<supports>Arcane Tradition</supports>
 		<description>
-			<p>Lore Mastery is an arcane tradition fixated on understanding the underlying mechanics of magic. It is the most academic of all arcane traditions. The promise of uncovering new knowledge or proving (or discrediting) a theory of magic is usually required to rouse its practitioners from their laboratories, academies, and archives to persue a life of adventure.</p>
+			<p>Lore Mastery is an arcane tradition fixated on understanding the underlying mechanics of magic. It is the most academic of all arcane traditions. The promise of uncovering new knowledge or proving (or discrediting) a theory of magic is usually required to rouse its practitioners from their laboratories, academies, and archives to pursue a life of adventure.</p>
 			<p class="indent">Known as savants, followers of this tradition are a bookish lot who see beauty and mystery in the application of magic. The results of a spell are less interesting to them than the process that creates it. Some savants take haughty attitude toward those who follow a tradition focused on a single school of magic, seeing them as provincial and lacking the sophistication needed to master true magic. Other savants are generous teachers, countering ignorance and deception with deep knowledge and good humor.</p>
 			<div element="ID_WOTC_UA_ARCHETYPE_LORE_MASTERY_LORE_MASTER" />
 			<div element="ID_WOTC_UA_ARCHETYPE_LORE_MASTERY_SPELL_SECRETS" />

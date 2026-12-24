@@ -22,7 +22,7 @@
 
 	<element name="Customized Proficiencies" type="Option" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_OPTION_CUSTOMIZED_PROFICIENCY">
 		<description>
-			<p>Some races that include the Ability Score Increase trait also grant proficiencies. These proficiencies are usually cultural, but your character might not have any connection to the culture in question or might have pursued different training. You can replace each of those proficiencies with a different one, as shown on the Proficiency Swaps table.</p>
+			<p>Some races that include the Ability Score Increase trait also grant proficiencies. These proficiencies are usually cultural, and your character might not have any connection with the culture in question or might have pursued different training. You can replace each of those proficiencies with a different one of your choice, following the restrictions on the Proficiency Swaps table.</p>
 			<h5 class="caption">PROFICIENCY SWAPS</h5>
 			<table>
 				<thead>
@@ -36,7 +36,7 @@
 			</table>
 		</description>
 		<setters>
-			<set name="short">You can replace each of your racial proficiencies with a different one, as shown on the Proficiency Swaps table.</set>
+			<set name="short">You can replace each of your racial proficiencies with a different one of your choice, following the restrictions on the Proficiency Swaps table.</set>
 		</setters>
 	</element>
 

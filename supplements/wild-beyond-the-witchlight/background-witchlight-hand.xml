@@ -16,7 +16,7 @@
 				<li><strong>Skill Proficiencies:</strong> Performance, Sleight of Hand</li>
 				<li><strong>Tool Proficiencies:</strong> Disguise kit or one type of musical instrument</li>
 				<li><strong>Languages:</strong> One of your choice</li>
-				<li><strong>Equipment:</strong> A disguise kit or a musical instrument of your choice, a deck of cards, a carnival uniform or costume, one trinket (determined by rolling on the Feywild Trinkets), and a pouch containing 8 gp.</li>
+				<li><strong>Equipment:</strong> A disguise kit or a musical instrument of your choice, a deck of cards, a carnival uniform or costume, one trinket (determined by rolling on the Feywild Trinkets table), and a pouch containing 8 gp.</li>
 			</ul>
 			<h5>CARNIVAL COMPANION</h5>
 			<p>Over the years, you have earned the friendship of another carnival fixture. Roll a d8 and consult the Carnival Companion table to determine whom or what you've befriended, or you can choose an option that you like. Work with your DM to flesh out this friendship. This companion hangs around you while you're in the carnival, but it won't voluntarily leave the carnival.</p>
@@ -109,7 +109,7 @@
 		<description>
 			<p>The Witchlight Carnival provides you with free, modest lodging and food. In addition, you may wander about the carnival and partake of its many wonders at no cost to you, provided you don't disrupt its shows or cause any other trouble.</p>
 		</description>
-		<sheet alt="Feywild Connection">
+		<sheet alt="Carnival Fixture">
 			<description>The Witchlight Carnival provides you with free, modest lodging and food. In addition, you may wander about the carnival and partake of its many wonders at no cost to you, provided you don't disrupt its shows or cause any other trouble.</description>
 		</sheet>
 	</element>

@@ -71,9 +71,9 @@
 			<p>This gorgeous jewelry piece, crafted by the wizard Bigby himself, consists of four gold rings attached via delicate chains to a wrist cuff studded with sapphires and diamonds.</p>
 			<p class="indent"><strong><em>Random Properties.</em></strong> The bracelet has the following random properties, determined by rolling on the appropriate table in the Dungeon Master's Guide:</p>
 			<ul>
-				<li>1 minor beneficial properties</li>
+				<li>1 minor beneficial property</li>
 				<li>1 major beneficial property</li>
-				<li>1 minor detrimental properties</li>
+				<li>1 minor detrimental property</li>
 			</ul>
 			<p class="indent"><strong><em>Dexterous Fingers.</em></strong> While wearing the bracelet, you can cast <i>mage hand</i>.</p>
 			<p class="indent"><strong><em>Force Sculpture.</em></strong> By focusing and channeling the bracelet's magic for 1 minute, you can create a spectral copy of a Large or smaller nonmagical object. The copy appears in an unoccupied space within 10 feet of you, and it is made of tangible but translucent force that mimics the size, weight, and other properties of the object it's copying. The copy must appear on a surface or liquid that can support it. Creatures can touch and interact with the copy as if it were a nonmagical object.</p>
@@ -242,7 +242,7 @@
 			<ul>
 				<li>2 minor beneficial properties</li>
 				<li>1 major beneficial property</li>
-				<li>1 minor detrimental properties</li>
+				<li>1 minor detrimental property</li>
 			</ul>
 			<p class="indent"><strong><em>Master of Guile.</em></strong> While wearing the helm, you have advantage on Charisma (Deception) and Wisdom (Insight) checks.</p>
 			<p class="indent"><strong><em>Arrow of Elemental Havoc.</em></strong> As a bonus action while wearing the helm, you can launch a bolt of searing elemental energy toward a creature you can see within 90 feet of yourself. The target must make a DC 20 Dexterity saving throw. On a failed save, the creature takes 4d6 acid, cold, fire, lightning, or thunder damage (your choice). On a successful save, the creature takes half as much damage.</p>
@@ -315,7 +315,7 @@
 			<p>This ivory longbow is inscribed with a prayer to the god Hiatea, the runes of which are entwined with gilded engravings of wheat stalks and deer antlers.</p>
 			<p class="indent">You gain a +3 bonus to attack and damage rolls made with this weapon. If you load no ammunition in the weapon, it produces its own, automatically creating one magic arrow when you pull back the string. The arrow created by the bow vanishes the instant after it hits or misses a target.</p>
 			<p class="indent">The bow has 8 charges for the following properties, which you can use while wielding the bow. The bow regains 1d4 + 1 charges daily at dawn.</p>
-			<p class="indent"><strong><em>Curative Arrow.</em></strong> When you take the Attack action using the bow, you can expend 1 charge to replace one of your attacks with a blazing arrow of curative magic, which automatically hits one creature you can see within 150 feet of you. The target can then immediately spend and roll one of its unspent Hit Dice and regain a number of hit points equal to the roll plus your Wisdom modifier (minimum of +1)</p>
+			<p class="indent"><strong><em>Curative Arrow.</em></strong> When you take the Attack action using the bow, you can expend 1 charge to replace one of your attacks with a blazing arrow of curative magic, which automatically hits one creature you can see within 150 feet of you. The target can then immediately spend and roll one of its unspent Hit Dice and regain a number of hit points equal to the roll plus your Wisdom modifier (minimum of +1).</p>
 			<p class="indent">If the target has no unspent Hit Dice remaining, nothing happens. You can use a curative arrow only once per turn.</p>
 			<p class="indent"><strong><em>Spellcasting.</em></strong> While holding the bow, you can use an action to expend 1 or more of its charges to cast one of the following spells from it (save DC 18): <i>create food and water</i> (1 charge), <i>warding bond</i> (2 charges), <i>guardian of faith</i> (3 charges).</p>
 			<div class="reference">
@@ -346,7 +346,6 @@
 			<p>This magic weapon is a triple-barreled bronze musket. You gain a +1 bonus to attack and damage rolls made with it. It requires no ammunition, its damage is radiant instead of piercing, and it doesn't have the loading property. The base of the weapon is emblazoned with the light rune.</p>
 			<p class="indent">Additionally, while attuned to the weapon, you can cast <i>dancing lights</i> from the musket at will.</p>
 			<p class="indent"><strong><em>Invoking the Rune.</em></strong> As an action, you can invoke the weapon's rune to cast the <i>sunbeam</i> spell (save DC 17) with it. Once the rune has been invoked, it can't be invoked again until the next dawn.</p>
-			<p class="indent">It's up to you to decide whether a character has proficiency with a firearm. Characters in most D&amp;D worlds wouldn't have such proficiency. During their downtime, characters can use the training rules in the Player's Handbook to acquire proficiency, assuming that they have enough ammunition to keep the weapons working while mastering their use.</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_DANCING_LIGHTS" />
 			</div>
@@ -369,7 +368,7 @@
 
 	<element name="Mistral Mantle" type="Magic Item" source="Bigby Presents: Glory of the Giants" id="ID_WOTC_GOTG_MAGIC_ITEM_MISTRAL_MANTLE">
 		<description>
-			<p>This thick, fur-lined cloak has the frost rune stitched on the hem in silvery blue thread. Frigid wind swirls around the cloak, regardless of the weather.</p>
+			<p>This thick, fur-lined cloak has the ice rune stitched on the hem in silvery blue thread. Frigid wind swirls around the cloak, regardless of the weather.</p>
 			<p class="indent">While wearing this cloak, you have resistance to cold damage. Additionally, when you move within 5 feet of a creature, you can cause the cloak's cold wind to buffet the creature. The creature must succeed on a DC 14 Dexterity saving throw or take 1d6 cold damage and have the prone condition. A creature can be affected by the mantle only once during a turn.</p>
 			<p class="indent"><strong><em>Invoking the Rune.</em></strong> As an action, you can invoke the mantle's rune to cast the <i>sleet storm</i> spell (save DC 14) with it. When you use the mantle to cast the spell, the area of the spell isn't difficult terrain for you, and you can see through the storm, ignoring the normal penalties of a heavily obscured area.</p>
 			<p class="indent">Once the rune has been invoked, it can't be invoked again until the next dawn.</p>
@@ -509,7 +508,7 @@
 			<set name="cost" currency="gp">0</set>
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
-			<set name="rarity">Rare</set>
+			<set name="rarity">Uncommon</set>
 		</setters>
 	</element>
 
@@ -569,6 +568,7 @@
 			<set name="cost" currency="gp">0</set>
 			<set name="type" addition="shield">Armor</set>
 			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
 			<set name="armor">ID_INTERNAL_ARMOR_GROUP_SHIELD</set>
 		</setters>
 	</element>
@@ -605,7 +605,6 @@
 			<p class="indent">While wearing this breastplate, you have resistance to bludgeoning, piercing, and slashing damage and are immune to being knocked prone.</p>
 			<p class="indent"><strong><em>Invoking the Rune.</em></strong> As an action, you can invoke the breastplate's rune to cast the <i>wall of stone</i> spell (save DC 14) with it. When you cast the spell in this way, you have advantage on saving throws made to maintain concentration on the spell.</p>
 			<p class="indent">Once the rune has been invoked, it can't be invoked again until the next dawn.</p>
-			<p class="indent">This armor consists of a fitted metal chest piece worn with supple leather. Although it leaves the legs and arms relatively unprotected, this armor provides good protection for the wearer's vital organs while leaving the wearer relatively unencumbered.</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_WALL_OF_STONE" />
 			</div>
@@ -618,6 +617,7 @@
 			<set name="slot">body</set>
 			<set name="type" addition="breastplate">Armor</set>
 			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
 			<set name="armor">Breastplate</set>
 		</setters>
 		<rules>
@@ -632,7 +632,6 @@
 			<p>This magic ranged weapon is a flared pistol with the storm rune engraved along the barrel. You gain a +1 bonus to attack and damage rolls made with it. It requires no ammunition, its damage is thunder instead of piercing, and it doesn't have the loading property.</p>
 			<p class="indent"><strong><em>Invoking the Rune.</em></strong> As a bonus action, you can invoke the weapon's rune to launch a ball of energy to a point you can see within 30 feet of yourself. The energy then detonates into a 10-foot-radius sphere of turbulent wind and thunder centered on that point, and each creature in that sphere must make a DC 14 Constitution saving throw. On a failed save, a creature takes 3d6 thunder damage, and it can't take reactions until the end of your next turn. On a successful save, a creature takes half as much damage only.</p>
 			<p class="indent">Once the rune has been invoked, it can't be invoked again until the next dawn.</p>
-			<p class="indent">It's up to you to decide whether a character has proficiency with a firearm. Characters in most D&amp;D worlds wouldn't have such proficiency. During their downtime, characters can use the training rules in the Player's Handbook to acquire proficiency, assuming that they have enough ammunition to keep the weapons working while mastering their use.</p>
 		</description>
 		<setters>
 			<set name="keywords">attack, damage, loading, bonus action, rune, thunder, reactions</set>
@@ -666,7 +665,7 @@
 	<element name="Wayfarer's Boots" type="Magic Item" source="Bigby Presents: Glory of the Giants" id="ID_WOTC_GOTG_MAGIC_ITEM_WAYFARERS_BOOTS">
 		<description>
 			<p>This pair of boots is made of durable cloth, with the journey rune stitched in golden thread above each heel. While you are wearing this item, your walking speed increases by 10 feet, and you have advantage on Wisdom (Survival) checks.</p>
-			<p class="indent"><strong><em>Invoking the Rune.</em></strong> As a bonus action, you can invoke the boots' runes to cast the <i>expeditious retreat</i> spell with them. Once the runes have been invoked, they can't be invoked again until the next dawn.</p>
+			<p class="indent"><strong><em>Invoking the Runes.</em></strong> As a bonus action, you can invoke the boots' runes to cast the <i>expeditious retreat</i> spell with them. Once the runes have been invoked, they can't be invoked again until the next dawn.</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_EXPEDITIOUS_RETREAT" />
 			</div>
@@ -690,7 +689,7 @@
 		<description>
 			<p>Originally crafted for ground-bound giant brawlers to fight against dragons and other enormous predators of the sky, these studded gauntlets are engraved with the dragon rune.</p>
 			<p class="indent">While you are wearing these gauntlets, your unarmed strike deals an additional 1d6 force damage on a hit. Additionally, whenever you finish a long rest, choose one of the following damage types: acid, cold, fire, lightning, or poison. You have resistance to the chosen damage type until you finish another long rest.</p>
-			<p class="indent"><strong><em>Invoking the Rune.</em></strong> As a bonus action, you can invoke the gauntlets' runes and summon two enormous spectral fists that envelop the gauntlets and mimic your hand motions. The fists can also launch themselves to strike distant opponents, returning immediately to your space after they hit or miss.</p>
+			<p class="indent"><strong><em>Invoking the Runes.</em></strong> As a bonus action, you can invoke the gauntlets' runes and summon two enormous spectral fists that envelop the gauntlets and mimic your hand motions. The fists can also launch themselves to strike distant opponents, returning immediately to your space after they hit or miss.</p>
 			<p class="indent">The fists last for 1 minute or until you are incapacitated. While the spectral fists are active, unarmed strikes you make on your turn have a reach of 30 feet, and when you hit a creature with an opportunity attack made with your unarmed strike, the creature must succeed on a Strength saving throw (DC equals 8 + your proficiency bonus + your Strength modifier) or have the prone condition.</p>
 			<p class="indent">Once the runes have been invoked, they can't be invoked again until the next dawn.</p>
 		</description>

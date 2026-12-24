@@ -81,7 +81,7 @@
 			</select>
 			<select name="Flaw" type="List">
 				<item id="1">I can’t resist a pretty face.</item>
-				<item id="2">I’m always in debt. I spend my ill-gotten gains on decadent luxuries faster than I bring them in..</item>
+				<item id="2">I’m always in debt. I spend my ill-gotten gains on decadent luxuries faster than I bring them in.</item>
 				<item id="3">I’m convinced that no one could ever fool me the way I fool others.</item>
 				<item id="4">I’m too greedy for my own good. I can’t resist taking a risk if there’s money involved.</item>
 				<item id="5">I can’t resist swindling people who are more powerful than me.</item>

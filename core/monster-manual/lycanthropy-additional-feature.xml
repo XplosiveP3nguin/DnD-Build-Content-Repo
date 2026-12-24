@@ -12,7 +12,7 @@
 	<element name="Lycanthropy" type="Item" source="Monster Manual" id="ID_WOTC_MM_LYCANTHROPY">
 		<description>
 			<p><i>You can equip this item to “enable” it. It remains hidden from the inventory on your character sheet.</i></p>
-			<p>One of the most ancient and feared of all curses, lycanthropy can transform the most civilized humanoid into a ravening beast. In its natural humanoid form, a creature cursed by lycanthropy appears as its normal self. Over time, however, many lycanthropes acquire , features suggestive of their animal form. In that animal form, a lycanthrope resembles a powerful version of a normal animal. On close inspection, its eyes show a faint spark of unnatural intelligence and might glow red in the dark. </p>
+			<p>One of the most ancient and feared of all curses, lycanthropy can transform the most civilized humanoid into a ravening beast. In its natural humanoid form, a creature cursed by lycanthropy appears as its normal self. Over time, however, many lycanthropes acquire features suggestive of their animal form. In that animal form, a lycanthrope resembles a powerful version of a normal animal. On close inspection, its eyes show a faint spark of unnatural intelligence and might glow red in the dark. </p>
 		</description>
 		<setters>
 			<set name="category">Additional Feature</set>
@@ -83,10 +83,10 @@
 
 	<element name="Werebear Resistance" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WEREBEAR_RESISTANCE">
 		<description>
-			<p>You are immune to bludgeoning, piercing, and slashing damage from non magical weapons that aren't silvered in bear or hybrid form.</p>
+			<p>You are immune to bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons in bear or hybrid form.</p>
 		</description>
 		<sheet usage="Bear or Hybrid Form">
-			<description>You are immune to bludgeoning, piercing, and slashing damage from non magical weapons that aren't silvered.</description>
+			<description>You are immune to bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons.</description>
 		</sheet>
 	</element>
 
@@ -110,7 +110,7 @@
 
 	<element name="Natural Weapons" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WEREBEAR_WEAPONS">
 		<description>
-			<p>In your bear or hybrid form you gain two natural weapons which you are considered proficienct with:</p>
+			<p>In your bear or hybrid form you gain two natural weapons which you are considered proficient with:</p>
 			<ul>
 			<li>Bite: Melee Weapon Attack, 2d10 + Strength piercing damage.</li>
 			<li>Claw: Melee Weapon Attack, 2d8 + Strength slashing damage.</li>
@@ -199,10 +199,10 @@
 
 	<element name="Wereboar Resistance" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WEREBOAR_RESISTANCE">
 		<description>
-			<p>You are immune to bludgeoning, piercing, and slashing damage from non magical weapons that aren't silvered in boar or hybrid form.</p>
+			<p>You are immune to bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons in boar or hybrid form.</p>
 		</description>
 		<sheet usage="Boar or Hybrid Form">
-			<description>You are immune to bludgeoning, piercing, and slashing damage from non magical weapons that aren't silvered.</description>
+			<description>You are immune to bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons.</description>
 		</sheet>
 	</element>
 
@@ -325,10 +325,10 @@
 
 	<element name="Wererat Resistance" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WERERAT_RESISTANCE">
 		<description>
-			<p>You are immune to bludgeoning, piercing, and slashing damage from non magical weapons that aren't silvered in bear or hybrid form.</p>
+			<p>You are immune to bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons in rat or hybrid form.</p>
 		</description>
 		<sheet usage="Rat or Hybrid Form">
-			<description>You are immune to bludgeoning, piercing, and slashing damage from non magical weapons that aren't silvered.</description>
+			<description>You are immune to bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons.</description>
 		</sheet>
 	</element>
 
@@ -430,10 +430,10 @@
 
 	<element name="Weretiger Resistance" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WERETIGER_RESISTANCE">
 		<description>
-			<p>You are immune to bludgeoning, piercing, and slashing damage from non magical weapons that aren't silvered in tiger or hybrid form.</p>
+			<p>You are immune to bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons in tiger or hybrid form.</p>
 		</description>
 		<sheet usage="Tiger or Hybrid Form">
-			<description>You are immune to bludgeoning, piercing, and slashing damage from non magical weapons that aren't silvered.</description>
+			<description>You are immune to bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons.</description>
 		</sheet>
 	</element>
 
@@ -463,7 +463,7 @@
 
 	<element name="Natural Weapons" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WERETIGER_WEAPONS">
 		<description>
-			<p>In your tiger or hybrid form you gain two natural weapons which you are considered proficienct with:</p>
+			<p>In your tiger or hybrid form you gain two natural weapons which you are considered proficient with:</p>
 			<ul>
 			<li>Bite: Melee Weapon Attack, 1d10 + Strength piercing damage.</li>
 			<li>Claw: Melee Weapon Attack, 1d8 + Strength slashing damage.</li>
@@ -496,7 +496,7 @@
 	<element name="Werewolf" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WEREWOLF">
 		<supports>Lycanthropy</supports>
 		<description>
-			<p>A werewolf is a savage predator. In its humanoid form, a werewolf has heightened senses, a fiery temper, and a tenqency to eat rare meat. Its wolf form is a fears9me predator, but its hybrid form is more terrifying by far-a furred and well-muscled humanoid body topped by a ravening wolf's head. A werewolf can wield weapons in hybrid form, though it prefers to tear foes apart with its powerful claws and bite. </p>
+			<p>A werewolf is a savage predator. In its humanoid form, a werewolf has heightened senses, a fiery temper, and a tendency to eat rare meat. Its wolf form is a fears9me predator, but its hybrid form is more terrifying by far-a furred and well-muscled humanoid body topped by a ravening wolf's head. A werewolf can wield weapons in hybrid form, though it prefers to tear foes apart with its powerful claws and bite. </p>
 			<div element="ID_WOTC_MM_RACIAL_TRAIT_WEREWOLF_SHAPESHIFTER" />
 			<div element="ID_WOTC_MM_RACIAL_TRAIT_WEREWOLF_SPEED" />
 			<div element="ID_WOTC_MM_RACIAL_TRAIT_WEREWOLF_STRENGTH" />
@@ -548,10 +548,10 @@
 
 	<element name="Werewolf Resistance" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WEREWOLF_RESISTANCE">
 		<description>
-			<p>You are immune to bludgeoning, piercing, and slashing damage from non magical weapons that aren't silvered in wolf or hybrid form.</p>
+			<p>You are immune to bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons in wolf or hybrid form.</p>
 		</description>
 		<sheet usage="Wolf or Hybrid Form">
-			<description>You are immune to bludgeoning, piercing, and slashing damage from non magical weapons that aren't silvered.</description>
+			<description>You are immune to bludgeoning, piercing, and slashing damage from nonmagical attacks not made with silvered weapons.</description>
 		</sheet>
 	</element>
 
@@ -566,7 +566,7 @@
 
 	<element name="Natural Weapons" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WEREWOLF_WEAPONS">
 		<description>
-			<p>In your wolf or hybrid form you gain two natural weapons which you are considered proficienct with:</p>
+			<p>In your wolf or hybrid form you gain two natural weapons which you are considered proficient with:</p>
 			<ul>
 			<li>Bite: Melee Weapon Attack, 1d10 + Strength piercing damage.</li>
 			<li>Claw: Melee Weapon Attack, 1d8 + Strength slashing damage.</li>

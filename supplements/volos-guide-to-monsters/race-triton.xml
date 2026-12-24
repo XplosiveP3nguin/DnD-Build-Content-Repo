@@ -24,7 +24,7 @@
 			<h4>STRANGERS TO THE SURFACE</h4>
 			<p>Given their isolation, most tritons have never been to the surface world. They struggle with the idea that they can't easily move up and down out of water, and the changing of the seasons mystifies them.</p>
 			<p class="indent">Tritons also find the variety of social institutions, kingdoms, and other customs bewildering. For all their proud culture, they remain innocent of the surface world. The typical triton protectorate is tightly regimented, organized, and unified around a common cause. A triton on the surface becomes easily confused by the bewildering array of alliances, rivalries, and petty grievances that prevent the surface folk from truly unifying.</p>
-			<p class="indent">At its worst, a triton's arrogance compounds the tendency for the triton. not to understand the ways of the surface world. It's easy for a triton to blame baffling social practices on what the triton perceives as the barbarism, weakness, or cowardice of surface folk.</p>
+			<p class="indent">At its worst, a triton's arrogance compounds the tendency for the triton not to understand the ways of the surface world. It's easy for a triton to blame baffling social practices on what the triton perceives as the barbarism, weakness, or cowardice of surface folk.</p>
 			<h4>TRITON PERSONALITY</h4>
 			<p>Far from flawless, these champions of good mean well, but they are easily frustrated by others. You can select, roll, or adapt a triton-specific quirk from the Triton Quirks table. Use the quirk to inform how you portray your character.</p>
 			<h5 class="caption">TRITON QUIRKS</h5>
@@ -40,7 +40,7 @@
 				<tr><td>6</td><td>You mistakenly assume that surface folk know about and are impressed by your people's history.</td></tr>
 			</table>
 			<h4>TRITON NAMES</h4>
-			<p>Most triton names have two or three syllables. Male names typically end with a vowel and the letters, and female names traditionally end with an n. Tritons use their home protectorate as a surname, with the name formed by adding a vowel followed by a "th" to the end of the protectorate's name.</p>
+			<p>Most triton names have two or three syllables. Male names typically end with a vowel and the letter s, and female names traditionally end with an n. Tritons use their home protectorate as a surname, with the name formed by adding a vowel followed by a "th" to the end of the protectorate's name.</p>
 			<ul class="unstyled">
 				<li><strong>Female Triton Names:</strong> Aryn, Belthyn, Duthyn, Feloren, Otanyn, Shalryn, Vlaryn, Wolyn</li>
 				<li><strong>Male Triton Names:</strong> Corus, Delnis, Jhimas, Keros, Molos, Nalos, Vodos, Zunis</li>
@@ -52,7 +52,7 @@
 			<p class="indent"><strong><em>Age.</em></strong> Tritons reach maturity around age 15 and can live up to 200 years.</p>
 			<!-- (removed in Errata v3.0) -->
 			<!-- <p class="indent"><strong><em>Alignment.</em></strong> Tritons tend toward lawful good. As guardians of the darkest reaches of the sea, their culture pushes them toward order and benevolence.</p> -->
-			<p class="indent"><strong><em>Size.</em></strong> Tritons are slightly sli'orter than humans, averaging about 5 feet tall. Your size is Medium.</p>
+			<p class="indent"><strong><em>Size.</em></strong> Tritons are slightly shorter than humans, averaging about 5 feet tall. Your size is Medium.</p>
 			<p class="indent"><strong><em>Speed.</em></strong> Your base walking speed is 30 feet, and you have a swimming speed of 30 feet.</p>
 			<p class="indent"><strong><em>Amphibious.</em></strong> You can breathe air and water.</p>
 			<p class="indent"><strong><em>Control Air and Water.</em></strong> A child of the sea, you can call on the magic of elemental air and water. You can cast fog cloud with this trait. Starting at 3rd level, you can cast gust of wind with it, and starting at 5th level, you can also cast wall of water with it (see the spell in the sidebar). Once you cast a spell with this trait, you can’t cast that spell with it again until you finish a long rest. Charisma is your spellcasting ability for these spells.</p>
@@ -63,12 +63,12 @@
 		</description>
 		<sheet display="false"/>
 		<setters>
-			<set name="names" type="male">Aryn, Belthyn, Duthyn, Feloren, Otanyn, Shalryn, Vlaryn, Wolyn</set>
-			<set name="names" type="female">Corus, Delnis, Jhimas, Keros, Molos, Nalos, Vodos, Zunis</set>
+			<set name="names" type="female">Aryn, Belthyn, Duthyn, Feloren, Otanyn, Shalryn, Vlaryn, Wolyn</set>
+			<set name="names" type="male">Corus, Delnis, Jhimas, Keros, Molos, Nalos, Vodos, Zunis</set>
 			<set name="names" type="surname">Ahlorsath, Pumanath, Vuuvaxath</set>
 			<set name="names-format">{{name}} {{surname}}</set>
-			<set name="height" modifier="2d4">4'4"</set>
-			<set name="weight" modifier="2d4">100 lb.</set>
+			<set name="height" modifier="2d10">4'6"</set>
+			<set name="weight" modifier="2d4">90 lb.</set>
 		</setters>
 		<rules>
 			<stat name="strength" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />

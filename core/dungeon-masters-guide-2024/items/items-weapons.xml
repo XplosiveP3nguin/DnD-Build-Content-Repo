@@ -39,7 +39,7 @@
 
 	<element name="Ammunition, +1" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_AMMUNITION_1">
 		<description>
-			<p>You have a +1 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.</p>
+			<p>You have a +1 bonus to attack rolls and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.</p>
 			<p class="indent">This ammunition is typically found or sold in quantities of ten or twenty pieces. Ten pieces of this, ammunition are equivalent in value to a potion of the same rarity.</p>
 		</description>
 		<sheet alt="+1 Ammunition" />
@@ -56,7 +56,7 @@
 
 	<element name="Ammunition, +2" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_AMMUNITION_2">
 		<description>
-			<p>You have a +2 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.</p>
+			<p>You have a +2 bonus to attack rolls and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.</p>
 			<p class="indent">This ammunition is typically found or sold in quantities of ten or twenty pieces. Ten pieces of this, ammunition are equivalent in value to a potion of the same rarity.</p>
 		</description>
 		<sheet alt="+2 Ammunition" />
@@ -73,7 +73,7 @@
 
 	<element name="Ammunition, +3" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_AMMUNITION_3">
 		<description>
-			<p>You have a +3 bonus to attack and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.</p>
+			<p>You have a +3 bonus to attack rolls and damage rolls made with this piece of magic ammunition. Once it hits a target, the ammunition is no longer magical.</p>
 			<p class="indent">This ammunition is typically found or sold in quantities of ten or twenty pieces. Ten pieces of this, ammunition are equivalent in value to a potion of the same rarity.</p>
 		</description>
 		<sheet alt="+3 Ammunition" />
@@ -122,7 +122,7 @@
 
 	<element name="Ammunition of Celestial Slaying" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_AMMUNITION_OF_CELESTIAL_SLAYING">
 		<description>
-			<p>This magic ammunition is meant to slay Celestial. If a Celestial takes damage from the ammunition, it makes a DC 17 Constitution saving throw, taking an extra 6d10 Force damage on a failed save or half as much extra damage on a successful one.</p>
+			<p>This magic ammunition is meant to slay Celestials. If a Celestial takes damage from the ammunition, it makes a DC 17 Constitution saving throw, taking an extra 6d10 Force damage on a failed save or half as much extra damage on a successful one.</p>
 			<p class="indent">After dealing its extra damage to a Celestial, the ammunition becomes nonmagical.</p>
 		</description>
 		<setters>
@@ -320,7 +320,7 @@
 			<p class="indent">Later, in an era marked by treachery and wickedness, the axe was lost in a bloody civil war fomented by greed for its power and the status it bestowed. Centuries later, the dwarves still search for the axe, and many adventurers have made careers of chasing after rumors and plundering old vaults to find it.</p>
 			<p class="indent"><b><i>Magic Weapon.</i></b> The <i>Axe of the Dwarvish Lords</i> is a magic weapon that grants a +3 bonus to attack rolls and damage rolls made with it.</p>
 			<p class="indent">When you attack a creature with the axe and roll a 20 on the d20 for the attack roll, the axe deals an extra 20 Slashing damage.</p>
-			<p class="indent">The axe has Thrown with a normal range of 20 feet and a long range of 60 feet. When you hit with a ranged attack using this weapon, it deals an extra 1d8 Force damage, or an extra 2d8 Force damage if the target is a creature of the Giant type. Immediately after hitting or missing, the weapon flies back to your hand.</p>
+			<p class="indent">The axe has the Thrown property with a normal range of 20 feet and a long range of 60 feet. When you hit with a ranged attack using this weapon, it deals an extra 1d8 Force damage, or an extra 2d8 Force damage if the target is a creature of the Giant type. Immediately after hitting or missing, the weapon flies back to your hand.</p>
 			<p class="indent" style="margin-bottom:7px"><b><i>Blessings of Moradin.</i></b> While attuned to the axe, you gain the following benefits:</p>
 			<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>Darkvision.</b> You gain Darkvision with a range of 60 feet. If you already have Darkvision, its range increases by 60 feet.</p>
 			<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>Fortitude of Stone.</b> Your Constitution increases by 2, to a maximum of 20.</p>
@@ -328,7 +328,7 @@
 			<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>One with the Forge.</b> You have Immunity to Poison damage and Resistance to Fire damage.</p>
 			<p style="text-indent: -1em; margin-left: 1em"><b>Sunder.</b> When you hit an object with the axe, the object takes the maximum amount of damage possible.</p>
 			<p class="indent" style="margin-top:15px"><b><i>Conjure Earth Elemental.</i></b> While holding the axe, you can take a Magic action to summon an <b>Earth Elemental</b>. It appears in an unoccupied space you choose within 30 feet of yourself, understands your languages, obeys your commands, and takes its turn immediately after you on your Initiative count. The elemental disappears after 24 hours, when it dies, or when you dismiss it as a Bonus Action. You can't use this property again until the next dawn.</p>
-			<p class="indent" style="margin-bottom:5px"><b><i>Random Properties.</i></b> The axe has the following randomly determined properties:</p>
+			<p class="indent" style="margin-bottom:5px"><b><i>Random Properties.</i></b> The axe has the following random properties:</p>
 			<ul style="margin-top:0px">
 				<li>2 minor beneficial properties</li>
 				<li>1 major beneficial property</li>
@@ -493,7 +493,7 @@
 	<element name="Dwarven Thrower" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_DWARVEN_THROWER">
 		<supports>ID_INTERNAL_WEAPON_PROPERTY_THROWN</supports>
 		<description>
-			<p>You gain a +3 bonus to attack rolls and damage rolls made with this magic weapon. It has Thrown with a normal range of 20 feet and a long range of 60 feet. When you hit with a ranged attack using this weapon, it deals an extra 1d8 Force damage, or an extra 2d8 Force damage if the target is a Giant. Immediately after hitting or missing, the weapon flies back to your hand.</p>
+			<p>You gain a +3 bonus to attack rolls and damage rolls made with this magic weapon. It has the Thrown property with a normal range of 20 feet and a long range of 60 feet. When you hit with a ranged attack using this weapon, it deals an extra 1d8 Force damage, or an extra 2d8 Force damage if the target is a Giant. Immediately after hitting or missing, the weapon flies back to your hand.</p>
 		</description>
 		<setters>
 			<set name="keywords">warhammer, dwarf, enhancement, thrown, force, damage</set>
@@ -552,7 +552,7 @@
 
 	<element name="Enspelled Weapon (Level 1)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_WEAPON_LEVEL_1">
 		<description>
-			<p>Bound into this weapon is a level 1 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While wielding the weapon, you can expend 1 charge to cast its spell.</p>
+			<p>Bound into this weapon is a level 1 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 13, and its attack bonus is +5.</p>
 		</description>
 		<setters>
@@ -573,7 +573,7 @@
 
 	<element name="Enspelled Weapon (Level 2)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_WEAPON_LEVEL_2">
 		<description>
-			<p>Bound into this weapon is a level 2 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While wielding the weapon, you can expend 1 charge to cast its spell.</p>
+			<p>Bound into this weapon is a level 2 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 13, and its attack bonus is +5.</p>
 		</description>
 		<setters>
@@ -594,7 +594,7 @@
 
 	<element name="Enspelled Weapon (Level 3)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_WEAPON_LEVEL_3">
 		<description>
-			<p>Bound into this weapon is a level 3 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While wielding the weapon, you can expend 1 charge to cast its spell.</p>
+			<p>Bound into this weapon is a level 3 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 15, and its attack bonus is +7.</p>
 		</description>
 		<setters>
@@ -615,7 +615,7 @@
 
 	<element name="Enspelled Weapon (Level 4)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_WEAPON_LEVEL_4">
 		<description>
-			<p>Bound into this weapon is a level 4 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While wielding the weapon, you can expend 1 charge to cast its spell.</p>
+			<p>Bound into this weapon is a level 4 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 15, and its attack bonus is +7.</p>
 		</description>
 		<setters>
@@ -636,7 +636,7 @@
 
 	<element name="Enspelled Weapon (Level 5)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_WEAPON_LEVEL_5">
 		<description>
-			<p>Bound into this weapon is a level 5 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While wielding the weapon, you can expend 1 charge to cast its spell.</p>
+			<p>Bound into this weapon is a level 5 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 17, and its attack bonus is +9.</p>
 		</description>
 		<setters>
@@ -657,7 +657,7 @@
 
 	<element name="Enspelled Weapon (Level 6)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_WEAPON_LEVEL_6">
 		<description>
-			<p>Bound into this weapon is a level 6 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While wielding the weapon, you can expend 1 charge to cast its spell.</p>
+			<p>Bound into this weapon is a level 6 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 17, and its attack bonus is +9.</p>
 		</description>
 		<setters>
@@ -678,7 +678,7 @@
 
 	<element name="Enspelled Weapon (Level 7)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_WEAPON_LEVEL_7">
 		<description>
-			<p>Bound into this weapon is a level 7 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While wielding the weapon, you can expend 1 charge to cast its spell.</p>
+			<p>Bound into this weapon is a level 7 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 18, and its attack bonus is +10.</p>
 		</description>
 		<setters>
@@ -699,7 +699,7 @@
 
 	<element name="Enspelled Weapon (Level 8)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ENSPELLED_WEAPON_LEVEL_8">
 		<description>
-			<p>Bound into this weapon is a level 8 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While wielding the weapon, you can expend 1 charge to cast its spell.</p>
+			<p>Bound into this weapon is a level 8 spell. The spell is determined when the weapon is created and must belong to the Conjuration, Divination, Evocation, Necromancy, or Transmutation school of magic. The weapon has 6 charges and regains 1d6 expended charges daily at dawn. While holding the weapon, you can expend 1 charge to cast its spell.</p>
 			<p class="indent">The spell's saving throw DC is 18, and its attack bonus is +10.</p>
 		</description>
 		<setters>
@@ -792,7 +792,7 @@
 	<element name="Hammer of Thunderbolts" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_HAMMER_OF_THUNDERBOLTS">
 		<description>
 			<p>You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.</p>
-			<p class="indent">The weapon has 5 charges. You can expend 1 charge and make a ranged attack with the weapon, hurling it as if it had Thrown with a normal range of 20 feet and a long range of 60 feet.</p>
+			<p class="indent">The weapon has 5 charges. You can expend 1 charge and make a ranged attack with the weapon, hurling it as if it had the Thrown property with a normal range of 20 feet and a long range of 60 feet.</p>
 			<p class="indent">If the attack hits, the weapon unleashes a thunderclap audible out to 300 feet. The target and every creature within 30 feet of it other than you must succeed on a DC 17 Constitution saving throw or have the Stunned condition until the end of your next turn. Immediately after hitting or missing, the weapon flies back to your hand. The weapon regains 1d4 + 1 expended charges daily at dawn.</p>
 			<p class="indent" style="margin-bottom:7px"><b><i>Giant’s Bane.</i></b> While you are attuned to the weapon and wearing either a <i>Belt of Giant Strength</i> or <i>Gauntlets of Ogre Power</i> to which you are also attuned, you gain the following benefits:</p>
 			<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><b>Giants' Bane.</b> When you roll a 20 on the d20 for an attack roll made with this weapon against a Giant, the creature must succeed on a DC 17 Constitution saving throw or die.</p>
@@ -872,6 +872,14 @@
 			<set name="name-format">Luck {{parent}}</set>
 			<set name="charges">1d3</set>
 		</setters>
+		<rules>
+			<stat name="strength:save:misc" value="1" />
+			<stat name="dexterity:save:misc" value="1" />
+			<stat name="constitution:save:misc" value="1" />
+			<stat name="intelligence:save:misc" value="1" />
+			<stat name="wisdom:save:misc" value="1" />
+			<stat name="charisma:save:misc" value="1" />
+		</rules>
 	</element>
 
 	<element name="Lute of Thunderous Thumping" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_LUTE_OF_THUNDEROUS_THUMPING">
@@ -916,6 +924,7 @@
 			<set name="type" addition="Mace">Weapon</set>
 			<set name="weapon">ID_INTERNAL_WEAPON_GROUP_MACES</set>
 			<set name="rarity">Rare</set>
+			<set name="enhancement">1</set>
 			<set name="cost" currency="gp">4005</set>
 		</setters>
 	</element>
@@ -952,7 +961,7 @@
 				</thead>
 				<tr><td>01-60</td><td>Increase the weapon's bonus to attack rolls and damage rolls by 1, to a maximum of +3. Reroll if the <i>Moonblade</i> already has a +3 bonus.</td></tr>
 				<tr><td>61-75</td><td>When you hit with an attack roll using the <i>Moonblade</i>, you deal an extra 1d6 Force damage. Each time the weapon gains this property after the first, the extra damage increases by 1d6, to a maximum of 3d6. Reroll if the <i>Moonblade</i> already deals an extra 3d6 Force damage on a hit.</td></tr>
-				<tr><td>76-80</td><td>The <i>Moonblade</i> gains Thrown with a normal range of 20 feet and a long range of 60 feet. Each time you throw the weapon, it flies back to your hand after the attack.</td></tr>
+				<tr><td>76-80</td><td>The <i>Moonblade</i> gains the Thrown property with a normal range of 20 feet and a long range of 60 feet. Each time you throw the weapon, it flies back to your hand after the attack.</td></tr>
 				<tr><td>81-85</td><td>The <i>Moonblade</i> scores a Critical Hit on a roll of 19 or 20 on the d20.</td></tr>
 				<tr><td>86-95</td><td>You can take a Bonus Action to cause the <i>Moonblade</i> to flash brightly. Each other creature that is within 30 feet of you and not behind Total Cover must succeed on a DC 15 Constitution saving throw or have the Blinded condition for 1 minute. A creature repeats the save at the end of each of its turns, ending the effect on itself on a success. You can't use this property again until you finish a Short or Long Rest.</td></tr>
 				<tr><td>96-99</td><td>The <i>Moonblade</i> has the properties of a <i>Ring of Spell Storing</i>.</td></tr>
@@ -1029,9 +1038,9 @@
 			<p class="indent">While holding this weapon, you can cause it to emit green Dim Light out to 10 feet, either as a Bonus Action or after you roll Initiative, or you can extinguish the light as a Bonus Action.</p>
 			<p class="indent">While holding this weapon, you can take a Bonus Action to alter its form, turning it into a 6-inch rod (for ease of storage) or a 10-foot pole, or reverting it a Quarterstaff; the weapon will elongate only as far as the surrounding space allows.</p>
 			<p class="indent">In certain forms, the weapon has the following additional properties.</p>
-			<p class="indent"><b><i>Acrobatic Assist (Quarterstaff and 10-Foot Pole Forms Only).</i></b> While holding this weapon, you have Advantage on Dexterity (Acrobatics) checks.</p>
+			<p class="indent"><b><i>Acrobatic Assist (Quarterstaff or 10-Foot Pole Forms Only).</i></b> While holding this weapon, you have Advantage on Dexterity (Acrobatics) checks.</p>
 			<p class="indent"><b><i>Attack Deflection (Quarterstaff Form Only).</i></b> When you are hit by an attack while holding the weapon, you can take a Reaction to twirl the weapon around you, gaining a +5 bonus to your Armor Class against the triggering attack, potentially causing the attack to miss you. You can't use this property again until you finish a Short or Long Rest.</p>
-			<p class="indent"><b><i>Ranged Weapon (Quarterstaff Form Only).</i></b> This weapon has Thrown with a normal range of 30 feet and a long range of 120 feet. Immediately after you make a ranged attack with the weapon, it flies back to your hand.</p>
+			<p class="indent"><b><i>Ranged Weapon (Quarterstaff Form Only).</i></b> This weapon has the Thrown property with a normal range of 30 feet and a long range of 120 feet. Immediately after you make a ranged attack with the weapon, it flies back to your hand.</p>
 		</description>
 		<setters>
 			<set name="keywords">enhancement, light, dim light, bonus action, 10-foot pole, pole, advantage, dexterity, acrobatics, skill checks, ability checks, checks, reaction, armor class, ac, shield, cooldown, thrown</set>
@@ -1079,7 +1088,7 @@
 	<element name="Sun Blade" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SUN_BLADE">
 		<description>
 			<p>This item appears to be a sword hilt.</p>
-			<p class="indent"><b><i>Blade of Radiance.</i></b> While grasping the hilt, you can take a Bonus Action to cause a blade of pure radiance to spring into existence or make the blade disappear. While the blade exists, this magic weapon functions as a Longsword with Finesse. If you are proficient with Longswords or Shortswords, you are proficient with the <i>Sun Blade.</i></p>
+			<p class="indent"><b><i>Blade of Radiance.</i></b> While grasping the hilt, you can take a Bonus Action to cause a blade of pure radiance to spring into existence or make the blade disappear. While the blade exists, this magic weapon functions as a Longsword with the Finesse property. If you are proficient with Longswords or Shortswords, you are proficient with the <i>Sun Blade.</i></p>
 			<p class="indent">You gain a +2 bonus to attack rolls and damage rolls made with this weapon, which deals Radiant damage instead of Slashing damage. When you hit an Undead with it, that target takes an extra 1d8 Radiant damage.</p>
 			<p class="indent"><b><i>Sunlight.</i></b> The sword's luminous blade emits Bright Light in a 15-foot radius and Dim Light for an additional 15 feet. The light is sunlight. While the blade persists, you can take a Magic action to expand or reduce its radius of Bright Light and Dim Light by 5 feet each, to a maximum of 30 feet each or a minimum of 10 feet each.</p>
 		</description>
@@ -1124,7 +1133,7 @@
 				<li>1 minor detrimental property</li>
 				<li>1 major detrimental property</li>
 			</ul>
-			<p class="indent" style="margin-bottom:5px"><b><i>Spells.</i></b> Spells. While the sword is on your person, you can cast the following spells (save DC 18) from it:</p>
+			<p class="indent" style="margin-bottom:5px"><b><i>Spells.</i></b> While the sword is on your person, you can cast the following spells (save DC 18) from it:</p>
 			<ul style="margin-top:0px; margin-bottom: 5px">
 				<li><i>Call Lightning</i></li>
 				<li><i>Divine Word</i></li>
@@ -1261,7 +1270,7 @@
 			<p>While you are attuned to this magic weapon, your Strength is 20 unless your Strength is already equal to or greater than that score. The weapon deals an extra 1d8 Thunder damage to any creature it hits and an extra 3d8 Thunder damage to objects it hits that aren't being worn or carried.</p>
 			<p class="indent">The weapon has the following additional properties.</p>
 			<p class="indent"><b><i>Clap of Thunder.</i></b> As a Magic action, you can strike the weapon against a hard surface to create a loud clap of thunder audible out to 300 feet. You also create a 30-foot Cone of thunderous energy. Each creature in the Cone must succeed on a DC 15 Strength saving throw or have the Prone condition. Nonmagical objects in the Cone that aren't being worn or carried take 3d8 Thunder damage.</p>
-			<p class="indent"><b><i>Earthquake.</i></b> As a Magic action, you can strike the weapon against the ground to create an intense seismic disturbance in a 50-foot-radius circle centered on the point of impact. Structures in contact with the ground in that area take 50 Bludgeoning damage, and each creature on the ground in that area must succeed on a DC 20 Dexterity saving throw or have the Prone condition. If that creature is also Concentrating, it must succeed on a DC 20 Constitution saving throw or its Concentration is broken. In addition, you can cause a 30-foot-deep, 10-foot-wide fissure to open up on the ground anywhere in the area. Any creature on a spot where the fissure opens must make a DC 20 Dexterity saving throw, falling into the fissure on a failed save or moving with the fissure's edge on a successful one. Any structure on a spot where the fissure opens collapses into the fissure. Once you use this property, it can't be used again until the next dawn.</p>
+			<p class="indent"><b><i>Earthquake.</i></b> As a Magic action, you can strike the weapon against the ground to create an intense seismic disturbance in a 50-foot-radius circle centered on the point of impact. Structures in contact with the ground in that area take 50 Bludgeoning damage, and each creature on the ground in that area must succeed on a DC 20 Dexterity saving throw or have the Prone condition. If that creature is also Concentrating, it must succeed on a DC 20 Constitution saving throw or its Concentration is broken. In addition, you can cause a 30-foot-deep, 10-foot-wide fissure to open up on the ground anywhere in the area. Any creature on a spot where the fissure opens must succeed on a DC 20 Dexterity saving throw, falling into the fissure on a failed save or moving with the fissure's edge on a successful one. Any structure on a spot where the fissure opens collapses into the fissure. Once you use this property, it can't be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="keywords">strength, ability score set, ability score change, thunder, damage, magic action, action, cone, saving throw, save, prone, condition, bludgeoning, dexterity, constitution, anti-concentration, cooldown, dawn</set>
@@ -1329,7 +1338,7 @@
 		</setters>
 	</element>
 
-	<element name="Walloping Ammunition" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_AMMUNITION_ADAMANTINE">
+	<element name="Walloping Ammunition" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_AMMUNITION_WALLOPING">
 		<description>
 			<p>A creature hit by this ammunition must succeed on a DC 10 Strength saving throw or have the Prone condition.</p>
 		</description>
@@ -1337,8 +1346,8 @@
 			<set name="keywords">strength, saving throw, save, prone, condition</set>
 			<set name="category">Ammunition</set>
 			<set name="type" addition="Any Ammunition">Weapon</set>
-			<set name="rarity">Uncommon</set>
-			<set name="cost" currency="gp">400</set>
+			<set name="rarity">Common</set>
+			<set name="cost" currency="gp">100</set>
 			<set name="name-format">Walloping {{parent}}</set>
 			<set name="stackable">true</set>
 		</setters>
@@ -1381,7 +1390,7 @@
 
 	<element name="Weapon, +1" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WEAPON_1">
 		<description>
-			<p>You have a +1 bonus to attack and damage rolls made with this magic weapon.</p>
+			<p>You have a +1 bonus to attack rolls and damage rolls made with this magic weapon.</p>
 		</description>
 		<setters>
 			<set name="keywords">enhancement</set>
@@ -1397,7 +1406,7 @@
 
 	<element name="Weapon, +2" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WEAPON_2">
 		<description>
-			<p>You have a +2 bonus to attack and damage rolls made with this magic weapon.</p>
+			<p>You have a +2 bonus to attack rolls and damage rolls made with this magic weapon.</p>
 		</description>
 		<setters>
 			<set name="keywords">enhancement</set>
@@ -1413,7 +1422,7 @@
 
 	<element name="Weapon, +3" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_WEAPON_3">
 		<description>
-			<p>You have a +3 bonus to attack and damage rolls made with this magic weapon.</p>
+			<p>You have a +3 bonus to attack rolls and damage rolls made with this magic weapon.</p>
 		</description>
 		<setters>
 			<set name="keywords">enhancement</set>
@@ -1452,7 +1461,7 @@
 		<description>
 			<p><i>Whelm</i> is a powerful weapon forged by dwarves and lost in the dungeon of White Plume Mountain.</p>
 			<p class="indent">You gain a +3 bonus to attack rolls and damage rolls made with this magic weapon.</p>
-			<p class="indent"><i><b>Hurl. </b>Whelm</i> has Thrown with a normal range of 60 feet and a long range of 180 feet. When you hit with a ranged attack roll using Whelm, the target takes an extra 1d8 Force damage, or an extra 4d8 Force damage if the target is a Construct, an Elemental, or a Giant. Immediately after hitting or missing, the weapon flies back to your hand.</p>
+			<p class="indent"><i><b>Hurl. </b>Whelm</i> has the Thrown property with a normal range of 60 feet and a long range of 180 feet. When you hit with a ranged attack roll using Whelm, the target takes an extra 1d8 Force damage, or an extra 4d8 Force damage if the target is a Construct, an Elemental, or a Giant. Immediately after hitting or missing, the weapon flies back to your hand.</p>
 			<p class="indent"><b><i>Shock Wave.</i></b> You can take a Magic action to strike the ground with <i>Whelm</i> and send a shock wave out from the point of impact. Each creature of your choice on the ground within 60 feet of that point must succeed on a DC 20 Constitution saving throw or have the Stunned condition for 1 minute. A creature repeats the save at the end of each of its turns, ending the effect on itself on a success. Once used, this property can't be used again until the next dawn.</p>
 			<p class="indent"><b><i>Supernatural Awareness.</i></b> While you are holding the weapon, it alerts you to the location of any secret or concealed doors within 30 feet of you. In addition, you can cast <i>Detect Evil and Good</i> or <i>Locate Object</i> from the weapon. Once you cast either spell, you can't cast it from the weapon again until the next dawn.</p>
 			<p class="indent"><i><b>Sentience. </b>Whelm</i> is a sentient, Lawful Neutral weapon with an Intelligence of 15, a Wisdom of 12, and a Charisma of 15. It has hearing and Darkvision out to 120 feet.</p>

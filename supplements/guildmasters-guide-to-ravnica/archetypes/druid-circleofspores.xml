@@ -64,7 +64,7 @@
 	</element>
 	<element name="Halo of Spores" type="Archetype Feature" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_ARCHETYPE_FEATURE_CIRCLE_SPORES_HALO_OF_SPORES">
 		<description>
-			<p>Starting at 2nd level, you are surrounded by invisible, necrotic spores that are harmless until you unleash them on a creature nearby. When a creature you can see moves into a space within 10 feet of you or starts its turn there, you can use your reaction to deal 1d4 necrotic damage to that creature unless it succeeds on a Constitution saving throw against your spell save DC. The necrotic damage increases to 1d6 at 6th level, 1d8 at 10th level, and 1d1O at 14th level.</p>
+			<p>Starting at 2nd level, you are surrounded by invisible, necrotic spores that are harmless until you unleash them on a creature nearby. When a creature you can see moves into a space within 10 feet of you or starts its turn there, you can use your reaction to deal 1d4 necrotic damage to that creature unless it succeeds on a Constitution saving throw against your spell save DC. The necrotic damage increases to 1d6 at 6th level, 1d8 at 10th level, and 1d10 at 14th level.</p>
 		</description>
 		<sheet>
 			<description>When a creature you can see moves into a space within 10 feet of you or starts its turn there, you can use your reaction to deal 1d{{halo of spores:die}} necrotic damage to that creature unless it succeeds on a Constitution saving throw against your spell save DC.</description>
@@ -83,13 +83,13 @@
 				<li>When you deal your Halo of Spores damage, roll the damage die a second time and add it to the total.</li>
 				<li>Your melee weapon attacks deal an extra 1d6 poison damage to any target they hit.</li>
 			</ul>
-			<p>These benefits last for 10 minutes. until you lose all these temporary hit points, or until you use your Wild Shape again.</p>
+			<p>These benefits last for 10 minutes, until you lose all these temporary hit points, or until you use your Wild Shape again.</p>
 		</description>
 		<sheet>
 			<description>As an action, you can expend a use of your Wild Shape and you gain {{symbiotic entity:hp}} temporary hit points. While this feature is active, you gain the following benefits:
 			When you deal your Halo of Spores damage, roll the damage die a second time and add it to the total.
 			Your melee weapon attacks deal an extra 1d6 poison damage to any target they hit.
-			These benefits last for 10 minutes. until you lose all these temporary hit points, or until you use your Wild Shape again.</description>
+			These benefits last for 10 minutes, until you lose all these temporary hit points, or until you use your Wild Shape again.</description>
 		</sheet>
 		<rules>
 			<stat name="symbiotic entity:hp" value="level:druid" />
@@ -115,12 +115,12 @@
 	</element>
 	<element name="Spreading Spores" type="Archetype Feature" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_ARCHETYPE_FEATURE_CIRCLE_SPORES_SPREADING_SPORES">
 		<description>
-			<p>At 10th level, you gain the ability to seed an area with deadly spores. As a bonus action while your Symbiotic Entity feature is active, you can hurl spores up to 30 feet away. where they swirl in a 10-foot cube for 1 minute. The spores disappear early if you use this feature again, if you dismiss them as a bonus action, or if your Symbiotic Entity feature is no longer active.</p>
+			<p>At 10th level, you gain the ability to seed an area with deadly spores. As a bonus action while your Symbiotic Entity feature is active, you can hurl spores up to 30 feet away, where they swirl in a 10-foot cube for 1 minute. The spores disappear early if you use this feature again, if you dismiss them as a bonus action, or if your Symbiotic Entity feature is no longer active.</p>
 			<p class="indent">Whenever a creature moves into the cube or starts its turn there, that creature takes your Halo of Spores damage, unless the creature succeeds on a Constitution saving throw against your spell save DC. A creature can take this damage no more than once per turn.</p>
 			<p class="indent">While the cube of spores persists, you can't use your Halo of Spores reaction.</p>
 		</description>
 		<sheet>
-			<description>As a bonus action while your Symbiotic Entity feature is active, you can hurl spores up to 30 feet away. where they swirl in a 10-foot cube for 1 minute. The spores disappear early if you use this feature again, if you dismiss them as a bonus action, or if your Symbiotic Entity feature is no longer active.
+			<description>As a bonus action while your Symbiotic Entity feature is active, you can hurl spores up to 30 feet away, where they swirl in a 10-foot cube for 1 minute. The spores disappear early if you use this feature again, if you dismiss them as a bonus action, or if your Symbiotic Entity feature is no longer active.
 			Whenever a creature moves into the cube or starts its turn there, that creature takes your Halo of Spores damage (1d{{halo of spores:die}}), unless the creature succeeds on a Constitution saving throw against your spell save DC. A creature can take this damage no more than once per turn.
 			While the cube of spores persists, you can't use your Halo of Spores reaction.</description>
 		</sheet>

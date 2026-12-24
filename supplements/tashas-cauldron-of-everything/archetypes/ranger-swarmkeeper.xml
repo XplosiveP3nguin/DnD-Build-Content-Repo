@@ -73,7 +73,7 @@
 				<thead>
 					<tr><td>Ranger Level</td><td>Spells</td></tr>
 				</thead>
-				<tr><td>3rd</td><td>faerie fire</td></tr>
+				<tr><td>3rd</td><td>faerie fire, mage hand</td></tr>
 				<tr><td>5th</td><td>web</td></tr>
 				<tr><td>9th</td><td>gaseous form</td></tr>
 				<tr><td>13th</td><td>arcane eye</td></tr>
@@ -108,12 +108,12 @@
 			<p>Your Gathered Swarm grows mightier in the following ways:</p>
 			<ul>
 				<li>The damage of Gathered Swarm increases to 1d8.</li>
-				<li>If a creature fails its saving throw against being moved by Gathering Swarm, you can also cause the swarm to knock the creature prone.</li>
+				<li>If a creature fails its saving throw against being moved by Gathered Swarm, you can also cause the swarm to knock the creature prone.</li>
 				<li>When you are moved by Gathered Swarm, it gives you half cover until the start of your next turn.</li>
 			</ul>
 		</description>
 		<sheet>
-			<description>If a creature fails its saving throw against being moved by Gathering Swarm, you can also cause the swarm to knock the creature prone. 
+			<description>If a creature fails its saving throw against being moved by Gathered Swarm, you can also cause the swarm to knock the creature prone. 
 			When you are moved by Gathered Swarm, it gives you half cover until the start of your next turn. </description>
 		</sheet>
 		<rules>

@@ -43,7 +43,7 @@
 		<setters>
 			<set name="category">Adventuring Gear</set>
 			<set name="cost" currency="gp">2</set>
-			<set name="weight" lb="4">4 lb.</set>
+			<set name="weight" lb="0.25">1/4 lb.</set>
 			<set name="stackable">true</set>
 		</setters>
 	</element>
@@ -130,7 +130,7 @@
 			<h5 class="caption">Hook of Fisher's Delight</h5>
 			<table>
 				<thead>
-					<tr><td>d20</td><td>Fish Color</td><td>Result</td></tr>
+					<tr><td>d20</td><td>Fish Color</td><td>Magical Property</td></tr>
 				</thead>
 				<tr><td>1-10</td><td>Green with copper bands</td><td>This tasty fish provides a day's worth of nourishment to one creature that eats it. The fish loses this property and rots if it's not eaten within 24 hours of being caught.</td></tr>
 				<tr><td>11-14</td><td>Yellow with black stripes</td><td>Once removed from the hook, this awful-tasting fish can be thrown up to 120 feet, targeting a creature the thrower can see. The target must succeed on a DC 15 Strength saving throw or be knocked prone. The fish then disappears.</td></tr>
@@ -188,7 +188,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Uncommon</set>
-			<set name="attunement" addition="by a pecipient only">true</set>
+			<set name="attunement" addition="by the recipient only">true</set>
 		</setters>
 	</element>
 	<element name="Professor Skant" type="Magic Item" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_MAGIC_ITEM_PROFESSOR_SKANT">
@@ -284,7 +284,7 @@
 		<description>
 			<p>The Codicil of White is a tall, thin volume bound in white ermine fur over seasoned boards of white pine and sealed with a clasp and lock of tarnished silver. The book is cold to the touch, and the fur is worn about the edges from use. The twenty-seven pages within are of vellum painted with silver gilt on the outer edges. The whole is sewn to a leather binding with strips of sinews, making it quite durable.</p>
 			<p class="indent">A creature with the codicil in its possession has resistance to cold damage.</p>
-			<p class="indent">The codicil was written by followers of Auril as a primer on her worship. The first page is a title page with the snowflake symbol of Auril on it. The remaining pages describe various priestly rituals and ceremonies in chilling detail. Nestled among these descriptions is a spell that wizards can learn (frost fingers, and a poem called "Rime of the Frostmaiden" (see appendix E)). The poem is an incantation, the power of which can be used to split a glacier (see chapter 6). The poem might have other capabilities, at your discretion</p>
+			<p class="indent">The codicil was written by followers of Auril as a primer on her worship. The first page is a title page with the snowflake symbol of Auril on it. The remaining pages describe various priestly rituals and ceremonies in chilling detail. Nestled among these descriptions is a spell that wizards can learn (frost fingers), and a poem called "Rime of the Frostmaiden" (see appendix E). The poem is an incantation, the power of which can be used to split a glacier (see chapter 6). The poem might have other capabilities, at your discretion</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -455,6 +455,32 @@
 		</setters>
 		<rules>
 			<stat name="strength:score:set" value="21" bonus="base" />
+		</rules>
+	</element>
+	<element name="Vlagomir's Spark, Strength 22" type="Magic Item" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_MAGIC_ITEM_VLAGOMIRS_SPARK_22">
+		<description>
+			<p>You gain 1 foot of height every hour and become proportionately heavier until you stand 21 feet tall and weigh 7,700 pounds. When you are 9 feet tall, your Strength becomes 19 unless it is already higher. For every 3 additional feet of height you gain, your Strength increases by 1, to a maximum of 23. Armor and clothing you are wearing and weapons you are carrying magically increase in size to match your growth. If you are the recipient of a greater restoration spell or similar magic, this charm vanishes from you, and you immediately shrink back to normal size, along with any armor, clothing, and weapons in your possession.</p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<stat name="strength:score:set" value="22" bonus="base" />
+		</rules>
+	</element>
+	<element name="Vlagomir's Spark, Strength 23" type="Magic Item" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_MAGIC_ITEM_VLAGOMIRS_SPARK_23">
+		<description>
+			<p>You gain 1 foot of height every hour and become proportionately heavier until you stand 21 feet tall and weigh 7,700 pounds. When you are 9 feet tall, your Strength becomes 19 unless it is already higher. For every 3 additional feet of height you gain, your Strength increases by 1, to a maximum of 23. Armor and clothing you are wearing and weapons you are carrying magically increase in size to match your growth. If you are the recipient of a greater restoration spell or similar magic, this charm vanishes from you, and you immediately shrink back to normal size, along with any armor, clothing, and weapons in your possession.</p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<stat name="strength:score:set" value="23" bonus="base" />
 		</rules>
 	</element>
 	<element name="Spider-Shaped Brooch" type="Item" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_ITEM_TREASURE_SPIDER_SHAPED_BROOCH">

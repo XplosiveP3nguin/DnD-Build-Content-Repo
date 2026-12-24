@@ -72,7 +72,7 @@
 	<element name="Life Channel" type="Feat Feature" source="Dragonlance: Shadow of the Dragon Queen" id="ID_WOTC_DSDQ_FEAT_FEATURE_ADEPT_OF_THE_BLACK_ROBES_LIFE_CHANNEL">
 		<compendium display="false" />
 		<description>
-			<p>You can channel your lifeforce into the power of your magic. When a creature you can see within 60 feet of you fails a saving throw against a spell that deals damage that you cast, you can expend a number of Hit Dice equal to the level of the spell. Roll the expended Hit Dice and add them together. The damage that the creature takes increases by an amount equal to that total.</p>
+			<p>You can channel your life force into the power of your magic. When a creature you can see within 60 feet of you fails a saving throw against a spell that deals damage that you cast, you can expend a number of Hit Dice equal to the level of the spell. Roll the expended Hit Dice and add them together. The damage that the creature takes increases by an amount equal to that total.</p>
 		</description>
 		<sheet>
 			<description>When a creature you can see within 60 feet of you fails a saving throw against a spell that deals damage that you cast, you can expend a number of Hit Dice equal to the level of the spell. Roll the expended Hit Dice and add them together. The damage that the creature takes increases by an amount equal to that total.</description>
@@ -217,10 +217,10 @@
 	<element name="Protective Ward" type="Feat Feature" source="Dragonlance: Shadow of the Dragon Queen" id="ID_WOTC_DSDQ_FEAT_FEATURE_ADEPT_OF_THE_WHITE_ROBES_PROTECTIVE_WARD">
 		<compendium display="false" />
 		<description>
-			<p>When you or a creature you can see within 30 feet of you takes damage, you can expend a spell slot and weave protective magic around the target. Roll a number of d6s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + your spellcasting ability modifier.</p>
+			<p>When you or a creature you can see within 30 feet of you takes damage, you can use your reaction to expend a spell slot and weave protective magic around the target. Roll a number of d6s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + your spellcasting ability modifier.</p>
 		</description>
 		<sheet action="Reaction">
-			<description>When you or a creature you can see within 30 feet of you takes damage, you can expend a spell slot and weave protective magic around the target. Roll a number of d6s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + {{adept of the white robes:ability}}.</description>
+			<description>When you or a creature you can see within 30 feet of you takes damage, you can use your reaction to expend a spell slot and weave protective magic around the target. Roll a number of d6s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + {{adept of the white robes:ability}}.</description>
 		</sheet>
 	</element>
 
@@ -292,7 +292,7 @@
 			<p>Your spellcasting ability for this feat’s spells is Intelligence.</p>
 		</description>
 		<sheet alt="Divinely Favored">
-			<description>You can cast the chosen 1st-level spell and the augury spell without a spell slot,and you must finish a long rest before you can cast either of these spells in this way again. You can also cast these spells using spell slots you have of the appropriate level.&#13;
+			<description>You can cast the chosen 1st-level spell and the augury spell without a spell slot, and you must finish a long rest before you can cast either of these spells in this way again. You can also cast these spells using spell slots you have of the appropriate level.&#13;
 			Your spellcasting ability for this feat’s spells is Intelligence, and you can use a holy symbol as a spellcasting focus for any Intelligence spell.</description>
 		</sheet>
 	</element>
@@ -303,7 +303,7 @@
 			<p>Your spellcasting ability for this feat’s spells is Wisdom.</p>
 		</description>
 		<sheet alt="Divinely Favored">
-			<description>You can cast the chosen 1st-level spell and the augury spell without a spell slot,and you must finish a long rest before you can cast either of these spells in this way again. You can also cast these spells using spell slots you have of the appropriate level.&#13;
+			<description>You can cast the chosen 1st-level spell and the augury spell without a spell slot, and you must finish a long rest before you can cast either of these spells in this way again. You can also cast these spells using spell slots you have of the appropriate level.&#13;
 			Your spellcasting ability for this feat’s spells is Wisdom, and you can use a holy symbol as a spellcasting focus for any Wisdom spell.</description>
 		</sheet>
 	</element>
@@ -311,11 +311,11 @@
 	<element name="Charisma" type="Feat Feature" source="Dragonlance: Shadow of the Dragon Queen" id="ID_WOTC_DSDQ_FEAT_FEATURE_DIVINELY_FAVORED_CHARISMA">
 		<compendium display="false" />
 		<description>
-			<p>Your spellcasting ability for your this feat’s is Charisma.</p>
+			<p>Your spellcasting ability for this feat’s spells is Charisma.</p>
 		</description>
 		<sheet alt="Divinely Favored">
-			<description>You can cast the chosen 1st-level spell and the augury spell without a spell slot,and you must finish a long rest before you can cast either of these spells in this way again. You can also cast these spells using spell slots you have of the appropriate level.&#13;
-			Your spellcasting ability for your this feat’s is Charisma, and you can use a holy symbol as a spellcasting focus for any Charisma spell.</description>
+			<description>You can cast the chosen 1st-level spell and the augury spell without a spell slot, and you must finish a long rest before you can cast either of these spells in this way again. You can also cast these spells using spell slots you have of the appropriate level.&#13;
+			Your spellcasting ability for this feat’s spells is Charisma, and you can use a holy symbol as a spellcasting focus for any Charisma spell.</description>
 		</sheet>
 	</element>
 
@@ -324,7 +324,7 @@
 		<requirements>ID_WOTC_PHB_CLASS_SORCERER||ID_WOTC_PHB_CLASS_WIZARD||ID_WOTC_DSDQ_BACKGROUND_MAGE_OF_HIGH_SORCERY||ID_WOTC_DSDQ_GRANTS_FEAT_UNLOCKER</requirements>
 		<description>
 			<p>You've received training from magic-users affiliated with the Mages of High Sorcery.</p>
-			<p class="indent">Choose one of the three moons of Krynn to influence your magic: the black moon, Nuitari; the red moon, Lunitari; or the white moon Solinari. You learn one cantrip of your choice from the wizard spell list and two 1st-level spells based on the moon you choose, as specified in the Lunar Spells table.</p>
+			<p class="indent">Choose one of the three moons of Krynn to influence your magic: the black moon, Nuitari; the red moon, Lunitari; or the white moon, Solinari. You learn one cantrip of your choice from the wizard spell list and two 1st-level spells based on the moon you choose, as specified in the Lunar Spells table.</p>
 			<h5>Lunar Spells</h5>
 			<table>
 				<thead>
@@ -508,7 +508,7 @@
 		</description>
 		<sheet display="false" />
 		<rules>
-			<select type="Feat Feature" name="Ability Score Increase (Knight of the Rose)" supports="ID_WOTC_DSDQ_FEAT_FEATURE_KNIGHT_OF_THE_SWORD_DEMORALIZING_STRIKE_INTELLIGENCE|ID_WOTC_DSDQ_FEAT_FEATURE_KNIGHT_OF_THE_SWORD_DEMORALIZING_STRIKE_WISDOM|ID_WOTC_DSDQ_FEAT_FEATURE_KNIGHT_OF_THE_SWORD_DEMORALIZING_STRIKE_CHARISMA" />
+			<select type="Feat Feature" name="Ability Score Increase (Knight of the Sword)" supports="ID_WOTC_DSDQ_FEAT_FEATURE_KNIGHT_OF_THE_SWORD_DEMORALIZING_STRIKE_INTELLIGENCE|ID_WOTC_DSDQ_FEAT_FEATURE_KNIGHT_OF_THE_SWORD_DEMORALIZING_STRIKE_WISDOM|ID_WOTC_DSDQ_FEAT_FEATURE_KNIGHT_OF_THE_SWORD_DEMORALIZING_STRIKE_CHARISMA" />
 
 			<stat name="knight of the sword:dc" value="8" bonus="base"/>
 			<stat name="knight of the sword:dc" value="proficiency" bonus="proficiency"/>
@@ -594,9 +594,9 @@
 	<!-- Bonus Feats Information element -->
 	<element name="Bonus Feats" type="Information" source="Dragonlance: Shadow of the Dragon Queen" id="ID_WOTC_DSDQ_INFORMATION_BONUS_FEATS">
 		<description>
-			<p>Whatever background you choose for a character in a Dragonlance campaign, you gain bonus feats, as detailed below. Characters involved in the War of the Lance or other conlicts on Krynn are changed by dramatic experiences they face.</p>
+			<p>Whatever background you choose for a character in a Dragonlance campaign, you gain bonus feats, as detailed below. Characters involved in the War of the Lance or other conflicts on Krynn are changed by the dramatic experiences they face.</p>
 			<h4>1st-Level Bonus Feat</h4>
-			<p>If you select the Knight of Solamnia or the Mage of High Sorcery background, you gain the bonus feat specified in that background. If the background you choose doesn’t provide a feat, you gain a bonus feat of your choice from the following list (a parenthesis tells you where to find the feat):</p>
+			<p>If you select the Knight of Solamnia or the Mage of High Sorcery background, you gain the feat specified in that background. If the background you choose doesn’t provide a feat, you gain a bonus feat of your choice from the following list (a parenthesis tells you where to find the feat):</p>
 			<ul>
 				<li>Skilled (<i>Player’s Handbook</i>)</li>
 				<li>Tough (<i>Player’s Handbook</i>)</li>
@@ -608,6 +608,7 @@
 				<li>Adept of the Red Robes (<i>Dragonlance: Shadow of the Dragon Queen</i>)</li>
 				<li>Adept of the White Robes (<i>Dragonlance: Shadow of the Dragon Queen</i>)</li>
 				<li>Alert (<i>Player’s Handbook</i>)</li>
+				<li>Divinely Favored (<i>Dragonlance: Shadow of the Dragon Queen</i>)</li>
 				<li>Knight of the Crown (<i>Dragonlance: Shadow of the Dragon Queen</i>)</li>
 				<li>Knight of the Rose (<i>Dragonlance: Shadow of the Dragon Queen</i>)</li>
 				<li>Knight of the Sword (<i>Dragonlance: Shadow of the Dragon Queen</i>)</li>
@@ -634,7 +635,7 @@
 		</setters>
 		<rules>
 			<select type="Feat" name="Bonus Feat (1st Level)" supports="ID_PHB_FEAT_SKILLED|ID_PHB_FEAT_TOUGH" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_WITH_A_FEAT" />
-			<select type="Feat" name="Bonus Feat (4th Level)" supports="ID_PHB_FEAT_SKILLED|ID_PHB_FEAT_TOUGH|ID_WOTC_DSDQ_FEAT_ADEPT_OF_THE_BLACK_ROBES|ID_WOTC_DSDQ_FEAT_ADEPT_OF_THE_RED_ROBES|ID_WOTC_DSDQ_FEAT_ADEPT_OF_THE_WHITE_ROBES|ID_PHB_FEAT_ALERT|ID_WOTC_DSDQ_FEAT_KNIGHT_OF_THE_CROWN|ID_WOTC_DSDQ_FEAT_KNIGHT_OF_THE_ROSE|ID_WOTC_DSDQ_FEAT_KNIGHT_OF_THE_SWORD|ID_PHB_FEAT_MOBILE|ID_PHB_FEAT_SENTINEL|ID_PHB_FEAT_WARCASTER" level="4" />
+			<select type="Feat" name="Bonus Feat (4th Level)" supports="ID_PHB_FEAT_SKILLED|ID_PHB_FEAT_TOUGH|ID_WOTC_DSDQ_FEAT_ADEPT_OF_THE_BLACK_ROBES|ID_WOTC_DSDQ_FEAT_ADEPT_OF_THE_RED_ROBES|ID_WOTC_DSDQ_FEAT_ADEPT_OF_THE_WHITE_ROBES|ID_PHB_FEAT_ALERT|ID_WOTC_DSDQ_FEAT_DIVINELY_FAVORED|ID_WOTC_DSDQ_FEAT_KNIGHT_OF_THE_CROWN|ID_WOTC_DSDQ_FEAT_KNIGHT_OF_THE_ROSE|ID_WOTC_DSDQ_FEAT_KNIGHT_OF_THE_SWORD|ID_PHB_FEAT_MOBILE|ID_PHB_FEAT_SENTINEL|ID_PHB_FEAT_WARCASTER" level="4" />
 		</rules>
 	</element>
 

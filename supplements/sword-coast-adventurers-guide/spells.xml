@@ -22,8 +22,8 @@
 			<set name="time">1 action</set>
 			<set name="duration">1 round</set>
 			<set name="range">Self (5-foot radius)</set>
-			<set name="hasVerbalComponent">true</set>
-			<set name="hasSomaticComponent">false</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
 			<set name="materialComponent">a melee weapon worth at least 1 sp</set>
 			<set name="isConcentration">false</set>
@@ -43,8 +43,8 @@
 			<set name="time">1 action</set>
 			<set name="duration">Instantaneous</set>
 			<set name="range">Self (5-foot radius)</set>
-			<set name="hasVerbalComponent">true</set>
-			<set name="hasSomaticComponent">false</set>
+			<set name="hasVerbalComponent">false</set>
+			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
 			<set name="materialComponent">a melee weapon worth at least 1 sp</set>
 			<set name="isConcentration">false</set>

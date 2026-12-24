@@ -100,7 +100,7 @@
 	</element>
 	<element name="Potion of Fire Breath" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_POTION_OF_FIRE_BREATH">		
 		<description>
-			<p>After drinking this potion, you can use a bonus action to exhale fire at a target within 30 feet of you. The target must make a DC 13 Dexterity saving throw, taking 4d6 fire damage on a failed save, or half as much damage on a successful one. The effect tends after you exhale the fire three times or when 1 hour has passed.</p>
+			<p>After drinking this potion, you can use a bonus action to exhale fire at a target within 30 feet of you. The target must make a DC 13 Dexterity saving throw, taking 4d6 fire damage on a failed save, or half as much damage on a successful one. The effect ends after you exhale the fire three times or when 1 hour has passed.</p>
 			<p class="indent">This potion’s orange liquid flickers, and smoke fills the top of the container and wafts out whenever it is opened.</p>
 		</description>
 		<setters>
@@ -349,7 +349,7 @@
 	</element>
 	<element name="Potion of Gaseous Form" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_POTION_OF_GASEOUS_FORM">		
 		<description>
-			<p>When you drink this potion, you gain the effect of the<em>gaseous form</em> spell for 1 hour (no concentration required) or until you end the effect as a bonus action. This potion’s container seems to hold fog that moves and pours like water.</p>
+			<p>When you drink this potion, you gain the effect of the<em> gaseous form</em> spell for 1 hour (no concentration required) or until you end the effect as a bonus action. This potion’s container seems to hold fog that moves and pours like water.</p>
 		</description>
 		<setters>
 			<set name="category">Potions</set>
@@ -386,7 +386,7 @@
 	</element>
 	<element name="Potion of Mind Reading" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_POTION_OF_MIND_READING">		
 		<description>
-			<p>When you drink this potion, you gain the effect of the<em>detect thoughts</em> spell (save DC 13). The potion’s dense, purple liquid has an ovoid cloud of pink floating in it.</p>
+			<p>When you drink this potion, you gain the effect of the<em> detect thoughts</em> spell (save DC 13). The potion’s dense, purple liquid has an ovoid cloud of pink floating in it.</p>
 		</description>
 		<setters>
 			<set name="category">Potions</set>

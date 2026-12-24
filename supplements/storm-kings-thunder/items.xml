@@ -60,7 +60,7 @@
 	</element>
 	<element name="Conch of Teleportation" type="Magic Item" source="Storm King’s Thunder" id="ID_WOTC_SKT_MAGIC_ITEM_CONCH_OF_TELEPORTATION">
 		<description>
-			<p>This item is an ordinary, albeit rather large, conch shell that has been inscribed with the uvar rune. The conch measures 21/2 feet long and weighs 20 pounds.</p>
+			<p>This item is an ordinary, albeit rather large, conch shell that has been inscribed with the uvar rune. The conch measures 2½ feet long and weighs 20 pounds.</p>
 			<p class="indent">As an action, you can cast the <em>teleport</em> spell by blowing into the shell. The destination is fixed, and there is no chance of either a mishap or the spell being off target. Anyone teleported by the conch appears in a specific location designated by the item's creator at the time the uvar rune is inscribed on the conch. It doesn't allow teleportation to any other destination. Once its spell is cast, the conch can't be used again until the next dawn.</p>
 		</description>
 		<setters>
@@ -105,16 +105,17 @@
 			<set name="attunement">true</set>
 			<set name="enhancement">1</set>
 			<set name="weapon">Greataxe</set>
+			<set name="damage" type="slashing">3d12</set>
 		</setters>
 	</element>
 	<element name="Ingot of the Skold Rune" type="Magic Item" source="Storm King’s Thunder" id="ID_WOTC_SKT_MAGIC_ITEM_INGOT_OF_THE_SKOLD_RUNE">	
 		<description>
 			<p>This appears to be a simple ingot of iron ore, about a foot long and a few inches across. Inspection of its surface reveals the faint, silvery outline of the skold (shield) rune. The ingot has the following properties, which work only while it's on your person.</p>
 			<p class="indent"><strong><em>Runic Shield.</em></strong> You have a + 1 bonus to AC.</p>
-			<p class="indent"><strong><em>Shield Bond.</em></strong> As a bonus action, choose a creature that you can see within 30 feet of you, other than yourself. Until the end of your next turn, any damage the target takes is reduced to l, but you take half the damage prevented in this way. The damage you take can't be reduced in any way. Once you use this property, you can't use it again until you finish a short or long rest.</p>
+			<p class="indent"><strong><em>Shield Bond.</em></strong> As a bonus action, choose a creature that you can see within 30 feet of you, other than yourself. Until the end of your next turn, any damage the target takes is reduced to 1, but you take half the damage prevented in this way. The damage you take can't be reduced in any way. Once you use this property, you can't use it again until you finish a short or long rest.</p>
 			<p class="indent"><strong><em>Shield Ward.</em></strong> You can transfer the ingot's magic to a nonmagical item-a shield or a two-handed melee weapon-by tracing the skold rune there with your finger. The transfer takes 8 hours of work that requires the two items to be within 5 feet of each other. At the end, the ingot is destroyed, and the rune appears in silver on the chosen item, which gains a benefit based on its form:</p>
 			<p><strong><em>Shield.</em></strong> The shield is now a rare magic item that requires attunement. Its magic gives you a + 1 bonus to AC, and the first time after each of your long rests that damage reduces you to 0 hit points, you are instead reduced to 1 hit point. You must be wielding the shield to gain these benefits.</p>
-			<p><strong><em>Weapon.</em></strong> The weapon is now an uncommon magic weapon. It grants you a +l bonus to AC while you're holding it.</p>
+			<p><strong><em>Weapon.</em></strong> The weapon is now an uncommon magic weapon. It grants you a +1 bonus to AC while you're holding it.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -136,7 +137,7 @@
 	<element name="Korolnor Scepter" type="Magic Item" source="Storm King’s Thunder" id="ID_WOTC_SKT_MAGIC_ITEM_KOROLNOR_SCEPTER">
 		<description>
 			<p>The Korolnor Scepter is one of ten Ruling Scepters of Shanatar, forged by the dwarven gods and given to the ruling houses of the ancient dwarven empire. The Korol­ nor Scepter's location was unknown for the longest time until a storm giant queen, Neri, found it in a barnacle- covered shipwreck at the bottom of the Trackless Sea. The Ruling Scepters are all roughly the same size and shape, but their materials and properties vary.</p>
-			<p class="indent">The Korol nor Scepter is a tapered mithral rod as thick and long as a dwarf's forearm, with a small platinum knob at the bottom and a rounded disk adorned with a ring of seven tiny blue gems at the top.</p>
+			<p class="indent">The Korolnor Scepter is a tapered mithral rod as thick and long as a dwarf's forearm, with a small platinum knob at the bottom and a rounded disk adorned with a ring of seven tiny blue gems at the top.</p>
 			<p class="indent">You gain a +3 bonus to attack and damage rolls made with this scepter, which can be wielded as a magic club.</p>
 			<p class="indent">You can use the properties of the Wyrmskull Throne, as well as the properties of the scepter itself. The scepter has 10 charges, and it regains 1d6 + 4 expended charges at dawn. Its properties are as follows:</p>
 			<ul>
@@ -151,9 +152,9 @@
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Legendary</set>
 			<set name="attunement">true</set>
-			<!-- <set name="slot">onehand</set>
+			<set name="slot">onehand</set>
 			<set name="enhancement">3</set>
-			<set name="weapon">Club</set> -->
+			<set name="weapon">Club</set>
 			<set name="charges">10</set>
 		</setters>
 	</element>
@@ -235,7 +236,7 @@
 			<p class="indent"><strong><em>Wind Walker.</em></strong> While you are attuned to this rune, you can cast levitate as a bonus action. Once you use this property, you can't use it again until you finish a short or long rest.</p>
 			<p class="indent"><strong><em>Gift of Wind.</em></strong> You can transfer the pennant's magic to a nonmagical item-a suit of armor, a pair of boots, or a cloak-by tracing the vind rune there with your finger. The transfer takes 8 hours of work that requires the two items to be within 5 feet of each other. At the end, the pennant is destroyed, and the rune appears in silver on the chosen item, which gains a benefit based on its form:</p>
 			<p><strong>Armor.</strong> The armor is now an uncommon magic item that requires attunement. You gain a bonus to speed of 5 feet while you wear the armor, and if it normally imposes disadvantage on Stealth checks, it no longer does so.</p>
-			<p><strong>Boots/Cloak.</strong> The pair of boots or cloak is now a rare magic item that requires attunement. While wearing the item, you can convert up to 20 feet of your movement on each of your turns into flight. If you don't land at the end of this flight, you fall unless you have another means of staying aloft . You can also cast feather fall once from the item, and you regain the ability to do so when you finish a short or long rest.</p>
+			<p><strong>Boots/Cloak.</strong> The pair of boots or cloak is now a rare magic item that requires attunement. While wearing the item, you can convert up to 20 feet of your movement on each of your turns into flight. If you don't land at the end of this flight, you fall unless you have another means of staying aloft. You can also cast feather fall once from the item, and you regain the ability to do so when you finish a short or long rest.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -315,7 +316,7 @@
 			<set name="cost" currency="gp">0</set>
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
-			<set name="rarity">Rare</set>
+			<set name="rarity">Very Rare</set>
 			<set name="slot">misc</set>
 			<set name="attunement">true</set>
 		</setters>

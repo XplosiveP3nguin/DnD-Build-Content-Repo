@@ -82,11 +82,11 @@
             <p>When this effect is activated, each creature of your choice in your aura gains 2 temporary hit points, as icy spirits inure it to suffering. The temporary hit points increase when you reach certain levels in this class, increasing to 3 at 5th level, 4 at 10th level, 5 at 15th level, and 6 at 20th level.</p>
         </description>
         <sheet>
-            <description>When activated, creatures of your choice in you aura gain 2 temporary HP.</description>
-            <description level="5">When activated, creatures of your choice in you aura gain 3 temporary HP.</description>
-            <description level="10">When activated, creatures of your choice in you aura gain 4 temporary HP.</description>
-            <description level="15">When activated, creatures of your choice in you aura gain 5 temporary HP.</description>
-            <description level="20">When activated, creatures of your choice in you aura gain 6 temporary HP.</description>
+            <description>When activated, creatures of your choice in your aura gain 2 temporary HP.</description>
+            <description level="5">When activated, creatures of your choice in your aura gain 3 temporary HP.</description>
+            <description level="10">When activated, creatures of your choice in your aura gain 4 temporary HP.</description>
+            <description level="15">When activated, creatures of your choice in your aura gain 5 temporary HP.</description>
+            <description level="20">When activated, creatures of your choice in your aura gain 6 temporary HP.</description>
         </sheet>
     </element>
 
@@ -95,7 +95,7 @@
             <p>At 6th level, the storm grants you benefits even when your aura isn’t active. The benefits are based on the environment you chose for your Storm Aura.</p>
             <p class="indent"><b><i>Desert. </i></b>You gain resistance to fire damage, and you don’t suffer the effects of extreme heat, as described in the Dungeon Master’s Guide. Moreover, as an action, you can touch a flammable object that isn’t being worn or carried by anyone else and set it on fire.</p>
             <p class="indent"><b><i>Sea. </i></b>You gain resistance to lightning damage, and you can breathe underwater. You also gain a swimming speed of 30 feet.</p>
-            <p class="indent"><b><i>Tundra. </i></b>You gain resistance to cold damage, and you don’t suffer the effects of extreme cold, as described in the Dungeon Master’s Guide. Moreover, as an action, you can touch water and turn a 5-foot cube Of it into ice, which melts after 1 minute. This action fails if a creature is in the cube.</p>
+            <p class="indent"><b><i>Tundra. </i></b>You gain resistance to cold damage, and you don’t suffer the effects of extreme cold, as described in the Dungeon Master’s Guide. Moreover, as an action, you can touch water and turn a 5-foot cube of it into ice, which melts after 1 minute. This action fails if a creature is in the cube.</p>
         </description>
         <sheet display="false">
             <description>The storm grants you benefits even when your aura isn’t active. The benefits are based on the environment you chose for your Storm Aura.</description>

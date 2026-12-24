@@ -74,7 +74,7 @@
 		<setters>
 			<set name="category">Ammunition</set>
 			<set name="cost" currency="cp">5</set>
-			<set name="weight" lb="0.05">1/20 lb.</set>
+			<set name="weight" lb="0.075">3/40 lb.</set>
 			<set name="type">Ammunition</set>
 			<set name="stackable">true</set>
 		</setters>
@@ -132,7 +132,7 @@
 		</description>
 		<setters>
 			<set name="category">Spellcasting Focus</set>
-			<set name="cost" currency="gp">1</set>
+			<set name="cost" currency="gp">10</set>
 			<set name="weight" lb="2">2 lb.</set>
 			<set name="container">Arcane Focus</set>
 			<set name="slot">onehand</set>
@@ -175,7 +175,7 @@
 	</element>
 	<element name="Ball Bearings (bag of 1,000)" type="Item" source="Player’s Handbook" id="ID_WOTC_PHB_ITEM_BALLBEARINGS">
 		<description>
-			<p>As an action, you can spill these tiny metal balls from their pouch to cover a level, square area that is 10 feet on a side. A creature moving across the covered area must succeed on a DC 10 Dexterity saving throw or fall prone. A creature moving through the area at half speed doesn’t need to make the save.</p>
+			<p>As an action, you can spill these tiny metal balls from their pouch to cover a level area 10 feet square. A creature moving across the covered area must succeed on a DC 10 Dexterity saving throw or fall prone. A creature moving through the area at half speed doesn’t need to make the saving throw.</p>
 		</description>
 		<setters>
 			<set name="category">Adventuring Gear</set>
@@ -283,7 +283,7 @@
 	</element>
 	<element name="Caltrops (bag of 20)" type="Item" source="Player’s Handbook" id="ID_WOTC_PHB_ITEM_CALTROPS_BAGOF20">
 		<description>
-			<p>As an action, you can spread a bag of caltrops to cover a square area that is 5 feet on a side. Any creature that enters the area must succeed on a DC 15 Dexterity saving throw or stop moving this turn and take 1 piercing damage. Taking this damage reduces the creature’s walking speed by 10 feet until the creature regains at least 1 hit point. A creature moving through the area at half speed doesn’t need to make the save.</p>
+			<p>As an action, you can spread a bag of caltrops to cover a square area that is 5 feet on a side. Any creature that enters the area must succeed on a DC 15 Dexterity saving throw or stop moving and take 1 piercing damage. Until it regains at least 1 hit point, its walking speed is reduced by 10 feet. A creature moving through the area at half speed doesn’t need to make the save.</p>
 		</description>
 		<setters>
 			<set name="category">Adventuring Gear</set>
@@ -543,7 +543,7 @@
 	</element>
 	<element name="Amulet" type="Item" source="Player’s Handbook" id="ID_WOTC_PHB_ITEM_AMULET">
 		<description>
-			<p>A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic. Appendix PH-B "Fantasy-Historical Pantheons"lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield. </p>
+			<p>A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic. Appendix B lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield. </p>
 		</description>
 		<setters>
 			<set name="category">Spellcasting Focus</set>
@@ -555,7 +555,7 @@
 	</element>
 	<element name="Emblem" type="Item" source="Player’s Handbook" id="ID_WOTC_PHB_ITEM_EMBLEM">
 		<description>
-			<p>A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic. Appendix PH-B "Fantasy-Historical Pantheons"lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield. </p>
+			<p>A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic. Appendix B lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield. </p>
 		</description>
 		<setters>
 			<set name="category">Spellcasting Focus</set>
@@ -567,7 +567,7 @@
 	</element>
 	<element name="Reliquary" type="Item" source="Player’s Handbook" id="ID_WOTC_PHB_ITEM_RELIQUARY">
 		<description>
-			<p>A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic. Appendix PH-B "Fantasy-Historical Pantheons"lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield. </p>
+			<p>A holy symbol is a representation of a god or pantheon. It might be an amulet depicting a symbol representing a deity, the same symbol carefully engraved or inlaid as an emblem on a shield, or a tiny box holding a fragment of a sacred relic. Appendix B lists the symbols commonly associated with many gods in the multiverse. A cleric or paladin can use a holy symbol as a spellcasting focus. To use the symbol in this way, the caster must hold it in hand, wear it visibly, or bear it on a shield. </p>
 		</description>
 		<setters>
 			<set name="category">Spellcasting Focus</set>
@@ -1084,7 +1084,7 @@
 		<setters>
 			<set name="category">Adventuring Gear</set>
 			<set name="cost" currency="gp">1</set>
-			<set name="weight" lb="1">—</set>
+			<set name="weight" lb="0">—</set>
 			<set name="stackable">true</set>
 		</setters>
 	</element>

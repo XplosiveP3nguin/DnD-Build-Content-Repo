@@ -383,7 +383,7 @@
 			<description>god of divination and fate</description>
 		</sheet>
 	</element>
-	<element name="Selune" type="Deity" source="Player’s Handbook" id="ID_WOTC_PHB_DEITY_SELUNE">
+	<element name="Selûne" type="Deity" source="Player’s Handbook" id="ID_WOTC_PHB_DEITY_SELUNE">
 		<description>
 			<p class="flavor">goddess of the moon</p>
 		</description>

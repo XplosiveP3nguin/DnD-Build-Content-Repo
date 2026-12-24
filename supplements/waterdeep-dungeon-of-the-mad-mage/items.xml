@@ -31,6 +31,7 @@
 			<set name="slot">onehand</set>
 			<set name="type">Rod</set>
 			<set name="rarity">Very Rare</set>
+			<set name="attunement">true</set>
 		</setters>
 		<rules>
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_FIRE" />
@@ -100,7 +101,7 @@
 			<p class="indent">The dodecahedron can be hurled up to 60 feet as an action. A random magical effect occurs when the die comes to rest after rolling across the ground for at least 10 feet. If an effect requires a target and no eligible target is within range, nothing happens. Spells cast by the dodecahedron require no components. Roll a d12 and consult the following table to determine the effect:</p>
 			<table>
 				<thead>
-					<tr><td>d6</td><td>effect</td></tr>
+					<tr><td>d12</td><td>effect</td></tr>
 				</thead>
 				<tr><td>1-2</td><td>The dodecahedron explodes and is destroyed. Each creature within 20 feet of the exploding die must make a DC 13 Dexterity saving throw, taking 40 (9d8) force damage on a failed save, or half as much damage on a successful one.</td></tr>
 				<tr><td>3-4</td><td>The dodecahedron casts light on itself. The effect lasts until a creature touches the die.</td></tr>
@@ -277,7 +278,7 @@
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Uncommon</set>
 			<set name="slot">head</set>
-			<set name="attunement" addition="by a small humandoid">true</set>
+			<set name="attunement" addition="by a small humanoid">true</set>
 		</setters>
 		<rules>
 			<grant type="Spell" id="ID_PHB_SPELL_LEVITATE" />
@@ -314,6 +315,8 @@
 			<p class="indent"><strong><em>Sentience.</em></strong> The sword has an Intelligence of 17, a Wisdom of 12, and a Charisma of 20. It has hearing and truesight out to a range of 120 feet. It communicates telepathically with its attuned wielder and can speak, read, and understand Common, Draconic, Elvish, and Sylvan. In addition, the sword can ascertain the true value of any gemstone brought within 5 feet of it.</p>
 			<p class="indent"><strong><em>Personality.</em></strong> Tearulai admires great beauty, music, fine art, and poetry. Vain, the weapon strives to improve its appearance. It craves gemstones and seeks out better ones with which to adorn itself. Most of all, it longs to return to the forests around Myth Drannor, where it was created. If its wielder’s goals run counter to its own, Tearulai attempts to take control of its wielder and escape Undermountain, whereupon it can use its transport via plants spell to return whence it came.</p>
 			<p class="indent">When you attack an object with this magic sword and hit, maximize your weapon damage dice against the target.</p>
+			<p class="indent">When you attack a creature with this weapon and roll a 20 on the attack roll, that target takes an extra 14 slashing damage. Then roll another d20. If you roll a 20, you lop off one of the target's limbs, with the effect of such loss determined by the DM. If the creature has no limb to sever, you lop off a portion of its body instead.</p>
+			<p class="indent">In addition, you can speak the sword's command word to cause the blade to shed bright light in a 10-foot radius and dim light for an additional 10 feet. Speaking the command word again or sheathing the sword puts out the light.</p>
 		</description>
 		<setters>
 			<set name="keywords">longsword</set>
@@ -343,7 +346,7 @@
 	</element>
 	<element name="Wyllow’s Staff of Flowers" type="Magic Item" source="Waterdeep: Dungeon of the Mad Mage" id="ID_WOTC_WDMM_MAGIC_ITEM_WYLLOWS_STAFF_OF_FLOWERS">
 		<description>
-			<p>This wooden staff has 10 charges. While holding it, you can use an action to expend 1 charge from the staff and cause a flower to sprout from a patch of earth or soil within 5 feet of you, or from the staff itself. Unless you choose a specific kind of flower, the staff creates a mildscented daisy. The flower is harmless and nonmagical, and it grows or withers as a normal flower would. The staff regains 1d6+4 expended charges daily at dawn. If you expend the last charge, roll a d20. On a 1, the staff turns into flower petals and is lost forever.</p>
+			<p>This wooden staff has 10 charges. While holding it, you can use an action to expend 1 charge from the staff and cause a flower to sprout from a patch of earth or soil within 5 feet of you, or from the staff itself. Unless you choose a specific kind of flower, the staff creates a mild-scented daisy. The flower is harmless and nonmagical, and it grows or withers as a normal flower would. The staff regains 1d6+4 expended charges daily at dawn. If you expend the last charge, roll a d20. On a 1, the staff turns into black rose petals and is lost forever.</p>
 			<p class="indent">Wyllow’s staff is peculiar in that it can’t create roses, which the archdruid dislikes. If a rose is chosen, a daisy grows instead.</p>
 		</description>
 		<setters>

@@ -40,6 +40,8 @@
 		</sheet>
 		<rules>
 			<grant type="Spell" id="ID_PHB_SPELL_LIGHT" />
+			<grant type="Spell" id="ID_PHB_SPELL_SLEEP" level="3" />
+			<grant type="Spell" id="ID_PHB_SPELL_INVISIBILITY" level="5" />
 		</rules>
 	</element>
 </elements>

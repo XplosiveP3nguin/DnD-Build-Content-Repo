@@ -23,7 +23,7 @@
 			<set name="setting">Wildemount</set>
 			<set name="alignment">CG</set>
 			<set name="domains">Nature, Trickery</set>
-			<set name="symbol">Woman’s profile em bossed on a gold coin or pendant</set>
+			<set name="symbol">Woman’s profile embossed on a gold coin or pendant</set>
 		</setters>
 	</element>
 	<element name="Bahamut" type="Deity" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_DEITY_BAHAMUT">
@@ -31,7 +31,7 @@
 			<p>The pillar of justice, protection, nobility, and honor, Bahamut is a beacon to paladins of order and good, and is revered by most metallic dragons as the first of their kind. The crest of the Platinum Dragon adorns many halls of high leadership and justice, invoking his will in all matters of justice. To follow him is to look after those who cannot look after themselves.</p>
 			<p class="indent">When not wandering the Outer Planes, Bahamut resides within his magnificent, glittering palace of gold, platinum, and mithril hidden among the winds of the Seven Heavens of Celestia.</p>
 			<p class="indent"><strong><em>Depiction.</em></strong> The Platinum Dragon is often seen emblazoned on shields and armor, both functional and decorative, in the form of a brilliant dragon head in profile. Temples and works of art depict a massive, glittering dragon with vibrant platinum scales and seemingly endless wingspan.</p>
-			<p class="indent"><strong><em>Holy Day.</em></strong> Bahamut’s holy day is called Embertide, and is celebrated on the fifth day of Duscar. This is a day of remembrance, solemnity, and respect for those who have fallen in the defense of others .</p>
+			<p class="indent"><strong><em>Holy Day.</em></strong> Bahamut’s holy day is called Embertide, and is celebrated on the fifth day of Duscar. This is a day of remembrance, solemnity, and respect for those who have fallen in the defense of others.</p>
 			<h5 class="caption">COMMANDMENTS OF BAHAMUT</h5>
 			<ul>
 				<li>Stand as a paragon of honor and justice.</li>

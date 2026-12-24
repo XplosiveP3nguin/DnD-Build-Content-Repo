@@ -56,7 +56,7 @@
 		<supports>Background Feature</supports>
 		<description>
 			<p>You gain the Strixhaven Initiate feat and must choose Silverquill within it.</p>
-			<p class="indent">In addition, if you have the Spellcasting or Pact Magic feature, the spells on the Silverquill Spells table are added to the spell list of your spellcasting class.(If you are a multiclass character with multiple spell lists, these spells are added to all of them.)</p>
+			<p class="indent">In addition, if you have the Spellcasting or Pact Magic feature, the spells on the Silverquill Spells table are added to the spell list of your spellcasting class. (If you are a multiclass character with multiple spell lists, these spells are added to all of them.)</p>
 			<h5>Silverquill Spells</h5>
 			<table>
 				<thead>

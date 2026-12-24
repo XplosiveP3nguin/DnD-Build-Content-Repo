@@ -19,7 +19,7 @@
 				<li><strong>Size:</strong> Medium (about 4–7 feet tall) or Small (about 3–4 feet tall), chosen when you select this species</li>
 				<li><strong>Speed:</strong> 30 feet</li>
 			</ul>
-			<p>As a Tiefling, you have these special traits.</p>
+			<p>As a Tiefling, you have the following special traits.</p>
 			<p class="indent"><strong><em>Darkvision.</em></strong> You have Darkvision with a range of 60 feet.</p>
 			<p class="indent"><strong><em>Fiendish Legacy.</em></strong> You are the recipient of a legacy that grants you supernatural abilities. Choose a legacy from the Fiendish Legacies table. You gain the level 1 benefit of the chosen legacy.</p>
 			<p class="indent">When you reach character levels 3 and 5, you learn a higher-level spell, as shown on the table. You always have that spell prepared. You can cast it once without a spell slot, and you regain the ability to cast it in that way when you finish a Long Rest. You can also cast the spell using any spell slots you have of the appropriate level.</p>
@@ -83,7 +83,7 @@
 		<description>
 			<p>The entropy of the Abyss, the chaos of Pandemonium, and the despair of Carceri call to tieflings who have the abyssal legacy. Horns, fur, tusks, and peculiar scents are common physical features of such tieflings, most of whom have the blood of demons coursing through their veins.</p>
 			<p>As an Abyssal Tiefling, you have Resistance to Poison damage and you learn the <i>Poison Spray</i> cantrip.</p>
-			<p class="indent">Additionally, you learn <i>Ray of Sickness</i> spell when you reach 3rd level, and <i>Hold Person</i> spell once you reach 5th level. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
+			<p class="indent">Additionally, you learn <i>Ray of Sickness</i> spell when you reach 3rd level, and <i>Hold Person</i> spell once you reach 5th level. You always have these spells prepared. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -149,7 +149,7 @@
 		<description>
 			<p>Tieflings who have the chthonic legacy feel not only the tug of Carceri but also the greed of Gehenna and the gloom of Hades. Some of these tieflings look cadaverous. Others possess the unearthly beauty of a succubus, or they have physical features in common with a night hag, a yugoloth, or some other Neutral Evil fiendish ancestor.</p>
 			<p>As a Chthonic Tiefling, you have Resistance to Necrotic damage and you learn the <i>Chill Touch</i> cantrip.</p>
-			<p class="indent">Additionally, you learn <i>False Life</i> spell when you reach 3rd level, and <i>Ray of Enfeeblement</i> spell once you reach 5th level. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
+			<p class="indent">Additionally, you learn <i>False Life</i> spell when you reach 3rd level, and <i>Ray of Enfeeblement</i> spell once you reach 5th level. You always have these spells prepared. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -215,7 +215,7 @@
 		<description>
 			<p>The infernal legacy connects tieflings not only to Gehenna but also the Nine Hells and the raging battlefields of Acheron. Horns, spines, tails, golden eyes, and a faint odor of sulfur or smoke are common physical features of such tieflings, most of whom trace their ancestry to devils.</p>
 			<p>As an Infernal Tiefling, you have Resistance to Fire damage and you learn the <i>Fire Bolt</i> cantrip.</p>
-			<p class="indent">Additionally, you learn <i>Hellish Rebuke</i> spell when you reach 3rd level, and <i>Darkness</i> spell once you reach 5th level. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
+			<p class="indent">Additionally, you learn <i>Hellish Rebuke</i> spell when you reach 3rd level, and <i>Darkness</i> spell once you reach 5th level. You always have these spells prepared. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
 		</description>
 		<sheet display="false" />
 		<rules>

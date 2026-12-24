@@ -34,7 +34,7 @@
 			<set name="level">2</set>
 			<set name="school">Conjuration</set>
 			<set name="time">1 minute</set>
-			<set name="duration">Cocentration, up to 1 hour</set>
+			<set name="duration">Concentration, up to 1 hour</set>
 			<set name="range">Touch</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>

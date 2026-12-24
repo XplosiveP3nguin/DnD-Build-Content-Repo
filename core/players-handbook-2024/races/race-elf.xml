@@ -85,7 +85,7 @@
 		<description>
 			<p>Drow typically dwell in the Underdark and have been shaped by it. Some drow individuals and societies avoid the Underdark altogether yet carry its magic. In the Eberron setting, for example, drow dwell in rainforests and cyclopean ruins on the continent of Xen’drik.</p>
 			<p>As a Drow, your Darkvision increases to 120 feet and you learn the <i>Dancing Lights</i> cantrip.</p>
-			<p class="indent">Additionally, you learn <i>Faerie Fire</i> spell when you reach 3rd level, and <i>Darkness</i> spell once you reach 5th level. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
+			<p class="indent">Additionally, you learn <i>Faerie Fire</i> spell when you reach 3rd level, and <i>Darkness</i> spell once you reach 5th level. You always have these spells prepared. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -150,7 +150,7 @@
 		<description>
 			<p>High elves have been infused with the magic of crossings between the Feywild and the Material Plane. On some worlds, high elves refer to themselves by other names. For example, they call themselves sun or moon elves in the Forgotten Realms setting, Silvanesti and Qualinesti in the Dragonlance setting, and Aereni in the Eberron setting.</p>
 			<p>As a High Elf, you learn the <i>Prestidigitation</i> cantrip. Whenever you finish a Long Rest, you can replace that cantrip with a different cantrip from the Wizard spell list.</p>
-			<p class="indent">Additionally, you learn <i>Detect Magic</i> spell when you reach 3rd level, and <i>Misty Step</i> spell once you reach 5th level. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
+			<p class="indent">Additionally, you learn <i>Detect Magic</i> spell when you reach 3rd level, and <i>Misty Step</i> spell once you reach 5th level. You always have these spells prepared. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -213,7 +213,7 @@
 		<description>
 			<p>Wood elves carry the magic of primeval forests within themselves. They are known by many other names, including wild elves, green elves, and forest elves. Grugach are reclusive wood elves of the Greyhawk setting, while the Kagonesti and the Tairnadal are wood elves of the Dragonlance and Eberron settings, respectively.</p>
 			<p>As a Wood Elf, your Speed increases to 35 feet and you learn the <i>Druidcraft</i> cantrip.</p>
-			<p class="indent">Additionally, you learn <i>Longstrider</i> spell when you reach 3rd level, and <i>Pass without Trace</i> spell once you reach 5th level. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
+			<p class="indent">Additionally, you learn <i>Longstrider</i> spell when you reach 3rd level, and <i>Pass without Trace</i> spell once you reach 5th level. You always have these spells prepared. You can cast each of these spells once without a spell slot, and you regain the ability to cast them in this way when you finish a Long Rest. You can also cast these spells using any spell slots you have of the appropriate level.</p>
 		</description>
 		<sheet display="false" />
 		<rules>

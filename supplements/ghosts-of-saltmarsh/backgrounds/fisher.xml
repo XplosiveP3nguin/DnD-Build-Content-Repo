@@ -9,7 +9,7 @@
 	
 	<element name="Fisher" type="Background" source="Ghosts of Saltmarsh" id="ID_WOTC_GOS_BACKGROUND_FISHER">
 		<description>
-			<p>You have spent your life aboard fishing vessels or combing the shallows for the bounty of the ocean. Perhaps you were born into a family of fisher folk, working with your kin to feed your village. Maybe the job was means to and end—a way out of an undesirable circumstance that forced you to take up life aboard a ship. Regardless of how you begain, you soon fell in live with the sea, the art of fishing, and the promise of the eternal horizon.</p>
+			<p>You have spent your life aboard fishing vessels or combing the shallows for the bounty of the ocean. Perhaps you were born into a family of fisher folk, working with your kin to feed your village. Maybe the job was a means to an end—a way out of an undesirable circumstance that forced you to take up life aboard a ship. Regardless of how you began, you soon fell in love with the sea, the art of fishing, and the promise of the eternal horizon.</p>
 			<ul class="unstyled">
 				<li><strong>Skill Proficiencies:</strong> History, Survival</li>
 				<li><strong>Languages:</strong> One of your choice</li>
@@ -32,7 +32,7 @@
 				<tr><td>8</td><td><strong>Love Story.</strong> You fell in love with a creature of pure water, but your brief romance ended tragically.</td></tr>
 			</table>
 			<h5>SUGGESTED CHARACTERISTICS</h5>
-			<p>Fishers succeed only if they spend time at their jobs. As such, most fishers have a strong work ethic, and they admire others who earn their living honestly. Fishers tend to be superstitious, forming attachments to particular fishing lures or special fishing spots. They have a connection ot the bodies of water in which they fish, and they think poorly of those whose actions adversely affect their livelihood.</p>
+			<p>Fishers succeed only if they spend time at their jobs. As such, most fishers have a strong work ethic, and they admire others who earn their living honestly. Fishers tend to be superstitious, forming attachments to particular fishing lures or special fishing spots. They have a connection to the bodies of water in which they fish, and they think poorly of those whose actions adversely affect their livelihood.</p>
 		</description>
 		<setters>
 			<set name="short">History, Survival, Language</set>
@@ -48,7 +48,7 @@
 				<item id="2">My friends are my crew; we sink or float together.</item>
 				<item id="3">I need long stretches of quiet to clear my head.</item>
 				<item id="4">Rich folk don’t know the satisfaction of hard work.</item>
-				<item id="5">I laugh heartly, feel deeply, and fear nothing.</item>
+				<item id="5">I laugh heartily, feel deeply, and fear nothing.</item>
 				<item id="6">I work hard; nature offers no handouts.</item>
 				<item id="7">I dislike bargaining; state your price and mean it.</item>
 				<item id="8">Luck favors me, and I take risks others might not.</item>
@@ -62,19 +62,19 @@
 				<item id="6">Hard Work. No wave can move a soul hard at work. (Any)</item>
 			</select>
 			<select type="List" name="Bond">
-				<item id="1">I lost something important in the deep sea, and I intent to find it.</item>
+				<item id="1">I lost something important in the deep sea, and I intend to find it.</item>
 				<item id="2">Someone else’s greed destroyed my livelihood, and I will be compensated.</item>
 				<item id="3">I will fish the many famous waters of this land.</item>
-				<item id="4">The gods saved me during a terrible storm, and I will honor this gift.</item>
+				<item id="4">The gods saved me during a terrible storm, and I will honor their gift.</item>
 				<item id="5">My destiny awaits me at the bottom of a particular pond in the feywild.</item>
 				<item id="6">I must repay my village’s debt.</item>
 			</select>
 			<select type="List" name="Flaw">
-				<item id="1">I am judgemental, especially of those I deep homebodies or otherwise lazy.</item>
+				<item id="1">I am judgmental, especially of those I deem homebodies or otherwise lazy.</item>
 				<item id="2">I become depressed and anxious if I’m away from the sea too long.</item>
 				<item id="3">I have lived a hard life and find it difficult to empathize with others.</item>
 				<item id="4">I am inclined to tell long-winded stories at inopportune times.</item>
-				<item id="5">I work hard, but i play harder.</item>
+				<item id="5">I work hard, but I play harder.</item>
 				<item id="6">I am obsessed with catching an elusive aquatic beast, often to the detriment of other pursuits.</item>
 			</select>
 		</rules>

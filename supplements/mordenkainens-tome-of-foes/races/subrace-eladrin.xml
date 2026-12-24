@@ -12,7 +12,7 @@
 	<element name="Eladrin" type="Sub Race" source="Mordenkainen’s Tome of Foes" id="ID_WOTC_MTOF_SUBRACE_ELADRIN">
 		<supports>Elf</supports>
 		<description>
-			<p>Eladrin are elves native to the Feywild, a realm of beauty, unpredictable emotion, and boundless magic. An eladrin is associated witb one of the four seasons and has coloration reminiscent of that season, which can also affect the eladrin’s mood:</p>
+			<p>Eladrin are elves native to the Feywild, a realm of beauty, unpredictable emotion, and boundless magic. An eladrin is associated with one of the four seasons and has coloration reminiscent of that season, which can also affect the eladrin’s mood:</p>
 			<p><b>Autumn</b> is the season of peace and goodwill, when summer’s harvest is shared with all.<br/>
 			<b>Winter</b> is the season of contemplation and dolor, when the vibrant energy of the world slumbers.<br/>
 			<b>Spring</b> is the season of cheerfulness and celebration, marked by merriment as winter’s sorrow passes.<br/>
@@ -91,6 +91,10 @@
 			<p class="indent"><b><i>Summer. </i></b>Immediately after you use your Fey Step, each creature of your choice that you can see within 5 feet of you takes fire damage equal to your Charisma modifier (minimum of 1 damage).</p>
 		</description>
 		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d12">4'6"</set>
+			<set name="weight" modifier="1d4">90 lb.</set>
+		</setters>
 		<rules>
 			<stat name="charisma" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
 			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Eladrin)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />

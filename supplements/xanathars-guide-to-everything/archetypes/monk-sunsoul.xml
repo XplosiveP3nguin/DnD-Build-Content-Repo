@@ -62,7 +62,7 @@
 		<description>
 			<p>At 11th level, you gain the ability to create an orb of light that erupts into a devastating explosion. As an action, you magically create an orb and hurl it at a point you choose within 150 feet, where it erupts into a sphere of radiant light for a brief but deadly instant.</p>
 			<p class="indent">Each creature in that 20-foot-radius sphere must succeed on a Constitution saving throw or take 2d6 radiant damage. A creature doesn’t need to make the save if the creature is behind total cover that is opaque.</p>
-			<p class="indent">You can increase the spheres damage by spending ki points. Each point you spend, to a maximum of 3, increases the damage by 2d6.</p>
+			<p class="indent">You can increase the sphere’s damage by spending ki points. Each point you spend, to a maximum of 3, increases the damage by 2d6.</p>
 		</description>
 		<sheet action="Action">
 			<description>Create an orb and hurl it up to 150ft, where it erupts into a 20ft radius sphere of radiant light. Each creature within it must succeed on a DC{{searing sunburst:dc}} Constitution saving throw or take 2d6 radiant damage. Spend up to 3 ki point to increase the damage by 2d6 per ki point spent.</description>

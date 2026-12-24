@@ -48,7 +48,7 @@
 				<item id="3">Peace. The ultimate object of the law is to remove violence from society. (Good)</item>
 				<item id="4">Compliance. Coercion is a fine way of ensuring that the laws are obeyed. (Lawful)</item>
 				<item id="5">Legislation. The law embodies excellence in its precision and detail. (Lawful)</item>
-				<item id="6">Punishment. A public display of consequences is an excel lent deterrent for other criminals. (Evil)</item>
+				<item id="6">Punishment. A public display of consequences is an excellent deterrent for other criminals. (Evil)</item>
 			</select>
 			<select name="Bond" type="List">
 				<item id="1">I am beholden to an Azorius arrester who captured the criminal who killed my parents, saving me from the same fate.</item>
@@ -63,7 +63,7 @@
 				<item id="2">I seem like a harsh judge to others, but I judge myself most harshly of all.</item>
 				<item id="3">I have a secret, illegal vice.</item>
 				<item id="4">I was traumatized by witnessing a crime as a child.</item>
-				<item id="5">I’m incapable of decepti on.</item>
+				<item id="5">I’m incapable of deception.</item>
 				<item id="6">I wish I had joined the Boros, but I fear they’d never accept me.</item>
 			</select>
 		</rules>

@@ -56,7 +56,7 @@
 				<tr><td>13th</td><td><em>dimension door</em></td></tr>
 				<tr><td>17th</td><td><em>mislead</em></td></tr>
 			</table>
-			<p>You also possess a supernatural blessing from a fey ally or a place of fey power. Choose your blessing from the Feywild Gifts table or determine it randomly.</p>
+			<p>You also possess a preternatural blessing from a fey ally or a place of fey power. Choose your blessing from the Feywild Gifts table or determine it randomly.</p>
 			<h5 class="caption">Feywild Gifts</h5>
 			<table>
 				<thead>
@@ -64,7 +64,7 @@
 				</thead>
 				<tr><td>1</td><td>Illusory butterflies flutter around you while you take a short or long rest.</td></tr>
 				<tr><td>2</td><td>Fresh, seasonal flowers sprout from your hair each dawn.</td></tr>
-				<tr><td>3</td><td>You faintly smell of cinnamon, lavender nutmeg, or another comforting herb or spice.</td></tr>
+				<tr><td>3</td><td>You faintly smell of cinnamon, lavender, nutmeg, or another comforting herb or spice.</td></tr>
 				<tr><td>4</td><td>Your shadow dances while no one is looking directly at it.</td></tr>
 				<tr><td>5</td><td>Horns or antlers sprout from your head.</td></tr>
 				<tr><td>6</td><td>Your skin and hair change color to match the season at each dawn.</td></tr>
@@ -102,11 +102,11 @@
 		<description>
 			<p><em>7th-level Fey Wanderer feature</em></p>
 			<p>The magic of the Feywild guards your mind. You have advantage on saving throws against being charmed or frightened.</p>
-			<p class="indent">In addition, whenever you or a creature you can see within 120 feet of you succeeds on a saving throw against begin charmed or frightened, you can use your reaction to force a different creature you can see within 120 feet of you to make a Wisdom saving throw against your spell save DC. If the spell fails, the target is charmed or frightened by you (your choice) for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a successful save.</p>
+			<p class="indent">In addition, whenever you or a creature you can see within 120 feet of you succeeds on a saving throw against being charmed or frightened, you can use your reaction to force a different creature you can see within 120 feet of you to make a Wisdom saving throw against your spell save DC. If the save fails, the target is charmed or frightened by you (your choice) for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a successful save.</p>
 		</description>
 		<sheet>
 			<description>You have advantage on saving throws against being charmed or frightened. 
-			In addition, whenever you or a creature you can see within 120 feet of you succeeds on a save against begin charmed or frightened, you can use your reaction to force a different creature you can see within 120 feet of you to make a Wisdom save (DC {{ranger:spellcasting:dc}}). If the spell fails, the target is charmed or frightened by you for 1 minute. The target can repeat the save at the end of each of its turns, ending the effect on itself on a successful save.</description>
+			In addition, whenever you or a creature you can see within 120 feet of you succeeds on a save against begin charmed or frightened, you can use your reaction to force a different creature you can see within 120 feet of you to make a Wisdom save (DC {{ranger:spellcasting:dc}}). If the save fails, the target is charmed or frightened by you for 1 minute. The target can repeat the save at the end of each of its turns, ending the effect on itself on a successful save.</description>
 		</sheet>
 	</element>
 	<element name="Fey Reinforcements" type="Archetype Feature" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_ARCHETYPE_FEATURE_FEY_WANDERER_FEY_REINFORCEMENTS">

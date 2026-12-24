@@ -27,11 +27,11 @@
 	<element name="Chronal Shift" type="Archetype Feature" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_ARCHETYPE_FEATURE_CHRONURGY_CHRONAL_SHIFT">
 		<description>
 			<p><em>2nd-level Chronurgy Magic feature</em></p>
-			<p>You can magically exert limited control over the flow of time around a creature. As a reaction, after you or a creature you can see withing 30 feet of you makes an attack roll, and ability check, or a saving throw, you can force the creature to reroll. You make this decision after you see whether the roll succeeds or fails. The target must use the result of the second roll.</p>
+			<p>You can magically exert limited control over the flow of time around a creature. As a reaction, after you or a creature you can see within 30 feet of you makes an attack roll, an ability check, or a saving throw, you can force the creature to reroll. You make this decision after you see whether the roll succeeds or fails. The target must use the result of the second roll.</p>
 			<p class="indent">You can use this ability twice, and you regain any expended uses when you finish a long rest.</p>
 		</description>
 		<sheet action="Reaction" usage="2/Long Rest">
-			<description>After you or a creature you can see withing 30 feet of you makes an attack roll, and ability check, or a save, you can force the creature to reroll. You make this decision after you see whether the roll succeeds or fails. The target must use the result of the second roll.</description>
+			<description>After you or a creature you can see within 30 feet of you makes an attack roll, an ability check, or a save, you can force the creature to reroll. You make this decision after you see whether the roll succeeds or fails. The target must use the result of the second roll.</description>
 		</sheet>
 	</element>
 	<element name="Temporal Awareness" type="Archetype Feature" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_ARCHETYPE_FEATURE_CHRONURGY_TEMPORAL_AWARENESS">

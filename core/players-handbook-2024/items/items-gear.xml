@@ -343,7 +343,7 @@
 
 	<element name="Case, Crossbow Bolt" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_CASE_CROSSBOW_BOLT">
 		<description>
-			<p>A Crossbow Bolt Case hold up to 20 Bolts.</p>
+			<p>A Crossbow Bolt Case holds up to 20 Bolts.</p>
 		</description>
 		<setters>
 			<set name="category">Adventuring Gear</set>
@@ -745,7 +745,7 @@
 		</description>
 		<setters>
 			<set name="category">Adventuring Gear</set>
-			<set name="cost" currency="gp">5</set>
+			<set name="cost" currency="gp">1</set>
 			<set name="weight" lb="3">3 lb.</set>
 			<set name="stackable">true</set>
 		</setters>
@@ -885,7 +885,7 @@
 
 	<element name="Rations" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_RATIONS">
 		<description>
-			<p>Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. If you don't eat sufficient amount of food, you risk malnutrition.</p>
+			<p>Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. If you don't eat a sufficient amount of food, you risk malnutrition.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_RULE_MALNUTRITION" />
 			</div>
@@ -960,7 +960,7 @@
 	<element name="Spell Scroll, Cantrip" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_SPELL_SCROLL_CANTRIP">
 		<description>
 			<p>A <i>Spell Scroll</i> is a magic item that bears the words of a cantrip, respectively, determined by the scroll's creator. If the spell is on your class's spell list, you can read the scroll and cast the spell using its normal casting time and without providing any Material components.</p>
-			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 15, and the attack bonus is +5. The scroll disintegrates when the casting is completed.</p>
+			<p class="indent">If the spell requires a saving throw or an attack roll, the spell save DC is 13, and the attack bonus is +5. The scroll disintegrates when the casting is completed.</p>
 		</description>
 		<setters>
 			<set name="category">Adventuring Gear</set>
@@ -1062,7 +1062,7 @@
 		<setters>
 			<set name="category">Adventuring Gear</set>
 			<set name="cost" currency="gp">1</set>
-			<set name="weight" lb="1">—</set>
+			<set name="weight" lb="0">—</set>
 			<set name="stackable">true</set>
 		</setters>
 	</element>

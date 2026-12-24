@@ -50,8 +50,8 @@
 
 	<element name="Searing Arc Strike" type="Archetype Feature" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_ARCHETYPE_FEATURE_WAY_OF_THE_SUN_SOUL_SEARING_ARC_STRIKE">
 		<description>
-			<p>At 6th level, you gain the ability to channel your ki into searing waves of energy. Immediately after you take the Attack action on your turn, you can spend 2 ki points to cast the <i>burning hands</i> spell as a bonus action.</p>
-			<p class="indent">You can spend additional ki points to cast burning hands as a higher-level spell. Each additional ki point you spend increases the spell’s level by 1. The maximum number of ki points (2 plus any additional points) that you can spend on the spell equals half your monk level.</p>
+			<p>At 6th level, you gain the ability to channel your ki into searing waves of energy. Immediately after you take the Attack action on your turn, you can spend 2 ki points to cast the 1st-level spell <i>burning hands</i> as a bonus action.</p>
+			<p class="indent">You can spend additional ki points to cast burning hands as a higher-level spell. Each additional ki point you spend increases the spell’s level by 1. The maximum number of ki points (2 plus any additional points) that you can spend on the spell equals half your monk level (round down).</p>
 		</description>
 		<sheet action="Bonus Action">
 			<description>After an attack, spend 2 ki point to cast burning hands. Each additional ki point you spend increases the spell’s level by 1. You can spent on this spell a maximum of {{level:monk:half}} ki points.</description>
@@ -62,7 +62,7 @@
 		<description>
 			<p>At 11th level, you gain the ability to create an orb of light that erupts into a devastating explosion. As an action, you magically create an orb and hurl it at a point you choose within 150 feet, where it erupts into a sphere of radiant light for a brief but deadly instant.</p>
 			<p class="indent">Each creature in that 20-foot-radius sphere must succeed on a Constitution saving throw or take 2d6 radiant damage. A creature doesn’t need to make the save if the creature is behind total cover that is opaque.</p>
-			<p class="indent">You can increase the spheres damage by spending ki points. Each point you spend, to a maximum of 3, increases the damage by 2d6.</p>
+			<p class="indent">You can increase the sphere’s damage by spending ki points. Each point you spend, up to a maximum of 3, increases the damage by 2d6.</p>
 		</description>
 		<sheet action="Action">
 			<description>Create an orb and hurl it up to 150ft, where it erupts into a 20ft radius sphere of radiant light. Each creature within it must succeed on a DC{{searing sunburst:dc}} Constitution saving throw or take 2d6 radiant damage. Spend up to 3 ki point to increase the damage by 2d6 per ki point spent.</description>

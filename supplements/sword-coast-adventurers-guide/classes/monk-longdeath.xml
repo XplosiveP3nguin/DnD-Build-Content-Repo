@@ -30,7 +30,7 @@
 	</element>
 	<element name="Touch of Death" type="Archetype Feature" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_ARCHETYPE_FEATURE_WAY_OF_THE_LONG_DEATH_TOUCH_OF_DEATH">
 		<description>
-			<p>Starting when you choose this tradition at 3rd level, your study of death allows you to extract vitality from a nother creature as it nears its demise. When you reduce a creature within 5 feet of you to 0 hit points, you gain temporary hit points equal to your Wisdom modifier + your monk level (minimum of 1 temporary hit point).</p>
+			<p>Starting when you choose this tradition at 3rd level, your study of death allows you to extract vitality from another creature as it nears its demise. When you reduce a creature within 5 feet of you to 0 hit points, you gain temporary hit points equal to your Wisdom modifier + your monk level (minimum of 1 temporary hit point).</p>
 		</description>
 		<sheet>
 			<description>When you reduce a creature within 5 feet of you to 0 hp, you gain {{touch of death:hp}} temporary hp.</description>

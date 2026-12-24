@@ -11,7 +11,7 @@
     
 	<element name="Dimir Operative" type="Background" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_BACKGROUND_DIMIR_OPERATIVE">
 		<description>
-			<p>You’re a spy. Secrets and misinformation are your stock in trade. You skulk in the shadows, infiltrate other guilds, and steal the most precious secrets, whether they’re written in locked journals or hidden away in someone’s mind. Even you might not be aware of all the reasons behind the missions you carry out. Sometimes a mission’s sole purpose is to conceal the motivatjon behind another strike performed in a different part of the city, or simply to spread fear.</p>
+			<p>You’re a spy. Secrets and misinformation are your stock in trade. You skulk in the shadows, infiltrate other guilds, and steal the most precious secrets, whether they’re written in locked journals or hidden away in someone’s mind. Even you might not be aware of all the reasons behind the missions you carry out. Sometimes a mission’s sole purpose is to conceal the motivation behind another strike performed in a different part of the city, or simply to spread fear.</p>
 			<p class="indent">As part of your covert work for House Dimir, you maintain a false identity as a member of another guild. You can choose your secondary guild or roll to determine it randomly. This secondary guild membership determines a portion of your starting equipment and is also where most of your contacts come from. You infiltrate your secondary guild to learn its secrets, keep tabs on its activities, or perhaps undermine it from within.</p>
 			<ul class="unstyled">
 				<li><strong>Skill Proficiencies:</strong> Deception, Stealth</li>
@@ -54,7 +54,7 @@
 				<item id="6">Nihilism. I don’t believe in anything, and anyone who does is a fool. (Neutral)</item>
 			</select>
 			<select name="Bond" type="List">
-				<item id="1">I discovered a secret I can’t let anyone else uncoverincluding my guild superiors.</item>
+				<item id="1">I discovered a secret I can’t let anyone else uncover—including my guild superiors.</item>
 				<item id="2">I formed a close friendship or romance with someone in the guild I’m infiltrating.</item>
 				<item id="3">The Dimir agent who recruited me was unmasked and killed. My revenge on the killers will be thorough and painful.</item>
 				<item id="4">I spend as much time as I can in the Ismeri Library because I’m certain an information hub operates behind its facade. I want its secrets!</item>
@@ -113,10 +113,10 @@
 				<tr><td>4th</td><td><em>arcane eye, freedom of movement</em></td></tr>
 				<tr><td>5th</td><td><em>modify memory</em></td></tr>
 			</table>
-			<p class="indent">Your magic is meant to be subtle and undetectable, but it might pull shadows or clouds of mist around you as you cast your spells. Using the encode thoughts cantrip described below, you can turn a creature’s thoughts (including your own) into a thought st rand that others can potentially read, share, or steal. These thought strands are treated as valuable curre ncy among the Dimir.</p>
+			<p class="indent">Your magic is meant to be subtle and undetectable, but it might pull shadows or clouds of mist around you as you cast your spells. Using the encode thoughts cantrip described below, you can turn a creature’s thoughts (including your own) into a thought strand that others can potentially read, share, or steal. These thought strands are treated as valuable currency among the Dimir.</p>
 		</description>
 		<sheet>
-			<description>Your magic is meant to be subtle and undetectable, but it might pull shadows or clouds of mist around you as you cast your spells. Using the encode thoughts cantrip described below, you can turn a creature’s thoughts (including your own) into a thought st rand that others can potentially read, share, or steal. These thought strands are treated as valuable curre ncy among the Dimir.</description>
+			<description>Your magic is meant to be subtle and undetectable, but it might pull shadows or clouds of mist around you as you cast your spells. Using the encode thoughts cantrip described below, you can turn a creature’s thoughts (including your own) into a thought strand that others can potentially read, share, or steal. These thought strands are treated as valuable currency among the Dimir.</description>
 		</sheet>
 		<spellcasting all="true" extend="true">
 			<extend>ID_GGTR_SPELL_ENCODE_THOUGHTS</extend>

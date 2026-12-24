@@ -32,6 +32,8 @@
 		</sheet>
 		<rules>
 			<grant type="Spell" id="ID_PHB_SPELL_DRUIDCRAFT" />
+			<grant type="Spell" id="ID_PHB_SPELL_ENTANGLE" level="3" />
+			<grant type="Spell" id="ID_PHB_SPELL_SPIKE_GROWTH" level="5" />
 		</rules>
 	</element>
 	<element name="Timberwalk" type="Racial Trait" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_RACIAL_TRAIT_LOTUSDEN_TIMBERWALK">

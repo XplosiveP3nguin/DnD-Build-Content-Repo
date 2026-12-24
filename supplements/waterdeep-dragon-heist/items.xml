@@ -165,7 +165,7 @@
 			<set name="slot">onehand</set>
 			<set name="weapon">Quarterstaff</set>
 			<set name="type">Staff</set>
-			<set name="attunement" addition="by the Blackstaff heir, who must be a wizard)">true</set>
+			<set name="attunement" addition="by the Blackstaff heir, who must be a wizard">true</set>
 			<set name="rarity">Legendary</set>
 			<set name="enhancement">2</set>
             <set name="charges">20</set>
@@ -223,9 +223,8 @@
             <set name="slot">onehand</set>
             <set name="weapon">Quarterstaff</set>
             <set name="type">Staff</set>
-            <set name="attunement" addition="by a spellcaster">true</set>
+            <set name="attunement">true</set>
             <set name="rarity">Legendary</set>
-            <set name="enhancement">1</set>
             <set name="charges">10</set>
         </setters>
     </element>

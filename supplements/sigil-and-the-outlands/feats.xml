@@ -11,9 +11,9 @@
 		<requirements>[level:4],ID_WOTC_SATO_FEAT_FEATURE_SCION_OF_THE_OUTER_PLANES_LAWFUL_OUTER_PLANE||ID_WOTC_SATO_FEAT_SCION_OF_THE_OUTER_PLANES,ID_WOTC_SATO_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>4th level, scion of the outer planes (lawful outer plane) feat</prerequisite>
 		<description>
-			<p><em>Prerequisite: 4th level, scion of the outer planes (lawful outer plane) feat</em></p>
+			<p><em>Prerequisites: 4th level, scion of the outer planes (lawful outer plane) feat</em></p>
 			<p>You can channel cosmic forces of order to gain these benefits:</p>
-			<p class="indent"><b>Ability Score Increase.</b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
+			<p class="indent"><b>Ability Score Increase.</b> Increase an ability score of your choice by 1, to a maximum of 20.</p>
 			<p class="indent"><b>Stasis Strike.</b> Once per turn, when you damage a creature you can see within 60 feet of yourself, you can deal an extra 1d8 force damage to the target, and it must make a Wisdom saving throw (DC equal to 8 + your proficiency bonus + the modifier of the spellcasting ability you chose for the Scion of the Outer Planes feat) as spectral bindings try to ensnare it. On a successful save, the target escapes. On a failed save, the target has the restrained condition until the start of your next turn. These bindings manifest as chains or some other symbol of stasis. You can use this benefit a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
 		</description>
 		<sheet alt="Stasis Strike" usage="{{proficiency}}/Long Rest">
@@ -30,9 +30,9 @@
 		<requirements>[level:4],ID_WOTC_SATO_FEAT_FEATURE_SCION_OF_THE_OUTER_PLANES_EVIL_OUTER_PLANE||ID_WOTC_SATO_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>4th level, scion of the outer planes (evil outer plane) feat</prerequisite>
 		<description>
-			<p><em>Prerequisite: 4th level, scion of the outer planes (evil outer plane) feat</em></p>
+			<p><em>Prerequisites: 4th level, scion of the outer planes (evil outer plane) feat</em></p>
 			<p>You can channel cosmic forces of evil to gain these benefits:</p>
-			<p class="indent"><b>Ability Score Increase.</b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
+			<p class="indent"><b>Ability Score Increase.</b> Increase an ability score of your choice by 1, to a maximum of 20.</p>
 			<p class="indent"><b>Grasp of Avarice.</b> Once per turn, when you damage a creature you can see within 60 feet of yourself, you can also deal necrotic damage to it. The necrotic damage equals 1d6 + your proficiency bonus, and you regain a number of hit points equal to this necrotic damage dealt. You can use this benefit a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
 		</description>
 		<sheet alt="Grasp of Avarice" usage="{{proficiency}}/Long Rest">
@@ -47,11 +47,11 @@
 		<requirements>[level:4],ID_WOTC_SATO_FEAT_FEATURE_SCION_OF_THE_OUTER_PLANES_CHAOTIC_OUTER_PLANE||ID_WOTC_SATO_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>4th level, scion of the outer planes (chaotic outer plane) feat</prerequisite>
 		<description>
-			<p><em>Prerequisite: 4th level, scion of the outer planes (chaotic outer plane) feat</em></p>
+			<p><em>Prerequisites: 4th level, scion of the outer planes (chaotic outer plane) feat</em></p>
 			<p>You can channel cosmic forces of chaos to gain these benefits:</p>
-			<p class="indent"><b>Ability Score Increase.</b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
+			<p class="indent"><b>Ability Score Increase.</b> Increase an ability score of your choice by 1, to a maximum of 20.</p>
 			<p class="indent"><b>Chaotic Flare.</b> When you roll a 1 or a 20 on an attack roll or a saving throw, the magic of chaos flows through you. Roll a d4 and consult the Chaotic Flares table to determine what happens. A flare lasts until the end of your next turn, and a new flare can't occur until after the first flare ends.</p>
-			<h5>Chaotic Flare</h5>
+			<h5>Chaotic Flares</h5>
 			<table>
 				<thead>
 					<tr><td class="col-10">d4</td><td>Flare</td></tr>
@@ -76,9 +76,9 @@
 		<requirements>[level:4],ID_WOTC_SATO_FEAT_FEATURE_SCION_OF_THE_OUTER_PLANES_THE_OUTLANDS||ID_WOTC_SATO_FEAT_SCION_OF_THE_OUTER_PLANES,ID_WOTC_SATO_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>4th level, scion of the outer planes (the outlands) feat</prerequisite>
 		<description>
-			<p><em>Prerequisite: 4th level, scion of the outer planes (the outlands) feat</em></p>
+			<p><em>Prerequisites: 4th level, scion of the outer planes (the outlands) feat</em></p>
 			<p>You have spent significant time in Sigil or the Outlands, the crossroads of the multiverse. Being steeped in converging planar energies grants you these benefits:</p>
-			<p class="indent"><b>Ability Score Increase.</b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
+			<p class="indent"><b>Ability Score Increase.</b> Increase an ability score of your choice by 1, to a maximum of 20.</p>
 			<p class="indent"><b>Crossroads Emissary.</b> You learn the <i>misty step</i> and <i>tongues</i> spells. You can cast each spell once using this feat without a spell slot, and you must finish a long rest before you can cast that spell in this way again. When you cast <i>tongues</i> using this feat, you require no material components. You can also cast these spells using spell slots you have of the appropriate level. The spells' spellcasting ability is the one chosen when you gained the Scion of the Outer Planes feat.</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_MISTY_STEP" />
@@ -101,7 +101,7 @@
 		<requirements>[level:4],ID_WOTC_SATO_FEAT_SCION_OF_THE_OUTER_PLANES||ID_WOTC_SATO_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>4th level, scion of the outer planes feat</prerequisite>
 		<description>
-			<p><em>Prerequisite: 4th level, scion of the outer planes feat</em></p>
+			<p><em>Prerequisites: 4th level, scion of the outer planes feat</em></p>
 			<p>You can draw on the forces of the multiverse to survive cosmic extremes and to traverse its infinite realms, granting you these benefits:</p>
 			<p class="indent"><b>Planar Adaptation.</b> When you finish a long rest, you gain resistance to either acid, cold, or fire damage (your choice) until you finish your next long rest.</p>
 			<p class="indent"><b>Portal Cracker.</b> Your experience with portals allows you to open them without a portal key. As an action, you can concentrate on a portal you're aware of that is within 5 feet of yourself and make a DC 20 Intelligence (Arcana) check. On a failed check, you take 3d8 psychic damage and can't use this benefit on that portal again until you finish a long rest. On a successful check, you can force the portal open or closed for 1 hour. For that duration, the portal doesn't respond to its portal key unless a creature employing the key succeeds on a DC 20 Intelligence (Arcana) check as an action.</p>
@@ -171,9 +171,9 @@
 		<requirements>[level:4],ID_WOTC_SATO_FEAT_FEATURE_SCION_OF_THE_OUTER_PLANES_GOOD_OUTER_PLANE||ID_WOTC_SATO_GRANTS_FEAT_UNLOCKER</requirements>
 		<prerequisite>4th level, scion of the outer planes (good outer plane) feat</prerequisite>
 		<description>
-			<p><em>Prerequisite: 4th level, scion of the outer planes (good outer plane) feat</em></p>
+			<p><em>Prerequisites: 4th level, scion of the outer planes (good outer plane) feat</em></p>
 			<p>You can channel cosmic forces of good to gain these benefits:</p>
-			<p class="indent"><b>Ability Score Increase.</b> Increase one ability score of your choice by 1, to a maximum of 20.</p>
+			<p class="indent"><b>Ability Score Increase.</b> Increase an ability score of your choice by 1, to a maximum of 20.</p>
 			<p class="indent"><b>Soothe Pain.</b> When you or a creature within 30 feet of you takes damage, you can use your reaction to reduce that damage by 1d10 + your proficiency bonus. You can use this benefit a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
 		</description>
 		<sheet alt="Soothe Pain" action="Reaction" usage="{{proficiency}}/Long Rest">
@@ -189,7 +189,7 @@
 		<description>
 			<p><em>Prerequisite: Planescape Campaign</em></p>
 			<p>Your connection to an Outer Plane infuses you with the energy there. Choose a type of plane listed in the Planar Infusion table. Your choice gives you resistance to a damage type and the ability to cast a cantrip, as specified in the table. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).</p>
-			<h5>title</h5>
+			<h5>Planar Infusion</h5>
 			<table>
 				<thead>
 					<tr><td>Plane</td><td>Damage Resistance</td><td>Cantrip</td></tr>
@@ -210,7 +210,7 @@
 	<element name="Chaotic Outer Plane" type="Feat Feature" source="Sigil and the Outlands" id="ID_WOTC_SATO_FEAT_FEATURE_SCION_OF_THE_OUTER_PLANES_CHAOTIC_OUTER_PLANE">
 		<compendium display="false" />
 		<description>
-			<p>Your gain resistance to poison damage type and <i>minor illusion</i> cantrip. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).</p>
+			<p>You gain resistance to poison damage and the ability to cast the <i>minor illusion</i> cantrip. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_MINOR_ILLUSION" />
 			</div>
@@ -226,7 +226,7 @@
 	<element name="Evil Outer Plane" type="Feat Feature" source="Sigil and the Outlands" id="ID_WOTC_SATO_FEAT_FEATURE_SCION_OF_THE_OUTER_PLANES_EVIL_OUTER_PLANE">
 		<compendium display="false" />
 		<description>
-			<p>Your gain resistance to necrotic damage type and <i>chill touch</i> cantrip. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).</p>
+			<p>You gain resistance to necrotic damage and the ability to cast the <i>chill touch</i> cantrip. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_CHILL_TOUCH" />
 			</div>
@@ -242,7 +242,7 @@
 	<element name="Good Outer Plane" type="Feat Feature" source="Sigil and the Outlands" id="ID_WOTC_SATO_FEAT_FEATURE_SCION_OF_THE_OUTER_PLANES_GOOD_OUTER_PLANE">
 		<compendium display="false" />
 		<description>
-			<p>Your gain resistance to radiant damage type and <i>sacred flame</i> cantrip. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).</p>
+			<p>You gain resistance to radiant damage and the ability to cast the <i>sacred flame</i> cantrip. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_SACRED_FLAME" />
 			</div>
@@ -258,7 +258,7 @@
 	<element name="Lawful Outer Plane" type="Feat Feature" source="Sigil and the Outlands" id="ID_WOTC_SATO_FEAT_FEATURE_SCION_OF_THE_OUTER_PLANES_LAWFUL_OUTER_PLANE">
 		<compendium display="false" />
 		<description>
-			<p>Your gain resistance to force damage type and <i>guidance</i> cantrip. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).</p>
+			<p>You gain resistance to force damage and the ability to cast the <i>guidance</i> cantrip. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_GUIDANCE" />
 			</div>
@@ -274,7 +274,7 @@
 	<element name="The Outlands" type="Feat Feature" source="Sigil and the Outlands" id="ID_WOTC_SATO_FEAT_FEATURE_SCION_OF_THE_OUTER_PLANES_THE_OUTLANDS">
 		<compendium display="false" />
 		<description>
-			<p>Your gain resistance to psychic damage type and <i>mage hand</i> cantrip. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).</p>
+			<p>You gain resistance to psychic damage and the ability to cast the <i>mage hand</i> cantrip. You can cast this cantrip without material components, and your spellcasting ability for it is Intelligence, Wisdom, or Charisma (choose when you select this feat).</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_MAGE_HAND" />
 			</div>

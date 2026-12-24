@@ -23,6 +23,9 @@
 			<set name="speed">30 ft., fly 30 ft. (see bad flier below)</set>
 			<set name="languages">understands Abyssal but can't speak</set>
 			<set name="senses">blindsight 30ft. (blind beyond this radius), passive Perception 9</set>
+			<set name="resistances">cold, fire, lightning</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">blinded, poisoned</set>
 			<set name="type">Fiend</set>
 			<set name="size">Tiny</set>
 			<set name="alignment">chaotic evil</set>

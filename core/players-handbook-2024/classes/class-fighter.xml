@@ -29,12 +29,12 @@
 			<h5 style="margin-top:-2em">AS A LEVEL 1 CHARACTER</h5>
 			<ul style="margin-top:-1em; margin-bottom: 0.5em">
 				<li>Gain all the traits in the Core Fighter Traits table.</li>
-				<li>Gain the Fighter's level 1 features, which are listed in the Fighter Features table.</li>
+				<li>Gain the Fighter's level 1 features, which are listed on the Fighter Features table.</li>
 			</ul>
 			<h5 style="margin-top: 0px">AS A MULTICLASS CHARACTER</h5>
 			<ul style="margin-top:-1em">
 				<li>Gain the following traits from the Core Fighter Traits table: Hit Point Die, proficiency with Martial weapons, and training with Light and Medium armor and Shields.</li>
-				<li>Gain the Fighter's level 1 features, which are listed in the Fighter Features table.</li>
+				<li>Gain the Fighter's level 1 features, which are listed on the Fighter Features table.</li>
 			</ul>
 			<h5>FIGHTER FEATURES</h5>
 			<table class="class-features">
@@ -63,7 +63,7 @@
 				<tr><td>20</td><td>+6</td><td class="left">Three Extra Attacks</td><td>4</td><td>6</td></tr>
 			</table>
 			<h4>FIGHTER CLASS FEATURES</h4>
-			<p>As a Fighter, you gain the following class features when you reach the specified Fighter levels. These features are listed in the Fighter Features table.</p>
+			<p>As a Fighter, you gain the following class features when you reach the specified Fighter levels. These features are listed on the Fighter Features table.</p>
 			<div element="ID_WOTC_PHB24_CLASS_FEATURE_FIGHTER_FIGHTING_STYLE" />
 			<div element="ID_WOTC_PHB24_CLASS_FEATURE_FIGHTER_SECOND_WIND" />
 			<div element="ID_WOTC_PHB24_CLASS_FEATURE_FIGHTER_WEAPON_MASTERY" />
@@ -178,12 +178,12 @@
 	<element name="Level 2: Action Surge" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_FIGHTER_ACTION_SURGE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_FIGHTER_ACTION_SURGE</requirements>
 		<description>
-			<p>You can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action, except for the Magic action.</p>
+			<p>You can push yourself beyond your normal limits for a moment. On your turn, you can take one additional action, except the Magic action.</p>
 			<p class="indent">Once you use this feature, you can't do so again until you finish a Short or Long Rest. Starting at level 17, you can use it twice before a rest, but only once on a turn.</p>
 		</description>
 		<sheet alt="Action Surge" usage="1/Short Rest">
-			<description>On your turn, you can take one additional action on top of your regular action, except for the Magic action.</description>
-			<description usage="2/Short Rest" level="17">On your turn, you can take one additional action on top of your regular action, except for the Magic action.</description>
+			<description>On your turn, you can take one additional action on top of your regular action, except the Magic action.</description>
+			<description usage="2/Short Rest" level="17">On your turn, you can take one additional action on top of your regular action, except the Magic action.</description>
 		</sheet>
 	</element>
 

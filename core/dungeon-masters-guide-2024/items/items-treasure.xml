@@ -51,7 +51,7 @@
 
 	<element name="Eye Agate" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_GEMSTONE_EYE_AGATE">
 		<description>
-			<p>A circles of gray, white, brown, blue, or green gemstone.</p>
+			<p>A gemstone with circles of gray, white, brown, blue, or green.</p>
 		</description>
 		<setters>
 			<set name="keywords">gemstone</set>
@@ -77,7 +77,7 @@
 
 	<element name="Lapis Lazuli" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_GEMSTONE_LAPIS_LAZULI">
 		<description>
-			<p>A light and dark blue with yellow flecks gemstone.</p>
+			<p>A light and dark blue gemstone with yellow flecks.</p>
 		</description>
 		<setters>
 			<set name="keywords">gemstone</set>
@@ -142,7 +142,7 @@
 
 	<element name="Tiger Eye" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_GEMSTONE_TIGER_EYE">
 		<description>
-			<p>A brown with golden center gemstone.</p>
+			<p>A brown gemstone with a golden center.</p>
 		</description>
 		<setters>
 			<set name="keywords">gemstone</set>
@@ -169,7 +169,7 @@
     <!-- 50 GP -->
 	<element name="Bloodstone" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_GEMSTONE_BLOODSTONE">
 		<description>
-			<p>A dark gray with red flecks gemstone.</p>
+			<p>A dark gray gemstone with red flecks.</p>
 		</description>
 		<setters>
 			<set name="keywords">gemstone</set>
@@ -182,7 +182,7 @@
 
 	<element name="Carnelian" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_GEMSTONE_CARNELIAN">
 		<description>
-			<p>A orange to red brown gemstone.</p>
+			<p>An orange to red-brown gemstone.</p>
 		</description>
 		<setters>
 			<set name="keywords">gemstone</set>
@@ -247,7 +247,7 @@
 
 	<element name="Moonstone" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_GEMSTONE_MOONSTONE">
 		<description>
-			<p>A white with pale-blue glow gemstone.</p>
+			<p>A white gemstone with a pale-blue glow.</p>
 		</description>
 		<setters>
 			<set name="keywords">gemstone</set>
@@ -260,7 +260,7 @@
 
 	<element name="Onyx" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_GEMSTONE_ONYX">
 		<description>
-			<p>A bands of black and white, or pure black or white gemstone.</p>
+			<p>A gemstone with bands of black and white, or pure black or white.</p>
 		</description>
 		<setters>
 			<set name="keywords">gemstone</set>
@@ -286,7 +286,7 @@
 
 	<element name="Sardonyx" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_GEMSTONE_SARDONYX">
 		<description>
-			<p>A bands of red and white gemstone.</p>
+			<p>A gemstone with bands of red and white.</p>
 		</description>
 		<setters>
 			<set name="keywords">gemstone</set>
@@ -536,7 +536,7 @@
     <!-- 1000 GP -->
 	<element name="Black Opal" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_GEMSTONE_BLACK_OPAL">
 		<description>
-			<p>A dark green with black mottling and golden flecks gemstone.</p>
+			<p>A dark green gemstone with black mottling and golden flecks.</p>
 		</description>
 		<setters>
 			<set name="keywords">gemstone</set>
@@ -588,7 +588,7 @@
 
 	<element name="Opal" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_GEMSTONE_OPAL">
 		<description>
-			<p>A pale blue with green and golden mottling gemstone.</p>
+			<p>A pale blue gemstone with green and golden mottling.</p>
 		</description>
 		<setters>
 			<set name="keywords">gemstone</set>
@@ -721,7 +721,7 @@
 
 	<element name="Gold Bracelet" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_ART_OBJECT_GOLD_BRACELET">
 		<description>
-			<p>A small gold bracelet.</p>
+			<p>A gold bracelet.</p>
 		</description>
 		<setters>
 			<set name="keywords">art object</set>
@@ -904,7 +904,7 @@
 
 	<element name="Well-Made Tapestry" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_ART_OBJECT_WELL_MADE_TAPESTRY">
 		<description>
-			<p>A large well-made tapestry, measuring 10 feet by 10 feet.</p>
+			<p>A well-made tapestry, measuring 10 feet by 10 feet.</p>
 		</description>
 		<setters>
 			<set name="keywords">art object</set>
@@ -996,7 +996,7 @@
 
 	<element name="Gold Idol" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_ART_OBJECT_GOLD_IDOL">
 		<description>
-			<p>A small gold idol.</p>
+			<p>A gold idol.</p>
 		</description>
 		<setters>
 			<set name="keywords">art object</set>
@@ -1086,7 +1086,7 @@
 	</element>
 
 	<!-- 2500 GP -->
-	<element name="Fine Gold Chain Set" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_ART_OBJECT_FINE_GOLD_CHAIN_SET">
+	<element name="Fine Gold Chain" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_ART_OBJECT_FINE_GOLD_CHAIN_SET">
 		<description>
 			<p>A fine gold chain set with a fire opal.</p>
 		</description>
@@ -1245,7 +1245,7 @@
 
 	<element name="Gold Statuette" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_ART_OBJECT_GOLD_STATUETTE">
 		<description>
-			<p>A small gold statuette set with rubies.</p>
+			<p>A gold statuette set with rubies.</p>
 		</description>
 		<setters>
 			<set name="keywords">art object, ruby</set>
@@ -1297,7 +1297,7 @@
 
 	<element name="Jade Game Board" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_ART_OBJECT_JADE_GAME_BOARD">
 		<description>
-			<p>A jade game board with solid gold playing pieces.</p>
+			<p>A jade game board with gold playing pieces.</p>
 		</description>
 		<setters>
 			<set name="keywords">art object, gold</set>

@@ -38,6 +38,7 @@
 			<h5 class="caption">Circle of Spores Spells</h5>
 			<table>
 				<thead><tr><td>Druid Level</td><td>Spells</td></tr></thead>
+				<tr><td>2nd</td><td><em>chill touch</em></td></tr>
 				<tr><td>3rd</td><td><em>blindness/deafness, gentle repose</em></td></tr>
 				<tr><td>5th</td><td><em>animate dead, gaseous form</em></td></tr>
 				<tr><td>7th</td><td><em>blight, confusion</em></td></tr>

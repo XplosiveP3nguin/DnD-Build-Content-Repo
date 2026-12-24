@@ -29,12 +29,12 @@
 				<tr><td>4</td><td>Goblin</td></tr>
 				<tr><td>5</td><td>Halfling</td></tr>
 				<tr><td>6</td><td>Human</td></tr>
-				<tr><td>1</td><td>Lizardfolk</td></tr>
+				<tr><td>7</td><td>Lizardfolk</td></tr>
 				<tr><td>8</td><td>Orc</td></tr>
 			</table>
 			<div element="ID_WOTC_TOA_BACKGROUND_ANTHROPOLOGIST_FEATURE_ADEPT_LINGUIST" />
 			<h5>SUGGESTED CHARACTERISTICS</h5>
-			<p>Anthropologists leave behind the societies into which they were born to discover what life ls like in other parts of the world. They seek to see how other races and civilizations survive-or why they did not. Some anthropologists are driven by intellectual curiosity, while others want the fame and recognition that comes with being the first to discover a new people, a lost tribe, or the truth about an ancient empire's downfall.</p>
+			<p>Anthropologists leave behind the societies into which they were born to discover what life is like in other parts of the world. They seek to see how other races and civilizations survive-or why they did not. Some anthropologists are driven by intellectual curiosity, while others want the fame and recognition that comes with being the first to discover a new people, a lost tribe, or the truth about an ancient empire's downfall.</p>
 		</description>
 		<setters>
 			<set name="short">Insight, Religion, 2 Languages</set>

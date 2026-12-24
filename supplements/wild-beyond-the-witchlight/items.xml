@@ -64,7 +64,7 @@
 		<description>
 			<p>While this rose is held it issues green gas as a harmless visual effect.</p>
 			<p class="indent">While holding the rose by its stem, you gain resistance to poison damage. If you would take more than 10 poison damage from a single source (after applying the resistance), the rose disintegrates, and you take no damage instead.</p>
-			<p class="indent">As an action, you can blow the petals from the rose to produce a 20-foot cone of poison. Each creature in the cone must make a DC 15 Constitution saving throw, taking 3d10 poison damage on a failed save, or half as much damage on a successful one. Using this property destroys the rose.</p>
+			<p class="indent">As an action, you can blow the petals from the rose to produce a 20-foot cone of poisonous gas. Each creature in the cone must make a DC 15 Constitution saving throw, taking 3d10 poison damage on a failed save, or half as much damage on a successful one. Using this property destroys the rose.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -81,7 +81,7 @@
 
 	<element name="Chromatic Rose (Red)" type="Magic Item" source="The Wild Beyond The Witchlight" id="ID_WOTC_WBW_MAGIC_ITEM_CHROMATIC_ROSE_RED">
 		<description>
-			<p>While this rose is held it wreathed in fire as a harmless visual effect.</p>
+			<p>While this rose is held it is wreathed in fire as a harmless visual effect.</p>
 			<p class="indent">While holding the rose by its stem, you gain resistance to fire damage. If you would take more than 10 fire damage from a single source (after applying the resistance), the rose disintegrates, and you take no damage instead.</p>
 			<p class="indent">As an action, you can blow the petals from the rose to produce a 20-foot cone of fire. Each creature in the cone must make a DC 15 Constitution saving throw, taking 3d10 fire damage on a failed save, or half as much damage on a successful one. Using this property destroys the rose.</p>
 		</description>
@@ -100,7 +100,7 @@
 
 	<element name="Chromatic Rose (White)" type="Magic Item" source="The Wild Beyond The Witchlight" id="ID_WOTC_WBW_MAGIC_ITEM_CHROMATIC_ROSE_WHITE">
 		<description>
-			<p>While this rose is held it covered with frost as a harmless visual effect.</p>
+			<p>While this rose is held it is covered with frost as a harmless visual effect.</p>
 			<p class="indent">While holding the rose by its stem, you gain resistance to cold damage. If you would take more than 10 cold damage from a single source (after applying the resistance), the rose disintegrates, and you take no damage instead.</p>
 			<p class="indent">As an action, you can blow the petals from the rose to produce a 20-foot cone of cold. Each creature in the cone must make a DC 15 Constitution saving throw, taking 3d10 cold damage on a failed save, or half as much damage on a successful one. Using this property destroys the rose.</p>
 		</description>
@@ -158,8 +158,8 @@
 			<p class="indent">Three hags can attune to the cauldron simultaneously, provided they have formed a coven. If the coven disbands, the attunement ends for all three hags.</p>
 			<p class="indent"><b><i>Random Properties.</i></b> Regardless of the form it takes, the cauldron has the following random properties:</p>
 			<ul>
-				<li>1 minor beneficial properties</li>
-				<li>1 minor detrimental properties</li>
+				<li>1 minor beneficial property</li>
+				<li>1 minor detrimental property</li>
 			</ul>
 			<p class="indent"><b><i>Gold Cauldron.</i></b> The gold cauldron has the following properties:</p>
 			<ul>
@@ -197,7 +197,7 @@
 		<setters>
 			<set name="category">Wondrous Items</set>
 			<set name="cost" currency="gp">0</set>
-			<set name="weight" lb="0">0 lb.</set>
+			<set name="weight" lb="80">80 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Artifact</set>
 			<set name="attunement" addition="by a spellcaster">true</set>
@@ -314,7 +314,7 @@
 			<p class="indent">When you use this axe to make an attack against a plant (an ordinary plant or a creature with the Plant type) or a wooden object that isn't being worn or carried, the attack deals an extra 2d6 slashing damage on a hit.</p>
 		</description>
 		<setters>
-			<set name="keywords">greatsword</set>
+			<set name="keywords">greataxe</set>
 			<set name="category">Magic Weapons</set>
 			<set name="cost" currency="gp">0</set>
 			<set name="type" addition="greataxe">Weapon</set>
@@ -344,7 +344,7 @@
 			<set name="cost" currency="gp">0</set>
 			<set name="weight" lb="3">3 lb.</set>
 			<set name="type" addition="mace">Weapon</set>
-			<set name="attunement" addition="by a Mister Light or his handpicked successor">true</set>
+			<set name="attunement" addition="by Mister Light or his handpicked successor">true</set>
 			<set name="rarity">Legendary</set>
 			<set name="enhancement">3</set>
 			<set name="weapon">Mace</set>

@@ -26,7 +26,7 @@
 			<h5>Lenses</h5>
 			<table>
 				<thead>
-					<tr><td>Lens Color</td><td>Spell</td><td>Fuel Cost</td></tr>
+					<tr><td>Lens Gem</td><td>Spell</td><td>Fuel Cost</td></tr>
 				</thead>
 				<tr><td>Amethyst</td><td><i>Reverse Gravity</i></td><td>3,000 gp</td></tr>
 				<tr><td>Diamond</td><td><i>Disintegrate</i></td><td>2,000 gp</td></tr>
@@ -35,7 +35,7 @@
 				<tr><td>Ruby</td><td><i>Hold Monster</i></td><td>1,000 gp</td></tr>
 				<tr><td>Sapphire</td><td><i>Fear</i></td><td>500 gp</td></tr>
 				<tr><td>Topaz</td><td><i>Slow</i></td><td>500 gp</td></tr>
-				<tr><td>Any four colors</td><td><i>Prismatic Wall</i></td><td>5,000 gp</td></tr>
+				<tr><td>Any four gems</td><td><i>Prismatic Wall</i></td><td>5,000 gp</td></tr>
 			</table>
 			<p class="indent"><strong><em>Destroying the Lantern.</em></strong> To destroy the lantern, the creature attuned to it must forsake all material possessions except for the lantern and common clothes. Then the creature must willingly snuff the lantern's flame with the intention to destroy the artifact. When its flame is snuffed in this way, the lantern's gold corrodes, the lenses and remaining gemstone fuel turn to worthless sand, and the creature attuned to it is spared.</p>
 			<div class="reference">
@@ -75,7 +75,7 @@
 
 	<element name="Staff of Ruling" type="Magic Item" source="Quests from the Infinite Staircase" id="ID_WOTC_QIS_MAGIC_ITEM_STAFF_OF_RULING">
 		<description>
-			<p>An ornate carving of a serpent adorned with a coursing river spirals down the length of this redand-gold staff. While you're holding it, you can use an action to produce one of the following effects. Once the staff has produced an effect, it can't produce that effect again until the next dawn.</p>
+			<p>An ornate carving of a serpent adorned with a coursing river spirals down the length of this red-and-gold staff. While you're holding it, you can use an action to produce one of the following effects. Once the staff has produced an effect, it can't produce that effect again until the next dawn.</p>
 			<p class="indent"><strong><em>Orb of Lightning.</em></strong> You create a Small orb of lightning in an unoccupied space you can see within 60 feet of yourself. You concentrate on this orb as if concentrating on a spell. As a bonus action, you can move the orb up to 20 feet in any direction.</p>
 			<p class="indent">When your concentration ends, or when a creature enters the orb's space or starts its turn there, the orb detonates in a 20-foot-radius sphere. Each creature in that area must make a DC 15 Dexterity saving throw, taking lightning damage equal to the total accumulated damage on a failed save, or half as much damage on a successful one; the orb's base damage is 6d6, and if at the end of your turn the orb hasn't detonated, its damage increases by 2d6, to a maximum of 10d6.</p>
 			<p class="indent"><strong><em>Staff to Snake.</em></strong> You throw the staff to an unoccupied space within 10 feet of you, and the staff becomes a giant poisonous snake. The snake is under your control and shares your initiative count, but it takes its turn immediately after yours.</p>
@@ -115,7 +115,7 @@
 	<element name="Grenade, Concussion" type="Item" source="Quests from the Infinite Staircase" id="ID_WOTC_QIS_ITEM_GRENADE_CONCUSSION">
 		<description>
 			<p>As an action, a character can throw a grenade at a point up to 60 feet away. With a grenade launcher, the character can propel the grenade up to 120 feet away.</p>
-			<p class="indent">This grenade explodes in a concussive blast that fills a 20-foot-radius sphere. Each creature in that area must make a DC 15 Dexterity saving throw, taking (6d6) force damage on a failed save or half as much damage on a successful one.</p>
+			<p class="indent">This grenade explodes in a concussive blast that fills a 20-foot-radius sphere. Each creature in that area must make a DC 15 Dexterity saving throw, taking 6d6 force damage on a failed save or half as much damage on a successful one.</p>
 		</description>
 		<setters>
 			<set name="keywords">technology, action, area of effect, aoe, dexterity, saving throw, force, damage</set>

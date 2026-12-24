@@ -35,7 +35,7 @@
 			</ul>
 			<h5 style="margin-top: 0px">AS A MULTICLASS CHARACTER</h5>
 			<ul style="margin-top:-1em">
-				<li>Gain the Hit Point Die trait from the Core Wizard Traits table.</li>
+				<li>Gain the Hit Point Die from the Core Wizard Traits table.</li>
 				<li>Gain the Wizard's level 1 features, which are listed in the Wizard Features table.</li>
 			</ul>
 			<h5 class="caption">WIZARD FEATURES</h5>
@@ -67,7 +67,7 @@
 				<tr><td>17</td><td class="left">—</td><td>22</td><td>5</td><td>4</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
 				<tr><td>18</td><td class="left">Spell Mastery</td><td>23</td><td>5</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>1</td><td>1</td><td>1</td><td>1</td></tr>
 				<tr><td>19</td><td class="left">Epic Boon</td><td>24</td><td>5</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>1</td><td>1</td><td>1</td></tr>
-				<tr><td>20</td><td class="left">Signature Spell</td><td>25</td><td>5</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td><td>1</td><td>1</td></tr>
+				<tr><td>20</td><td class="left">Signature Spells</td><td>25</td><td>5</td><td>4</td><td>3</td><td>3</td><td>3</td><td>3</td><td>2</td><td>2</td><td>1</td><td>1</td></tr>
 			</table>
 			<h4>WIZARD FEATURES</h4>
 			<p>As a Wizard, you gain the following class features when you reach the specified Wizard levels. These features are listed in the Wizard Features table.</p>
@@ -122,7 +122,7 @@
 			<p>As a student of arcane magic, you have learned to cast spells.</p>
 			<p class="indent"><b><i>Cantrips.</i></b> You know three Wizard cantrips of your choice. <i>Light</i>, <i>Mage Hand</i>, and <i>Ray of Frost</i> are recommended. Whenever you finish a long rest, you can replace one of your cantrips from this feature with another Wizard cantrip of your choice.</p>
 			<p class="indent">When you reach Wizard levels 4 and 10, you learn another Wizard cantrip of your choice, as shown in the Cantrips column of the Wizard Features table.</p>
-	 		<p class="indent"><b><i>Spellbook.</i></b> Your wizardly apprenticeship culminated in the creation of a unique book: your spellbook. It is a Tiny object that weights 3 pounds, contains 100 pages and can be read only by you or someone casting <i>Identify</i>. You determine the book's appearance and materials, such as a gilt-edged tome or a collection of vellum bound with twine.</p>
+	 		<p class="indent"><b><i>Spellbook.</i></b> Your wizardly apprenticeship culminated in the creation of a unique book: your spellbook. It is a Tiny object that weighs 3 pounds, contains 100 pages and can be read only by you or someone casting <i>Identify</i>. You determine the book's appearance and materials, such as a gilt-edged tome or a collection of vellum bound with twine.</p>
 			<p class="indent">The book contains the level 1+ spells you know. It starts with six level 1 Wizard spells of your choice. <i>Detect Magic</i>, <i>Feather Fall</i>, <i>Mage Armor</i>, <i>Magic Missile</i>, <i>Sleep</i>, and <i>Thunderwave</i> are recommended. </p>
 			<p class="indent">Whenever you gain a Wizard level after 1, add two Wizard spells of your choice to your spellbook. Each of these spells must be of a level for which you have spell slots, as shown in the Wizard Features table. The spells are the culmination of arcane research you do regularly. </p>
 			<p class="indent"><b><i>Spell Slots.</i></b> The Wizard Features table shows how many spell slots you have to cast your level 1+ spells. You regain all expended slots when you finish a Long Rest.</p>
@@ -224,7 +224,7 @@
 	<element name="Level 1: Ritual Adept" type="Class Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_CLASS_FEATURE_WIZARD_RITUAL_ADEPT">
 				<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_WIZARD_RITUAL_ADEPT</requirements>
 		<description>
-			<p>You can cast any spell as a Ritual if that spell has the Ritual tag and the spell is in your spellbook. You needn't have the spell prepared, but must read from the book to cast a spell in this way.</p>
+			<p>You can cast any spell as a Ritual if that spell has the Ritual tag and the spell is in your spellbook. You needn't have the spell prepared, but you must read from the book to cast a spell in this way.</p>
 		</description>
 		<sheet alt="Ritual Adept">
 			<description>You can cast any ritual spell in your book as a Ritual, but you must read from the book to cast a spell in this way.</description>

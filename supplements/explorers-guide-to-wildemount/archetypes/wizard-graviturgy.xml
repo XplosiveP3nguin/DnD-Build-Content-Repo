@@ -8,7 +8,7 @@
 	<element name="Graviturgy Magic" type="Archetype" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_ARCHETYPE_WIZARD_GRAVITURGY_MAGIC">
 		<supports>Arcane Tradition</supports>
 		<description>
-			<p>Understanding and mastering the forces that draw bodies of matter together or drive them apart, the students of te Graviturgy arcane tradition learn to further bend and manipulate the violent energy of gravity to their benefit, and the terrible detriment of their enemies.</p>
+			<p>Understanding and mastering the forces that draw bodies of matter together or drive them apart, the students of the Graviturgy arcane tradition learn to further bend and manipulate the violent energy of gravity to their benefit, and the terrible detriment of their enemies.</p>
 			<div element="ID_WOTC_EGTW_ARCHETYPE_FEATURE_GRAVITURGY_ADJUST_DENSITY" />
 			<div element="ID_WOTC_EGTW_ARCHETYPE_FEATURE_GRAVITURGY_GRAVITY_WELL" />
 			<div element="ID_WOTC_EGTW_ARCHETYPE_FEATURE_GRAVITURGY_VIOLENT_ATTRACTION" />
@@ -66,11 +66,11 @@
 	<element name="Event Horizon" type="Archetype Feature" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_ARCHETYPE_FEATURE_GRAVITURGY_EVENT_HORIZON">
 		<description>
 			<p><em>14th-level Graviturgy Magic feature</em></p>
-			<p>As an action, you can magically emit a powerful field of gravitation energy that tugs at other creatures for up to 1 minute or until your concentration ends (as if you were concentrating on a spell). For the duration, whenever a creature hostile to you starts its turn within 30 feet of you, it must make a Strength saving throw against your spell save DC. On a failed save, it takes 2d10 force damage, and its speed is reduced to 0 until the start of its next turn. On a successful save, it takes half as much damage, and every foot it moves this turn costs 2 extra feet of movement.</p>
+			<p>As an action, you can magically emit a powerful field of gravitational energy that tugs at other creatures for up to 1 minute or until your concentration ends (as if you were concentrating on a spell). For the duration, whenever a creature hostile to you starts its turn within 30 feet of you, it must make a Strength saving throw against your spell save DC. On a failed save, it takes 2d10 force damage, and its speed is reduced to 0 until the start of its next turn. On a successful save, it takes half as much damage, and every foot it moves this turn costs 2 extra feet of movement.</p>
 			<p class="indent">Once you use this feature, you can’t do so again until you finish a long rest or until you expend a spell slot of 3rd level or higher on it.</p>
 		</description>
 		<sheet action="Action" usage="1/Long Rest">
-			<description>You can magically emit a powerful field of gravitation energy that tugs at other creatures for up to 1 minute or until your concentration ends. For the duration, whenever a creature hostile to you starts its turn within 30 feet of you, it must make a Strength save. On a failed save, it takes 2d10 force damage, and its speed is reduced to 0 until the start of its next turn. On a successful save, it takes half as much damage, and every foot it moves this turn costs 2 extra feet of movement.
+			<description>You can magically emit a powerful field of gravitational energy that tugs at other creatures for up to 1 minute or until your concentration ends. For the duration, whenever a creature hostile to you starts its turn within 30 feet of you, it must make a Strength save. On a failed save, it takes 2d10 force damage, and its speed is reduced to 0 until the start of its next turn. On a successful save, it takes half as much damage, and every foot it moves this turn costs 2 extra feet of movement.
 			You regain the use of this feature when you expend a spell slot of 3rd level or higher on it.</description>
 		</sheet>
 	</element>

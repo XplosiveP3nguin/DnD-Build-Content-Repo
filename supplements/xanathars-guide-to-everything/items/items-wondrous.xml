@@ -7,7 +7,7 @@
 		</update>
 	</info>
 
-	<element name="Armor of Gleaming" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_ARMOR_OF_GLEAMINGT">		
+	<element name="Armor of Gleaming" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_ARMOR_OF_GLEAMING">		
 		<description>
 			<p>This armor never gets dirty.</p>
 		</description>
@@ -127,7 +127,7 @@
 	<element name="Clockwork Amulet" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_CLOCKWORK_AMULET">		
 		<description>
 			<p>This copper amulet contains tiny interlocking gears and is powered by magic from Mechanus, a plane of clockwork predictability. A creature that puts an ear to the amulet can hear faint ticking and whirring noises coming from within.</p>
-			<p class="indent">When you make an attack roll while wearing the amulet, you can forgo rolling the d20 to get a 10 on the die. Once used. this property can’t be used again until the next dawn.</p>
+			<p class="indent">When you make an attack roll while wearing the amulet, you can forgo rolling the d20 to get a 10 on the die. Once used, this property can’t be used again until the next dawn.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -266,7 +266,7 @@
 	</element>
 	<element name="Horn of Silent Alarm" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_HORN_OF_SILENT_ALARM">		
 		<description>
-			<p>This horn has 4 charges. When you use an action to blow it, one creature of your choice can hear the horns blare, provided the creature is within 600 feet of the horn and not deafened. No other creature hears sound coming from the horn. The horn regains 1d4 expended charges daily at dawn.</p>
+			<p>This horn has 4 charges. When you use an action to blow it, one creature of your choice can hear the horn’s blare, provided the creature is within 600 feet of the horn and not deafened. No other creature hears sound coming from the horn. The horn regains 1d4 expended charges daily at dawn.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -279,7 +279,7 @@
 	</element>
 	<element name="Instrument of Illusions" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_INSTRUMENT_OF_ILLUSIONS">		
 		<description>
-			<p>While you are playing this musical instrument, you can create harmless, illusory visual effects within a 5—foot—radius sphere centered on the instrument. If you are a bard, the radius increases to 15 feet. Sample Visual effects include luminous musical notes, a spectral dancer, butterflies, and gently falling snow. The magical effects have neither substance nor sound, and they are obviously illusory. The effects end when you stop playing.</p>
+			<p>While you are playing this musical instrument, you can create harmless, illusory visual effects within a 5—foot—radius sphere centered on the instrument. If you are a bard, the radius increases to 15 feet. Sample visual effects include luminous musical notes, a spectral dancer, butterflies, and gently falling snow. The magical effects have neither substance nor sound, and they are obviously illusory. The effects end when you stop playing.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -307,7 +307,7 @@
 	</element>
 	<element name="Lock of Trickery" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_LOCK_OF_TRICKERY">		
 		<description>
-			<p>This lock appears to be an ordinary lock and comes with a single key. The tumblers in this lock magically adjust to thwart burglars. Dexterity checks made to pick the lock have disadvantage.</p>
+			<p>This lock appears to be an ordinary lock (of the type described in chapter 5 of the Player’s Handbook) and comes with a single key. The tumblers in this lock magically adjust to thwart burglars. Dexterity checks made to pick the lock have disadvantage.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -319,7 +319,7 @@
 	</element>
 	<element name="Moon-Touched Sword" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_MOONTOUCHED_SWORD">		
 		<description>
-			<p>In darkness, the unsheathed blade of this sword. sheds moonlight, creating bright light in a 15-foot radius and dim light for an additional 15 feet.</p>
+			<p>In darkness, the unsheathed blade of this sword sheds moonlight, creating bright light in a 15-foot radius and dim light for an additional 15 feet.</p>
 		</description>
 		<setters>
 			<set name="category">Magic Weapons</set>
@@ -404,7 +404,7 @@
 	</element>
 	<element name="Pole of Collapsing" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_POLE_OF_COLLAPSING">		
 		<description>
-			<p>While holding this 10—foot pole, you can use an action to speak a command word and cause it to collapse into a l-foot-long rod, for ease of storage. The poles weight doesn’t change. You can use an action to speak a different command word and cause the rod to revert to a pole; however, the rod will elongate only as far as the surrounding space allows.</p>
+			<p>While holding this 10—foot pole, you can use an action to speak a command word and cause it to collapse into a 1-foot-long rod, for ease of storage. The pole’s weight doesn’t change. You can use an action to speak a different command word and cause the rod to revert to a pole; however, the rod will elongate only as far as the surrounding space allows.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -416,12 +416,12 @@
 	</element>
 	<element name="Pot of Awakening" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_POT_OF_AWAKENING">		
 		<description>
-			<p>lf you plant an ordinary shrub in this 10-pound clay pot and let it grow for 30 days, the shrub magically transforms into an <strong>awakened shrub</strong> (see the Monster Manual for statistics) at the end of that time. When the shrub awakens, its roots break the pot, destroying it. The awakened shrub is friendly toward you. Absent commands from you, it does nothing.</p>
+			<p>If you plant an ordinary shrub in this 10-pound clay pot and let it grow for 30 days, the shrub magically transforms into an <strong>awakened shrub</strong> (see the Monster Manual for statistics) at the end of that time. When the shrub awakens, its roots break the pot, destroying it. The awakened shrub is friendly toward you. Absent commands from you, it does nothing.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
 			<set name="cost" currency="gp">0</set>
-			<set name="weight" lb="0">0 lb.</set>
+			<set name="weight" lb="10">10 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Common</set>
 		</setters>
@@ -440,7 +440,7 @@
 	</element>
 	<element name="Ruby of the War Mage" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_RUBY_OF_THE_WAR_MAGE">		
 		<description>
-			<p>Etched with eldritch runes, this 1—inch-diameter ruby allows you to use a simple or martial weapon as a spellcasting focus for your spells. For this property to work, you must attach the ruby to the weapon by pressing the ruby against it for at least 10 minutes. Thereafter, the ruby can’t be removed unless you detach it as an action or the weapon is destroyed. Not even an antimagic fieid causes it to fall off. The ruby does fall off the weapon if your attunement to the ruby ends.</p>
+			<p>Etched with eldritch runes, this 1—inch-diameter ruby allows you to use a simple or martial weapon as a spellcasting focus for your spells. For this property to work, you must attach the ruby to the weapon by pressing the ruby against it for at least 10 minutes. Thereafter, the ruby can’t be removed unless you detach it as an action or the weapon is destroyed. Not even an antimagic field causes it to fall off. The ruby does fall off the weapon if your attunement to the ruby ends.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -453,7 +453,7 @@
 	</element>
 	<element name="Shield of Expression" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_SHIELD_OF_EXPRESSION">		
 		<description>
-			<p>The front of this shield is shaped in the likeness of a face. While bearing the shield, you can use a bonus action to alter the faces expression.</p>
+			<p>The front of this shield is shaped in the likeness of a face. While bearing the shield, you can use a bonus action to alter the face’s expression.</p>
 		</description>
 		<setters>
 			<set name="category">Magic Armor</set>
@@ -495,7 +495,7 @@
 	</element>
 	<element name="Staff of Birdcalls" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_STAFF_OF_BIRDCALLS">		
 		<description>
-			<p>This wooden staff is decorated with bird carvings. It has 10 charges. While holding it, you can use an action to expend 1 charge from the staff and cause it to create one of the following sounds out to a range of 60 feet: a finch’s chirp, a raven's caw, a duck’s quack, a chicken’s cluck, a goose‘s book, a loon’s call, a turkey’s gobble, a seagull’s cry, an owl’s hoot, or an eagle’s shriek.</p>
+			<p>This wooden staff is decorated with bird carvings. It has 10 charges. While holding it, you can use an action to expend 1 charge from the staff and cause it to create one of the following sounds out to a range of 60 feet: a finch’s chirp, a raven's caw, a duck’s quack, a chicken’s cluck, a goose‘s honk, a loon’s call, a turkey’s gobble, a seagull’s cry, an owl’s hoot, or an eagle’s shriek.</p>
 			<p class="indent">The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll a d20. On a 1, the staff explodes in a harmless cloud of bird feathers and is lost forever.</p>
 		</description>
 		<setters>
@@ -511,7 +511,7 @@
 	</element>
 	<element name="Staff of Flowers" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_STAFF_OF_FLOWERS">		
 		<description>
-			<p>This wooden staff has 10 charges. While holding it, you can use an action to expend 1 charge from the staff and cause a flower to sprout from a patch of earth or soil within 5 feet of you, or from the staff itself. Unless you choose a specific kind of flower, the staff creates a mildscented daisy. The flower is harmless and nonmagical, and it grows or withers as a normal flower would.</p>
+			<p>This wooden staff has 10 charges. While holding it, you can use an action to expend 1 charge from the staff and cause a flower to sprout from a patch of earth or soil within 5 feet of you, or from the staff itself. Unless you choose a specific kind of flower, the staff creates a mild-scented daisy. The flower is harmless and nonmagical, and it grows or withers as a normal flower would.</p>
 			<p class="indent">The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll a d20. On a 1, the staff turns into flower petals and is lost forever.</p>
 		</description>
 		<setters>

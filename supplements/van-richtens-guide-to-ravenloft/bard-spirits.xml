@@ -56,6 +56,7 @@
 
 	<element name="Guiding Whispers" type="Archetype Feature" source="Van Richten's Guide To Ravenloft" id="ID_WOTC_VRGTR_ARCHETYPE_FEATURE_BARD_SPIRITS_GUIDING_WHISPERS">
 		<description>
+			<p><em>3rd-level College of Spirits feature</em></p>
 			<p>You can reach out to spirits to guide you and others. You learn the guidance cantrip, which doesn’t count against the number of bard cantrips you know. For you, it has a range of 60 feet when you cast it.</p>
 		</description>
 		<sheet>
@@ -68,6 +69,7 @@
 
 	<element name="Spiritual Focus" type="Archetype Feature" source="Van Richten's Guide To Ravenloft" id="ID_WOTC_VRGTR_ARCHETYPE_FEATURE_BARD_SPIRITS_SPIRITUAL_FOCUS">
 		<description>
+			<p><em>3rd-level College of Spirits feature</em></p>
 			<p>You employ tools that aid you in channeling spirits, be they historical figures or fictional archetypes. You can use the following objects as a spellcasting focus for your bard spells: a candle, crystal ball, skull, spirit board, or tarokka deck.</p>
 			<p class="indent">Starting at 6th level, when you cast a bard spell that deals damage or restores hit points through the Spiritual Focus, roll a d6, and you gain a bonus to one damage or healing roll of the spell equal to the number rolled.</p>
 		</description>
@@ -80,6 +82,7 @@
 
 	<element name="Tales from Beyond" type="Archetype Feature" source="Van Richten's Guide To Ravenloft" id="ID_WOTC_VRGTR_ARCHETYPE_FEATURE_BARD_SPIRITS_TALES_FROM_BEYOND">
 		<description>
+			<p><em>3rd-level College of Spirits feature</em></p>
 			<p>You reach out to spirits who tell their tales through you. While you are holding your Spiritual Focus, you can use a bonus action to expend one use of your Bardic Inspiration and roll on the Spirit Tales table using your Bardic Inspiration die to determine the tale the spirits direct you to tell. You retain the tale in mind until you bestow the tale’s effect or you finish a short or long rest.</p>
 			<p class="indent">You can use an action to choose one creature you can see within 30 feet of you (this can be you) to be the target of the tale’s effect. Once you do so, you can’t bestow the tale’s effect again until you roll it again.</p>
 			<p class="indent">You can retain only one of these tales in mind at a time, and rolling on the Spirit Tales table immediately ends the effect of the previous tale.</p>
@@ -98,6 +101,7 @@
 
 	<element name="Spirit Session" type="Archetype Feature" source="Van Richten's Guide To Ravenloft" id="ID_WOTC_VRGTR_ARCHETYPE_FEATURE_BARD_SPIRITS_SPIRIT_SESSION">
 		<description>
+			<p><em>6th-level College of Spirits feature</em></p>
 			<p>Spirits provide you with supernatural insights. You can conduct an hour-long ritual channeling spirits (which can be done during a short or long rest) using your Spiritual Focus. You can conduct the ritual with a number of willing creatures equal to your proficiency bonus (including yourself). At the end of the ritual, you temporarily learn one spell of your choice from any class.</p>
 			<p class="indent">The spell you choose must be of a level equal to the number of creatures that conducted the ritual or less, the spell must be of a level you can cast, and it must be in the school of divination or necromancy. The chosen spell counts as a bard spell for you but doesn’t count against the number of bard spells you know.</p>
 			<p class="indent">Once you perform the ritual, you can’t do so again until you start a long rest, and you know the chosen spell until you start a long rest.</p>
@@ -111,6 +115,7 @@
 
 	<element name="Mystical Connection" type="Archetype Feature" source="Van Richten's Guide To Ravenloft" id="ID_WOTC_VRGTR_ARCHETYPE_FEATURE_BARD_SPIRITS_MYSTICAL_CONNECTION">
 		<description>
+			<p><em>14th-level College of Spirits feature</em></p>
 			<p>You now have the ability to nudge the spirits of Tales from Beyond toward certain tales. Whenever you roll on the Spirit Tales table, you can roll the die twice and choose which of the two effects to bestow. If you roll the same number on both dice, you can ignore the number and choose any effect on the table.</p>
 		</description>
 		<sheet>

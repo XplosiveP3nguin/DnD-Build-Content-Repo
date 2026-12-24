@@ -30,7 +30,7 @@
 	</element>
 	<element name="Pendulum Clock" type="Item" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_ITEM_PENDULUM_CLOCK">
 		<description>
-			<p></p>
+			<p>Cost: 100–250 gp.</p>
 		</description>
 		<setters>
 			<set name="category">Adventuring Gear</set>
@@ -51,7 +51,7 @@
 	</element>
 	<element name="Spyglass" type="Item" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_ITEM_SPYGLASS">
 		<description>
-			<p></p>
+			<p>Cost: 50–100 gp.</p>
 		</description>
 		<setters>
 			<set name="category">Adventuring Gear</set>
@@ -636,7 +636,7 @@
 			<set name="weight" lb="8">8 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Uncommon</set>
-			<set name="attunement" addition="by a sorcerer, warlock, or wiziard">true</set>
+			<set name="attunement" addition="by a sorcerer, warlock, or wizard">true</set>
 		</setters>
 	</element>	
 	<element name="Mizzium Armor" type="Magic Item" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_MAGIC_ITEM_MIZZIUM_ARMOR">
@@ -693,6 +693,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type" addition="shield">Armor</set>
 			<set name="rarity">Rare</set>
+			<set name="attunement">true</set>
 			<set name="armor">ID_INTERNAL_ARMOR_GROUP_SHIELD</set>
 		</setters>
 	</element>
@@ -876,7 +877,7 @@
 			<set name="valuable">true</set>
 		</setters>
 	</element>
-	<element name="Gold 5-Zib Coin" type="Item" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_ITEM_TREASURE_GOLD_5_ZIB_COIN">
+	<element name="Gold 5-Zino Coin" type="Item" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_ITEM_TREASURE_GOLD_5_ZIB_COIN">
 		<description>
 			<p>In Ravnica, citizens refer to their money as zibs and zinos, with 100 zibs to 1 zino. There is no central mint, as coins are created by the Azorius, the Boros. and the Orzhov.</p>
 		</description>

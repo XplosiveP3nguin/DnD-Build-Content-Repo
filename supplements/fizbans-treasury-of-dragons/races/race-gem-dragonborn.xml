@@ -52,7 +52,7 @@
 	</element>
 	<element name="Gem Ancestry" type="Racial Trait" source="Fizban's Treasury of Dragons" id="ID_WOTC_FTOD_RACIAL_TRAIT_GEM_DRAGONBORN_GEM_ANCESTRY">
 		<description>
-			<p>You trace your ancestry to a gem dragon, granting you a special magical affinity. Choose one type of dragon from the Gem Ancestry table. This determines the damage type for your other traits as shown in the table.</p>
+			<p>You have a gem dragon ancestor, granting you a special magical affinity. Choose one kind of dragon from the Gem Ancestry table. This determines the damage type for your other traits as shown in the table.</p>
 			<h5>Gem Ancestry</h5>
 			<table>
 				<thead>

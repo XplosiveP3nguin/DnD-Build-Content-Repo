@@ -70,7 +70,7 @@
 		<description>
 			<p><em>3rd-level Oath of the Watchers feature</em></p>
 			<p>You gain the following Channel Divinity options. See the Sacred Oath class feature for how Channel Divinity works.</p>
-			<p class="indent"><strong><em>Watcher’s Will.</em></strong> You can use your Channel Divinity to invest your presence with the warding power of your faith. As an action, you can choose a number of creatures you can see within 30 feet of you, up to a number equal to your Charisma modifier (minimum of one creature). For 2 minutes, you and the chosen creatures have advantage on Intelligence, Wisdom, and Charisma saving throws.</p>
+			<p class="indent"><strong><em>Watcher’s Will.</em></strong> You can use your Channel Divinity to invest your presence with the warding power of your faith. As an action, you can choose a number of creatures you can see within 30 feet of you, up to a number equal to your Charisma modifier (minimum of one creature). For 1 minute, you and the chosen creatures have advantage on Intelligence, Wisdom, and Charisma saving throws.</p>
 			<p class="indent"><strong><em>Abjure the Extraplanar.</em></strong> You can use your Channel Divinity to castigate unworldly beings. As an action, you present your holy symbol and each aberration, celestial, elemental, fey, or fiend within 30 feet of you that can hear you must make a Wisdom saving throw. On a failed save, the creature is turned for 1 minute or until it takes damage.</p>
 			<p class="indent">A turned creature must spend its turns trying to move as far away from you as it can, and it can’t willingly end its move in a space within 30 feet of you. For its action, it can use only the Dash action or try to escape from an effect that prevents it from moving. If there’s nowhere to move, the creature can take the Dodge action.</p>
 		</description>
@@ -84,10 +84,10 @@
 	<element name="Channel Divinity: Watcher’s Will" type="Archetype Feature" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_ARCHETYPE_FEATURE_OATH_OF_THE_WATCHERS_CD_WATCHERS_WILL">
 		<compendium display="false" />
 		<description>
-			<p>You can use your Channel Divinity to invest your presence with the warding power of your faith. As an action, you can choose a number of creatures you can see within 30 feet of you, up to a number equal to your Charisma modifier (minimum of one creature). For 2 minutes, you and the chosen creatures have advantage on Intelligence, Wisdom, and Charisma saving throws.</p>
+			<p>You can use your Channel Divinity to invest your presence with the warding power of your faith. As an action, you can choose a number of creatures you can see within 30 feet of you, up to a number equal to your Charisma modifier (minimum of one creature). For 1 minute, you and the chosen creatures have advantage on Intelligence, Wisdom, and Charisma saving throws.</p>
 		</description>
 		<sheet alt="Watcher’s Will" action="Action" usage="Channel Divinity">
-			<description>You can choose {{watchers will:creatures}} creatures you can see within 30 feet of you. For 2 minutes, you and the chosen creatures have advantage on Intelligence, Wisdom, and Charisma saving throws.</description>
+			<description>You can choose {{watchers will:creatures}} creatures you can see within 30 feet of you. For 1 minute, you and the chosen creatures have advantage on Intelligence, Wisdom, and Charisma saving throws.</description>
 		</sheet>
 		<rules>
 			<stat name="watchers will:creatures" value="1" bonus="base" />
@@ -125,10 +125,10 @@
 	<element name="Vigilant Rebuke" type="Archetype Feature" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_ARCHETYPE_FEATURE_OATH_OF_THE_WATCHERS_VIGILANT_REBUKE">
 		<description>
 			<p><em>15th-level Oath of the Watchers feature</em></p>
-			<p>You’ve learned how to chastise anyone who dares wield beguilements against you and your wards. Whenever a creature you can see within 30 feet of you succeeds on an Intelligence, a Wisdom, or a Charisma saving throw, you can use your reaction to deal 2d8 + your Charisma modifier force damage to the creature that forced the saving throw.</p>
+			<p>You’ve learned how to chastise anyone who dares wield beguilements against you and your wards. Whenever you or a creature you can see within 30 feet of you succeeds on an Intelligence, a Wisdom, or a Charisma saving throw, you can use your reaction to deal 2d8 + your Charisma modifier force damage to the creature that forced the saving throw.</p>
 		</description>
 		<sheet action="Reaction">
-			<description>Whenever a creature you can see within 30 feet of you succeeds on an Intelligence, a Wisdom, or a Charisma save, you can deal 2d8 + {{charisma:modifier}} force damage to the creature that forced the save.</description>
+			<description>Whenever you or a creature you can see within 30 feet of you succeeds on an Intelligence, a Wisdom, or a Charisma save, you can deal 2d8 + {{charisma:modifier}} force damage to the creature that forced the save.</description>
 		</sheet>
 	</element>
 	

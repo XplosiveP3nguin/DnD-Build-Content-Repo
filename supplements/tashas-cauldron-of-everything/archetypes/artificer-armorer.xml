@@ -108,7 +108,7 @@
 			<p class="indent"><strong><em>Guardian.</em></strong> You design your armor to be in the front line of conflict. It has the following features:</p>
 			<p style="text-indent: -1em; margin-left: 1em"><strong>Thunder Gauntlets.</strong> Each of the armor’s gauntlets counts as a simple melee weapon while you aren’t holding anything in it, and it deals 1d8 thunder damage on a hit. A creature hit by the gauntlet has disadvantage on attack rolls against targets other than you until the start of your next turn, as the armor magically emits a distracting pulse when the creature attacks someone else. </p>
 			<p style="text-indent: -1em; margin-left: 1em; margin-bottom: 20px"><strong>Defensive Field.</strong> As a bonus action, you can gain temporary hit points equal to your level in this class, replacing any temporary hit points you already have. You lose these temporary hit points if you doff the armor. You can use this bonus action a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
-			<p class="indent"><strong><em>Infiltrator.</em></strong> You can customize your armor for subtle undertakings. It has the following features:</p>
+			<p class="indent"><strong><em>Infiltrator.</em></strong> You customize your armor for subtle undertakings. It has the following features:</p>
 			<p style="text-indent: -1em; margin-left: 1em"><strong>Lightning Launcher.</strong> A gemlike node appears on one of your armored fists or on the chest (your choice). It counts as a simple ranged weapon, with a normal range of 90 feet and a long range of 300 feet, and it deals 1d6 lightning damage on a hit. Once on each of your turns when you hit a creature with it, you can deal an extra 1d6 lightning damage to that target.</p>
 			<p style="text-indent: -1em; margin-left: 1em"><strong>Powered Steps.</strong> Your walking speed increases by 5 feet.</p>
 			<p style="text-indent: -1em; margin-left: 1em"><strong>Dampening Field.</strong> You have advantage on Dexterity (Stealth) checks. If the armor normally imposes disadvantage on such checks, the advantage and disadvantage cancel each other, as normal.</p>
@@ -159,13 +159,13 @@
 		<compendium display="false" />
 		<supports>Armor Model</supports>
 		<description>
-			<p>You can customize your armor for subtle undertakings. It has the following features:</p>
+			<p>You customize your armor for subtle undertakings. It has the following features:</p>
 			<p style="text-indent: -1em; margin-left: 1em"><strong>Lightning Launcher.</strong> A gemlike node appears on one of your armored fists or on the chest (your choice). It counts as a simple ranged weapon, with a normal range of 90 feet and a long range of 300 feet, and it deals 1d6 lightning damage on a hit. Once on each of your turns when you hit a creature with it, you can deal an extra 1d6 lightning damage to that target.</p>
 			<p style="text-indent: -1em; margin-left: 1em"><strong>Powered Steps.</strong> Your walking speed increases by 5 feet.</p>
 			<p style="text-indent: -1em; margin-left: 1em"><strong>Dampening Field.</strong> You have advantage on Dexterity (Stealth) checks. If the armor normally imposes disadvantage on such checks, the advantage and disadvantage cancel each other, as normal.</p>
 		</description>
 		<sheet usage="Armor Model">
-			<description>You can customize your armor for subtle undertakings.</description>
+			<description>You customize your armor for subtle undertakings.</description>
 		</sheet>
 		<rules>
 			<grant type="Archetype Feature" id="ID_WOTC_TCOE_ARCHETYPE_FEATURE_ARMORER_ARMOR_MODEL_INFILTRATOR_LIGHTNING_LAUNCHER" />
@@ -273,8 +273,8 @@
 				<li>The armor attaches to you and can’t be removed against your will. It also expands to cover your entire body, although you can retract or deploy the helmet as a bonus action. The armor replaces any missing limbs, functioning identically to the limb it replaces.</li>
 				<li>You can doff or don this armor as an action.</li>
 			</ul>			
-			<p class="indent"><strong><em>Thunder Gauntlets.</em></strong> Your armored fists each count as a simple melee weapon, and each deals 1d8 thunder damage on a hit. A creature hit by the gauntlet has disadvantage on attack rolls against targets other than you until the start of your next turn, as the armor magically emits a distracting pulse when the creature attacks someone else.</p>
-			<p class="indent"><strong><em>Defensive Field.</em></strong> You gain a bonus action that you can use on each of your turns to gain temporary hit points equal to your level in this class, replacing any temporary hit points you already have. You lose these temporary hit points if you doff the armor. You can use this feature a number of times equal to your proficiency bonus, and regain all expended uses on a long rest.</p>
+			<p class="indent"><strong><em>Thunder Gauntlets.</em></strong> Each of the armor’s gauntlets counts as a simple melee weapon while you aren’t holding anything in it, and it deals 1d8 thunder damage on a hit. A creature hit by the gauntlet has disadvantage on attack rolls against targets other than you until the start of your next turn, as the armor magically emits a distracting pulse when the creature attacks someone else.</p>
+			<p class="indent"><strong><em>Defensive Field.</em></strong> As a bonus action, you can gain temporary hit points equal to your level in this class, replacing any temporary hit points you already have. You lose these temporary hit points if you doff the armor. You can use this feature a number of times equal to your proficiency bonus, and regain all expended uses on a long rest.</p>
 		</description>
 		<setters>
 			<set name="keywords">artificer, armorer</set>
@@ -329,9 +329,9 @@
 				<li>The armor attaches to you and can’t be removed against your will. It also expands to cover your entire body, although you can retract or deploy the helmet as a bonus action. The armor replaces any missing limbs, functioning identically to the limb it replaces.</li>
 				<li>You can doff or don this armor as an action.</li>
 			</ul>			
-			<p class="indent"><strong><em>Thunder Gauntlets.</em></strong> Your armored fists each count as a simple melee weapon, and each deals 1d8 thunder damage on a hit. A creature hit by the gauntlet has disadvantage on attack rolls against targets other than you until the start of your next turn, as the armor magically emits a distracting pulse when the creature attacks someone else.</p>
-			<p class="indent"><strong><em>Defensive Field.</em></strong> You gain a bonus action that you can use on each of your turns to gain temporary hit points equal to your level in this class, replacing any temporary hit points you already have. You lose these temporary hit points if you doff the armor.</p>
-			<p class="indent"><strong><em>Perfected Feature.</em></strong> When a Huge or smaller creature you can see ends its turn within 30 feet of you, you can use your reaction to magically force the creature to make a Strength saving throw against your spell save DC or be pulled up to 30 feet toward you in an unoccupied space. If you pull the target to a space within 5 feet of you, you can make a melee weapon attack against it as part of this reaction.</p>
+			<p class="indent"><strong><em>Thunder Gauntlets.</em></strong> Each of the armor’s gauntlets counts as a simple melee weapon while you aren’t holding anything in it, and it deals 1d8 thunder damage on a hit. A creature hit by the gauntlet has disadvantage on attack rolls against targets other than you until the start of your next turn, as the armor magically emits a distracting pulse when the creature attacks someone else.</p>
+			<p class="indent"><strong><em>Defensive Field.</em></strong> As a bonus action, you can gain temporary hit points equal to your level in this class, replacing any temporary hit points you already have. You lose these temporary hit points if you doff the armor. You can use this feature a number of times equal to your proficiency bonus, and regain all expended uses on a long rest.</p>
+			<p class="indent"><strong><em>Perfected Feature.</em></strong> When a Huge or smaller creature you can see ends its turn within 30 feet of you, you can use your reaction to magically force it to make a Strength saving throw against your spell save DC. On a failed save, you pull the creature up to 25 feet directly to an unoccupied space. If you pull the target to a space within 5 feet of you, you can make a melee weapon attack against it as part of this reaction.</p>
 			<p class="indent">You can use this reaction a number of times equal to your proficiency bonus, and you regain all expended uses of it when you finish a long rest.</p>
 		</description>
 		<setters>

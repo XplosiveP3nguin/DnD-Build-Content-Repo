@@ -180,10 +180,10 @@
 	</element>
 	<element name="Echolocation" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_BAT_ECHOLOCATION">
 		<description>
-			<p>The bat can't use its blindsight while deafened.</p>
+			<p>While it can't hear, the bat has no blindsight.</p>
 		</description>
 		<sheet>
-			<description>The bat can't use its blindsight while deafened.</description>
+			<description>While it can't hear, the bat has no blindsight.</description>
 		</sheet>
 	</element>
 	<element name="Keen Hearing" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_BAT_KEEN_HEARING">
@@ -219,6 +219,7 @@
 			<set name="size">Medium</set>
 			<set name="alignment">unaligned</set>
 			<set name="challenge">1/2</set>
+			<set name="skills">Perception +3</set>
 			<set name="traits">ID_WOTC_PHB_COMPANION_TRAIT_BLACK_BEAR_KEEN_SMELL</set>
 			<set name="actions">ID_WOTC_PHB_COMPANION_ACTION_BLACK_BEAR_MULTIATTACK,ID_WOTC_PHB_COMPANION_ACTION_BLACK_BEAR_BITE,ID_WOTC_PHB_COMPANION_ACTION_BLACK_BEAR_CLAWS</set>
 		</setters>
@@ -350,18 +351,18 @@
 	</element>
 	<element name="Relentless" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_BOAR_RELENTLESS">
 		<description>
-			<p>If the boar takes 7 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead.</p>
+			<p>If the boar takes less than 7 damage that would reduce it to 0 hit points, it is reduced to 1 hit point instead, unless the damage was from a critical hit.</p>
 		</description>
 		<sheet usage="Recharges after a Short or Long Rest">
-			<description>If the boar takes 7 damage or less that would reduce it to 0 hit points, it is reduced to 1 hit point instead.</description>
+			<description>If the boar takes less than 7 damage that would reduce it to 0 hit points, it is reduced to 1 hit point instead, unless the damage was from a critical hit.</description>
 		</sheet>
 	</element>
 	<element name="Tusk" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_BOAR_TUSK">
 		<description>
-			<p>Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) slashing damage.</p>
+			<p>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) slashing damage.</p>
 		</description>
 		<sheet>
-			<description>Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) slashing damage.</description>
+			<description>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) slashing damage.</description>
 		</sheet>
 	</element>
 	<element name="Cat" type="Companion" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_CAT">
@@ -622,10 +623,10 @@
 	</element>
 	<element name="Standing Leap" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_FROG_STANDING_LEAP">
 		<description>
-			<p>The frog's long jump is up to 10 ft. and its high jump is up to 5 ft., with or without a running start.</p>
+			<p>As part of its movement and without a running start, the frog can long jump up to 10 feet and high jump up to 5 feet.</p>
 		</description>
 		<sheet>
-			<description>The frog's long jump is up to 10 ft. and its high jump is up to 5 ft., with or without a running start.</description>
+			<description>As part of its movement and without a running start, the frog can long jump up to 10 feet and high jump up to 5 feet.</description>
 		</sheet>
 	</element>
 	<element name="Giant Badger" type="Companion" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_GIANT_BADGER">
@@ -717,10 +718,10 @@
 	</element>
 	<element name="Bite" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_CENTIPEDE_BITE">
 		<description>
-			<p>Bite. Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or take 10 (3d6) poison damage. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</p>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or take 10 (3d6) poison damage. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</p>
 		</description>
 		<sheet>
-			<description>Bite. Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or take 10 (3d6) poison damage. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</description>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 4 (1d4 + 2) piercing damage, and the target must succeed on a DC 11 Constitution saving throw or take 10 (3d6) poison damage. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</description>
 		</sheet>
 	</element>
 	<element name="Giant Crab" type="Companion" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_GIANT_CRAB">
@@ -798,10 +799,10 @@
 	</element>
 	<element name="Illumination" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_GIANT_FIRE_BEETLE_ILLUMINATION">
 		<description>
-			<p>The beetle sheds bright light in a 10-foot radius and dim light for an additional 10 ft..</p>
+			<p>The beetle sheds bright light in a 10-foot radius and dim light for an additional 10 ft.</p>
 		</description>
 		<sheet>
-			<description>The beetle sheds bright light in a 10-foot radius and dim light for an additional 10 ft..</description>
+			<description>The beetle sheds bright light in a 10-foot radius and dim light for an additional 10 ft.</description>
 		</sheet>
 	</element>
 	<element name="Bite" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_FIRE_BEETLE_BITE">
@@ -1026,10 +1027,10 @@
 	</element>
 	<element name="Sting" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_WASP_STING">
 		<description>
-			<p>Sting. Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</p>
+			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</p>
 		</description>
 		<sheet>
-			<description>Sting. Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</description>
+			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 5 (1d6 + 2) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 10 (3d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</description>
 		</sheet>
 	</element>
 	<element name="Giant Weasel" type="Companion" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_GIANT_WEASEL">
@@ -1072,10 +1073,10 @@
 	</element>
 	<element name="Bite" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_WEASEL_BITE">
 		<description>
-			<p>Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.</p>
+			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.</p>
 		</description>
 		<sheet>
-			<description>Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.</description>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) piercing damage.</description>
 		</sheet>
 	</element>
 	<element name="Giant Wolf Spider" type="Companion" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_GIANT_WOLF_SPIDER">
@@ -1136,10 +1137,10 @@
 	</element>
 	<element name="Bite" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_WOLF_SPIDER_BITE">
 		<description>
-			<p>Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 4 (1d6 + 1) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 7 (2d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</p>
+			<p>Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 4 (1d6 + 1) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 7 (2d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</p>
 		</description>
 		<sheet>
-			<description>Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 4 (1d6 + 1) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 7 (2d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</description>
+			<description>Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 4 (1d6 + 1) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 7 (2d6) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.</description>
 		</sheet>
 	</element>
 	<element name="Goat" type="Companion" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_GOAT">
@@ -1276,10 +1277,10 @@
 	</element>
 	<element name="Bite" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_HYENA_BITE">
 		<description>
-			<p>Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) piercing damage.</p>
+			<p>Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) piercing damage.</p>
 		</description>
 		<sheet>
-			<description>Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) piercing damage.</description>
+			<description>Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) piercing damage.</description>
 		</sheet>
 	</element>
 	<element name="Jackal" type="Companion" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_JACKAL">
@@ -1570,18 +1571,18 @@
 	</element>
 	<element name="Flyby" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_OWL_FLYBY">
 		<description>
-			<p>The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach.</p>
+			<p>The owl provokes no opportunity attacks when it flies out of an enemy's reach.</p>
 		</description>
 		<sheet>
-			<description>The owl doesn't provoke opportunity attacks when it flies out of an enemy's reach.</description>
+			<description>The owl provokes no opportunity attacks when it flies out of an enemy's reach.</description>
 		</sheet>
 	</element>
-	<element name="Keen Hearing and Sight" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_OWL_KEEN_HEARING_AND_SIGHT">
+	<element name="Keen Sight" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_OWL_KEEN_HEARING_AND_SIGHT">
 		<description>
-			<p>The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight.</p>
+			<p>The owl has advantage on Wisdom (Perception) checks that rely on sight.</p>
 		</description>
 		<sheet>
-			<description>The owl has advantage on Wisdom (Perception) checks that rely on hearing or sight.</description>
+			<description>The owl has advantage on Wisdom (Perception) checks that rely on sight.</description>
 		</sheet>
 	</element>
 	<element name="Talons" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_OWL_TALONS">
@@ -1633,10 +1634,10 @@
 	</element>
 	<element name="Pounce" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_PANTHER_POUNCE">
 		<description>
-			<p>If the panther moves at least 20 ft. straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the panther can make one bite attack against it as a bonus action.</p>
+			<p>If the panther moves at least 20 ft. straight toward a creature right before hitting it with a claw attack on the same turn, that target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the panther can make one bite attack against it as a bonus action.</p>
 		</description>
 		<sheet>
-			<description>If the panther moves at least 20 ft. straight toward a creature and then hits it with a claw attack on the same turn, that target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the panther can make one bite attack against it as a bonus action.</description>
+			<description>If the panther moves at least 20 ft. straight toward a creature right before hitting it with a claw attack on the same turn, that target must succeed on a DC 12 Strength saving throw or be knocked prone. If the target is prone, the panther can make one bite attack against it as a bonus action.</description>
 		</sheet>
 	</element>
 	<element name="Bite" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_PANTHER_BITE">
@@ -2131,7 +2132,7 @@
 			<p class="indent">The stirge can detach itself by spending 5 feet of its movement. It does so after it drains 10 hit points of blood from the target or the target dies. A creature, including the target, can use its action to detach the stirge.</p>
 		</description>
 		<sheet>
-			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 5 (1d4 + 3) piercing damage, and the stirge attaches to the target. While attached, the stirge doesn't attack. Instead, at the start of each of the stirge's turns, the target loses 5 (1d4 + 3) hit points due to blood loss.The stirge can detach itself by spending 5 feet of its movement. It does so after it drains 10 hit points of blood from the target or the target dies. A creature, including the target, can use its action to detach the stirge.</description>
+			<description>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 5 (1d4 + 3) piercing damage, and the stirge attaches to the target. While attached, the stirge doesn't attack. Instead, at the start of each of the stirge's turns, the target loses 5 (1d4 + 3) hit points due to blood loss. The stirge can detach itself by spending 5 feet of its movement. It does so after it drains 10 hit points of blood from the target or the target dies. A creature, including the target, can use its action to detach the stirge.</description>
 		</sheet>
 	</element>
 	<element name="Vulture" type="Companion" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_VULTURE">
@@ -2272,10 +2273,10 @@
 	</element>
 	<element name="Pack Tactics" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_WOLF_PACK_TACTICS">
 		<description>
-			<p>The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 ft. of the creature and the ally isn't incapacitated.</p>
+			<p>The wolf has advantage on attack rolls against a creature if at least one of the wolf's allies is within 5 feet of the creature and isn't incapacitated.</p>
 		</description>
 		<sheet>
-			<description>The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 ft. of the creature and the ally isn't incapacitated.</description>
+			<description>The wolf has advantage on attack rolls against a creature if at least one of the wolf's allies is within 5 feet of the creature and isn't incapacitated.</description>
 		</sheet>
 	</element>
 	<element name="Bite" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_WOLF_BITE">

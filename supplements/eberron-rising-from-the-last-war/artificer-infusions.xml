@@ -98,7 +98,7 @@
 					<li><strong>Damage Immunities</strong> poison</li>
 					<li><strong>Condition Immunities</strong> exhaustion, poisoned</li>
 					<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10 + (PB x 2)</li>
-					<li><strong>Languages</strong> understands the language you speak</li>
+					<li><strong>Languages</strong> understands the languages you speak</li>
 					<li><strong>Challenge</strong> —</li>
 					<li><strong>Proficiency Bonus (PB)</strong> equals your bonus</li>
 				</ul>
@@ -160,7 +160,7 @@
 		<supports>Artificer Infusion, ERLW Version</supports>
 		<description>
 			<p>Using this infusion, you replicate a particular magic item. You can learn this infusion multiple times; each time you do so, choose a magic item that you can make with it, picking from the Replicable Items tables below. A table’s title tells you the level you must be in the class to choose an item from the table. Alternatively, you can choose the magic item from among the common magic items in the game, not including potions or scrolls.</p>
-			<p class="indent">In the tables, an item’s entry tells you whether the item requires attunement. See the item’s description in the appropriate book for more information about it, including the type of object required for its making.</p>
+			<p class="indent">In the tables, an item’s entry tells you whether the item requires attunement. See the item’s description in the Dungeon Master’s Guide for more information about it, including the type of object required for its making.</p>
 			<div element="ID_WOTC_ERLW_INFORMATION_ARTIFICER_INFUSION_REPLICATE_MAGIC_ITEM_TABLES" />
 		</description>
 		<sheet display="false" />
@@ -631,7 +631,7 @@
 			<stat name="companion:speed" value="20" bonus="base" />
 			<stat name="companion:speed:fly" value="30" bonus="base" />
 			<stat name="companion:proficiency" value="proficiency" bonus="base" />
-			<stat name="companion:stealths:proficiency" value="proficiency" bonus="proficiency" />
+			<stat name="companion:stealth:proficiency" value="proficiency" bonus="proficiency" />
 			<stat name="companion:perception:proficiency" value="proficiency" bonus="proficiency" />
 			<stat name="companion:perception:proficiency" value="proficiency" bonus="double" />
 			<stat name="companion:dexterity:save:proficiency" value="proficiency" bonus="proficiency" />

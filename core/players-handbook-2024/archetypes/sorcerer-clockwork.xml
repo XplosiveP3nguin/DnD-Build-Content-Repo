@@ -30,7 +30,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 3: Clockwork Magic" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_SORCERER_CLOCKWORK_SORCERY_CLOCKWORK_MAGIC">
+	<element name="Level 3: Clockwork Spells" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_SORCERER_CLOCKWORK_SORCERY_CLOCKWORK_MAGIC">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_SORCERER_CLOCKWORK_SORCERY_CLOCKWORK_MAGIC</requirements>
 		<description>
 			<p>When you reach a Sorcerer level specified in the Clockwork Spells table, you thereafter always have the listed spells prepared.</p>

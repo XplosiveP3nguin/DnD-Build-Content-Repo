@@ -127,6 +127,14 @@
 		<description>
 			<p>When you drink a potion of mind control, you can cast a dominate spell (save DC 15) on a specific creature if you do so before the end of your next turn. If you don't, the potion is wasted.</p>
 			<p class="indent">A potion of mind control produces the effect of a dominate beast, a dominate person (humanoid), or a dominate monster spell (see the table below). If the target's initial saving throw fails, the effect lasts for 1 hour, with no concentration required on your part. The charmed creature has disadvantage on new saving throws to break the effect during this time. (Against the Giants)</p>
+			<table>
+				<thead>
+					<tr><td>Potion of Mind Control</td><td>Rarity</td></tr>
+				</thead>
+				<tr><td>Beast</td><td>Rare</td></tr>
+				<tr><td>Humanoid</td><td>Rare</td></tr>
+				<tr><td>Monster</td><td>Very rare</td></tr>
+			</table>
 		</description>
 		<setters>
 			<set name="category">Potions</set>
@@ -141,6 +149,14 @@
 		<description>
 			<p>When you drink a potion of mind control, you can cast a dominate spell (save DC 15) on a specific creature if you do so before the end of your next turn. If you don't, the potion is wasted.</p>
 			<p class="indent">A potion of mind control produces the effect of a dominate beast, a dominate person (humanoid), or a dominate monster spell (see the table below). If the target's initial saving throw fails, the effect lasts for 1 hour, with no concentration required on your part. The charmed creature has disadvantage on new saving throws to break the effect during this time. (Against the Giants)</p>
+			<table>
+				<thead>
+					<tr><td>Potion of Mind Control</td><td>Rarity</td></tr>
+				</thead>
+				<tr><td>Beast</td><td>Rare</td></tr>
+				<tr><td>Humanoid</td><td>Rare</td></tr>
+				<tr><td>Monster</td><td>Very rare</td></tr>
+			</table>
 		</description>
 		<setters>
 			<set name="category">Potions</set>
@@ -155,6 +171,14 @@
 		<description>
 			<p>When you drink a potion of mind control, you can cast a dominate spell (save DC 15) on a specific creature if you do so before the end of your next turn. If you don't, the potion is wasted.</p>
 			<p class="indent">A potion of mind control produces the effect of a dominate beast, a dominate person (humanoid), or a dominate monster spell (see the table below). If the target's initial saving throw fails, the effect lasts for 1 hour, with no concentration required on your part. The charmed creature has disadvantage on new saving throws to break the effect during this time. (Against the Giants)</p>
+			<table>
+				<thead>
+					<tr><td>Potion of Mind Control</td><td>Rarity</td></tr>
+				</thead>
+				<tr><td>Beast</td><td>Rare</td></tr>
+				<tr><td>Humanoid</td><td>Rare</td></tr>
+				<tr><td>Monster</td><td>Very rare</td></tr>
+			</table>
 		</description>
 		<setters>
 			<set name="category">Potions</set>
@@ -198,7 +222,7 @@
 	</element>
 	<element name="Spear of Backbiting" type="Magic Item" source="Tales from the Yawning Portal" id="ID_WOTC_TFTYP_MAGIC_ITEM_SPEAR_OF_BACKBITING">		
 		<description>
-			<p>You gain a +2 bonus to attack and damage rolls made with this magic weapon. When you throw it, its normal and long ranges both increase by 30 feet. and it deals one extra die of damage on a hit. After you throw it and it hits or misses, it flies back co your hand immediately.</p>
+			<p>You gain a +2 bonus to attack and damage rolls made with this magic weapon. When you throw it, its normal and long ranges both increase by 30 feet. and it deals one extra die of damage on a hit. After you throw it and it hits or misses, it flies back to your hand immediately.</p>
 			<p class="indent"><strong><em>Curse.</em></strong> This weapon is cursed, and becoming attuned to it extends the curse to you. Until the curse is broken with remove curse or similar magic, you are unwilling to part with the weapon, keeping it within reach at all times. In addition, you have disadvantage on attack rolls made with weapons other than this one.</p>
 			<p class="indent">Whenever you roll a 1 on an attack roll using this weapon, the weapon bends or flies to hit you in the back. Make a new attack roll with advantage against your own AC. If the result is a hit, you take damage as if you had attacked yourself with the spear. (Tomb of Horrors)</p>
 		</description>
@@ -245,7 +269,7 @@
 	<element name="Waythe" type="Magic Item" source="Tales from the Yawning Portal" id="ID_WOTC_TFTYP_MAGIC_ITEM_WAYTHE">		
 		<description>
 			<p>Waythe is a unique greatsword most recently in the possession of a high-ranking cloud giant ambassador.</p>
-			<p class="indent">You gain a +l bonus to attack and damage rolls made with this magic weapon. When you hit a creature of the giant type with it, the giant takes an extra 2d6 slashing damage, and it must succeed on a DC 15 Strength saving throw or fall prone.</p>
+			<p class="indent">You gain a +1 bonus to attack and damage rolls made with this magic weapon. When you hit a creature of the giant type with it, the giant takes an extra 2d6 slashing damage, and it must succeed on a DC 15 Strength saving throw or fall prone.</p>
 			<p class="indent">The sword also functions as a wand of enemy detection. It regains all of its expended charges at dawn and isn't at risk of crumbling if its last charge is used.</p>
 			<p class="indent"><strong><em>Sentience.</em></strong> Waythe is a sentient weapon of neutral good alignment, with an Intelligence of 12, a Wisdom of 2, and a Charisma of 14. It has hearing and darkvision out to a range of 120 feet.</p>
 			<p class="indent">The weapon can speak and understand Giant and Common, and it can communicate telepathically with its wielder.</p>

@@ -46,7 +46,7 @@
 	</element>
 	<element name="Eye Agate" type="Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_ITEM_GEMSTONE_EYE_AGATE">
 		<description>
-			<p>Translucent circles of gray, white, brown , blue, or green.</p>
+			<p>Translucent circles of gray, white, brown, blue, or green.</p>
 		</description>
 		<setters>
 			<set name="keywords">gemstone</set>
@@ -331,7 +331,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">100</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -343,7 +343,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">100</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -355,7 +355,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">100</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -367,7 +367,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">100</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -379,7 +379,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">100</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -391,7 +391,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">100</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -403,7 +403,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">100</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -415,7 +415,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">100</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -453,7 +453,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">500</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -465,7 +465,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">500</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -477,7 +477,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">500</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -489,7 +489,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">500</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -527,7 +527,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">1000</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -539,7 +539,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">1000</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -551,7 +551,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">1000</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -563,7 +563,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">1000</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -575,7 +575,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">1000</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -587,7 +587,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">1000</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -625,7 +625,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">5000</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -637,7 +637,7 @@
 		<setters>
 			<set name="keywords">gemstone</set>
 			<set name="category">Treasure</set>
-			<set name="cost" currency="gp">50</set>
+			<set name="cost" currency="gp">5000</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>

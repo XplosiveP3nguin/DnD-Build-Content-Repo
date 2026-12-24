@@ -216,6 +216,7 @@
 			<set name="category">Wondrous Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
 			<set name="slot">head</set>
 		</setters>
 	</element>
@@ -230,7 +231,8 @@
 			<set name="cost" currency="gp">0</set>
 			<set name="type" addition="light">Armor</set>
 			<set name="rarity">Very Rare</set>
-			<set name="armor">Leather||Studded Leather</set>
+			<set name="attunement">true</set>
+			<set name="armor">Leather</set>
 			<set name="name-format">Hunter’s {{parent}} Coat, +{{enhancement}}</set>
 			<set name="enhancement">1</set>
 			<set name="charges">3</set>
@@ -274,7 +276,7 @@
 	<element name="Needle of Mending" type="Magic Item" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_MAGIC_ITEM_NEEDLE_OF_MENDING">
 		<description>
 			<p>This weapon is a magic dagger disguised as a sewing needle. When you hold it and use a bonus action to speak its command word, it transforms into a dagger or back into a needle.</p>
-			<p class="indent">You gain a+ 1 bonus to attack and damage rolls made with the dagger. While holding it, you can use an action to cast the mending cantrip from it.</p>
+			<p class="indent">You gain a +1 bonus to attack and damage rolls made with the dagger. While holding it, you can use an action to cast the mending cantrip from it.</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_MENDING" />
 			</div>
@@ -434,6 +436,7 @@
 			<set name="category">Wondrous Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
 		</setters>
 	</element>
 	<element name="Staff of Dunamancy" type="Magic Item" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_MAGIC_ITEM_STAFF_OF_DUNAMANCY">
@@ -470,6 +473,9 @@
 			<set name="rarity">Rare</set>
 			<set name="enhancement">1</set>
 		</setters>
+		<rules>
+			<stat name="spellcasting:attack" value="1" />
+		</rules>
 	</element>
 	<element name="Vox Seeker" type="Magic Item" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_MAGIC_ITEM_VOX_SEEKER">
 		<description>
@@ -750,7 +756,7 @@
 	</element>
 	<element name="Dyolet Fruit" type="Item" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_ITEM_DYOLET_FRUIT">
 		<description>
-			<p>A roun, blue fruit roughly the size of a plum, a dyolet is known for its sweet flavor and the mild surge of energy granted to whoever eats it. Dyolets can also be imbued with minor healing abilities, a property kept secret by the gnomes of the Velvin Thicket until recent years. Herbalists and apothecaries can imbue healing within the fruit for a fraction of the time and gold cost of brewing a potion. A dyolet can be imbued with one of the following properties by a character proficient with a healer’s kit:</p>
+			<p>A round, blue fruit roughly the size of a plum, a dyolet is known for its sweet flavor and the mild surge of energy granted to whoever eats it. Dyolets can also be imbued with minor healing abilities, a property kept secret by the gnomes of the Velvin Thicket until recent years. Herbalists and apothecaries can imbue healing within the fruit for a fraction of the time and gold cost of brewing a potion. A dyolet can be imbued with one of the following properties by a character proficient with a healer’s kit:</p>
 			<ul>
 				<li>You can saturate the fruit with carefully brewed curative draughts to imbue a dyolet with the properties of a potion of healing. This process takes 12 hours and costs 15 gp.</li>
 				<li>You can saturate the fruit with strengthened restorative properties to imbue a dyolet with the properties of a potion of greater healing. This process takes 4 days and costs 70 gp.</li>
@@ -790,7 +796,7 @@
 	</element>
 	<element name="Soothsalts" type="Item" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_ITEM_SOOTHSALTS">
 		<description>
-			<p>Soothsalts are derived from a naturally occurring crystalline substance discovered throughout the wilds of the Miskath Strand. The crimson crystals have been mined from cavernous veins like those in the mouth of the Miskath Pit and found within smaller geode formations near sites ravaged by the Calamity. Soothsalts are consumed orally in lozenge-sized doses, and frequent users can be identified by the telltale crimson stain a round their mouths. A creature subjected to a dose of soothsalts gains advantage on all Intelligence checks for 1d4 hours. For each dose of soothsalts consumed, the creature must succeed on a DC 15 Constitution saving throw or gain one level of exhaustion-an effect which is cumulative with multiple doses.</p>
+			<p>Soothsalts are derived from a naturally occurring crystalline substance discovered throughout the wilds of the Miskath Strand. The crimson crystals have been mined from cavernous veins like those in the mouth of the Miskath Pit and found within smaller geode formations near sites ravaged by the Calamity. Soothsalts are consumed orally in lozenge-sized doses, and frequent users can be identified by the telltale crimson stain around their mouths. A creature subjected to a dose of soothsalts gains advantage on all Intelligence checks for 1d4 hours. For each dose of soothsalts consumed, the creature must succeed on a DC 15 Constitution saving throw or gain one level of exhaustion-an effect which is cumulative with multiple doses.</p>
 		</description>
 		<setters>
 			<set name="keywords">blightshore contraband</set>
@@ -1034,6 +1040,7 @@
 			<set name="cost" currency="gp">0</set>
 			<set name="type" addition="studded leather">Armor</set>
 			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
 			<set name="armor">Studded Leather</set>
 			<set name="name-format">Hide of the Feral Guardian, +{{enhancement}}</set>
 			<set name="enhancement">1</set>
@@ -1070,6 +1077,7 @@
 			<set name="cost" currency="gp">0</set>
 			<set name="type" addition="studded leather">Armor</set>
 			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
 			<set name="armor">Studded Leather</set>
 			<set name="name-format">Hide of the Feral Guardian, +{{enhancement}}</set>
 			<set name="enhancement">2</set>
@@ -1105,6 +1113,7 @@
 			<set name="cost" currency="gp">0</set>
 			<set name="type" addition="studded leather">Armor</set>
 			<set name="rarity">Legendary</set>
+			<set name="attunement">true</set>
 			<set name="armor">Studded Leather</set>
 			<set name="name-format">Hide of the Feral Guardian, +{{enhancement}}</set>
 			<set name="enhancement">3</set>
@@ -1642,7 +1651,8 @@
 			<p class="indent"><strong><em>Exalted.</em></strong> When the warhammer reaches an exalted state, it gains the following properties:</p>
 			<ul>
 				<li>The weapon’s bonus to attack and damage rolls increases to +3.</li>
-				<li>When you have fewer hit points than half your hit point maximum, the warhammer deals an extra 2d6 bludgeoning damage on a hit.You can burrow through solid rock at half your burrowing speed and leave a 5-foot-diameter tunnel in your wake.</li>
+				<li>When you have fewer hit points than half your hit point maximum, the warhammer deals an extra 2d6 bludgeoning damage on a hit.</li>
+				<li>You can burrow through solid rock at half your burrowing speed and leave a 5-foot-diameter tunnel in your wake.</li>
 				<li>As an action, you can use the warhammer to cast one of the following spells from it (save DC 17): earthquake, meld into stone, or stone shape. Once a spell has been cast using the warhammer, that spell can’t be cast from the warhammer again until the next dawn.</li>
 			</ul>
 		</description>
@@ -2031,7 +2041,7 @@
 				<li>You can use an action to cause poison to coat the rapier’s blade. The poison remains for 1 minute or until an attack using this weapon hits a creature. That creature must succeed on a DC 13 Constitution saving throw or become poisoned for 1 hour. If the saving throw fails by 5 or more, the creature is also unconscious while poisoned in this way. The creature wakes up if it takes damage or if another creature uses its action to shake the creature awake.</li>
 				<li>While carrying the rapier, you can move up, down, and across vertical surfaces and upside down along ceilings, while leaving your hands free. You have a climbing speed equal to your walking speed. Additionally, you can’t be caught in webs of any sort and can move through webs as if they were difficult terrain.</li>
 			</ul>
-			<p class="indent"><strong><em>Awakened.</em></strong> The rapier grants the following benefits in its awakened state:</p>
+			<p class="indent"><strong><em>Awakened.</em></strong> When the rapier reaches an awakened state, it gains the following properties:</p>
 			<ul>
 				<li>The weapon’s bonus to attack and damage rolls increases to +2.</li>
 				<li>The saving throw DC for the weapon’s poison increases to 15.</li>
@@ -2071,13 +2081,13 @@
 				<li>You can use an action to cause poison to coat the rapier’s blade. The poison remains for 1 minute or until an attack using this weapon hits a creature. That creature must succeed on a DC 13 Constitution saving throw or become poisoned for 1 hour. If the saving throw fails by 5 or more, the creature is also unconscious while poisoned in this way. The creature wakes up if it takes damage or if another creature uses its action to shake the creature awake.</li>
 				<li>While carrying the rapier, you can move up, down, and across vertical surfaces and upside down along ceilings, while leaving your hands free. You have a climbing speed equal to your walking speed. Additionally, you can’t be caught in webs of any sort and can move through webs as if they were difficult terrain.</li>
 			</ul>
-			<p class="indent"><strong><em>Awakened.</em></strong> The rapier grants the following benefits in its awakened state:</p>
+			<p class="indent"><strong><em>Awakened.</em></strong> When the rapier reaches an awakened state, it gains the following properties:</p>
 			<ul>
 				<li>The weapon’s bonus to attack and damage rolls increases to +2.</li>
 				<li>The saving throw DC for the weapon’s poison increases to 15.</li>
 				<li>While holding the rapier, you can use an action to cast one of the following spells from it (save DC 15): cloudkill, darkness, levitate, or web. Once a spell has been cast using the rapier, that spell can’t be cast from the rapier again until the next dawn.</li>
 			</ul>
-			<p class="indent"><strong><em>Exalted.</em></strong> The rapier grants the following benefits in its exalted state:</p>
+			<p class="indent"><strong><em>Exalted.</em></strong> When the rapier reaches an exalted state, it gains the following properties:</p>
 			<ul>
 				<li>The weapon’s bonus to attack and damage rolls increases to +3.</li>
 				<li>The saving throw DC for the weapon’s poison and spells cast from the weapon increases to 17.</li>

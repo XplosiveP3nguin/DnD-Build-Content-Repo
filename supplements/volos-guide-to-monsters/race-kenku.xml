@@ -22,13 +22,13 @@
 			<p class="indent">Even so, their light weight and size allow them to dwell in rickety structures that would collapse beneath a human or an orc.</p>
 			<p class="indent">Some thieves' guilds use kenku as lookouts and messengers. The kenku dwell in the tallest buildings and towers the guild controls, allowing them to lurk in the highest levels and to keep watch on the city below.</p>
 			<h4>HOPELESS PLAGIARISTS</h4>
-			<p>As, a result of their lack of creativity, kenku function comfortably as minions of a powerful master. Flock leaders enforce discipline and minimize conflicts, but they fail at effective planning or crafting longterm schemes.</p>
-			<p class="indent">Although unable to speak in,their own voices, kenku can perfectly mimic any sound they hear, from a halfling's voice to the noise of rocks clattering down a hillside. However, kenku cannot create new sounds and can communicate only by using sounds they have heard. Most kenku use a combination of overheard phrases and sound effects to convey their ideas and thoughts.</p>
+			<p>As a result of their lack of creativity, kenku function comfortably as minions of a powerful master. Flock leaders enforce discipline and minimize conflicts, but they fail at effective planning or crafting long-term schemes.</p>
+			<p class="indent">Although unable to speak in their own voices, kenku can perfectly mimic any sound they hear, from a halfling's voice to the noise of rocks clattering down a hillside. However, kenku cannot create new sounds and can communicate only by using sounds they have heard. Most kenku use a combination of overheard phrases and sound effects to convey their ideas and thoughts.</p>
 			<p class="indent">By the same token, kenku have no ability to invent new ideas or create new things. Kenku can copy existing items with exceptional skill, allowing them to become excellent artisans and scribes. They can copy books, make replicas of objects, and otherwise thrive in situations where they can produce large numbers of identical items. Few kenku find this work satisfying, since their quest for the freedom of flight makes them ill-suited to settle into a routine.</p>
 			<h4>IDEAL MINIONS</h4>
 			<p>Kenku gather in groups called flocks. A flock is led by the oldest and most experienced kenku with the widest store of knowledge to draw on, often called Master.</p>
 			<p class="indent">Although kenku can't create new things, they have a talent for learning and memorizing details. Thus, ambitious kenku can excel as superb spies and scouts. A kenku who learns of clever schemes and plans devised by other creatures can put them to use. The kenku lack the talent to improvise or alter a plan, but a wise Master sets multiple plans in motion at once, confident that underlings can follow orders to the letter.</p>
-			<p class="indent">For this reason, many kenku make an easy living serving as messengers, spies, and lookouts for thieves'guilds, bandits, and other criminal cartels. A network of kenku can relay a bird call or similar noise across the city, alerting their allies to the approach of a guard patrol or signaling a prime opportunity for a robbery.</p>
+			<p class="indent">For this reason, many kenku make an easy living serving as messengers, spies, and lookouts for thieves' guilds, bandits, and other criminal cartels. A network of kenku can relay a bird call or similar noise across the city, alerting their allies to the approach of a guard patrol or signaling a prime opportunity for a robbery.</p>
 			<p class="indent">Since kenku can precisely reproduce any sound, the messages they carry rarely suffer degradation or shifts in meaning. Human messengers might switch words or phrases and garble a message inadvertently, but the kenku produce perfect copies of whatever they hear.</p>
 			<h4>KENKU ADVENTURERS</h4>
 			<p>Kenku adventurers are usually the survivors of a flock that has sustained heavy losses, or a rare kenku who has grown weary of a life of crime. These kenku are more ambitious and daring than their fellows. Others strike out on their own in search of the secrets of flight, to master magic, or to uncover the secret of their curse and find a method to break it.</p>
@@ -58,8 +58,8 @@
 		<setters>
 			<set name="names" type="sound">Smasher, Clanger, Slicer, Basher, Rat Scratch, Whistler, Mouser, Growler, Sail Snap, Hammerer, Cutter</set>
 			<set name="names-format">{{sound}}</set>
-			<set name="height" modifier="1d4">5'0"</set>
-			<set name="weight" modifier="2d10">90 lb.</set>
+			<set name="height" modifier="2d8">4'4"</set>
+			<set name="weight" modifier="1d6">50 lb.</set>
 		</setters>
 		<rules>
 			<stat name="dexterity" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />

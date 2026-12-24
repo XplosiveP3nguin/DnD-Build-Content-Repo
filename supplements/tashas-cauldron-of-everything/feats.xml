@@ -247,7 +247,7 @@
 			<p><em>Prerequisite: Spellcasting or Pact Magic feature</em></p>
 			<p>You’ve learned how to exert your will on your spells to alter how they function:</p>
 			<ul>
-				<li>You learn two Metamagic options of your choice from the sorcerer’s class. You can use only one Metamagic option on a spell when you cast it, unless the option says otherwise. Whenever you reach a level that grants the Ability Score Improvement feature, you can replace one of these Metamagic options with another one from the sorcerer class.</li>
+				<li>You learn two Metamagic options of your choice from the sorcerer class. You can use only one Metamagic option on a spell when you cast it, unless the option says otherwise. Whenever you reach a level that grants the Ability Score Improvement feature, you can replace one of these Metamagic options with another one from the sorcerer class.</li>
 				<li>You gain 2 sorcery points to spend on Metamagic (these points are added to any sorcery points you have from another source but can be used only on Metamagic). You regain all spent sorcery points when you finish a long rest.</li>
 			</ul>
 		</description>
@@ -357,7 +357,7 @@
 	<element name="Skill Expert" type="Feat" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_FEAT_SKILL_EXPERT">
 		<requirements>!(ID_WOTC_UA20200713_FEAT_PRACTICED_EXPERT||ID_WOTC_PHB24_FEAT_SKILL_EXPERT)</requirements>
 		<description>
-			<p>You have honed your proficiency bonus with particular skills, granting you the following benefits:</p>
+			<p>You have honed your proficiency with particular skills, granting you the following benefits:</p>
 			<ul>
 				<li>Increase one ability score of your choice by 1, to a maximum of 20.</li>
 				<li>You gain proficiency in one skill of your choice.</li>
@@ -467,7 +467,7 @@
 			<ul>
 				<li>Increase your Intelligence, Wisdom, or Charisma score by 1, to a maximum of 20.</li>
 				<li>You can speak telepathically to any creature you can see within 60 feet of you. Your telepathic utterances are in a language you know, and the creature understands you only if it knows that language. Your communication doesn’t give the creature the ability to respond to you telepathically.</li>
-				<li>You can cast the <i>detect thoughts</i> spell, requiring no spell slot or components, and you must finish a long rest before you can cast this it this way again. Your spellcasting ability for the spell is the ability increased by this feat. If you have spell slots of 2nd level or higher, you can cast this spell with them.</li>
+				<li>You can cast the <i>detect thoughts</i> spell, requiring no spell slot or components, and you must finish a long rest before you can cast it this way again. Your spellcasting ability for the spell is the ability increased by this feat. If you have spell slots of 2nd level or higher, you can cast this spell with them.</li>
 			</ul>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_DETECT_THOUGHTS" />
@@ -487,7 +487,7 @@
 		</description>
 		<sheet alt="Telepathic">
 			<description>You can speak telepathically to any creature you can see within 60 feet of you. Your telepathic utterances are in a language you know, and the creature understands you only if it knows that language. Your communication doesn’t give the creature the ability to respond to you telepathically. 
-			You can cast the detect thoughts spell, requiring no spell slot or components, and you must finish a long rest before you can cast this it this way again. Your spellcasting ability for this spell is Intelligence. If you have spell slots of 2nd level or higher, you can cast this spell with them.</description>
+			You can cast the detect thoughts spell, requiring no spell slot or components, and you must finish a long rest before you can cast it this way again. Your spellcasting ability for this spell is Intelligence. If you have spell slots of 2nd level or higher, you can cast this spell with them.</description>
 		</sheet>
 		<rules>
 			<stat name="intelligence" value="1" alt="Telepathic" />
@@ -501,7 +501,7 @@
 		</description>
 		<sheet alt="Telepathic">
 			<description>You can speak telepathically to any creature you can see within 60 feet of you. Your telepathic utterances are in a language you know, and the creature understands you only if it knows that language. Your communication doesn’t give the creature the ability to respond to you telepathically. 
-			You can cast the detect thoughts spell, requiring no spell slot or components, and you must finish a long rest before you can cast this it this way again. Your spellcasting ability for this spell is Wisdom. If you have spell slots of 2nd level or higher, you can cast this spell with them.</description>
+			You can cast the detect thoughts spell, requiring no spell slot or components, and you must finish a long rest before you can cast it this way again. Your spellcasting ability for this spell is Wisdom. If you have spell slots of 2nd level or higher, you can cast this spell with them.</description>
 		</sheet>
 		<rules>
 			<stat name="wisdom" value="1" alt="Telepathic" />
@@ -515,7 +515,7 @@
 		</description>
 		<sheet alt="Telepathic">
 			<description>You can speak telepathically to any creature you can see within 60 feet of you. Your telepathic utterances are in a language you know, and the creature understands you only if it knows that language. Your communication doesn’t give the creature the ability to respond to you telepathically. 
-			You can cast the detect thoughts spell, requiring no spell slot or components, and you must finish a long rest before you can cast this it this way again. Your spellcasting ability for this spell is Charisma. If you have spell slots of 2nd level or higher, you can cast this spell with them.</description>
+			You can cast the detect thoughts spell, requiring no spell slot or components, and you must finish a long rest before you can cast it this way again. Your spellcasting ability for this spell is Charisma. If you have spell slots of 2nd level or higher, you can cast this spell with them.</description>
 		</sheet>
 		<rules>
 			<stat name="charisma" value="1" alt="Telepathic" />

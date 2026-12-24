@@ -584,10 +584,9 @@
 				<tr><td style="text-align:center">Joker (with ™)</td><td>Student*</td></tr>
 				<tr><td style="text-align:center">Joker (without ™)</td><td>Mischief</td></tr>
 			</table>
-			<p class="indent">* Found only in twenty-two card decks.</p>
+			<p class="indent">* Found only in a deck with twenty-two cards.</p>
 			<p><strong><em>Beginning.</em></strong> Your hit point maximum and current hit points increase by 2d10. Your hit point maximum remains increased in this way for the next 8 hours.</p>
 			<p><strong><em>Champion.</em></strong> You gain a +1 bonus to weapon attack and damage rolls. This bonus lasts for 8 hours.</p>
-			<p class="indent">You remain transformed in this way for 2d12 days; nothing can alter your form while you're under the effects of this card, but the Wish spell can end the transformation early. When you revert to your normal form, you return to the same state you were in when you initially transformed.</p>
 			<p><strong><em>Chancellor.</em></strong> Within 8 hours of drawing this card, you can cast Augury once as an action, requiring no material components. Use your Intelligence, Wisdom, or Charisma as the spellcasting ability (your choice).</p>
 			<p><strong><em>Chaos.</em></strong> You gain resistance to one of the following damage types (chosen by the DM): acid, cold, fire, lightning, or thunder. This resistance lasts for 1d12 days.</p>
 			<p><strong><em>Coin.</em></strong> Five pieces of jewelry, each worth 100 gp, or ten gemstones, each worth 50 gp, appear at your feet.</p>
@@ -686,7 +685,7 @@
 			<ul class="unstyled" style="margin-bottom: 20px">
 				<li style="text-indent: -1em; margin-left: 1em"><b>Blessing of Euryale.</b> You have resistance to poison damage and are immune to the petrified condition.</li>
 				<li style="text-indent: -1em; margin-left: 1em"><b>Petrifying Heraldry.</b> As a bonus action, you can make the front of the shield flare with a medusa's petrifying magic, causing the relief's eyes to glow brightly. Choose one creature you can see within 30 feet of you. The creature must succeed on a DC 20 Constitution saving throw, or it has the restrained condition as its body turns to stone. The restrained creature must make another DC 20 Constitution saving throw at the start of its next turn. On a failed save, the creature has the petrified condition for 24 hours. On a successful save, the restrained condition ends. Once this bonus action is used, it can't be used again until the next dawn.</li>
-				<li style="text-indent: -1em; margin-left: 1em"><b>Spellcasting.</b> While wielding the shield, you can use an action to cast one of the following spells from it: <i>Lesser Restoration</i>, <i>Locate Creature</i>, <i>Transport via Plants</i>. Once you use the shield to cast a spell, the shield can't cast that spell again until the next dawn.</li>
+				<li style="text-indent: -1em; margin-left: 1em"><b>Spellcasting.</b> While wielding the shield, you can use an action to cast one of the following spells from it: <i>Lesser Restoration</i>, <i>Locate Creature</i>, or <i>Transport via Plants</i>. Once you use the shield to cast a spell, the shield can't cast that spell again until the next dawn.</li>
 			</ul>
 		</description>
 		<setters>
@@ -968,7 +967,7 @@
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Legendary</set>
 			<set name="slot">head</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="by a bard, sorcerer, or warlock">true</set>
 		</setters>
 	</element>
 
@@ -1007,7 +1006,7 @@
 		</setters>
 	</element>
 
-	<element name="Rod of Hellish Flames" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_ROD_OF_HELLISH_FLAMES">
+	<element name="Rod of Hellish Flames" type="Magic Item" source="The Book of Many Things" id="ID_WOTC_DMG_MAGIC_ITEM_ROD_OF_HELLISH_FLAMES">
 		<description>
 			<p>Glowing cinders orbit the flanged head of this black iron rod.</p>
 			<p class="indent">This rod can be used as an arcane focus. While holding this rod, you gain the following benefits:</p>
@@ -1084,7 +1083,7 @@
 	<element name="Sage's Signet (Bear)" type="Magic Item" source="The Book of Many Things" id="ID_WOTC_BOMT_MAGIC_ITEM_SAGE_SIGNET_BEAR">
 		<description>
 			<p>This gilded ring bears a beautiful engraving and is imbued with powers of keen wisdom and foresight. While wearing this ring, you can use an action to cast the <i>Augury</i> spell from the ring. Once you use the ring to cast the spell, the ring can't cast the spell again until the next dawn.</p>
-			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Enlarge/Reduce</i> and <i>Polymorph</i> once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
+			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Enlarge/Reduce</i> and <i>Polymorph</i> spells once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_AUGURY" />
 			</div>
@@ -1108,7 +1107,7 @@
 	<element name="Sage's Signet (Hart)" type="Magic Item" source="The Book of Many Things" id="ID_WOTC_BOMT_MAGIC_ITEM_SAGE_SIGNET_HART">
 		<description>
 			<p>This gilded ring bears a beautiful engraving and is imbued with powers of keen wisdom and foresight. While wearing this ring, you can use an action to cast the <i>Augury</i> spell from the ring. Once you use the ring to cast the spell, the ring can't cast the spell again until the next dawn.</p>
-			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Aura of Vitality</i> and <i>Mass Cure Wounds</i> once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
+			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Aura of Vitality</i> and <i>Mass Cure Wounds</i> spells once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_AUGURY" />
 			</div>
@@ -1132,7 +1131,7 @@
 	<element name="Sage's Signet (Lion)" type="Magic Item" source="The Book of Many Things" id="ID_WOTC_BOMT_MAGIC_ITEM_SAGE_SIGNET_LION">
 		<description>
 			<p>This gilded ring bears a beautiful engraving and is imbued with powers of keen wisdom and foresight. While wearing this ring, you can use an action to cast the <i>Augury</i> spell from the ring. Once you use the ring to cast the spell, the ring can't cast the spell again until the next dawn.</p>
-			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Destructive Wave</i> and <i>Fireball</i> once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
+			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Destructive Wave</i> and <i>Fireball</i> spells once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_AUGURY" />
 			</div>
@@ -1156,7 +1155,7 @@
 	<element name="Sage's Signet (Serpent)" type="Magic Item" source="The Book of Many Things" id="ID_WOTC_BOMT_MAGIC_ITEM_SAGE_SIGNET_SERPENT">
 		<description>
 			<p>This gilded ring bears a beautiful engraving and is imbued with powers of keen wisdom and foresight. While wearing this ring, you can use an action to cast the <i>Augury</i> spell from the ring. Once you use the ring to cast the spell, the ring can't cast the spell again until the next dawn.</p>
-			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Fear</i> and <i>Hex</i> once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
+			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Fear</i> and <i>Hex</i> spells once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_AUGURY" />
 			</div>
@@ -1180,7 +1179,7 @@
 	<element name="Sage's Signet (Songbird)" type="Magic Item" source="The Book of Many Things" id="ID_WOTC_BOMT_MAGIC_ITEM_SAGE_SIGNET_SONGBIRD">
 		<description>
 			<p>This gilded ring bears a beautiful engraving and is imbued with powers of keen wisdom and foresight. While wearing this ring, you can use an action to cast the <i>Augury</i> spell from the ring. Once you use the ring to cast the spell, the ring can't cast the spell again until the next dawn.</p>
-			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Charm Person</i> and <i>Hypnotic Pattern</i> once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
+			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Charm Person</i> and <i>Hypnotic Pattern</i> spells once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_AUGURY" />
 			</div>
@@ -1204,7 +1203,7 @@
 	<element name="Sage's Signet (Wolf)" type="Magic Item" source="The Book of Many Things" id="ID_WOTC_BOMT_MAGIC_ITEM_SAGE_SIGNET_WOLF">
 		<description>
 			<p>This gilded ring bears a beautiful engraving and is imbued with powers of keen wisdom and foresight. While wearing this ring, you can use an action to cast the <i>Augury</i> spell from the ring. Once you use the ring to cast the spell, the ring can't cast the spell again until the next dawn.</p>
-			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Freedom of Movement</i> and <i>Pass without Trace</i> once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
+			<p class="indent">While wearing the <i>Sage's Signet</i>, you can cast the <i>Freedom of Movement</i> and <i>Pass without Trace</i> spells once each from the ring using your Intelligence as the spellcasting ability. Once you cast each spell from the ring, the ring can't cast the spell again until the next dawn.</p>
 			<div class="reference">
 				<div element="ID_PHB_SPELL_AUGURY" />
 			</div>
@@ -1461,7 +1460,7 @@
 		</setters>
 	</element>
 
-	<element name="Voidwalker Armor" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_VOIDWALKER_ARMOR">
+	<element name="Voidwalker Armor" type="Magic Item" source="The Book of Many Things" id="ID_WOTC_DMG_MAGIC_ITEM_VOIDWALKER_ARMOR">
 		<description>
 			<p>This black studded leather armor bears a red sheen. While wearing this armor, you can use a bonus action to summon a projection of yourself in an unoccupied space within 30 feet of yourself. The projection is a translucent copy of you that has immunity to all damage and conditions, and you can make attacks and cast spells with a range other than self as if standing in the projection's space. The projection disappears at the end of your turn. Once you use this bonus action, it can't be used again until the next dawn.</p>
 			<p class="indent"><b><i>Curse.</i></b> This armor is cursed, and attuning to it extends the curse to you. As long as you remain cursed, you're unwilling to part with the armor. Taking it off fails to end the curse. While cursed in this way, you feel disconnected from your body, continuously hearing whispers that call for you to join them. Whenever you finish a long rest while cursed, you must make a DC 11 Charisma saving throw. On a failed save, your soul is drawn from your body and trapped in an object on a different plane of existence. The object and location of this object are chosen by the DM (but might be the House of Cards; see chapter 18). While your soul is trapped in this way, your body is inert and doesn't age or require sustenance. Destroying the object frees your soul; otherwise, only a Wish spell can restore your soul to your body.</p>
@@ -1520,10 +1519,10 @@
 			<set name="keywords">attack, damage, proficiency, intimidation, persuasion, spellcasting, bonus action, spells, command, zone of truth, compulsion, banishment, dominate person</set>
 			<set name="category">Magic Weapons</set>
 			<set name="cost" currency="gp">0</set>
-			<set name="type" addition="Any">Weapon</set>
+			<set name="type" addition="Any Martial Weapon">Weapon</set>
 			<set name="rarity">Very Rare</set>
 			<set name="enhancement">1</set>
-			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED</set>
 			<set name="attunement">true</set>
 			<set name="name-format">{{parent}} of Throne's Command</set>
 		</setters>

@@ -21,14 +21,14 @@
 			<p>Most humanoids describe cold-blooded people as lacking in emotion and empathy. The same label serves as an apt depiction of lizardfolk.</p>
 			<p class="indent">Lacking any internal emotional reactions, lizardfolk behave in a distant manner. They don't mourn fallen comrades or rage against their enemies. They simply observe and react as a situation warrants.</p>
 			<p class="indent">Lizardfolk lack meaningful emotional ties to the past. They assess situations based on their current and future utility and importance. Nowhere does this come through as strongly as when lizardfolk deal with the dead. To a lizardfolk, a comrade who dies becomes a potential source of food. That companion might have once been a warrior or hunter, but now the body is just freshly killed meat.</p>
-			<p class="indent">A lizard folk who lives among other humanoids can, over time, learn to respect other creatures' emotions. The lizardfolk doesn't share those feelings, but instead assesses them in the same clinical manner. Yes, the fallen dwarf might be most useful as a meal, but hacking the body into steaks provokes aggression in the other humanoids and makes them less helpful in battle.</p>
+			<p class="indent">A lizardfolk who lives among other humanoids can, over time, learn to respect other creatures' emotions. The lizardfolk doesn't share those feelings, but instead assesses them in the same clinical manner. Yes, the fallen dwarf might be most useful as a meal, but hacking the body into steaks provokes aggression in the other humanoids and makes them less helpful in battle.</p>
 			<h4>UTILITY AND SURVIVAL</h4>
 			<p>The lizardfolk mindset might seem unnecessarily cruel, but it helps them survive in a hostile environment. The swamps they inhabit are filled with a staggering variety of threats. Lizardfolk focus on survival above all, without sentiment.</p>
 			<p class="indent">Lizardfolk assess everyone and everything in terms of utility. Art and beauty have little meaning for them. A sharp sword serves a useful and good purpose, while a dull sword is a dead weight without a whetstone.</p>
-			<p class="indent">Lizardfolk see little need to plan more than a season or so into the future. This approach allows them to maintain their current level of influence in the world, but it limits their growth. Lizardfolk have no interest in developing writing, making long-term plans, or cultivating other methods to progress beyond their simpie existence as hunters and gatherers.</p>
+			<p class="indent">Lizardfolk see little need to plan more than a season or so into the future. This approach allows them to maintain their current level of influence in the world, but it limits their growth. Lizardfolk have no interest in developing writing, making long-term plans, or cultivating other methods to progress beyond their simple existence as hunters and gatherers.</p>
 			<h4>HAPLESS SOFT ONES</h4>
 			<p>At their core, lizardfolk view other humanoids with an indifference verging on pity. Born into the world lacking stout scales and sharp teeth, it's a wonder they have managed to survive for so long. The typical human would barely make it through a day in the swamps.</p>
-			<p class="indent">Still, if other creatures prove useful to lizardfolk, those creatures can trigger a prote,ctive response made all the stronger by their apparent weakness. The lizardfolk assess such beings as hatchlings, young ones incapable of protecting themselves but who might prove useful in the future if they receive care.</p>
+			<p class="indent">Still, if other creatures prove useful to lizardfolk, those creatures can trigger a protective response made all the stronger by their apparent weakness. The lizardfolk assess such beings as hatchlings, young ones incapable of protecting themselves but who might prove useful in the future if they receive care.</p>
 			<h4>LIZARDFOLK PERSONALITY</h4>
 			<p>You can use the Lizardfolk Quirks table to determine a personality quirk for a lizardfolk character or to inspire a unique mannerism.</p>
 			<h5>LIZARDFOLK QUIRKS</h5>
@@ -71,8 +71,8 @@
 		<setters>
 			<set name="names" type="custom">Achuak, Aryte, Baeshra, Darastrix, Garurt, Irhtos, Jhank, Kepesk, Kethend, Korth, Kosj, Kothar, Litrix, Mirik, Othokent, Sauriv, Throden, Thurkear, Usk, Valignat, Vargach, Verthica, Vutha, Vyth</set>
 			<set name="names-format">{{custom}}</set>
-			<set name="height" modifier="2d12">4'8"</set>
-			<set name="weight" modifier="2d6">110 lb.</set>
+			<set name="height" modifier="2d10">4'9"</set>
+			<set name="weight" modifier="2d6">120 lb.</set>
 		</setters>
 		<rules>
 			<stat name="constitution" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />

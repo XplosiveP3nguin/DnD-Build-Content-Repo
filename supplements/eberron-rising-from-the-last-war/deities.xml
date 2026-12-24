@@ -52,7 +52,7 @@
     </element>
     <element name="Dol Arrah" type="Deity" source="Eberron: Rising from the Last War" id="ID_WOTC_ERLW_DEITY_DOL_ARRAH">
         <description>
-            <p>Doi Arrah is the sun that drives away the darkness. She stands for wisdom in war and for those who fight with honor, pursue justice, and make sacrifices for the greater good.</p>
+            <p>Dol Arrah is the sun that drives away the darkness. She stands for wisdom in war and for those who fight with honor, pursue justice, and make sacrifices for the greater good.</p>
         </description>
         <setters>
             <set name="alignment"></set>
@@ -63,7 +63,7 @@
     </element>
     <element name="Dol Dorn" type="Deity" source="Eberron: Rising from the Last War" id="ID_WOTC_ERLW_DEITY_DOL_DORN">
         <description>
-            <p>Doi Dorn is the Sovereign of Strength and Steel. He is the patron of the common soldier, and he guides the hands of anyone who holds a weapon. He embodies courage, strength, and martial skill.</p>
+            <p>Dol Dorn is the Sovereign of Strength and Steel. He is the patron of the common soldier, and he guides the hands of anyone who holds a weapon. He embodies courage, strength, and martial skill.</p>
         </description>
         <setters>
             <set name="alignment"></set>
@@ -141,7 +141,7 @@
     </element>
     <element name="The Mockery" type="Deity" source="Eberron: Rising from the Last War" id="ID_WOTC_ERLW_DEITY_THE_MOCKERY">
         <description>
-            <p>The Mockery is the patron of treachery and of terror in battle. He guides those who seek victory through guile, both warriors and assassins. He was once the brother of Doi Dorn and Doi Arrah, but he was stripped of his skin and his name after betraying them.</p>
+            <p>The Mockery is the patron of treachery and of terror in battle. He guides those who seek victory through guile, both warriors and assassins. He was once the brother of Dol Dorn and Dol Arrah, but he was stripped of his skin and his name after betraying them.</p>
         </description>
         <setters>
             <set name="alignment"></set>
@@ -252,7 +252,7 @@
             <ul>
 				<li>Our greatest champions and sages will never be lost to us. Their wisdom guides us, and their power protects us all.</li>
 				<li>Honor our past. Respect our traditions. Perfect your skills and you may earn your place among the Deathless.</li>
-				<li>Destroy those foul creatures that channel the power of Mahar, for they consume the essence of our world.</li>
+				<li>Destroy those foul creatures that channel the power of Mabar, for they consume the essence of our world.</li>
 			</ul>
         </description>
         <setters>

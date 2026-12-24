@@ -9,7 +9,7 @@
 
 	<element name="Rod of the Pact Keeper, +1" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_ROD_OF_THE_PACT_KEEPER_1">
 		<description>
-			<p>While holding this rod, you gain a +1 bonus spell attack rolls and to the saving throw DCs of your warlock spells.</p>
+			<p>While holding this rod, you gain a +1 bonus to spell attack rolls and to the saving throw DCs of your warlock spells.</p>
 			<p class="indent">In addition, you can regain one warlock spell slot as an action while holding the rod. You can’t use this property again until you finish a long rest.</p>
 		</description>
 		<setters>
@@ -30,7 +30,7 @@
 	</element>
 	<element name="Rod of the Pact Keeper, +2" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_ROD_OF_THE_PACT_KEEPER_2">
 		<description>
-			<p>While holding this rod, you gain a +2 bonus spell attack rolls and to the saving throw DCs of your warlock spells.</p>
+			<p>While holding this rod, you gain a +2 bonus to spell attack rolls and to the saving throw DCs of your warlock spells.</p>
 			<p class="indent">In addition, you can regain one warlock spell slot as an action while holding the rod. You can’t use this property again until you finish a long rest.</p>
 		</description>
 		<setters>
@@ -51,7 +51,7 @@
 	</element>
 	<element name="Rod of the Pact Keeper, +3" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_ROD_OF_THE_PACT_KEEPER_3">
 		<description>
-			<p>While holding this rod, you gain a +3 bonus spell attack rolls and to the saving throw DCs of your warlock spells.</p>
+			<p>While holding this rod, you gain a +3 bonus to spell attack rolls and to the saving throw DCs of your warlock spells.</p>
 			<p class="indent">In addition, you can regain one warlock spell slot as an action while holding the rod. You can’t use this property again until you finish a long rest.</p>
 		</description>
 		<setters>
@@ -192,7 +192,7 @@
 			<set name="weight" lb="2">2 lb.</set>
 			<set name="type">Rod</set>
 			<set name="slot">onehand</set>
-			<set name="attunement" addition="cleric, druid, or paladin">true</set>
+			<set name="attunement" addition="by a cleric, druid, or paladin">true</set>
 			<set name="rarity">Legendary</set>
 			<set name="charges">5</set>
 		</setters>

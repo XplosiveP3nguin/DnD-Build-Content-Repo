@@ -74,7 +74,7 @@
 	</element>
 	<element name="Sekolahian Worshiping Statuette" type="Magic Item" source="Ghosts of Saltmarsh" id="ID_WOTC_GOS_MAGIC_ITEM_SEKOLAHIAN_WORSHIPING_STATUETTE">
 		<description>
-			<p>Skillfully carved from sandstone, this 1-foot tall statuette depicts a shark twisting through the water with its mouth open. If any Tiny sea-dwelling animal is within 1 inch of the statuette's mouth, the shark flashes to life and deals 1 piercing damage to it. The shark can deal damage in this way no more that once per hour.</p>
+			<p>Skillfully carved from sandstone, this 1-foot tall statuette depicts a shark twisting through the water with its mouth open. If any Tiny sea-dwelling animal is within 1 inch of the statuette's mouth, the shark flashes to life and deals 1 piercing damage to it. The shark can deal damage in this way no more than once per hour.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>

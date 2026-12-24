@@ -298,7 +298,7 @@
 			<p>Starting at 2nd level, you may attempt to cast a spell you don't have prepared. When you use this ability, you use your action and choose one of the following options:</p>
 			<ul>
 				<li>Roll on the Reckless Casting table for cantrips and cast the resulting spell as part of this action.</li>
-				<li>Expend a spell slot and roll twice on the Reckless Casting table for its level, or the 5th level table if the slot is 6th level or highter. Pick which of the two results you want to use and cast the resulting spell as part of this action.</li>
+				<li>Expend a spell slot and roll twice on the Reckless Casting table for its level, or the 5th level table if the slot is 6th level or higher. Pick which of the two results you want to use and cast the resulting spell as part of this action.</li>
 			</ul>
 			<p class="indent">If the spell you cast isn't a wizard spell, it is nonetheless a wizard spell for you when you cast it with this feature.</p>
 			<h5>Reckless Casting</h5>

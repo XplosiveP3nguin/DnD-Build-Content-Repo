@@ -39,8 +39,8 @@
 				<thead>
 					<tr><td>Ranger Level</td><td>Spells</td></tr>
 				</thead>
-				<tr><td>3rd</td><td><em>protectionfrom evil and good</em></td></tr>
-				<tr><td>5rd</td><td><em>zone of truth</em></td></tr>
+				<tr><td>3rd</td><td><em>protection from evil and good</em></td></tr>
+				<tr><td>5th</td><td><em>zone of truth</em></td></tr>
 				<tr><td>9th</td><td><em>magic circle</em></td></tr>
 				<tr><td>13th</td><td><em>banishment</em></td></tr>
 				<tr><td>17th</td><td><em>hold monster</em></td></tr>
@@ -82,10 +82,10 @@
 
 	<element name="Supernatural Defense" type="Archetype Feature" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_ARCHETYPE_FEATURE_RANGER_SLAYER_SUPERNATURAL_DEFENSE">
 		<description>
-			<p>At 7th level, you gain extra resilience against your prey’s assaults on your mind and body. Whenever the target of your Slayer’s Prey forces you to make a saving throw and whenever you make an ability check to escape that targets grapple, add 1d6 to your roll.</p>
+			<p>At 7th level, you gain extra resilience against your prey’s assaults on your mind and body. Whenever the target of your Slayer’s Prey forces you to make a saving throw and whenever you make an ability check to escape that target’s grapple, add 1d6 to your roll.</p>
 		</description>
 		<sheet>
-			<description>Whenever the target of your Slayer’s Prey forces you to make a saving throw and whenever you make an ability check to escape that targets grapple, add 1d6 to your roll.</description>
+			<description>Whenever the target of your Slayer’s Prey forces you to make a saving throw and whenever you make an ability check to escape that target’s grapple, add 1d6 to your roll.</description>
 		</sheet>
 	</element>
 

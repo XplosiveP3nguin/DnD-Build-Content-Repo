@@ -61,9 +61,9 @@
 			<p>Your spellcasting ability for these spells is Intelligence.</p>
 		</description>
 		<sheet alt="Duergar Magic">
-			<description>You can cast the enlarge/reduce spell on yourself with this trait one per long rest, without requiring a material component. You can also cast this spell using spell slots you have of the appropriate level.&#13;
+			<description>You can cast the enlarge/reduce spell on yourself with this trait once per long rest, without requiring a material component. You can also cast this spell using spell slots you have of the appropriate level.&#13;
 			Your spellcasting ability for this spell is Intelligence.</description>
-			<description level="5">You can cast the enlarge/reduce spell and the invisibility spell on yourself with this trait one each per long rest, without requiring a material component. You can also cast these spells using spell slots you have of the appropriate level.&#13;
+			<description level="5">You can cast the enlarge/reduce spell and the invisibility spell on yourself with this trait once each per long rest, without requiring a material component. You can also cast these spells using spell slots you have of the appropriate level.&#13;
 			Your spellcasting ability for these spells is Intelligence.</description>
 		</sheet>
 	</element>
@@ -73,9 +73,9 @@
 			<p>Your spellcasting ability for these spells is Wisdom.</p>
 		</description>
 		<sheet alt="Duergar Magic">
-			<description>You can cast the enlarge/reduce spell on yourself with this trait one per long rest, without requiring a material component. You can also cast this spell using spell slots you have of the appropriate level.&#13;
+			<description>You can cast the enlarge/reduce spell on yourself with this trait once per long rest, without requiring a material component. You can also cast this spell using spell slots you have of the appropriate level.&#13;
 			Your spellcasting ability for this spell is Wisdom.</description>
-			<description level="5">You can cast the enlarge/reduce spell and the invisibility spell on yourself with this trait one each per long rest, without requiring a material component. You can also cast these spells using spell slots you have of the appropriate level.&#13;
+			<description level="5">You can cast the enlarge/reduce spell and the invisibility spell on yourself with this trait once each per long rest, without requiring a material component. You can also cast these spells using spell slots you have of the appropriate level.&#13;
 			Your spellcasting ability for these spells is Wisdom.</description>
 		</sheet>
 	</element>
@@ -85,9 +85,9 @@
 			<p>Your spellcasting ability for these spells is Charisma.</p>
 		</description>
 		<sheet alt="Duergar Magic">
-			<description>You can cast the enlarge/reduce spell on yourself with this trait one per long rest, without requiring a material component. You can also cast this spell using spell slots you have of the appropriate level.&#13;
+			<description>You can cast the enlarge/reduce spell on yourself with this trait once per long rest, without requiring a material component. You can also cast this spell using spell slots you have of the appropriate level.&#13;
 			Your spellcasting ability for this spell is Charisma.</description>
-			<description level="5">You can cast the enlarge/reduce spell and the invisibility spell on yourself with this trait one each per long rest, without requiring a material component. You can also cast these spells using spell slots you have of the appropriate level.&#13;
+			<description level="5">You can cast the enlarge/reduce spell and the invisibility spell on yourself with this trait once each per long rest, without requiring a material component. You can also cast these spells using spell slots you have of the appropriate level.&#13;
 			Your spellcasting ability for these spells is Charisma.</description>
 		</sheet>
 	</element>

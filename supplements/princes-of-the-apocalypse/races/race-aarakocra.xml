@@ -33,7 +33,7 @@
 			<p class="indent">Second, aarakocra are sworn foes of elemental earth, in particular the gargoyles that serve Ogrémoch, the Prince of Earth. The Aarakocra word for gargoyle is loosely translated as “flying rock,” and battles between aarakocra and gargoyles have raged across the Elemental Planes of Earth and Air, occasionally spilling into a world on the Material Plane. Aarakocra on that plane might leave their colonies to lend aid to other humanoids committed to fighting earth cults and thwarting their efforts.</p>
 			<h4>AARAKOCRA NAMES</h4>
 			<p>As with much of their speech, aarakocra names include clicks, trills, and whistles to the point that other peoples have a difficult time pronouncing them. Typically, a name has two to four syllables with the sounds acting as connectors. When interacting with other races, aarakocra may use nicknames gained from people they meet or shortened forms of their full names.</p>
-			<p class="indent">An aarakocra of either gender may have one of these short names: Aera, Aial, Aur, Deekek, Errk, Heehk, Ikki, Kleeck, Oorr, Ouss, Quaf, Quierk, Salleek, Urreek, or Zeed.</p>
+			<p class="indent">An aarakocra of either gender may have one of these short names: Aera, Aial, Aur, Deekek, Errk, Heehk, Ikki, Kleeck, Oorr, Ouss, Quaf, Quierk, Salleek, Urreek, Zeed.</p>
 			<h4>AARAKOCRA TRAITS</h4>
 			<p>As an aarakocra, you have certain traits in common with your people. Being able to fly at high speed starting at 1st level is exceptionally effective in certain circumstances and exceedingly dangerous in others. As a result, playing an aarakocra requires special consideration by your DM.</p>
 			<p class="indent"><strong><em>Ability Score Increase.</em></strong> Your Dexterity score increases by 2, and your Wisdom score increases by 1.</p>
@@ -47,7 +47,7 @@
 		</description>
 		<sheet display="false" />
 		<setters>
-			<set name="names" type="male">Aera, Aial, Aur, Deekek, Errk, Heehk, Ikki, Kleeck, Oorr, Ouss, Quaf, Quierk, Salleek, Urreek, or Zeed</set>
+			<set name="names" type="male">Aera, Aial, Aur, Deekek, Errk, Heehk, Ikki, Kleeck, Oorr, Ouss, Quaf, Quierk, Salleek, Urreek, Zeed</set>
 			<set name="names-format">{{name}}</set>
 			<set name="height" modifier="2d10">5'0"</set>
 			<set name="weight" modifier="2d10">80 lb.</set>

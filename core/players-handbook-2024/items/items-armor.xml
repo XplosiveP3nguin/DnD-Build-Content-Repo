@@ -198,7 +198,7 @@
 	<element name="Chain Mail" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_HEAVY_CHAIN_MAIL">
 		<supports>ID_INTERNAL_ARMOR_GROUP_HEAVY</supports>
 		<description>
-			<p class="flavor">10 Minutes to Don and 5 Minute to Doff</p>
+			<p class="flavor">10 Minutes to Don and 5 Minutes to Doff</p>
 			<p>Made of interlocking metal rings, chain mail includes a layer of quilted fabric worn underneath the mail to prevent chafing and to cushion the impact of blows. The suit includes gauntlets.</p>
 		</description>
 		<setters>
@@ -222,7 +222,7 @@
 	<element name="Splint" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_HEAVY_SPLINT">
 		<supports>ID_INTERNAL_ARMOR_GROUP_HEAVY</supports>
 		<description>
-			<p class="flavor">10 Minutes to Don and 5 Minute to Doff</p>
+			<p class="flavor">10 Minutes to Don and 5 Minutes to Doff</p>
 			<p>This armor is made of narrow vertical strips of metal riveted to a backing of leather that is worn over cloth padding. Flexible chain mail protects the joints.</p>
 		</description>
 		<setters>
@@ -246,7 +246,7 @@
 	<element name="Plate" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_HEAVY_PLATE">
 		<supports>ID_INTERNAL_ARMOR_GROUP_HEAVY</supports>
 		<description>
-			<p class="flavor">10 Minutes to Don and 5 Minute to Doff</p>
+			<p class="flavor">10 Minutes to Don and 5 Minutes to Doff</p>
 			<p>Plate consists of shaped, interlocking metal plates to cover the entire body. A suit of plate includes gauntlets, heavy leather boots, a visored helmet, and thick layers of padding underneath the armor. Buckles and straps distribute the weight over the body.</p>
 		</description>
 		<setters>

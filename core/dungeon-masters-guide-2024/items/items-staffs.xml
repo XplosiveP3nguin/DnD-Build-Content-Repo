@@ -289,7 +289,7 @@
 		</rules>
 	</element>
 
-	<element name="Staff of Flowers" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_STAFF_OF_FLOWERS">		
+	<element name="Staff of Flowers" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_FLOWERS">		
 		<description>
 			<p>This wooden staff has 10 charges. While holding it, you can take a Magic action to expend 1 charge from the staff and cause a flower to sprout from a patch of earth or soil within 5 feet of yourself, or from the staff itself. Unless you choose a specific kind of flower, the staff creates a mild-scented daisy. The flower is harmless and nonmagical, and it grows or withers as a normal flower would.</p>
 			<p class="indent"><b><i>Regaining Charges.</i></b> The staff regains 1d6 + 4 expended charges daily at dawn. If you expend the last charge, roll 1d20. On a 1, the staff turns into flower petals and is lost forever.</p>
@@ -387,7 +387,7 @@
 	<element name="Staff of Power" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_POWER">
 		<description>
 			<p>This staff has 20 charges and can be wielded as a magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. While holding it, you gain a +2 bonus to Armor Class, saving throws, and spell attack rolls.</p>
-			<p class="indent"><b><i>Spells.</i></b> While holding the staff , you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.</p>
+			<p class="indent"><b><i>Spells.</i></b> While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.</p>
 			<table>
 				<thead>
 					<tr><td>Spell</td><td>Charge Cost</td></tr>
@@ -530,7 +530,7 @@
 	<element name="Staff of the Magi" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_THE_MAGI">
 		<description>
 			<p>This staff has 50 charges and can be wielded as a magic Quarterstaff that grants a +2 bonus to attack rolls and damage rolls made with it. While you hold it, you gain a +2 bonus to spell attack rolls.</p>
-			<p class="indent"><b><i>Spell Absorption.</i></b> While holding the staff , you have Advantage on saving throws against spells. In addition, you can take a Reaction when another creature casts a spell that targets only you. If you do, the staff absorbs the magic of the spell, canceling its effect and gaining a number of charges equal to the absorbed spell's level. However, if doing so brings the staff's total number of charges above 50, the staff explodes as if you activated its Retributive Strike (see below).</p>
+			<p class="indent"><b><i>Spell Absorption.</i></b> While holding the staff, you have Advantage on saving throws against spells. In addition, you can take a Reaction when another creature casts a spell that targets only you. If you do, the staff absorbs the magic of the spell, canceling its effect and gaining a number of charges equal to the absorbed spell's level. However, if doing so brings the staff's total number of charges above 50, the staff explodes as if you activated its Retributive Strike (see below).</p>
 			<p class="indent"><b><i>Spells.</i></b> While holding the staff, you can cast one of the spells on the following table from it, using your spell save DC. The table indicates how many charges you must expend to cast the spell.</p>
 			<table>
 				<thead>
@@ -551,7 +551,7 @@
 				<tr><td><i>Mage Hand</i></td><td>0</td></tr>
 				<tr><td><i>Passwall</i></td><td>5</td></tr>
 				<tr><td><i>Plane Shift</i></td><td>7</td></tr>
-				<tr><td><i>Protection from Evil and Good</i></td><td>2</td></tr>
+				<tr><td><i>Protection from Evil and Good</i></td><td>0</td></tr>
 				<tr><td><i>Telekinesis</i></td><td>5</td></tr>
 				<tr><td><i>Wall of Fire</i></td><td>4</td></tr>
 				<tr><td><i>Web</i></td><td>2</td></tr>
@@ -622,7 +622,7 @@
 			<set name="type" addition="Staff">Weapon</set>
 			<set name="weapon">Quarterstaff</set>
 			<set name="rarity">Legendary</set>
-			<set name="attunement" addition="by Sorcerer, Warlock, or Wizard">true</set>
+			<set name="attunement" addition="by a Sorcerer, Warlock, or Wizard">true</set>
 			<set name="enhancement">2</set>
 			<set name="cost" currency="gp">200000</set>
 			<set name="weight" lb="4">4 lb.</set>
@@ -708,7 +708,7 @@
 			<set name="enhancement">2</set>
 			<set name="cost" currency="gp">4000</set>
 			<set name="weight" lb="4">4 lb.</set>
-			<set name="charges">10</set>
+			<set name="charges">6</set>
 		</setters>
 		<rules>
 			<stat name="spellcasting:attack" value="2" />
@@ -740,7 +740,7 @@
 	<element name="Staff of Withering" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_STAFF_OF_WITHERING">
 		<description>
 			<p>This staff has 3 charges and regains 1d3 expended charges daily at dawn.</p>
-			<p class="indent">The staff can be wielded as a magic Quarterstaff. On a hit, it deals damage as a normal Quarterstaff , and you can expend 1 charge to deal an extra 2d10 Necrotic damage to the target and force it to make a DC 15 Constitution saving throw. On a failed save, the target has Disadvantage for 1 hour on any ability check or saving throw that uses Strength or Constitution.</p>
+			<p class="indent">The staff can be wielded as a magic Quarterstaff. On a hit, it deals damage as a normal Quarterstaff, and you can expend 1 charge to deal an extra 2d10 Necrotic damage to the target and force it to make a DC 15 Constitution saving throw. On a failed save, the target has Disadvantage for 1 hour on any ability check or saving throw that uses Strength or Constitution.</p>
 		</description>
 		<setters>
 			<set name="keywords">charges, recharge, dawn, necrotic, damage, constitution, saving throws, saves, disadvantage, strength, ability checks, skill checks, checks</set>

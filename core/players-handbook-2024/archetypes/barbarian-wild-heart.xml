@@ -118,10 +118,10 @@
 		<requirements>!(ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_BARBARIAN_WILD_HEART_ANIMAL_SPEAKER||ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_BARBARIAN_WILD_HEART_NATURE_SPEAKER)</requirements>
 		<compendium display="false" />
 		<description>
-			<p>You can cast the <i>Beast Sense</i>, <i>Speak with Animals</i> and <i>Commune with Nature</i> spells but only as a Rituals. Wisdom is your spellcasting ability for these spells.</p>
+			<p>You can cast the <i>Beast Sense</i>, <i>Speak with Animals</i> and <i>Commune with Nature</i> spells but only as Rituals. Wisdom is your spellcasting ability for these spells.</p>
 		</description>
 		<sheet alt="Animal and Nature Speaker">
-			<description>You can cast the Beast Sense, Speak with Animals and Commune with Nature spells but only as a Rituals. Wisdom is your spellcasting ability for these spells.</description>
+			<description>You can cast the Beast Sense, Speak with Animals and Commune with Nature spells but only as Rituals. Wisdom is your spellcasting ability for these spells.</description>
 		</sheet>
 	</element>
 

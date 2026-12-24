@@ -459,7 +459,7 @@
 		<requirements>[level:warlock:5],!ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_MASTER_OF_MYRIAD_FORMS</requirements>
 		<prerequisite>Level 5+ Warlock</prerequisite>
 		<description>
-			<p><em>Prerequisites: Level 5+ Warlock</em></p>
+			<p><em>Prerequisite: Level 5+ Warlock</em></p>
 			<p>You can cast <em>Alter Self</em> without expending a spell slot.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_SPELL_ALTER_SELF" />
@@ -497,7 +497,7 @@
 		<requirements>[level:warlock:5],!ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_ONE_WITH_SHADOWS</requirements>
 		<prerequisite>Level 5+ Warlock</prerequisite>
 		<description>
-			<p><em>Prerequisites: Level 5+ Warlock</em></p>
+			<p><em>Prerequisite: Level 5+ Warlock</em></p>
 			<p>While you’re in an area of Dim Light or Darkness, you can cast <i>Invisibility</i> on yourself without expending a spell slot.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_SPELL_INVISIBILITY" />
@@ -605,7 +605,7 @@
 		<requirements>([level:warlock:5],ID_WOTC_PHB24_CLASS_FEATURE_ELDRITCH_INVOCATION_PACT_OF_THE_BLADE),!ID_WOTC_PHB_CLASS_FEATURE_ELDRITCH_INVOCATION_THIRSTING_BLADE</requirements>
 		<prerequisite>Level 5+ Warlock, Pact of the Blade Invocation</prerequisite>
 		<description>
-			<p><em>Prerequisites: Level 5+ Warlock, Pact of the Blade Invocation</em></p>
+			<p><em>Prerequisite: Level 5+ Warlock, Pact of the Blade Invocation</em></p>
 			<p>You gain the Extra Attack feature for your pact weapon only. With that feature, you can attack twice with the weapon instead of once when you take the Attack action on your turn.</p>
 		</description>
 		<sheet display="false" />

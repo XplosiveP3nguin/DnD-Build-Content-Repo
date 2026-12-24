@@ -22,9 +22,9 @@
 				<tr><td>Honey</td><td>1 gallon</td></tr>
 				<tr><td>Mayonnaise</td><td>2 gallons</td></tr>
 				<tr><td>Oil</td><td>1 quart</td></tr>
-				<tr><td>Vinegar</td><td>2 gallon</td></tr>
-				<tr><td>Water, fresh</td><td>8 gallon</td></tr>
-				<tr><td>Water, salt</td><td>12 gallon</td></tr>
+				<tr><td>Vinegar</td><td>2 gallons</td></tr>
+				<tr><td>Water, fresh</td><td>8 gallons</td></tr>
+				<tr><td>Water, salt</td><td>12 gallons</td></tr>
 				<tr><td>Wine</td><td>1 gallon</td></tr>
 			</table>
 		</description>
@@ -51,9 +51,9 @@
 				<tr><td>Mayonnaise</td><td>2 gallons</td></tr>
 				<tr><td>Oil</td><td>1 quart</td></tr>
 				<tr><td>Soy Sauce</td><td>1 gallon</td></tr>
-				<tr><td>Vinegar</td><td>2 gallon</td></tr>
-				<tr><td>Water, fresh</td><td>8 gallon</td></tr>
-				<tr><td>Water, salt</td><td>12 gallon</td></tr>
+				<tr><td>Vinegar</td><td>2 gallons</td></tr>
+				<tr><td>Water, fresh</td><td>8 gallons</td></tr>
+				<tr><td>Water, salt</td><td>12 gallons</td></tr>
 				<tr><td>Wine</td><td>1 gallon</td></tr>
 			</table>
 		</description>
@@ -179,7 +179,12 @@
 			<set name="slot">onehand</set>
 			<set name="type">Wand</set>
 			<set name="attunement" addition="by a spellcaster">true</set>
+			<set name="rarity">Uncommon</set>
+			<set name="enhancement">1</set>
 		</setters>
+		<rules>
+			<stat name="spellcasting:attack" value="1" />
+		</rules>
 	</element>
 
 	<element name="Serpent Scale Armor" type="Magic Item" source="Candlekeep Mysteries" id="ID_WOTC_CM_MAGIC_ITEM_SERPENT_SCALE_ARMOR"> <!--pg 98-->
@@ -229,6 +234,7 @@
 			<set name="rarity">Very Rare</set>
 			<set name="slot">onehand</set>
 			<set name="weapon">Quarterstaff</set>
+			<set name="enhancement">3</set>
 		</setters>
 	</element>
 
@@ -241,6 +247,7 @@
 		<setters>
 			<set name="category">Rings</set>
 			<set name="type">Ring</set>
+			<set name="rarity">Very Rare</set>
 			<set name="slot">ring</set>
 			<set name="attunement">true</set>
 		</setters>
@@ -261,7 +268,7 @@
 			<set name="enhancement">1</set>
 		</setters>
 		<rules>
-			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
+			<stat name="ac:misc" value="1" />
 		</rules>
 	</element>
 </elements>

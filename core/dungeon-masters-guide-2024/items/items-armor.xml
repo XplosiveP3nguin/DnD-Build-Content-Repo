@@ -365,7 +365,7 @@
 			<set name="name-format">{{parent}} of Vulnerability (Piercing)</set>
 		</setters>
 		<rules>
-			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_VULNERAILITY_BLUDGEONING" />
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_VULNERABILITY_BLUDGEONING" />
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_PIERCING" />
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_VULNERABILITY_SLASHING" />
 		</rules>
@@ -446,6 +446,7 @@
 		</setters>
 		<rules>
 			<stat name="ac:armored:enhancement" value="1" bonus="enhancement" />
+			<grant type="Language" id="ID_LANGUAGE_ABYSSAL" />
 		</rules>
 	</element>
 
@@ -1040,7 +1041,7 @@
 
 	<element name="Mithral Armor" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MITHRAL_ARMOR">
 		<description>
-			<p>Mithral is a light, flexible metal. A mithral chain shirt or breastplate can be worn under normal clothes.</p>
+			<p>Mithral is a light, flexible metal. Armor made of this substance can be worn under normal clothes.</p>
 			<p class="indent">If the armor normally imposes disadvantage on Dexterity (Stealth) checks or has a Strength requirement, the mithral version of the armor doesn't.</p>
 		</description>
 		<setters>
@@ -1219,6 +1220,9 @@
 			<set name="attunement">true</set>
 			<set name="cost" currency="gp">40010</set>
 		</setters>
+		<rules>
+			<stat name="ac:shield" value="2" bonus="enhancement" />
+		</rules>
 	</element>
 
 	<element name="Smoldering Armor" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SMOLDERING_ARMOR">

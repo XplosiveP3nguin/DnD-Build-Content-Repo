@@ -24,7 +24,7 @@
 
 	<element name="Earring of Message" type="Magic Item" source="Critical Role: Call of the Netherdeep" id="ID_WOTC_CRCN_MAGIC_ITEM_EARRING_OF_MESSAGE">
 		<description>
-			<p>The blue crystal of this earring is wrapped with delicate copper wire. The earring has 5 charges. While wearing It, you can use an action to expend 1 charge and cast the message spell. The earring regains 1d4+1 expended charges daily at dawn.</p>
+			<p>The blue crystal of this earring is wrapped with delicate copper wire. The earring has 5 charges. While wearing it, you can use an action to expend 1 charge and cast the message spell. The earring regains 1d4+1 expended charges daily at dawn.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -45,7 +45,7 @@
 			<p class="indent">In its Dormant State, the jewel has the following properties:</p>
 			<ul>
 				<li>You gain a +1 bonus to AC while wearing the jewel.</li>
-				<li>While wearing or holding the jewel you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish It (no action required).</li>
+				<li>While wearing or holding the jewel you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish it (no action required).</li>
 				<li>The jewel has 3 charges and regains all its expended charges daily at dawn. While holding the jewel, you can expend 1 charge from it to cast the <i>invisibility</i> spell.</li>
 			</ul>
 			<div class="sidebar">
@@ -76,10 +76,10 @@
 			<p class="indent">In its Dormant State, the jewel has the following properties:</p>
 			<ul>
 				<li>You gain a +1 bonus to AC while wearing the jewel.</li>
-				<li>While wearing or holding the jewel you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish It (no action required).</li>
+				<li>While wearing or holding the jewel you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish it (no action required).</li>
 				<li>The jewel has 3 charges and regains all its expended charges daily at dawn. While holding the jewel, you can expend 1 charge from it to cast the <i>invisibility</i> spell.</li>
 			</ul>
-			<p class="indent"><strong><em>Awakened State.</em></strong> In this state, the jewel has received the blessing of Avandra the Change Bringer. Three delicate spires unfurl from the jewels center, like the buds of flowers opening in the spring. Three lapis lazuli stones rest like dewdrops on these spires.</p>
+			<p class="indent"><strong><em>Awakened State.</em></strong> In this state, the jewel has received the blessing of Avandra the Change Bringer. Three delicate spires unfurl from the jewel's center, like the buds of flowers opening in the spring. Three lapis lazuli stones rest like dewdrops on these spires.</p>
 			<p class="indent">The following benefits of the jewel improve:</p>
 			<ul>
 				<li>The bonus that the jewel confers to your AC increases to +2.</li>
@@ -87,8 +87,8 @@
 			</ul>
 			<p class="indent">The jewel gains the following additional properties, which you can use while wearing or holding it:</p>
 			<ul>
-				<li>You can expend 1 of the jewels charges (no action required) to end one of the following conditions on yourself: grappled, paralyzed, or restrained.</li>
-				<li>When another creature you can see within 60 feel of you fails a saving throw, you can expend 1 of the jewel's charges as a reaction to enable that creature to reroll the saving throw, potentially turning a failure into a success. The creature must use the new roll.</li>
+				<li>You can expend 1 of the jewel's charges (no action required) to end one of the following conditions on yourself: grappled, paralyzed, or restrained.</li>
+				<li>When another creature you can see within 60 feet of you fails a saving throw, you can expend 1 of the jewel's charges as a reaction to enable that creature to reroll the saving throw, potentially turning a failure into a success. The creature must use the new roll.</li>
 			</ul>
 			<div class="sidebar">
 				<h5>VESTIGES OF DIVERGENCE</h5>
@@ -117,10 +117,10 @@
 			<p class="indent">In its Dormant State, the jewel has the following properties:</p>
 			<ul>
 				<li>You gain a +1 bonus to AC while wearing the jewel.</li>
-				<li>While wearing or holding the jewel you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish It (no action required).</li>
+				<li>While wearing or holding the jewel you can use an action to cause it to shed bright light in a 15-foot radius and dim light for an additional 15 feet. The light lasts until you extinguish it (no action required).</li>
 				<li>The jewel has 3 charges and regains all its expended charges daily at dawn. While holding the jewel, you can expend 1 charge from it to cast the <i>invisibility</i> spell.</li>
 			</ul>
-			<p class="indent"><strong><em>Awakened State.</em></strong> In this state, the jewel has received the blessing of Avandra the Change Bringer. Three delicate spires unfurl from the jewels center, like the buds of flowers opening in the spring. Three lapis lazuli stones rest like dewdrops on these spires.</p>
+			<p class="indent"><strong><em>Awakened State.</em></strong> In this state, the jewel has received the blessing of Avandra the Change Bringer. Three delicate spires unfurl from the jewel's center, like the buds of flowers opening in the spring. Three lapis lazuli stones rest like dewdrops on these spires.</p>
 			<p class="indent">The following benefits of the jewel improve:</p>
 			<ul>
 				<li>The bonus that the jewel confers to your AC increases to +2.</li>
@@ -128,8 +128,8 @@
 			</ul>
 			<p class="indent">The jewel gains the following additional properties, which you can use while wearing or holding it:</p>
 			<ul>
-				<li>You can expend 1 of the jewels charges (no action required) to end one of the following conditions on yourself: grappled, paralyzed, or restrained.</li>
-				<li>When another creature you can see within 60 feel of you fails a saving throw, you can expend 1 of the jewel's charges as a reaction to enable that creature to reroll the saving throw, potentially turning a failure into a success. The creature must use the new roll.</li>
+				<li>You can expend 1 of the jewel's charges (no action required) to end one of the following conditions on yourself: grappled, paralyzed, or restrained.</li>
+				<li>When another creature you can see within 60 feet of you fails a saving throw, you can expend 1 of the jewel's charges as a reaction to enable that creature to reroll the saving throw, potentially turning a failure into a success. The creature must use the new roll.</li>
 			</ul>
 			<p class="indent"><strong><em>Exalted State.</em></strong> In this state, the jewel has received the blessing of Corellon the Arch Heart. A gleaming emerald surrounded by a halo of gold appears on the jewel.</p>
 			<p class="indent">The following benefits of the jewel improve:</p>
@@ -180,7 +180,7 @@
 
 	<element name="Medal of the Conch" type="Magic Item" source="Critical Role: Call of the Netherdeep" id="ID_WOTC_CRCN_MAGIC_ITEM_MEDAL_OF_THE_CONCH">
 		<description>
-			<p>When you use an action to rub this medal, you gain a swimming speed equal to your walking speed for 1 hour. Once this property has been used, it can't be used again, and the medal becomes nonmaglcal.</p>
+			<p>When you use an action to rub this medal, you gain a swimming speed equal to your walking speed for 1 hour. Once this property has been used, it can't be used again, and the medal becomes nonmagical.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -244,7 +244,7 @@
 		</setters>
 	</element>
 
-	<element name="Medal of the Wit" type="Magic Item" source="Critical Role: Call of the Netherdeep" id="ID_WOTC_CRCN_MAGIC_ITEM_MEDAL_OF_THE_WIT">
+	<element name="Medal of Wit" type="Magic Item" source="Critical Role: Call of the Netherdeep" id="ID_WOTC_CRCN_MAGIC_ITEM_MEDAL_OF_THE_WIT">
 		<description>
 			<p>You can press this medal to your temple as an action. Doing so gives you advantage on Intelligence checks and Intelligence saving throws for 1 hour. Once this property has been used, it can't be used again, and the medal becomes nonmagical.</p>
 		</description>
@@ -383,7 +383,7 @@
 	<!-- Fragments of Suffering -->
 	<element name="Fragment of Abhorrence" type="Magic Item" source="Critical Role: Call of the Netherdeep" id="ID_WOTC_CRCN_MAGIC_ITEM_FRAGMENT_OF_ABHORRENCE">
 		<description>
-			<p><b>Benefit.</b> Once on each of your turns when you hit a creature with a weapon attack roll, you can force the target to move up to 10 feet away from you in a direction af your choice. A creature that can't be frightened is immune to this effect.</p>
+			<p><b>Benefit.</b> Once on each of your turns when you hit a creature with a weapon attack roll, you can force the target to move up to 10 feet away from you in a direction of your choice. A creature that can't be frightened is immune to this effect.</p>
 			<p><b>Drawback.</b> If you start your turn frightened, you take 2d6 psychic damage.</p>
 		</description>
 		<setters>
@@ -399,11 +399,11 @@
 	<element name="Fragment of Abhorrence" type="Racial Trait" source="Critical Role: Call of the Netherdeep" id="ID_WOTC_CRCN_RACIAL_TRAIT_FRAGMENT_OF_ABHORRENCE">
 		<compendium display="false" />
 		<description>
-			<p><b>Benefit.</b> Once on each of your turns when you hit a creature with a weapon attack roll, you can force the target to move up to 10 feet away from you in a direction af your choice. A creature that can't be frightened is immune to this effect.</p>
+			<p><b>Benefit.</b> Once on each of your turns when you hit a creature with a weapon attack roll, you can force the target to move up to 10 feet away from you in a direction of your choice. A creature that can't be frightened is immune to this effect.</p>
 			<p><b>Drawback.</b> If you start your turn frightened, you take 2d6 psychic damage.</p>
 		</description>
 		<sheet>
-			<description>Benefit. Once on each of your turns when you hit a creature with a weapon attack roll, you can force the target to move up to 10 feet away from you in a direction af your choice. A creature that can't be frightened is immune to this effect. &#13;
+			<description>Benefit. Once on each of your turns when you hit a creature with a weapon attack roll, you can force the target to move up to 10 feet away from you in a direction of your choice. A creature that can't be frightened is immune to this effect. &#13;
 			Drawback. If you start your turn frightened, you take 2d6 psychic damage.</description>
 		</sheet>
 	</element>
@@ -464,7 +464,7 @@
 
 	<element name="Fragment of Attachment" type="Magic Item" source="Critical Role: Call of the Netherdeep" id="ID_WOTC_CRCN_MAGIC_ITEM_FRAGMENT_OF_ATTACHMENT">
 		<description>
-			<p><b>Benefit.</b> You can't be frightened while within 10 feet af an ally. If you're already frightened and move within 10 feet of an ally, the frightened condition ends on you.</p>
+			<p><b>Benefit.</b> You can't be frightened while within 10 feet of an ally. If you're already frightened and move within 10 feet of an ally, the frightened condition ends on you.</p>
 			<p><b>Drawback.</b> You have disadvantage on Wisdom and Charisma saving throws while you aren't within 10 feet of an ally.</p>
 		</description>
 		<setters>
@@ -480,11 +480,11 @@
 	<element name="Fragment of Attachment" type="Racial Trait" source="Critical Role: Call of the Netherdeep" id="ID_WOTC_CRCN_RACIAL_TRAIT_FRAGMENT_OF_ATTACHMENT">
 		<compendium display="false" />
 		<description>
-			<p><b>Benefit.</b> You can't be frightened while within 10 feet af an ally. If you're already frightened and move within 10 feet of an ally, the frightened condition ends on you.</p>
+			<p><b>Benefit.</b> You can't be frightened while within 10 feet of an ally. If you're already frightened and move within 10 feet of an ally, the frightened condition ends on you.</p>
 			<p><b>Drawback.</b> You have disadvantage on Wisdom and Charisma saving throws while you aren't within 10 feet of an ally.</p>
 		</description>
 		<sheet>
-			<description>Benefit. You can't be frightened while within 10 feet af an ally. If you're already frightened and move within 10 feet of an ally, the frightened condition ends on you. &#13;
+			<description>Benefit. You can't be frightened while within 10 feet of an ally. If you're already frightened and move within 10 feet of an ally, the frightened condition ends on you. &#13;
 			Drawback. You have disadvantage on Wisdom and Charisma saving throws while you aren't within 10 feet of an ally.</description>
 		</sheet>
 	</element>
@@ -572,7 +572,7 @@
 
 	<element name="Fragment of Loathing" type="Magic Item" source="Critical Role: Call of the Netherdeep" id="ID_WOTC_CRCN_MAGIC_ITEM_FRAGMENT_OF_LOATHING">
 		<description>
-			<p><b>Benefit.</b> When a creature damages you with a weapon attack or a spell, you can focus your hatred on that creature. Until the end af your next turn, you have advantage on attack rolls you make against the creature. You can focus your hatred on only one creature at a time.</p>
+			<p><b>Benefit.</b> When a creature damages you with a weapon attack or a spell, you can focus your hatred on that creature. Until the end of your next turn, you have advantage on attack rolls you make against the creature. You can focus your hatred on only one creature at a time.</p>
 			<p><b>Drawback.</b> You have disadvantage on Charisma checks.</p>
 		</description>
 		<setters>
@@ -588,11 +588,11 @@
 	<element name="Fragment of Loathing" type="Racial Trait" source="Critical Role: Call of the Netherdeep" id="ID_WOTC_CRCN_RACIAL_TRAIT_FRAGMENT_OF_LOATHING">
 		<compendium display="false" />
 		<description>
-			<p><b>Benefit.</b> When a creature damages you with a weapon attack or a spell, you can focus your hatred on that creature. Until the end af your next turn, you have advantage on attack rolls you make against the creature. You can focus your hatred on only one creature at a time.</p>
+			<p><b>Benefit.</b> When a creature damages you with a weapon attack or a spell, you can focus your hatred on that creature. Until the end of your next turn, you have advantage on attack rolls you make against the creature. You can focus your hatred on only one creature at a time.</p>
 			<p><b>Drawback.</b> You have disadvantage on Charisma checks.</p>
 		</description>
 		<sheet>
-			<description>Benefit. When a creature damages you with a weapon attack or a spell, you can focus your hatred on that creature. Until the end af your next turn, you have advantage on attack rolls you make against the creature. You can focus your hatred on only one creature at a time. &#13;
+			<description>Benefit. When a creature damages you with a weapon attack or a spell, you can focus your hatred on that creature. Until the end of your next turn, you have advantage on attack rolls you make against the creature. You can focus your hatred on only one creature at a time. &#13;
 			Drawback. You have disadvantage on Charisma checks.</description>
 		</sheet>
 	</element>

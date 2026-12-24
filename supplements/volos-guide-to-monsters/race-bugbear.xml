@@ -11,7 +11,7 @@
 
 	<element name="Bugbear" type="Race" source="Volo’s Guide to Monsters" id="ID_WOTC_VGTM_RACE_BUGBEAR">
 		<description>
-			<p class="flavor">In some campaigns, humanoids normally regarded as sinister threats can emerge to adventure alongside humans and the other standard races. This section is aimed at those who wish to expand the race selections for their campaigns beyond the typical folk of D&amp;D.</p>
+			<p class="flavor">In some campaigns, humanoids normally regarded as sinister threats can emerge to adventure alongside humans and the other standard races. This section is aimed at DMs who wish to expand the race selections for their campaigns beyond the typical folk of D&amp;D.</p>
 			<h4>BUGBEAR TRAITS</h4>
 			<p>Your bugbear character has the following racial traits.</p>
 			<p>
@@ -34,6 +34,8 @@
 			<!-- todo names taken from online generator to have at least a few names in here -->
 			<set name="names" type="custom">n/a</set>
 			<set name="names-format">{{custom}}</set>
+			<set name="height" modifier="2d12">6'0"</set>
+			<set name="weight" modifier="2d6">200 lb.</set>
 		</setters>
 		<rules>
 			<stat name="strength" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />

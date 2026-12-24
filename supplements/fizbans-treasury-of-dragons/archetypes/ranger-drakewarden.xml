@@ -167,7 +167,7 @@
 			<stat name="companion:hp:max" value="level:ranger" />
 			<stat name="companion:speed" value="40" bonus="base" />	
 			<stat name="companion:dexterity:save:proficiency" value="companion:proficiency" bonus="proficiency" />
-			<stat name="companion:constitution:save:proficiency" value="companion:proficiency" bonus="proficiency" />
+			<stat name="companion:wisdom:save:proficiency" value="companion:proficiency" bonus="proficiency" />
 			<stat name="companion:proficiency" value="proficiency" bonus="proficiency"/>
 		</rules>
 	</element>
@@ -210,7 +210,7 @@
 			<stat name="companion:speed" value="40" bonus="base" />	
 			<stat name="companion:speed:fly" value="companion:speed" bonus="base" />	
 			<stat name="companion:dexterity:save:proficiency" value="companion:proficiency" bonus="proficiency" />
-			<stat name="companion:constitution:save:proficiency" value="companion:proficiency" bonus="proficiency" />
+			<stat name="companion:wisdom:save:proficiency" value="companion:proficiency" bonus="proficiency" />
 			<stat name="companion:proficiency" value="proficiency" bonus="proficiency"/>
 		</rules>
 	</element>
@@ -253,7 +253,7 @@
 			<stat name="companion:speed" value="40" bonus="base" />	
 			<stat name="companion:speed:fly" value="companion:speed" bonus="base" />	
 			<stat name="companion:dexterity:save:proficiency" value="companion:proficiency" bonus="proficiency" />
-			<stat name="companion:constitution:save:proficiency" value="companion:proficiency" bonus="proficiency" />
+			<stat name="companion:wisdom:save:proficiency" value="companion:proficiency" bonus="proficiency" />
 			<stat name="companion:proficiency" value="proficiency" bonus="proficiency"/>
 		</rules>
 	</element>
@@ -293,16 +293,16 @@
 	</element>
 	<element name="Infused Strikes" type="Companion Reaction" source="Fizban's Treasury of Dragons" id="ID_WOTC_FTOD_COMPANION_REACTION_DRAKEWARDEN_INFUSED_STRIKES">
 		<description>
-			<p>When another creature within 30 feet of the drake that it can see hits with a weapon attack, the drake infuses the strike with its essence, causing the attack to deal an extra 1d6 damage of the type determined by its Draconic Essence.</p>
+			<p>When another creature within 30 feet of the drake that it can see hits a target with a weapon attack, the drake infuses the strike with its essence, causing the target to take an extra 1d6 damage of the type determined by its Draconic Essence.</p>
 		</description>
 		<sheet>
-			<description>When another creature within 30 feet of the drake that it can see hits with a weapon attack, the drake infuses the strike with its essence, causing the attack to deal an extra 1d6 damage of the type determined by its Draconic Essence.</description>
+			<description>When another creature within 30 feet of the drake that it can see hits a target with a weapon attack, the drake infuses the strike with its essence, causing the target to take an extra 1d6 damage of the type determined by its Draconic Essence.</description>
 		</sheet>
 	</element>
 
 	<element name="Drake Companion" type="Information" source="Fizban's Treasury of Dragons" id="ID_WOTC_FTOD_INFORMATION_DRAKE_COMPANION">
 		<description>
-			<p style="margin-bottom:-5px"><em>Small Dragon, Unaligned</em></p>
+			<p style="margin-bottom:-5px"><em>Small Dragon</em></p>
 			<h4 style="margin-top:5px" />
 			<ul class="unstyled">
 				<li><strong>Armor Class</strong> 14 + PB (natural armor)</li>

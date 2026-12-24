@@ -99,7 +99,7 @@
 	<element name="Level 3: Psychic Blades" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_ROGUE_SOULKNIFE_PSYCHIC_BLADES">
 		<requirements>!(ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_SOULKNIFE_PSYCHIC_BLADES||ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_ROGUE_SOULKNIFE_SOUL_BLADES)</requirements>
 		<description>
-			<p style="margin-bottom: 5px">You can manifest shimmering blades of psychic energy. Whenever you take the Attack action or make an Opportunity Attack, you can manifest a Psychic Blade in your free hand and make the attack with that blade. This magic blade has the following traits:</p>
+			<p style="margin-bottom: 5px">You can manifest shimmering blades of psychic energy. Whenever you take the Attack action or make an Opportunity Attack, you can manifest a Psychic Blade in your free hand and make the attack with that blade. The magic blade has the following traits:</p>
 			<ul class="unstyled" style="text-indent: -1em; margin-left: 1em; margin-bottom: 5px">
 				<li><strong>Weapon Category:</strong> Simple Melee</li>
 				<li><strong>Damage on a Hit:</strong> 1d6 Psychic plus the ability modifier used for the attack roll</li>

@@ -69,6 +69,7 @@
 		<sheet display="false" />
 		<rules>
 			<grant type="Spell" id="ID_PHB_SPELL_POISON_SPRAY" />
+			<grant type="Spell" id="ID_PHB_SPELL_ANIMAL_FRIENDSHIP" />
 			<grant type="Spell" id="ID_PHB_SPELL_SUGGESTION" level="3" />
 			<select type="Racial Trait" name="Spellcasting Ability (Serpentine Spellcasting)" supports="ID_WOTC_MOTM_RACIAL_TRAIT_YUANTI_SERPENTINE_SPELLCASTING_INTELLIGENCE|ID_WOTC_MOTM_RACIAL_TRAIT_YUANTI_SERPENTINE_SPELLCASTING_WISDOM|ID_WOTC_MOTM_RACIAL_TRAIT_YUANTI_SERPENTINE_SPELLCASTING_CHARISMA" />
 		</rules>

@@ -86,8 +86,8 @@
 			<p class="indent">For the duration, you can cast spells as though you were in the illusion’s space, but you must use your own senses. Additionally, when both you and your illusion are within 5 feet of a creature that can see the illusion, you have advantage on attack rolls against that creature, given how distracting the illusion is to the target.</p>
 		</description>
 		<sheet alt="Invoke Duplicity" action="Action" usage="Channel Divinity">
-			<description>Summon an illusion of you for 1 min. As a bonus action you can move this illusion 30 ft up to a range of 120 ft. You can cast spells as if you're on the illusions space and if you're within 5 ft of your illusion you have advatange on attack rolls against any creatures that can see both you and your illusion.</description>
-			<description level="17">Summon up to four illusions of you for 1 min. As a bonus action you can move any number of illusion 30 ft up to a range of 120 ft. You can cast spells as if you're on the illusions space and if you're within 5 ft of any of your illusion you have advatange on attack rolls against any creatures that can see both you and your illusions.</description>
+			<description>Summon an illusion of you for 1 min. As a bonus action you can move this illusion 30 ft up to a range of 120 ft. You can cast spells as if you're on the illusions space and if you're within 5 ft of your illusion you have advantage on attack rolls against any creatures that can see both you and your illusion.</description>
+			<description level="17">Summon up to four illusions of you for 1 min. As a bonus action you can move any number of illusion 30 ft up to a range of 120 ft. You can cast spells as if you're on the illusions space and if you're within 5 ft of any of your illusion you have advantage on attack rolls against any creatures that can see both you and your illusions.</description>
 		</sheet>
 	</element>
 	<element name="Channel Divinity: Cloak of Shadows" type="Archetype Feature" source="Plane Shift: Amonkhet" id="ID_WOTC_PSA_ARCHETYPE_FEATURE_AMBITION_DOMAIN_CD_CLOAK_OF_SHADOWS">

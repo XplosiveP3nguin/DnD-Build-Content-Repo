@@ -948,7 +948,7 @@
 	<element name="Speed: Climb +5 Feet" type="Item" source="Internal" id="ID_INTERNAL_ITEM_CLIMB_5">
 		<description>
 			<p><i>You can equip this item to “enable” it. It remains hidden from the inventory on your character sheet.</i></p>
-			<p>YYou have an additional 5 feet of climbing speed.</p>
+			<p>You have an additional 5 feet of climbing speed.</p>
 		</description>
 		<setters>
 			<set name="category">Additional Feature</set>
@@ -978,7 +978,7 @@
 	<element name="Speed: Swim Equals Walking" type="Item" source="Internal" id="ID_INTERNAL_ITEM_SWIM_WALKING">
 		<description>
 			<p><i>You can equip this item to “enable” it. It remains hidden from the inventory on your character sheet.</i></p>
-			<p>You have a swiming speed equal to your walking speed.</p>
+			<p>You have a swimming speed equal to your walking speed.</p>
 		</description>
 		<setters>
 			<set name="category">Additional Feature</set>
@@ -993,7 +993,7 @@
 	<element name="Speed: Swim +5 Feet" type="Item" source="Internal" id="ID_INTERNAL_ITEM_SWIM_5">
 		<description>
 			<p><i>You can equip this item to “enable” it. It remains hidden from the inventory on your character sheet.</i></p>
-			<p>You have an additional 5 feet of smiming speed.</p>
+			<p>You have an additional 5 feet of swimming speed.</p>
 		</description>
 		<setters>
 			<set name="category">Additional Feature</set>
@@ -1099,7 +1099,7 @@
 	<element name="Darkvision" type="Vision" source="Internal" id="ID_VISION_LESSER_DARKVISION">
 		<requirements>!(ID_VISION_SUPERIORDARKVISION || ID_VISION_DARKVISION)</requirements>
 		<description>
-			<p>Many creatures in the worlds of D&amp;D, especially those that dwell underground, have darkvision. Within a specified range, a creature with darkvision can see in darkness as if the darkness were dim light, so areas of darkness are only lightly obscured as far as that creature is concerned. However, the creature can’t discern color in darkness, only shades of gray.</p>
+			<p>Many creatures in the worlds of D&amp;D, especially those that dwell underground, have darkvision. Within a specified range, a creature with darkvision can see in dim light as if it were bright light and in darkness as if it were dim light, so areas of darkness are only lightly obscured as far as that creature is concerned. However, the creature can’t discern color in darkness, only shades of gray.</p>
 		</description>
 		<sheet>
 			<description>You can see in dim light within {{darkvision:range}} feet of you as if it were bright light, and in darkness as if it were dim light.</description>
@@ -1111,7 +1111,7 @@
 
 	<element name="Superior Darkvision" type="Vision" source="Internal" id="ID_VISION_SUPERIORDARKVISION">
 		<description>
-			<p>Many creatures in the worlds of D&amp;D, especially those that dwell underground, have darkvision. Within a specified range, a creature with darkvision can see in darkness as if the darkness were dim light, so areas of darkness are only lightly obscured as far as that creature is concerned. However, the creature can’t discern color in darkness, only shades of gray.</p>
+			<p>Many creatures in the worlds of D&amp;D, especially those that dwell underground, have darkvision. Within a specified range, a creature with darkvision can see in dim light as if it were bright light and in darkness as if it were dim light, so areas of darkness are only lightly obscured as far as that creature is concerned. However, the creature can’t discern color in darkness, only shades of gray.</p>
 		</description>
 		<sheet>
 			<description>You can see in dim light within {{darkvision:range}} feet of you as if it were bright light, and in darkness as if it were dim light.</description>
@@ -1338,7 +1338,7 @@
 	<element name="Multiclass Unlocker" type="Item" source="Internal" id="ID_INTERNAL_ITEM_MULTICLASS_UNLOCKER">
 		<description>
 			<p>Once equipped, this item allows you to ignore Multiclass prerequisites for all of the Classes.</p>
-			<p><u><b>Note.</b></u> Some (non-official) Classes are likely to be missing parts that allow for this item to work, thus still requiring you to fullfil their prerequisites.</p>
+			<p><u><b>Note.</b></u> Some (non-official) Classes are likely to be missing parts that allow for this item to work, thus still requiring you to fulfill their prerequisites.</p>
 		</description>
 		<setters>
 			<set name="category">Additional Feature</set>

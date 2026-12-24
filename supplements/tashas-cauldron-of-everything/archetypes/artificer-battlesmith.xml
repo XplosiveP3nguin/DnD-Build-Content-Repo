@@ -99,16 +99,16 @@
 			<p><em>3rd-level Battle Smith feature</em></p>
 			<p>Your tinkering has borne you a companion, a steel defender. It's friendly to you and your companions, and it obeys your commands. See its game statistics in the Steel Defender stat block, which uses your proficiency bonus (PB) in several places. You determine the creature's appearance and whether it has two legs or four; your choice has no effect on its game statistics.</p>
 			<p class="indent">In combat, the defender shares your initiative count, but it takes its turn immediately after yours. It can move and use its reaction on its own, but the only action it takes on its turn is the Dodge action, unless you take a bonus action on your turn to command it to take another action. That action can be one in its stat block or some other action. If you are incapacitated, the defender can take any action of its choice, not just Dodge.</p>
-			<p class="indent">If the <i>mending</i> spell is cast on it, it regains 2d6 hit points. If it has died within the last hour, you can use your smith’s tools as an action to revive it, provided you are within 5 feet of it and you expend a spell slot of 1st level or higher. The steel defender returns to life after 1 minute with all its hit points restored.</p>
-			<p class="indent">At the end of a long rest, you can create a new steel defender if you have your smith’s tools with you. If you already have a steel defender from this feature, the first one immediately perishes. The defender also perishes if you die.</p>
+			<p class="indent">If the <i>mending</i> spell is cast on the defender, it regains 2d6 hit points. If it has died within the last hour, you can use your smith’s tools as an action to revive it, provided you are within 5 feet of it and you expend a spell slot of 1st level or higher. The defender returns to life after 1 minute with all its hit points restored.</p>
+			<p class="indent">At the end of a long rest, you can create a new steel defender if you have smith’s tools with you. If you already have a defender from this feature, the first one immediately perishes. The defender also perishes if you die.</p>
 			<div class="reference">
 				<div element="ID_WOTC_TCOE_INFORMATION_STEEL_DEFENDER" />
 			</div>
 		</description>
 		<sheet>
 			<description>In combat, the defender shares your initiative count, but it takes its turn immediately after yours. It can move and use its reaction on its own, but the only action it takes on its turn is the Dodge action, unless you take a bonus action on your turn to command it to take another action. That action can be one in its stat block or some other action. If you are incapacitated, the defender can take any action of its choice, not just Dodge. &#13;
-			If the mending spell is cast on it, it regains 2d6 hit points. If it has died within the last hour, you can use your smith’s tools as an action to revive it, provided you are within 5 feet of it and you expend a spell slot of 1st level or higher. The steel defender returns to life after 1 minute with all its hit points restored. &#13;
-			At the end of a long rest, you can create a new steel defender if you have your smith’s tools with you.</description>
+			If the mending spell is cast on the defender, it regains 2d6 hit points. If it has died within the last hour, you can use your smith’s tools as an action to revive it, provided you are within 5 feet of it and you expend a spell slot of 1st level or higher. The defender returns to life after 1 minute with all its hit points restored. &#13;
+			At the end of a long rest, you can create a new steel defender if you have smith’s tools with you.</description>
 		</sheet>
 		<rules>
 			<select type="Companion" name="Steel Defender" supports="Steel Defender" default="ID_WOTC_TCOE_COMPANION_ARTIFICER_STEEL_DEFENDER" />
@@ -182,7 +182,7 @@
 	<element name="Steel Defender" type="Companion" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_COMPANION_ARTIFICER_STEEL_DEFENDER">
 		<supports>Steel Defender</supports>
 		<description>
-			<p>Your tinkering has borne you a faithful companion, a steel defender. It is friendly to you and your companions, and it obeys your commands.</p>
+			<p>Your tinkering has borne you a companion, a steel defender. It’s friendly to you and your companions, and it obeys your commands.</p>
 			<p><b>Proficiency Bonus (PB)</b> equals your bonus</p>
 		</description>
 		<setters>
@@ -290,12 +290,12 @@
 			</ul>
 			<h4 style="margin-top:10px">Actions</h4>
 			<ul class="unstyled">
-				<li><em><strong>Force-Empowered Rend.</strong> Melee Weapon Attack:</em> your spell attack modifier to h it, reach 5 ft., one target you can see. <em>Hit:</em> 1d8 + PB force damage.</li>
+				<li><em><strong>Force-Empowered Rend.</strong> Melee Weapon Attack:</em> your spell attack modifier to hit, reach 5 ft., one target you can see. <em>Hit:</em> 1d8 + PB force damage.</li>
 				<li><em><strong>Repair (3/Day).</strong></em> The magical mechanisms inside the defender restore 2d8 + PB hit points to itself or to one construct or object within 5 feet of it.</li>
 			</ul>
 			<h4 style="margin-top:10px">Reactions</h4>
 			<ul class="unstyled">
-				<li><strong><em>Deflect Attack.</em></strong> The defender imposes disadvantage on the attack roll of one creature it can see that is with in 5 feet of it, provided the attack roll is against a creature other than the defender.</li>
+				<li><strong><em>Deflect Attack.</em></strong> The defender imposes disadvantage on the attack roll of one creature it can see that is within 5 feet of it, provided the attack roll is against a creature other than the defender.</li>
 			</ul>
 		</description>
 	</element>

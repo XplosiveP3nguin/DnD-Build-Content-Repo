@@ -53,7 +53,7 @@
 			<p class="flavor">Epic Boon Feat (Prerequisite: Level 19+)</p>
 			<p>You gain the following benefits.</p>
 			<p class="indent"><b><i>Ability Score Increase.</i></b> Increase one ability score of your choice by 1, to a maximum of 30.</p>
-			<p class="indent"><b><i>Energy Resistances.</i></b> You gain Resistance to two of the following damage types of your choicer Acid, Cold, Fire, Lightning, Necrotic, Poison, Psychic, Radiant, or Thunder. Whenever you finish a Long Rest, you can change your choices.</p>
+			<p class="indent"><b><i>Energy Resistances.</i></b> You gain Resistance to two of the following damage types of your choice: Acid, Cold, Fire, Lightning, Necrotic, Poison, Psychic, Radiant, or Thunder. Whenever you finish a Long Rest, you can change your choices.</p>
 			<p class="indent"><b><i>Energy Redirection.</i></b> When you take damage of one of the types chosen for the Energy Resistances benefit, you can take a Reaction to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover. If you do so, that creature must succeed on a Dexterity saving throw (DC 8 plus your Constitution modifier and Proficiency Bonus) or take damage equal to 2d12 plus your Constitution modifier.</p>
 		</description>
 		<sheet action="Reaction">
@@ -71,7 +71,7 @@
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
-			<p>You gain Resistance to Acid damage. Additionally, when you take Acid damage, you can take a Reaction to to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
+			<p>You gain Resistance to Acid damage. Additionally, when you take Acid damage, you can take a Reaction to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -82,7 +82,7 @@
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
-			<p>You gain Resistance to Cold damage. Additionally, when you take Cold damage, you can take a Reaction to to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
+			<p>You gain Resistance to Cold damage. Additionally, when you take Cold damage, you can take a Reaction to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -93,7 +93,7 @@
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
-			<p>You gain Resistance to Fire damage. Additionally, when you take Fire damage, you can take a Reaction to to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
+			<p>You gain Resistance to Fire damage. Additionally, when you take Fire damage, you can take a Reaction to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -104,7 +104,7 @@
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
-			<p>You gain Resistance to Lightning damage. Additionally, when you take Lightning damage, you can take a Reaction to to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
+			<p>You gain Resistance to Lightning damage. Additionally, when you take Lightning damage, you can take a Reaction to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -115,7 +115,7 @@
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
-			<p>You gain Resistance to Necrotic damage. Additionally, when you take Necrotic damage, you can take a Reaction to to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
+			<p>You gain Resistance to Necrotic damage. Additionally, when you take Necrotic damage, you can take a Reaction to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -126,7 +126,7 @@
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
-			<p>You gain Resistance to Poison damage. Additionally, when you take Poison damage, you can take a Reaction to to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
+			<p>You gain Resistance to Poison damage. Additionally, when you take Poison damage, you can take a Reaction to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -137,7 +137,7 @@
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
-			<p>You gain Resistance to Psychic damage. Additionally, when you take Psychic damage, you can take a Reaction to to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
+			<p>You gain Resistance to Psychic damage. Additionally, when you take Psychic damage, you can take a Reaction to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -148,7 +148,7 @@
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
-			<p>You gain Resistance to Radiant damage. Additionally, when you take Radiant damage, you can take a Reaction to to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
+			<p>You gain Resistance to Radiant damage. Additionally, when you take Radiant damage, you can take a Reaction to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -159,7 +159,7 @@
 		<supports>PHB24 Boon of Energy Resistance</supports>
 		<compendium display="false" />
 		<description>
-			<p>You gain Resistance to Thunder damage. Additionally, when you take Thunder damage, you can take a Reaction to to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
+			<p>You gain Resistance to Thunder damage. Additionally, when you take Thunder damage, you can take a Reaction to direct damage of the same type toward another creature you can see within 60 feet of yourself that isn't behind Total Cover.</p>
 		</description>
 		<sheet display="false" />
 		<rules>

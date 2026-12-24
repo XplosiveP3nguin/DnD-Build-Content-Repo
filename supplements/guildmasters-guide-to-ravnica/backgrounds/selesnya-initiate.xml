@@ -53,7 +53,7 @@
 				<item id="6">Evangelism. When all have joined the Selesnya Conclave, Ravnica will finally know peace. (Any)</item>
 			</select>
 			<select name="Bond" type="List">
-				<item id="1">I would give my life in the defen se of the small enclave where I first encountered Mat’Selesnya.</item>
+				<item id="1">I would give my life in the defense of the small enclave where I first encountered Mat’Selesnya.</item>
 				<item id="2">I love beasts and plants of all kinds, and am loath to harm them.</item>
 				<item id="3">A healer nursed me to recovery from a mortal illness.</item>
 				<item id="4">I’ll sing the invitation of Mat’Selesnya with my dying breath.</item>
@@ -98,10 +98,10 @@
 				<tr><td>4th</td><td><em>aura of life, conjure minor elementals</em></td></tr>
 				<tr><td>5th</td><td><em>awaken, commune with nature</em></td></tr>
 			</table>
-			<p class="indent">Members of the Selesnya Conclave refer to their magic as "doruvati," a Sylvan word meaning "gift." When you use these gifts of Mat’Selesnya. graceful swirls of green and silver light dance in the air around you, and phantasmal green leaves might waft through the air. A sensation of gentle warmth and cbe smell of spring flowers or autumn leaves might accompany your spells.</p>
+			<p class="indent">Members of the Selesnya Conclave refer to their magic as "doruvati," a Sylvan word meaning "gift." When you use these gifts of Mat’Selesnya. graceful swirls of green and silver light dance in the air around you, and phantasmal green leaves might waft through the air. A sensation of gentle warmth and the smell of spring flowers or autumn leaves might accompany your spells.</p>
 		</description>
 		<sheet>
-			<description>Members of the Selesnya Conclave refer to their magic as "doruvati," a Sylvan word meaning "gift." When you use these gifts of Mat’Selesnya. graceful swirls of green and silver light dance in the air around you, and phantasmal green leaves might waft through the air. A sensation of gentle warmth and cbe smell of spring flowers or autumn leaves might accompany your spells.</description>
+			<description>Members of the Selesnya Conclave refer to their magic as "doruvati," a Sylvan word meaning "gift." When you use these gifts of Mat’Selesnya. graceful swirls of green and silver light dance in the air around you, and phantasmal green leaves might waft through the air. A sensation of gentle warmth and the smell of spring flowers or autumn leaves might accompany your spells.</description>
 		</sheet>
 		<spellcasting all="true" extend="true">
 			<extend>ID_PHB_SPELL_DRUIDCRAFT</extend>

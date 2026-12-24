@@ -18,7 +18,7 @@
 				</thead>
 				<tr><td>1</td><td><b>Autumn:</b> peace and goodwill, when summer's harvest is shared with all</td></tr>
 				<tr><td>2</td><td><b>Winter:</b> contemplation and dolor, when the vibrant energy of the world slumbers</td></tr>
-				<tr><td>3</td><td><b>Spring:</b> cheerfulness and celebration , marked by merriment and hope as winter's sorrow passes</td></tr>
+				<tr><td>3</td><td><b>Spring:</b> cheerfulness and celebration, marked by merriment and hope as winter's sorrow passes</td></tr>
 				<tr><td>4</td><td><b>Summer:</b> boldness and aggression, a time of unfettered energy and calls to action</td></tr>
 			</table>
 			<h4>ELADRIN TRAITS</h4>
@@ -39,7 +39,7 @@
 			<br />
 			<p class="indent"><strong><em>Keen Senses.</em></strong> You have proficiency in the Perception skill.</p>
 			<p class="indent"><strong><em>Trance.</em></strong> You don't need to sleep, and magic can't put you to sleep. You can finish a long rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness. </p>	
-			<p class="indent">Whenever you finish this trance, you can gain two proficiencies that you don't have, each one with a weapon or a tool of your choice selected from the Player's Handbook. You mystically acquire these proficiencies by drawing them from shared elven memory, and you retain them until you finish your next long rest. </p>	
+			<p class="indent">Whenever you finish this trance, you can change your season, and you can gain two proficiencies that you don't have, each one with a weapon or a tool of your choice selected from the Player's Handbook. You mystically acquire these proficiencies by drawing them from shared elven memory, and you retain them until you finish your next long rest. </p>	
 		</description>
 		<sheet display="false" />
 		<rules>
@@ -164,11 +164,11 @@
 	<element name="Trance" type="Racial Trait" source="Monsters of the Multiverse" id="ID_WOTC_MOTM_RACIAL_TRAIT_ELADRIN_TRANCE">
 		<description>
 			<p> You don't need to sleep, and magic can't put you to sleep. You can finish a long rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness. </p>	
-			<p class="indent">Whenever you finish this trance, you can gain two proficiencies that you don't have, each one with a weapon or a tool of your choice selected from the Player's Handbook. You mystically acquire these proficiencies by drawing them from shared elven memory, and you retain them until you finish your next long rest. </p>	
+			<p class="indent">Whenever you finish this trance, you can change your season, and you can gain two proficiencies that you don't have, each one with a weapon or a tool of your choice selected from the Player's Handbook. You mystically acquire these proficiencies by drawing them from shared elven memory, and you retain them until you finish your next long rest. </p>	
 		</description>
 		<sheet>
 			<description>You don't need to sleep, and magic can't put you to sleep. You can finish a long rest in 4 hours if you spend those hours in a trancelike meditation, during which you retain consciousness.&#13;
-			Whenever you finish this trance, you can gain two proficiencies that you don't have, each one with a weapon or a tool of your choice selected from the Player's Handbook. You retain them until you finish your next long rest.</description>
+			Whenever you finish this trance, you can change your season, and you can gain two proficiencies that you don't have, each one with a weapon or a tool of your choice selected from the Player's Handbook. You retain them until you finish your next long rest.</description>
 		</sheet>
 	</element>
 </elements>

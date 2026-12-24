@@ -12,7 +12,7 @@
 	<element name="Acid Splash" type="Spell" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_SPELL_ACID_SPLASH">
 		<supports>Artificer, Sorcerer, Wizard, Damaging Spell, Spell Saving Throw</supports>
 		<description>
-			<p>You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere. Each creature in that Sphere must succeed in a Dexterity saving throw or take 1d6 Acid damage.</p>
+			<p>You create an acidic bubble at a point within range, where it explodes in a 5-foot-radius Sphere. Each creature in that Sphere must succeed on a Dexterity saving throw or take 1d6 Acid damage.</p>
 			<p class="indent"><b><i>Cantrip Upgrade.</i></b> The damage increases by 1d6 when you reach levels 5 (2d6), 11 (3d6), and 17 (4d6).</p>
 		</description>
 		<setters>
@@ -30,7 +30,7 @@
 	<element name="Aid" type="Spell" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_SPELL_AID">
 		<supports>Artificer, Bard, Cleric, Druid, Paladin, Ranger, Healing Spell</supports>
 		<description>
-			<p>Choose up to three creatures within range. Each target's Hit Point maximum and current Hit Points increases by 5 for the duration.</p>
+			<p>Choose up to three creatures within range. Each target's Hit Point maximum and current Hit Points increase by 5 for the duration.</p>
 			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> Each target’s Hit Points increase by 5 for each spell slot level above 2.</p>
 		</description>
 		<setters>
@@ -377,7 +377,7 @@
 		<supports>Warlock, Damaging Spell</supports>
 		<description>
 			<p>Protective magical frost surrounds you. You gain 5 Temporary Hit Points. If a creature hits you with a melee attack roll before the spell ends, the creature takes 5 Cold damage. The spell ends early if you have no Temporary Hit Points.</p>
-			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The Temporary Hit Points and the Cold damage both increase by 5 for each spell slot above 1.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The Temporary Hit Points and the Cold damage both increase by 5 for each spell slot level above 1.</p>
 		</description>
 		<setters>
 			<set name="keywords">thp, cold, damage, upcasting, higher-level spell slot</set>
@@ -1897,7 +1897,7 @@
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-			<set name="materialComponent">a bit of phosphorous</set>
+			<set name="materialComponent">a bit of phosphorus</set>
 			<set name="isConcentration">true</set>
 			<set name="duration">Concentration, up to 1 minute</set>
 		</setters>
@@ -2721,7 +2721,7 @@
 			<p class="indent">On each of your turns until the spell ends, you can take a Magic Action to target another creature but can't target a creature again if it has succeeded on a save against this casting of the spell.</p>
 			<p class="indent"><b><i>Asleep.</i></b> The target has the Unconscious condition. It wakes up if it takes any damage or if another creature takes an action to shake it awake.</p>
 			<p class="indent"><b><i>Panicked.</i></b> The target has the Frightened condition. On each of its turns, the Frightened target must take the Dash action and move away from you by the safest and shortest route available. If the target moves to a space at least 60 feet away from you where it can't see you, this effect ends.</p>
-			<p class="indent"><b><i>Sickened.</i></b>The target has the Poisoned condition.</p>
+			<p class="indent"><b><i>Sickened.</i></b> The target has the Poisoned condition.</p>
 		</description>
 		<setters>
 			<set name="keywords">wisdom, save, frightened, poisoned, unconscious</set>
@@ -3122,12 +3122,12 @@
 			<p>You create a 5-foot-diameter sphere of fire in an unoccupied space on the ground within range. It lasts for the duration. Any creature that ends its turn within 5 feet of the sphere makes a Dexterity saving throw, taking 2d6 Fire damage on a failed save or half as much damage on a successful one.</p>
 			<p class="indent">As a Bonus Action, you can move the sphere up to 30 feet, rolling it along the ground. If you move the sphere into a creature's space, that creature makes the save against the sphere, and the sphere stops moving for the turn.</p>
 			<p class="indent">When you move the sphere, you can direct it over barriers up to 5 feet tall and jump it across pits up to 10 feet wide. Flammable objects that aren't being worn or carried start burning if touched by the sphere, and it sheds Bright Light in a 20-foot radius and Dim Light for an additional 20 feet.</p>
-			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b>The damage increases by 1d6 for each spell slot level above 2.</p>
+			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage increases by 1d6 for each spell slot level above 2.</p>
 		</description>
 		<setters>
 			<set name="keywords">sphere, dexterity, save, fire, damage, bonus action, upcasting, higher-level spell slot</set>
 			<set name="level">2</set>
-			<set name="school">Conjuration</set>
+			<set name="school">Evocation</set>
 			<set name="time">Action</set>
 			<set name="range">60 feet</set>
 			<set name="hasVerbalComponent">true</set>
@@ -3449,7 +3449,7 @@
 			</ul>
 			<table style="text-align:center;margin-top:2px;margin-bottom:10px">
 				<tr style="font-size:8px"><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td><td colspan="2" /><td>MOD</td><td>SAVE</td></tr>
-				<tr><td><b>STR</b></td><td>17</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>12</td><td>+1</td><td>+1</td><td><b>CON</b></td><td>15</td><td>+2</td><td>+2</td></tr>
+				<tr><td><b>STR</b></td><td>17</td><td>+3</td><td>+3</td><td><b>DEX</b></td><td>13</td><td>+1</td><td>+1</td><td><b>CON</b></td><td>15</td><td>+2</td><td>+2</td></tr>
 				<tr><td><b>INT</b></td><td>4</td><td>-3</td><td>-3</td><td><b>WIS</b></td><td>14</td><td>+2</td><td>+2</td><td><b>CHA</b></td><td>3</td><td>-4</td><td>-4</td></tr>
 			</table>
 			<ul class="unstyled mb">
@@ -3464,7 +3464,7 @@
 				<p><em><strong>Poison Jab.</strong> Melee Attack Roll:</em> Bonus equals your spell attack modifier, reach 10 ft. <em>Hit:</em> 1d6 + 3 + the spell’s level Piercing damage plus 1d4 Poison damage.</p>
 				<p><em><strong>Web Bolt (Spider Only).</strong> Ranged Attack Roll:</em> Bonus equals your spell attack modifier, range 60 ft. <em>Hit:</em> 1d10 + 3 + the spell’s level Bludgeoning damage, and the target's Speed is reduced to 0 until the start of the insect's next turn.</p>
 			<h4 style="margin-top:5px">Bonus Actions</h4>
-				<p><em><strong>Venomous Spew (Centipede Only).</strong> Constitution Saving Throw:</em> DC equals your spell save DC, one creature the insect can see within 10 feet of itself. <i>Failure:</i> The target has the Poisoned condition until the start of the insect's next turn.</p>
+				<p><em><strong>Venomous Spew (Centipede Only).</strong> Constitution Saving Throw:</em> Your spell save DC, one creature the insect can see within 10 feet. <i>Failure:</i> The target has the Poisoned condition until the start of the insect's next turn.</p>
 		</description>
 	</element>
 
@@ -3514,7 +3514,7 @@
 			<p class="indent">When you inscribe the glyph, you set its trigger and choose whether it's an explosive rune or a spell glyph, as explained below.</p>
 			<p class="indent"><b><i>Set the Trigger.</i></b> You decide what triggers the glyph when you cast the spell. For glyphs inscribed on a surface, common triggers include touching or stepping on the glyph, removing another object covering it, or approaching within a certain distance of it. For glyphs inscribed within an object, common triggers include opening that object or seeing the glyph. Once a glyph is triggered, this spell ends.</p>
 			<p class="indent">You can refine the trigger so that only creatures of certain types activate it (for example, the glyph could be set to affect Aberrations). You can also set conditions for creatures that don't trigger the glyph, such as those who say a certain password.</p>
-			<p class="indent"><b><i>Explosive Runes.</i></b> When triggered, the glyph erupts with magical energy in a 20-foot-radius Sphere centered on the glyph. Each creature in the area makes a Dexterity saving throw. A creature takes 5d8 Acid, Cold, Fire, Lightning, or Thunder damage (your choice when you create the glyph) on a failed save or half as much damage on a successful one.</p>
+			<p class="indent"><b><i>Explosive Rune.</i></b> When triggered, the glyph erupts with magical energy in a 20-foot-radius Sphere centered on the glyph. Each creature in the area makes a Dexterity saving throw. A creature takes 5d8 Acid, Cold, Fire, Lightning, or Thunder damage (your choice when you create the glyph) on a failed save or half as much damage on a successful one.</p>
 			<p class="indent"><b><i>Spell Glyph.</i></b> You can store a prepared spell of level 3 or lower in the glyph by casting it as part of creating the glyph. The spell must target a single creature or an area. The spell being stored has no immediate effect when cast in this way.</p>
 			<p class="indent">When the glyph is triggered, the stored spell takes effect. If the spell has a target, it targets the creature that triggered the glyph. If the spell affects an area, the area is centered on that creature. If the spell summons Hostile creatures or creates harmful objects or traps, they appear as close as possible to the intruder and attack it. If the spell requires Concentration, it lasts until the end of its full duration.</p>
 			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> The damage of an explosive rune increases by 1d8 for each spell slot level above 3. If you create a spell glyph, you can store any spell of up to the same level as the spell slot you use for the <i>Glyph of Warding</i>.</p>
@@ -3544,7 +3544,7 @@
 			<set name="level">1</set>
 			<set name="school">Conjuration</set>
 			<set name="time">Action</set>
-			<set name="range">Touch</set>
+			<set name="range">Self</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
@@ -4321,7 +4321,7 @@
 			<set name="hasMaterialComponent">true</set>
 			<set name="materialComponent">a pinch of phosphorus</set>
 			<set name="isConcentration">true</set>
-			<set name="duration">Concentration, up to 1 hour</set>
+			<set name="duration">Concentration, up to 1 minute</set>
 		</setters>
 	</element>
 
@@ -6274,7 +6274,7 @@
 				</thead>
 				<tr><td class="left">Secondhand (heard of the target)</td><td>+5</td></tr>
 				<tr><td class="left">Firsthand (met the target)</td><td>0</td></tr>
-				<tr><td class="left">Familiar (know the target well)</td><td>-5</td></tr>
+				<tr><td class="left">Extensive (know the target well)</td><td>-5</td></tr>
 			</table>
 			<table>
 				<thead>
@@ -6576,7 +6576,7 @@
 			<set name="hasMaterialComponent">true</set>
 			<set name="materialComponent">a bit of fleece</set>
 			<set name="isConcentration">true</set>
-			<set name="duration">Concentration, up to 10 minute</set>
+			<set name="duration">Concentration, up to 10 minutes</set>
 		</setters>
 	</element>
 
@@ -6749,7 +6749,6 @@
 			<p class="indent">You can also turn Difficult Terrain caused by plant growth (such as thickets and undergrowth) into ordinary terrain that lasts for the duration. Or you can turn ordinary terrain where plants are present into Difficult Terrain that lasts for the duration.</p>
 			<p class="indent">The spell doesn't enable plants to uproot themselves and move about, but they can move their branches, tendrils, and stalks for you.</p>
 			<p class="indent">If a Plant creature is in the area, you can communicate with it as if you shared a common language.</p>
-			<p class="indent">This spell can cause the plants created by the entangle spell to release a restrained creature.</p>
 		</description>
 		<setters>
 			<set name="keywords">communication, emanation, difficult terrain</set>
@@ -7269,7 +7268,7 @@
 			<h4 style="margin-top:5px">Traits</h4>
 				<p><strong><em>Shared Resistances.</em></strong> When you summon the spirit, choose one of its Resistances. You have Resistance to the chosen damage type until the spell ends.</p>
 			<h4 style="margin-top:5px">Actions</h4>
-				<p><em><strong>Multiattack.</strong></em> The spirit makes a number of Rend attacks equal to half this spell's level (round down), and it uses its Breath Weapon.</p>
+				<p><em><strong>Multiattack.</strong></em> The spirit makes a number of Rend attacks equal to half the spell's level (round down), and it uses Breath Weapon.</p>
 				<p><em><strong>Rend.</strong> Melee Attack Roll:</em> Bonus equals your spell attack modifier, reach 10 ft. <em>Hit:</em> 1d6 + 4 + the spell’s level Piercing damage.</p>
 				<p><em><strong>Breath Weapon.</strong> Dexterity Saving Throw:</em> DC equals your spell save DC, each creature in a 30-foot Cone. <em>Failure:</em> 2d6 damage of a type this spirit has Resistance to (your choice when you cast the spell). <em>Success:</em> Half damage.</p>
 		</description>
@@ -7376,7 +7375,7 @@
 				<p><em><strong>Multiattack.</strong></em> The spirit makes a number of Fey Blade attacks equal to half this spell's level (round down).</p>
 				<p><em><strong>Fey Blade.</strong> Melee Attack Roll:</em> Bonus equals your spell attack modifier, reach 5 ft. <em>Hit:</em> 2d6 + 3 + the spell’s level Force damage.</p>
 			<h4 style="margin-top:5px">Bonus Actions</h4>
-				<p style="margin-bottom: 0.3em"><em><strong>Fey Step.</strong></em> The spirit magically teleports up to 30 feet to an unoccupied space it can see. Then one of the following effects occurs, based on a spirit's chosen mood:</p>
+				<p style="margin-bottom: 0.3em"><em><strong>Fey Step.</strong></em> The spirit magically teleports up to 30 feet to an unoccupied space it can see. Then one of the following effects occurs, based on the spirit's chosen mood:</p>
 				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><strong>Fuming.</strong> The spirit has Advantage on the next attack roll it makes before the end of this turn.</p>
 				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><strong>Mirthful.</strong> <em>Wisdom Saving Throw:</em> DC equals your spell save DC, one creature the spirit can see within 10 feet of itself. <em>Failure:</em> The target is Charmed by you and the spirit for 1 minute or until the target takes any damage.</p>
 				<p style="text-indent: -1em; margin-left: 1em; margin-bottom:-15px"><strong>Tricksy.</strong> The spirit fills a 10-foot Cube within 5 feet of it with magical Darkness, which lasts until the end of its next turn.</p>
@@ -7431,7 +7430,7 @@
 			<h4 style="margin-top:5px">Traits</h4>
 				<p><strong><em>Death Throes (Demon Only).</em></strong> When the spirit drops to 0 Hit Points or the spell ends, the spirit explodes. <em>Dexterity Saving Throw:</em> DC equals your spell save DC, each creature in a 10-foot Emanation originating from the spirit. <em>Failure:</em> 2d10 plus this spell's level Fire damage. <em>Success:</em> Half damage.</p>
 				<p><strong><em>Devil's Sight (Devil Only).</em></strong> Magical Darkness doesn't impede the spirit's Darkvision.</p>
-				<p><strong><em>Magical Resistance.</em></strong> The spirit has Advantage on saving throws against spells and other magical effects.</p>
+				<p><strong><em>Magic Resistance.</em></strong> The spirit has Advantage on saving throws against spells and other magical effects.</p>
 			<h4 style="margin-top:5px">Actions</h4>
 				<p><em><strong>Multiattack.</strong></em> The spirit makes a number of attacks equal to half this spell's level (round down).</p>
 				<p><em><strong>Bite (Demon Only).</strong> Melee Attack Roll:</em> Bonus equals your spell attack modifier, reach 5 ft. <em>Hit:</em> 1d12 + 3 + the spell’s level Necrotic damage.</p>
@@ -7481,11 +7480,11 @@
 			<ul class="unstyled mb">
 				<li><strong>Immunities</strong> Necrotic, Poison; Exhaustion, Frightened, Paralyzed, Poisoned</li>
 				<li><strong>Senses</strong> Darkvision 60 ft.; Passive Perception 10</li>
-				<li><strong>Languages</strong> Understands the language you know</li>
+				<li><strong>Languages</strong> Understands the languages you know</li>
 				<li><strong>CR</strong> None (XP 0; PB equals your Proficiency Bonus)</li>
 			</ul>
 			<h4 style="margin-top:5px">Traits</h4>
-				<p><em><strong>Festering Aura (Putrid Only).</strong> Constitution Saving Throw:</em> DC equals your spell save DC, any creature (other than you) that starts its turn within a 5-foot Emanation originating from the spirit. <em>Failure:</em> The creature has the Poisoned condition until the start of its turn.</p>
+				<p><em><strong>Festering Aura (Putrid Only).</strong> Constitution Saving Throw:</em> DC equals your spell save DC, any creature (other than you) that starts its turn within a 5-foot Emanation originating from the spirit. <em>Failure:</em> The creature has the Poisoned condition until the start of its next turn.</p>
 				<p><strong><em>Incorporeal Passage (Ghostly Only).</em></strong> The spirit can move through other creatures and objects as if they were Difficult Terrain. If it ends its turn inside an object, it is shunted to the nearest unoccupied space and takes 1d10 Force damage for every 5 feet traveled.</p>
 			<h4 style="margin-top:5px">Actions</h4>
 				<p><em><strong>Multiattack.</strong></em> The spirit makes a number of attacks equal to half this spell's level (round down).</p>
@@ -7813,7 +7812,7 @@
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-			<set name="materialComponent">the stem of a plant with thorns</set>
+			<set name="materialComponent">the stem of a thorny plant with thorns</set>
 			<set name="duration">Instantaneous</set>
 		</setters>
 	</element>
@@ -7937,7 +7936,7 @@
 			<set name="range">10 feet</set>
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
-			<set name="duration">1 round</set>
+			<set name="duration">1 minute</set>
 		</setters>
 	</element>
 
@@ -8085,7 +8084,7 @@
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-			<set name="materialComponent">a piece of string and of wood</set>
+			<set name="materialComponent">a bit of string and of wood</set>
 			<set name="duration">1 hour</set>
 		</setters>
 	</element>

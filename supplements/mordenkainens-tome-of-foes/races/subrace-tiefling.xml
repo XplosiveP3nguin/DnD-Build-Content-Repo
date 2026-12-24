@@ -23,23 +23,23 @@
 		</rules>
 	</element>
 	
-	<!-- Baalzebub -->
-	<element name="Tiefling (Baalzebub)" type="Sub Race" source="Mordenkainen’s Tome of Foes" id="ID_WOTC_MTOF_SUBRACE_TIEFLING_BAALZEBUB">
+	<!-- Baalzebul -->
+	<element name="Tiefling (Baalzebul)" type="Sub Race" source="Mordenkainen’s Tome of Foes" id="ID_WOTC_MTOF_SUBRACE_TIEFLING_BAALZEBUB">
 		<supports>Tiefling</supports>
 		<description>
-			<p>The crumbling realm of Maladomini is ruled by Baalzebub, who excels at corrupting those whose minor sins can be transformed into acts of damntaion. Tielflings linked this this archdevil can corrupt others both physically and psychically.</p>
+			<p>The crumbling realm of Maladomini is ruled by Baalzebul, who excels at corrupting those whose minor sins can be transformed into acts of damnation. Tieflings linked to this archdevil can corrupt others both physically and psychically.</p>
 			<p class="indent"><b><i>Ability Score Increase. </i></b>Your Charisma score increases by 2, and your Intelligence score increases by 1.</p>
 			<p class="indent"><b><i>Legacy of Maladomini. </i></b>You know the thaumaturgy cantrip. When you reach 3rd level, you can cast the ray of sickness spell as a 2nd-level spell once with this trait and regain the ability to do so when you finish a long rest. When you reach 5th level, you can cast the crown of madness spell once with this trait and regain the ability to do so when you finish a long rest. Charisma is your spellcasting ability for these spells.</p>
 		</description>
-		<sheet alt="Tiefling (Baalzebub)" display="false">
-			<description>Descended of Baalzebub</description>
+		<sheet alt="Tiefling (Baalzebul)" display="false">
+			<description>Descended of Baalzebul</description>
 		</sheet>
 		<rules>
 			<grant type="Grants" id="ID_INTERNAL_GRANTS_TIEFLING_SUBRACE" />
 			<stat name="charisma" value="2" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
 			<stat name="intelligence" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
-			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Baalzebub)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
-			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Baalzebub)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +2 (Baalzebul)" supports="Custom Ability Score Increase 2" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
+			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Baalzebul)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />
 			<grant type="Racial Trait" id="ID_WOTC_MTOF_RACIAL_TRAIT_BAALZEBUB_LEGACY_OF_MALADOMINI" />
 		</rules>
 	</element>
@@ -61,7 +61,7 @@
 	<element name="Tiefling (Dispater)" type="Sub Race" source="Mordenkainen’s Tome of Foes" id="ID_WOTC_MTOF_SUBRACE_TIEFLING_DISPATER">
 		<supports>Tiefling</supports>
 		<description>
-			<p>The great city of Dis occupies most of Hell’s second layer. It is a place where secrets are uncovered and shared with the highest bidder, making tieflings tied to Dispayer excellent spies and infiltrators.</p>
+			<p>The great city of Dis occupies most of Hell’s second layer. It is a place where secrets are uncovered and shared with the highest bidder, making tieflings tied to Dispater excellent spies and infiltrators.</p>
 			<p class="indent"><b><i>Ability Score Increase. </i></b>Your Charisma score increases by 2, and your Dexterity score increases by 1.</p>
 			<p class="indent"><b><i>Legacy of Dis. </i></b>You know the thaumaturgy cantrip. When you reach 3rd level, you can cast the disguise self spell once with this trait and regain the ability to do so when you finish a long rest. When you reach 5th level, you can cast the detect thoughts spell once with this trait and regain the ability to do so when you finish a long rest. Charisma is your spellcasting ability for these spells.</p>
 		</description>

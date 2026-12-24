@@ -30,7 +30,7 @@
     <element name="Fortune’s Favor" type="Spell" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_SPELL_FORTUNES_FAVOR">
         <supports>Wizard</supports>
         <description>
-            <p>You impart latent luck to yourself or one willing creature you can see within range. When the chosen creature makes an attack roll, an ability check, or a saving throw before the spell ends, it can dismiss this spell on itself to roll and additional d20 and choose which of the d20s to use. Alternatively, when an attack roll is made against the chosen creature, it can dismiss this spell on itself to roll a d20 and choose which of the d20s to use, the one it rolled or the one the attacker rolled.</p>
+            <p>You impart latent luck to yourself or one willing creature you can see within range. When the chosen creature makes an attack roll, an ability check, or a saving throw before the spell ends, it can dismiss this spell on itself to roll an additional d20 and choose which of the d20s to use. Alternatively, when an attack roll is made against the chosen creature, it can dismiss this spell on itself to roll a d20 and choose which of the d20s to use, the one it rolled or the one the attacker rolled.</p>
             <p class="indent">If the original d20 roll has advantage or disadvantage, the creature rolls the additional d20 after advantage or disadvantage has been applied to the original roll.</p>
             <p class="indent"><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 3rd level or higher, you can target one additional creature for each slot level above 2nd.</p>
         </description>
@@ -38,7 +38,7 @@
             <set name="keywords">dunamancy</set>
             <set name="level">2</set>
             <set name="school" addition="Dunamancy">Divination</set>
-            <set name="time">1 action</set>
+            <set name="time">1 minute</set>
             <set name="duration">1 hour</set>
             <set name="range">60 feet</set>
             <set name="hasVerbalComponent">true</set>
@@ -58,7 +58,7 @@
             <set name="keywords">dunamancy,chronurgy</set>
             <set name="level">1</set>
             <set name="school" addition="Dunamancy">Divination</set>
-            <set name="time">1 action</set>
+            <set name="time">1 minute</set>
             <set name="duration">8 hours</set>
             <set name="range">Touch</set>
             <set name="hasVerbalComponent">true</set>
@@ -73,7 +73,7 @@
         <supports>Wizard, Spell Saving Throw</supports>
         <description>
             <p>You manifest a ravine of gravitational energy in a line originating from you that is 100 feet long and 5 feet wide. Each creature in that line must make a Constitution saving throw, taking 8d8 force damage on a failed save, or half as much damage on a successful one.</p>
-            <p class="indent">Each creature within 10 feet of the line but not in it must succeed on a Constitution saving throw or take 8d8 force damage and be pulled toward the line until the creature is within its area.</p>
+            <p class="indent">Each creature within 10 feet of the line but not in it must succeed on a Constitution saving throw or take 8d8 force damage and be pulled toward the line until the creature is in its area.</p>
             <p class="indent"><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 7th level or higher, the damage increases by 1d8 for each slot level above 6th.</p>
         </description>
         <setters>
@@ -94,7 +94,7 @@
     <element name="Gravity Sinkhole" type="Spell" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_SPELL_GRAVITY_SINKHOLE">
         <supports>Wizard, Spell Saving Throw</supports>
         <description>
-            <p>A 20-foot-radius sphere of crushing force forms at a point you can see within range and tugs at the creatures there. Each creature within the sphere must make a Constitution saving throw. On a failed save, the creature takes 5d10 force damage and is pulled in a straight line toward the center of the sphere, ending in an unoccupied space as close to the center as possible (even if that space is in the air). On a successful save, the creature takes half as much damage and isn’t pulled.</p>
+            <p>A 20-foot-radius sphere of crushing force forms at a point you can see within range and tugs at the creatures there. Each creature in the sphere must make a Constitution saving throw. On a failed save, the creature takes 5d10 force damage and is pulled in a straight line toward the center of the sphere, ending in an unoccupied space as close to the center as possible (even if that space is in the air). On a successful save, the creature takes half as much damage and isn’t pulled.</p>
             <p class="indent"><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 5th level or higher, the damage increases by 1d10 for each slot level above 4th.</p>
         </description>
         <setters>
@@ -137,7 +137,7 @@
     <element name="Magnify Gravity" type="Spell" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_SPELL_MAGNIFY_GRAVITY">
         <supports>Wizard, Spell Saving Throw</supports>
         <description>
-            <p>The gravity in a 10-foot-radius sphere centered on a point you can see within range increases for a moment. Each creature in the sphere on the turn when you cast the spell must make a Constitution saving throw. On a failed save, a creature takes 2d8 force damage, and its speed is halved until the end of the next turn. On a successful save, a creature takes half as much damage and suffers no reduction to its speed.</p>
+            <p>The gravity in a 10-foot-radius sphere centered on a point you can see within range increases for a moment. Each creature in the sphere on the turn when you cast the spell must make a Constitution saving throw. On a failed save, a creature takes 2d8 force damage, and its speed is halved until the end of its next turn. On a successful save, a creature takes half as much damage and suffers no reduction to its speed.</p>
             <p class="indent">Until the start of your next turn, any object that isn’t being worn or carried in the sphere requires a successful Strength check against your spell save DC to pick up or move.</p>
             <p class="indent"><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 2nd level or higher, the damage increases by 1d8 for each slot level above 1st.</p>
         </description>
@@ -181,7 +181,7 @@
     <element name="Ravenous Void" type="Spell" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_SPELL_RAVENOUS_VOID">
         <supports>Wizard, Spell Saving Throw</supports>
         <description>
-            <p>You create a 20-foot-radius sphere of destructive gravitational force centered on a point that you can see within range. For the spell’s duration, the sphere and any space within 100 feet of it are difficult terrain, and nonmagical objects fully inside the sphere are destroyed if they aren’t being worn or carried.</p>
+            <p>You create a 20-foot-radius sphere of destructive gravitational force centered on a point you can see within range. For the spell’s duration, the sphere and any space within 100 feet of it are difficult terrain, and nonmagical objects fully inside the sphere are destroyed if they aren’t being worn or carried.</p>
             <p class="indent">When the sphere appears and at the start of each of your turns until the spell ends, unsecured objects within 100 feet of the sphere are pulled toward the sphere’s center, ending in an unoccupied space as close to the center as possible.</p>
             <p class="indent">A creature that starts its turn within 100 feet of the sphere must succeed on a Strength saving throw or be pulled straight toward the sphere’s center, ending in an unoccupied space as close to the center as possible. A creature that enters the sphere for the first time on a turn or starts its turn there takes 5d10 force damage and is restrained until it is no longer in the sphere. If the sphere is in the air, the restrained creature hovers inside the sphere. A creature can use its action to make a Strength check against your spell save DC, ending this restrained condition on itself or another creature in the sphere that it can reach. A creature reduced to 0 hit points by this spell is annihilated, along with any non-magical items it is wearing or carrying.</p>
         </description>
@@ -211,7 +211,7 @@
                 </thead>
                 <tr><td>1-2</td><td><strong>Vision of the Far Realm.</strong> The target takes 6d12 psychic damage, and it is stunned until the end of the turn.</td></tr>
                 <tr><td>3-5</td><td><strong>Rending Rift.</strong> The target must make a Dexterity saving throw, taking 8d12 force damage on a failed save, or half as much damage on a successful one.</td></tr>
-                <tr><td>6-8</td><td><strong>Wormhole.</strong> The target is teleported, along with everything it is wearing or carrying, up to 30 feet to an unoccupied space of your choice that you can see. The target also takes 10d12 force damage and is knocked prone.</td></tr>
+                <tr><td>6-8</td><td><strong>Wormhole.</strong> The target is teleported, along with everything it is wearing and carrying, up to 30 feet to an unoccupied space of your choice that you can see. The target also takes 10d12 force damage and is knocked prone.</td></tr>
                 <tr><td>9-10</td><td><strong>Chill of the Dark Void.</strong> The target takes 10d12 cold damage, and it is blinded until the end of the turn.</td></tr>
             </table>
         </description>
@@ -254,7 +254,7 @@
     <element name="Temporal Shunt" type="Spell" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_SPELL_TEMPORAL_SHUNT">
         <supports>Wizard, Spell Saving Throw</supports>
         <description>
-            <p>You target the triggering creature, which must succeed on a Wisdom saving throw or vanish, being thrown into another point in time and causing the attack to miss or spell to be wasted. At the start of its next turn, the target reappears where it was or in the closest unoccupied space. The target doesn’t remember you casting the spell or being affected by it.</p>
+            <p>You target the triggering creature, which must succeed on a Wisdom saving throw or vanish, being thrown to another point in time and causing the attack to miss or the spell to be wasted. At the start of its next turn, the target reappears where it was or in the closest unoccupied space. The target doesn’t remember you casting the spell or being affected by it.</p>
             <p class="indent"><strong><em>At Higher Levels.</em></strong> When you cast this spell using a spell slot of 6th level or higher, you can target one additional creature for each slot level above 5th. All targets must be within 30 feet of each other.</p>
         </description>
         <setters>
@@ -295,7 +295,7 @@
     <element name="Time Ravage" type="Spell" source="Explorer’s Guide to Wildemount" id="ID_WOTC_EGTW_SPELL_TIME_RAVAGE">
         <supports>Wizard, Spell Saving Throw</supports>
         <description>
-            <p>You target a creature you can see within range, putting its physical form through the devastation of rapid aging. The target must make a Constitution saving throw, taking 10d12 points of necrotic damage on a failed save, or half as much damage on a successful one. If the save fails, the target also ages tot he point where it has only 30 days left before it dies of old age. In this aged state, the target has disadvantage on attack rolls, ability checks, and saving throws, and its walking speed is halved. Only the <em>wish</em> spell or the <em>greater restoration</em> spell cast with a 9th-level spell slot can end these effects and restore the target to its previous age.</p>
+            <p>You target a creature you can see within range, putting its physical form through the devastation of rapid aging. The target must make a Constitution saving throw, taking 10d12 necrotic damage on a failed save, or half as much damage on a successful one. If the save fails, the target also ages to the point where it has only 30 days left before it dies of old age. In this aged state, the target has disadvantage on attack rolls, ability checks, and saving throws, and its walking speed is halved. Only the <em>wish</em> spell or the <em>greater restoration</em> cast with a 9th-level spell slot can end these effects and restore the target to its previous age.</p>
         </description>
         <setters>
             <set name="keywords">necrotic,dunamancy,chronurgy</set>

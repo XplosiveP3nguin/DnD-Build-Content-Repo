@@ -84,7 +84,7 @@
 		</rules>
 	</element>
 
-	<element name="Level 6: Improved Flare" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_LIGHT_DOMAIN_IMPROVED_FLARE">
+	<element name="Level 6: Improved Warding Flare" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_LIGHT_DOMAIN_IMPROVED_FLARE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_CLERIC_LIGHT_DOMAIN_IMPROVED_FLARE</requirements>
 		<description>
 			<p>You regain all expended uses of your Warding Flare when you finish a Short or Long Rest.</p>

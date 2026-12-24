@@ -629,7 +629,7 @@
 			<p>You can cast augury as a ritual with this trait. Once you do so, you can’t cast it in this way again until you finish a long rest.</p>
 		</description>
 		<sheet usage="1/Long Rest">
-			<description>You can cast augury as a ritual, using Wisdom as your spellcasting ability..</description>
+			<description>You can cast augury as a ritual, using Wisdom as your spellcasting ability.</description>
 		</sheet>
 	</element>
 	<element name="Seer" type="Racial Trait" source="Mythic Odysseys of Theros" id="ID_WOTC_MOOT_RACIAL_TRAIT_ORACLE_SEER">
@@ -640,7 +640,7 @@
 			<p>You can cast divination as a ritual with this trait. Once you do so, you can’t cast it in this way again until you finish a long rest.</p>
 		</description>
 		<sheet usage="1/Long Rest">
-			<description>You can cast divination as a ritual, using Wisdom as your spellcasting ability..</description>
+			<description>You can cast divination as a ritual, using Wisdom as your spellcasting ability.</description>
 		</sheet>
 	</element>
 	<element name="Sibyl" type="Racial Trait" source="Mythic Odysseys of Theros" id="ID_WOTC_MOOT_RACIAL_TRAIT_ORACLE_SIBYL">
@@ -933,7 +933,7 @@
 			<set name="category">Ammunition</set>
 			<set name="cost" currency="gp">0</set>
 			<set name="weight" lb="0">0 lb.</set>
-			<set name="rarity">Rare</set>
+			<set name="rarity">Very Rare</set>
 			<set name="stackable">true</set>
 		</setters>
 	</element>
@@ -1113,7 +1113,7 @@
 	<!-- mundaine items / treasures -->
 	<element name="Turquoise Stone" type="Item" source="Mythic Odysseys of Theros" id="ID_WOTC_MOOT_ITEM_TREASURE_NAME_TURQUOISE_STONE">
 		<description>
-			<p>A turquoise stone carved with the symbols of random deity.</p>
+			<p>A turquoise stone carved with the symbols of a random deity.</p>
 		</description>
 		<setters>
 			<set name="keywords">deity,idol</set>
@@ -1126,7 +1126,7 @@
 	</element>
 	<element name="Funerary Mask, Clay" type="Item" source="Mythic Odysseys of Theros" id="ID_WOTC_MOOT_ITEM_TREASURE_FUNERARY_MASK_CLAY">
 		<description>
-			<p>A funerary masks help the newly dead resist the erosion of memory and identity in the Underworld.</p>
+			<p>A funerary mask helps the newly dead resist the erosion of memory and identity in the Underworld.</p>
 		</description>
 		<setters>
 			<set name="category">Treasure</set>
@@ -1138,7 +1138,7 @@
 	</element>
 	<element name="Funerary Mask, Gold" type="Item" source="Mythic Odysseys of Theros" id="ID_WOTC_MOOT_ITEM_TREASURE_FUNERARY_MASK_GOLD">
 		<description>
-			<p>A funerary masks help the newly dead resist the erosion of memory and identity in the Underworld.</p>
+			<p>A funerary mask helps the newly dead resist the erosion of memory and identity in the Underworld.</p>
 		</description>
 		<setters>
 			<set name="category">Treasure</set>
@@ -1189,7 +1189,7 @@
 			<set name="keywords">jar</set>
 			<set name="category">Treasure</set>
 			<set name="cost" currency="gp">25</set>
-			<set name="weight" lb="0">0 lb.</set>
+			<set name="weight" lb="30">30 lb.</set>
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
@@ -1222,7 +1222,7 @@
 	<element name="Orestes’s Clay Burial Mask" type="Magic Item" source="Mythic Odysseys of Theros" id="ID_WOTC_MOOT_MAGIC_ITEM_ORESTESS_CLAY_BURIAL_MASK">
 		<description>
 			<p>This mask is sculpted with a look of wide-eyed shock.</p>
-			<p class="indent">While you wear this mark, you can move up, down, and across vertical surfaces and upside down along ceilings, while leaving your hands free. You have a climbing speed equal to your walking speed. However, the mask doesn’t allow you to move this way on a slippery surface, such as one covered by ice or oil.</p>
+			<p class="indent">While you wear this mask, you can move up, down, and across vertical surfaces and upside down along ceilings, while leaving your hands free. You have a climbing speed equal to your walking speed. However, the mask doesn’t allow you to move this way on a slippery surface, such as one covered by ice or oil.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>

@@ -141,7 +141,7 @@
 	<element name="Create Bonfire" type="Spell" source="Princes of the Apocalypse" id="ID_POTA_SPELL_CREATEBONFIRE">
 		<supports>Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
 		<description>
-			<p>You create a bonfire on ground that you can see within range. Until the spell ends, the magic bonfire fills a 5-foot cube. Any creature in the bonfire’s space when you cast the spell must succeed on a Dexterity saving throw or take 1d8 fire damage. A creature must also make the saving throw when it moves into the bonfire’s space for the first time on a turn or ends its turn there.</p>
+			<p>You create a bonfire on ground that you can see within range. Until the spell ends, the magic bonfire fills a 5-foot cube. Any creature in the bonfire’s space when you cast the spell must succeed on a Dexterity saving throw or take 1d8 fire damage. A creature must also make the saving throw when it enters the bonfire’s space for the first time on a turn or ends its turn there.</p>
 			<p class="indent">The bonfire ignites flammable objects in its area that aren’t being worn or carried.</p>
 			<p class="indent">The spell’s damage increases by 1d8 when you reach 5th level (2d8), 11th level (3d8), and 17th level (4d8).</p>
 		</description>
@@ -169,7 +169,7 @@
 				<li>You double or halve the area of bright light and dim light cast by the flame, change its color, or both. The change lasts for 1 hour.</li>
 				<li>You cause simple shapes—such as the vague form of a creature, an inanimate object, or a location—to appear within the flames and animate as you like. The shapes last for 1 hour.</li>
 			</ul>
-			<p>If you cast this spell multiple times, you can have up to three non-instantaneous effects created by it active at a time, and you can dismiss such an effect as an action.</p>
+			<p>If you cast this spell multiple times, you can have up to three of its non-instantaneous effects active at a time, and you can dismiss such an effect as an action.</p>
 		</description>
 		<setters>
 			<set name="level">0</set>
@@ -425,7 +425,7 @@
 		</setters>
 	</element>
 	<element name="Investiture of Flame" type="Spell" source="Princes of the Apocalypse" id="ID_POTA_SPELL_INVESTITUREOFFLAME">
-		<supports>Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<supports>Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
 		<description>
 			<p>Flames race across your body, shedding bright light in a 30-foot radius and dim light for an additional 30 feet for the spell’s duration. The flames don’t harm you. Until the spell ends, you gain the following benefits:</p>
 			<ul>
@@ -449,7 +449,7 @@
 		</setters>
 	</element>
 	<element name="Investiture of Ice" type="Spell" source="Princes of the Apocalypse" id="ID_POTA_SPELL_INVESTITUREOFICE">
-		<supports>Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<supports>Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
 		<description>
 			<p>Until the spell ends, ice rimes your body, and you gain the following benefits:</p>
 			<ul>
@@ -474,7 +474,7 @@
 		</setters>
 	</element>
 	<element name="Investiture of Stone" type="Spell" source="Princes of the Apocalypse" id="ID_POTA_SPELL_INVESTITUREOFSTONE">
-		<supports>Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<supports>Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
 		<description>
 			<p>Until the spell ends, bits of rock spread across your body, and you gain the following benefits:</p>
 			<ul>
@@ -498,7 +498,7 @@
 		</setters>
 	</element>
 	<element name="Investiture of Wind" type="Spell" source="Princes of the Apocalypse" id="ID_POTA_SPELL_INVESTITUREOFWIND">
-		<supports>Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
+		<supports>Druid, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
 		<description>
 			<p>Until the spell ends, wind whirls around you, and you gain the following benefits:</p>
 			<ul>
@@ -544,7 +544,7 @@
 		<supports>Druid, Warlock, Ranged, Spell Attack</supports>
 		<description>
 			<p>You touch one to three pebbles and imbue them with magic. You or someone else can make a ranged spell attack with one of the pebbles by throwing it or hurling it with a sling. If thrown, it has a range of 60 feet. If someone else attacks with the pebble, that attacker adds your spellcasting ability modifier, not the attacker’s, to the attack roll. On a hit, the target takes bludgeoning damage equal to 1d6 + your spellcasting ability modifier. Hit or miss, the spell then ends on the stone.</p>
-			<p class="indent">If you cast this spell again, the spell ends on any pebbles still affected by your previous casting.</p>
+			<p class="indent">If you cast this spell again, the spell ends early on any pebbles still affected by it.</p>
 		</description>
 		<setters>
 			<set name="level">0</set>
@@ -652,7 +652,7 @@
 	<element name="Pyrotechnics" type="Spell" source="Princes of the Apocalypse" id="ID_POTA_SPELL_PYROTECHNICS">
 		<supports>Bard, Sorcerer, Wizard, Spell Saving Throw</supports>
 		<description>
-			<p>Choose an area of nonmagical flame that you can see and that fits within a 5-foot cube within range. You can extinguish the fire in that area, and you create either fireworks or smoke.</p>
+			<p>Choose an area of nonmagical flame that you can see and that can fit within a 5-foot cube within range. You can extinguish the fire in that area, and you create either fireworks or smoke.</p>
 			<p class="indent">Fireworks. The target explodes with a dazzling display of colors. Each creature within 10 feet of the target must succeed on a Constitution saving throw or become blinded until the end of your next turn.</p>
 			<p class="indent">Smoke. Thick black smoke spreads out from the target in a 20-foot radius, moving around corners. The area of the smoke is heavily obscured. The smoke persists for 1 minute or until a strong wind disperses it.</p>
 		</description>
@@ -826,7 +826,7 @@
 	<element name="Vitriolic Sphere" type="Spell" source="Princes of the Apocalypse" id="ID_POTA_SPELL_VITRIOLICSPHERE">
 		<supports>Sorcerer, Wizard, Spell Saving Throw</supports>
 		<description>
-			<p>You point at a location within range, and a glowing, 1-foot-diameter ball of emerald acid streaks there and explodes in a 20-foot-radius sphere. Each creature in that area must make a Dexterity saving throw. On a failed save, a creature takes 10d4 acid damage and another 5d4 acid damage at the end of its next turn. On a successful save, a creature takes half the initial damage and no damage at the end of its next turn.</p>
+			<p>You point at a place within range, and a glowing, 1-foot ball of emerald acid streaks there and explodes in a 20-foot radius sphere. Each creature in that area must make a Dexterity saving throw. On a failed save, a creature takes 10d4 acid damage and 5d4 acid damage at the end of its next turn. On a successful save, a creature takes half the initial damage and no damage at the end of its next turn.</p>
 			<p>
 				<span class="feature">At Higher Levels.</span> When you cast this spell using a spell slot of 5th level or higher, the initial damage increases by 2d4 for each slot level above 4th.
 			</p>
@@ -885,7 +885,7 @@
 		</setters>
 	</element>
 	<element name="Warding Wind" type="Spell" source="Princes of the Apocalypse" id="ID_POTA_SPELL_WARDINGWIND">
-		<supports>Bard, Druid, Sorcerer, Warlock, Wizard</supports>
+		<supports>Bard, Druid, Sorcerer, Wizard</supports>
 		<description>
 			<p>A strong wind (20 miles per hour) blows around you in a 10-foot radius and moves with you, remaining centered on you. The wind lasts for the spell’s duration.</p>
 			<p>The wind has the following effects:</p>

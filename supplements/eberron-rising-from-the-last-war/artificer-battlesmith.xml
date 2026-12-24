@@ -195,7 +195,7 @@
 			<set name="conditionImmunities">charmed, exhaustion, poisoned</set>
 			<set name="senses">darkvision 60 ft., passive Perception 10 plus PB×2</set>
 			<set name="languages">understands the languages you speak</set>
-			<set name="challenge">1</set>
+			<set name="challenge">—</set>
 			<set name="traits">ID_WOTC_ERLW_COMPANION_TRAIT_STEEL_DEFENDER_VIGILANT</set>
 			<set name="actions">ID_WOTC_ERLW_COMPANION_ACTION_STEEL_DEFENDER_FORCE_EMPOWERED_REND,ID_WOTC_ERLW_COMPANION_ACTION_STEEL_DEFENDER_REPAIR</set>
 			<set name="reactions">ID_WOTC_ERLW_COMPANION_REACTION_STEEL_DEFENDER_DEFLECT_ATTACK</set>
@@ -281,12 +281,12 @@
 			</ul>
 			<h4 style="margin-top:10px">Actions</h4>
 			<ul class="unstyled">
-				<li><em><strong>Force-Empowered Rend.</strong> Melee Weapon Attack:</em> your spell attack modifier to h it, reach 5 ft., one target you can see. <em>Hit:</em> 1d8 + PB force damage.</li>
+				<li><em><strong>Force-Empowered Rend.</strong> Melee Weapon Attack:</em> your spell attack modifier to hit, reach 5 ft., one target you can see. <em>Hit:</em> 1d8 + PB force damage.</li>
 				<li><em><strong>Repair (3/Day).</strong></em> The magical mechanisms inside the defender restore 2d8 + PB hit points to itself or to one construct or object within 5 feet of it.</li>
 			</ul>
 			<h4 style="margin-top:10px">Reactions</h4>
 			<ul class="unstyled">
-				<li><strong><em>Deflect Attack.</em></strong> The defender imposes disadvantage on the attack roll of one creature it can see that is with in 5 feet of it, provided the attack roll is against a creature other than the defender.</li>
+				<li><strong><em>Deflect Attack.</em></strong> The defender imposes disadvantage on the attack roll of one creature it can see that is within 5 feet of it, provided the attack roll is against a creature other than the defender.</li>
 			</ul>
 		</description>
 	</element>

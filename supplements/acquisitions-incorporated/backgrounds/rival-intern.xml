@@ -69,7 +69,7 @@
     <element name="Feature: Inside Informant" type="Background Feature" source="Acquisitions Incorporated" id="ID_WOTC_ACQINC_BACKGROUND_FEATURE_INSIDE_INFORMANT">
 		<supports>Background Feature</supports>
 		<description>
-			<p>You have connections to your previous employer or other groups you dealt with during your previous employment. You can communicate with your contacts. gaining information at the DM’s discretion.</p>
+			<p>You have connections to your previous employer or other groups you dealt with during your previous employment. You can communicate with your contacts, gaining information at the DM’s discretion.</p>
 		</description>
 		<sheet alt="Inside Informant" />
 	</element>

@@ -93,7 +93,7 @@
 			<set name="level">1</set>
 			<set name="school">Enchantment</set>
 			<set name="time">1 action</set>
-			<set name="duration">Intantaneous</set>
+			<set name="duration">Instantaneous</set>
 			<set name="range">120 feet</set>
 			<set name="hasVerbalComponent">false</set>
 			<set name="hasSomaticComponent">true</set>

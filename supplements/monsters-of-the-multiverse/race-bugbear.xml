@@ -12,7 +12,7 @@
 			<p>Neither bugs nor bears, bugbears are the hulking cousins of goblins and hobgoblins. With roots in the Feywild, early bugbears resided in hidden places, in hard-to-reach and shadowed spaces. Long ago and from out of the corner of your eye, they came to the Material Plane, urged to spread throughout the multiverse by the conquering god Maglubiyet. Centuries later, they still bear a fey gift for lurking just out of sight, and many of them have sneaked away from that god’s influence.</p>
 			<p class="indent">They are long of limb and covered in coarse hair, with wedge-shaped ears and pointed teeth. Despite their formidable build, bugbears are quiet skulkers, thanks to a fey magic that allows them to hide in spaces seemingly too small for them.</p>
 			<h4>BUGBEAR TRAITS</h4>
-			<p>As an bugbear, you have the following racial traits.</p>
+			<p>As a bugbear, you have the following racial traits.</p>
 			<p class="indent"><strong><em>Creature Type.</em></strong> You are a Humanoid. You are also considered a goblinoid for any prerequisite or effect that requires you to be a goblinoid.</p>
 			<p class="indent"><strong><em>Size.</em></strong> Your size is Medium.</p>
 			<p class="indent"><strong><em>Speed.</em></strong> Your walking speed is 30 feet.</p>
@@ -53,7 +53,7 @@
 		</sheet>
 	</element>
 
-	<element name="Long Limbed" type="Racial Trait" source="Monsters of the Multiverse" id="ID_WOTC_MOTM_RACIAL_TRAIT_BUGBEAR_LONG_LIMBED">
+	<element name="Long-Limbed" type="Racial Trait" source="Monsters of the Multiverse" id="ID_WOTC_MOTM_RACIAL_TRAIT_BUGBEAR_LONG_LIMBED">
 		<description>
 			<p>When you make a melee attack on your turn, your reach for it is 5 feet greater than normal.</p>
 		</description>

@@ -8,7 +8,7 @@
 
 	<element name="Eberron Dragonshard" type="Item" source="Eberron: Rising from the Last War" id="ID_WOTC_ERLW_ITEM_EBERRON_DRAGONSHARD">
 		<description>
-			<p>Eberron dragonshards are found in shallow soil and often encased in geode-like stone shells. Eberron dragonshards can be found almost anywhere, but the most significant deposits have been discovered in jungle environments, notably Q’barra and Xen’drik. In their raw form, Eberron dragonshards are rosy crystals with crimson swirls fl.owing in their depths and are typically refined into a glowing powder. This dragonshard dust can be used to fuel almost any act of magic. When casting a spell, you can use Eberron dragonshard dust in place of any spell component that has a cost, unless the DM says otherwise (the dust’s market value is the same as the replaced component). Eberron dragonshard dust is used in the creation of some magic items, and many powerful tools-such as the lightning rail and elemental airships-require an ongoing expenditure of Eberron dragonshards to maintain their enchantments.</p>
+			<p>Eberron dragonshards are found in shallow soil and often encased in geode-like stone shells. Eberron dragonshards can be found almost anywhere, but the most significant deposits have been discovered in jungle environments, notably Q’barra and Xen’drik. In their raw form, Eberron dragonshards are rosy crystals with crimson swirls flowing in their depths and are typically refined into a glowing powder. This dragonshard dust can be used to fuel almost any act of magic. When casting a spell, you can use Eberron dragonshard dust in place of any spell component that has a cost, unless the DM says otherwise (the dust’s market value is the same as the replaced component). Eberron dragonshard dust is used in the creation of some magic items, and many powerful tools-such as the lightning rail and elemental airships-require an ongoing expenditure of Eberron dragonshards to maintain their enchantments.</p>
 		</description>
 		<setters>
 			<set name="category">Adventuring Gear</set>
@@ -19,7 +19,7 @@
 	</element>
 	<element name="Khyber Dragonshard" type="Item" source="Eberron: Rising from the Last War" id="ID_WOTC_ERLW_ITEM_KHYBER_DRAGONSHARD">
 		<description>
-			<p>Khyber dragonshards are found deep in the earth, often near layers of magma. These crystals typically grow on cavern walls, and superstition says they flourish in areas with significant fiendish activity. Khyber dragonshards are deep blue or dark violet, laced with gleaming veins. Khyber dragonshards have an affinity for binding magics. Elemental binding-which is behind airships, the lightning rail, and elemental galleonsrequires a Khyber dragonshard to hold the elemental. Khyber shards are used for phylacteries, planar binding, and other effects that trap or manipulate spirits. Khyber dragonshards can also be used for necromantic rites.</p>
+			<p>Khyber dragonshards are found deep in the earth, often near layers of magma. These crystals typically grow on cavern walls, and superstition says they flourish in areas with significant fiendish activity. Khyber dragonshards are deep blue or dark violet, laced with gleaming veins. Khyber dragonshards have an affinity for binding magics. Elemental binding-which is behind airships, the lightning rail, and elemental galleons—requires a Khyber dragonshard to hold the elemental. Khyber shards are used for phylacteries, planar binding, and other effects that trap or manipulate spirits. Khyber dragonshards can also be used for necromantic rites.</p>
 		</description>
 		<setters>
 			<set name="category">Adventuring Gear</set>
@@ -628,7 +628,7 @@
 	<element name="Ventilating Lungs" type="Magic Item" source="Eberron: Rising from the Last War" id="ID_WOTC_ERLW_MAGIC_ITEM_VENTILATING_LUNGS">
 		<description>
 			<p>These metallic nodules were created in response to the poisonous gases used on the battlefields of the Last War. When you attune to these lungs, they replace the lungs in your chest, which disappear. The lungs allow you to breathe normally, even in an antimagic field, and their breathing function can’t be suppressed by magic.</p>
-			<p class="indent">Outside an antimagic field or any other effect that suppresses magic, these lungs allow you to breathe normally in any environment (including a vacuum), and you have advantage on saving throws against harmful gases such as those created by a cloudkill spell, a stinking cloud spell, inhaled poisons, and gaseous breath weapons .</p>
+			<p class="indent">Outside an antimagic field or any other effect that suppresses magic, these lungs allow you to breathe normally in any environment (including a vacuum), and you have advantage on saving throws against harmful gases such as those created by a cloudkill spell, a stinking cloud spell, inhaled poisons, and gaseous breath weapons.</p>
 			<p class="indent">As an action, you can use these lungs to exhale a gust of wind, as if you had cast the gust of wind spell (spell save DC 15) with no components. This property of the lungs can’t be used again until the next dawn.</p>
 			<p class="indent">If your attunement to the lungs ends, your original lungs reappear.</p>
 		</description>
@@ -644,7 +644,7 @@
 			<p>A wand sheath clamps onto your arm and imparts the following benefits:</p>
 			<ul>
 				<li>The wand sheath can’t be removed from you while you’re attuned to it.</li>
-				<li>You can insert a wand into the sheath as an action. The sheath can hold only one wand at a time .</li>
+				<li>You can insert a wand into the sheath as an action. The sheath can hold only one wand at a time.</li>
 				<li>You can retract or extend a wand from the sheath as a bonus action. While the wand is extended, you can use it as if you were holding it, but your hand remains free.</li>
 			</ul>
 			<p class="indent">If a sheathed wand requires attunement, you must attune to the wand before you can use it. However, the wand sheath and the attached wand count as a single magic item with regard to the number of magic items you can attune to. If you remove the wand from the sheath, your attunement to the wand ends.</p>

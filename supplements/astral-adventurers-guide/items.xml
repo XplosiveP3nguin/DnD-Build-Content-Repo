@@ -35,8 +35,8 @@
 			<p class="indent"><b><i>Transfer Attunement.</i></b> You can use an action to touch a willing spellcaster. That creature attunes to the <i>spelljamming helm</i> immediately, and your attunement to it ends.</p>
 			<div class="sidebar">
 				<h5>COST OF A SPELLJAMMING HELM</h5>
-				<p>A <i>spelljamming helm</i> propels and steers a ship much as sails, oars, and rudders work on a seafaring vessel, and a <i>spelljamming helm</i> is easy to create if one has the proper spell. <i>Create spelljamming helm</i> spell has a material component cost of 5,000 gp, so that's the least one can pay to acquire a <i>spelljamming helm</i>.</p>
-				<p class="indent">Wildspace merchants, including <b>dohwars</b> and <b>mercanes</b> (both described in <i>Boo's Astral Menagerie</i>, on pages 19 and 37 respectively), typically sell a spelljammer helm for substantially more than it cost to make. How much more depends on the market, but 7,500 gp would be a reasonable demand. A desperate buyer in a seller's market might pay 10,000 gp or more.</p>
+				<p>A <i>spelljamming helm</i> propels and steers a ship much as sails, oars, and rudders work on a seafaring vessel, and a <i>spelljamming helm</i> is easy to create if one has the proper spell. <i>Create spelljamming helm</i> has a material component cost of 5,000 gp, so that's the least one can pay to acquire a <i>spelljamming helm</i>.</p>
+				<p class="indent">Wildspace merchants, including <b>dohwars</b> and <b>mercanes</b> (both described in <i>Boo's Astral Menagerie</i>), typically sell a spelljamming helm for substantially more than it cost to make. How much more depends on the market, but 7,500 gp would be a reasonable demand. A desperate buyer in a seller's market might pay 10,000 gp or more.</p>
 			</div>
 		</description>
 		<setters>
@@ -73,8 +73,8 @@
 				<tr><td>1-2</td><td>Tiny, inedible fish (a creature that consumes it is poisoned for 1 hour)</td></tr>
 				<tr><td>3-5</td><td>Tiny, edible fish (feeds one person)</td></tr>
 				<tr><td>6-8</td><td>Small, edible fish (feeds up to four people)</td></tr>
-				<tr><td>9</td><td>Hostile <b>space eel</b> (see <i>Boo's Astral Menagerie</i>, page 55; feeds up to twelve people)</td></tr>
-				<tr><td>10</td><td>Hostile <b>gray scavver</b> (see <i>Boo's Astral Menagerie</i>, page 49; feeds up to twenty people), some other creature of the DM's choosing, or an Tiny object of the DM's choosing</td></tr>
+				<tr><td>9</td><td>Hostile <b>space eel</b> (see <i>Boo's Astral Menagerie</i>; feeds up to twelve people)</td></tr>
+				<tr><td>10</td><td>Hostile <b>gray scavver</b> (see <i>Boo's Astral Menagerie</i>; feeds up to twenty people), some other creature of the DM's choosing, or an Tiny object of the DM's choosing</td></tr>
 			</table>
 		</description>
 		<setters>
@@ -221,7 +221,7 @@
 				<li><b>Cost:</b> — (included in ship cost)</li>
 			</ul>
 			<p>The ship’s spelljammer can make the following attack when the ship runs into another object or into a Gargantuan creature (see “Crashing”<!-- specify the page number -->).</p>
-			<p class="indent"><i><b>Blunt Ram.</b> Melee Weapon Attack:</i> +8 to hit, range 0 ft., one object or Gargantuan creature. <i>Hit:</i> 88 (16d10) bludgeoning damage. The hammerhead ship takes half asmuch damage and comes to a dead stop. <i>Miss:</i> The attack deals no damage, the target moves into the nearest unoccupied space that isn’t in the hammerhead ship’s path, and the hammerhead ship can continue moving if it has any movement left.</p>
+			<p class="indent"><i><b>Blunt Ram.</b> Melee Weapon Attack:</i> +8 to hit, range 0 ft., one object or Gargantuan creature. <i>Hit:</i> 88 (16d10) bludgeoning damage. The hammerhead ship takes half as much damage and comes to a dead stop. <i>Miss:</i> The attack deals no damage, the target moves into the nearest unoccupied space that isn’t in the hammerhead ship’s path, and the hammerhead ship can continue moving if it has any movement left.</p>
 			<h4 style="border-bottom:0px">2 Mangonels (Crew: 5 Each)</h4>
 			<ul class="unstyled">
 				<li><b>Armor Class:</b> 15</li>
@@ -241,7 +241,7 @@
 
 	<element name="Lamprey Ship" type="Item" source="Astral Adventurer's Guide" id="ID_WOTC_AAG_LAMPREY_SHIP">
 		<description>
-			<p>Lamprey ships are antiquated, being among the oldest spelljamming ships still in use. <b>Psurlons</b> (see <i>Boo’s Astral Menagerie</i>, page 44) are particularly fond of them.</p>
+			<p>Lamprey ships are antiquated, being among the oldest spelljamming ships still in use. <b>Psurlons</b> (see <i>Boo’s Astral Menagerie</i>) are particularly fond of them.</p>
 			<p class="indent">Using the metal grappling jaws built into its bow, a lamprey ship can attach itself to another ship, which is a critical feature during boarding actions. Other standard weapons include four ballistae on the main deck.</p>
 			<p class="indent">A lamprey can float on water, though it can’t land safely on the ground. Lamprey ships that land on the ground have the distressing habit of rolling over, as more than a few crews have discovered to their dismay.</p>
 			<h5>Lamprey Ship Summary</h5>
@@ -266,7 +266,7 @@
 				<li><b>Cost:</b> — (included in ship cost)</li>
 			</ul>
 			<p>It takes 1 action to make a Grappling Jaws attack.</p>
-			<p class="indent"><i><b>Grappling Jaws.</b> Melee Weapon Attack:</i> +6 to hit, range 0 ft., one ship or Gargantuan creature. <i>Hit:</i> 22 (4d10) piercing damage, and the speed of the lamprey ship and the target become 0 until the grapple ends. As an action, a creature can use the grappling jaws’ controls to release the target. Otherwise, the effect ends when the target or the lamprey ship drops to 0 hit points.</p>
+			<p class="indent"><i><b>Grappling Jaws.</b> Melee Weapon Attack:</i> +6 to hit, reach 10 ft., one ship or Gargantuan creature. <i>Hit:</i> 22 (4d10) piercing damage, and the speed of the lamprey ship and the target become 0 until the grapple ends. As an action, a creature can use the grappling jaws’ controls to release the target. Otherwise, the effect ends when the target or the lamprey ship drops to 0 hit points.</p>
 		</description>
 		<setters>
 			<set name="category">Mounts &amp; Vehicles</set>
@@ -289,7 +289,7 @@
 				<tr><td><b>Damage Threshold:</b> 15</td><td><b>Keel/Beam:</b> 80 ft./20 ft.</td></tr>
 				<tr><td><b>Speed:</b> fly 40 ft. (4½ mph)</td><td><b>Cost:</b> 25,000 gp</td></tr>
 			</table>
-			<h4 style="border-bottom:0px">Ballista (Crew: 3 Each)</h4>
+			<h4 style="border-bottom:0px">Ballista (Crew: 3)</h4>
 			<ul class="unstyled">
 				<li><b>Armor Class:</b> 15</li>
 				<li><b>Hit Points:</b> 50</li>
@@ -435,7 +435,7 @@
 		<description>
 			<p>This swift vessel is a relatively recent design, quickly gaining popularity with merchants and pirates. A shrike ship’s legs enable it to land safely on the ground. The ship can float but isn’t built for traveling on water and sinks quickly in rough seas.</p>
 			<p class="indent">Standard weaponry on a shrike ship includes three ballistae—one on the forecastle, one in the middle of the top deck, and one on the sterncastle. In a desperate situation, the ship’s reinforced bow can be used as a piercing ram.</p>
-			<h5>Scorpion Ship Summary</h5>
+			<h5>Shrike Ship Summary</h5>
 			<table>
 				<tr><td><b>Armor Class:</b> 15 (wood)</td><td><b>Cargo:</b> 20 tons</td></tr>
 				<tr><td><b>Hit Points:</b> 250</td><td><b>Crew:</b> 11</td></tr>
@@ -511,7 +511,7 @@
 				<tr><td><b>Armor Class:</b> 15 (wood)</td><td><b>Cargo:</b> 20 tons</td></tr>
 				<tr><td><b>Hit Points:</b> 300</td><td><b>Crew:</b> 13</td></tr>
 				<tr><td><b>Damage Threshold:</b> 15</td><td><b>Keel/Beam:</b> 250 ft./25 ft.</td></tr>
-				<tr><td><b>Speed:</b> 30 ft. (3½ mph)</td><td><b>Cost:</b> 25,000 gp</td></tr>
+				<tr><td><b>Speed:</b> fly 30 ft. (3½ mph)</td><td><b>Cost:</b> 25,000 gp</td></tr>
 			</table>
 			<h4 style="border-bottom:0px">2 Ballistae (Crew: 3 Each)</h4>
 			<ul class="unstyled">

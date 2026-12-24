@@ -10,7 +10,7 @@
 	<element name="Faceless" type="Background" source="Baldur’s Gate: Descent into Avernus" id="ID_WOCT_BGDIA_BACKGROUND_FACELESS">
 		<description>
 			<p>Being who you are, you could never be a hero. Whether due to your class, your people, your family, or your sins, something about you prevents you from effectively pursuing the path you’ve chosen. Even so, that doesn’t stop you. You’ve left your old face behind, taking on a new persona, becoming something more.</p>
-			<p class="indent">Characters with the faceless background don a disguise—literally or otherwise—as they adventure. This persona might be dramatic or subtle. In a way, though, many characters have such larger than life personalities. Therefor, this background largely focuses on detailing the hero behind the mask.</p>
+			<p class="indent">Characters with the faceless background don a disguise—literally or otherwise—as they adventure. This persona might be dramatic or subtle. In a way, though, many characters have such larger than life personalities. Therefore, this background largely focuses on detailing the hero behind the mask.</p>
 			<ul class="unstyled">
 				<li><strong>Skill Proficiencies:</strong> Deception, Intimidation</li>
 				<li><strong>Tool Proficiencies:</strong> Disguise kit</li>
@@ -18,7 +18,7 @@
 				<li><strong>Equipment:</strong> A disguise kit, a costume, a pouch containing 10gp</li>
 			</ul>
 			<h5>Faceless Persona</h5>
-			<p>A faceless character adventures behind the mask of a public persona. This persona is as natural to them as their hidden, true face, but it disguises their identity. Roll on the Faceless Persona table to determine your persona, or work with your DM to create a persona that’s unique to your character and suits the tone of your game.</p>
+			<p>A faceless character adventures behind the mask of a public persona. This persona is as natural to them as their hidden, true face, but it disguises their identity. Roll on the Faceless Persona table to determine your persona, or work with the DM to create a persona that’s unique to your character and suits the tone of your game.</p>
 			<table>
 				<thead>
 					<tr><td>d10</td><td>Persona</td></tr>
@@ -83,7 +83,7 @@
 				<item id="2">What I do, I do for the world. The people don’t realize how much they need me.</item>
 				<item id="3">I’ve seen too many in need. I must not fail them as everyone else has.</item>
 				<item id="4">I stand in opposition, less the wicked go unopposed.</item>
-				<item id="5">I a exceptional. I do this because no one else can, and no one can stop me.</item>
+				<item id="5">I am exceptional. I do this because no one else can, and no one can stop me.</item>
 				<item id="6">I do everything for those who were taken from me.</item>
 			</select>
 			<select type="List" name="Flaw">
@@ -100,7 +100,7 @@
 	<element name="Feature: Dual Personalities" type="Background Feature" source="Baldur’s Gate: Descent into Avernus" id="ID_WOCT_BGDIA_BACKGROUND_FEATURE_DUAL_PERSONALITIES">
 		<supports>Background Feature</supports>
 		<description>
-			<p>Most of your fellow adventurers and the world know you as your persona. Those who seek to learn more about you—your weaknesses, your origins, your purpose—find themselves stymied by your disguise. Upon donning a disguise and behaving as your persona, you are unidentifiable as your true self. Be removing your disguise and revealing your true face, you are no longer identifiable as your persona. This allows you to change appearances between your two personalities as often as you wish, using one to hide the other or serve as convenient camouflage. However, should someone realize the connection between your persona and your true self, your deception might lose its effectiveness.</p>
+			<p>Most of your fellow adventurers and the world know you as your persona. Those who seek to learn more about you—your weaknesses, your origins, your purpose—find themselves stymied by your disguise. Upon donning a disguise and behaving as your persona, you are unidentifiable as your true self. By removing your disguise and revealing your true face, you are no longer identifiable as your persona. This allows you to change appearances between your two personalities as often as you wish, using one to hide the other or serve as convenient camouflage. However, should someone realize the connection between your persona and your true self, your deception might lose its effectiveness.</p>
 		</description>
 		<sheet alt="Dual Personalities" />
 	</element>

@@ -43,7 +43,7 @@
 	<element name="Moon Elf Descent" type="Race Variant" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_MOON_ELF_DESCENT">
 		<supports>Half-Elf Variant</supports>
 		<description>
-			<p>Some half-elves in Faerûn have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the high-elf's elf's Elf Weapon Training or Cantrip.</p>
+			<p>Some half-elves in Faerûn have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the high elf's Elf Weapon Training or Cantrip.</p>
 			<div element="ID_RACIAL_TRAIT_ELF_WEAPON_TRAINING" />
 			<div element="ID_RACIAL_TRAIT_CANTRIP" />
 		</description>
@@ -56,7 +56,7 @@
 	<element name="Sun Elf Descent" type="Race Variant" source="Sword Coast Adventurer’s Guide" id="ID_WOTC_SCAG_RACE_VARIANT_HALF_ELF_SUN_ELF_DESCENT">
 		<supports>Half-Elf Variant</supports>
 		<description>
-			<p>Some half-elves in Faerûn have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the high-elf's elf's Elf Weapon Training or Cantrip.</p>
+			<p>Some half-elves in Faerûn have a racial trait in place of the Skill Versatility trait. If your DM allows it, your half-elf character can forgo Skill Versatility and instead choose the high elf's Elf Weapon Training or Cantrip.</p>
 			<div element="ID_RACIAL_TRAIT_ELF_WEAPON_TRAINING" />
 			<div element="ID_RACIAL_TRAIT_CANTRIP" />
 		</description>

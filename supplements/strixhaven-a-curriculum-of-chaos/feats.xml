@@ -354,9 +354,9 @@
 			<set name="wisdom">11</set>
 			<set name="charisma">15</set>
 			<set name="skills">Performance +4</set>
-			<set name="damage resistances">cold, fire</set>
-			<set name="damage immunities">poison</set>
-			<set name="condition immunities">poisoned</set>
+			<set name="resistances">cold, fire</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
 			<set name="senses">passive Perception 10</set>
 			<set name="languages">understands the languages of its creator but can’t speak</set>
 			<set name="challenge">1/4</set>
@@ -424,8 +424,8 @@
 			<set name="intelligence">7</set>
 			<set name="wisdom">10</set>
 			<set name="charisma">5</set>
-			<set name="damage immunities">poison</set>
-			<set name="condition immunities">poisoned</set>
+			<set name="immunities">poison</set>
+			<set name="conditionImmunities">poisoned</set>
 			<set name="senses">passive Perception 10</set>
 			<set name="languages">understands the languages of its creator but can’t speak</set>
 			<set name="challenge">1/4</set>
@@ -492,9 +492,9 @@
 			<set name="wisdom">7</set>
 			<set name="charisma">11</set>
 			<set name="skills">Stealth +5</set>
-			<set name="damage immunities">psychic</set>
-			<set name="condition immunities">blinded, charmed, deafened, exhaustion, prone</set>
-			<set name="senses">blindsight 60ft., passive Perception 10</set>
+			<set name="immunities">psychic</set>
+			<set name="conditionImmunities">blinded, charmed, deafened, exhaustion, prone</set>
+			<set name="senses">blindsight 60ft., passive Perception 8</set>
 			<set name="languages">understands the languages of its creator but can’t speak</set>
 			<set name="challenge">1/4</set>
 			<set name="proficiency">2</set>

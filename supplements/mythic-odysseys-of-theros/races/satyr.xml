@@ -57,6 +57,8 @@
 			<set name="names" type="female">Aliki, Avra, Chara, Dafni, Eirini, Elpida, Irini, Kaiti, Lia, Niki, Tasia, Xeni, Yanna, Zoi</set>
 			<set name="names" type="nickname">Bounder, Bristlechin, Clip-Clop, Dappleback, Hopper, Nobblehorn, Orangebeard, Quickfoot, Scrufflebutt, Sunbeam, Skiphoof, Twinkle-Eyes</set>
 			<set name="names-format">{{name}} “{{nickname}}”</set>
+			<set name="height" modifier="2d8">4'8"</set>
+			<set name="weight" modifier="2d4">100 lb.</set>
 		</setters>
 		<sheet display="false" />
 		<rules>

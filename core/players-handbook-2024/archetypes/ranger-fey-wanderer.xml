@@ -110,7 +110,7 @@
 			<p class="indent">In addition, whenever you or a creature you can see within 120 feet of you succeeds on a saving throw to avoid or end the Charmed or Frightened condition, you can take a Reaction to force a different creature you can see within 120 feet of yourself to make a Wisdom save against your spell save DC. On a failed save, the target is Charmed or Frightened (your choice) for 1 minute. The target repeats the save at the end of each of its turns, ending the effect on itself on a success.</p>
 		</description>
 		<sheet alt="Beguiling Twist" action="Reaction">
-			<description>When you you can see a creature within 120ft. of you succeeding on a saving throw to avoid or end the Charmed or Frightened condition, you can force a different creature you can see within 120ft. of yourself to make a DC{{ranger:spellcasting:dc}} Wisdom save. On a failure, the target is Charmed or Frightened (your choice) for 1 minute. The target can repeat the save at the end of each of its turns, ending the effect on itself on a successful save. &#13;
+			<description>When you can see a creature within 120ft. of you succeeding on a saving throw to avoid or end the Charmed or Frightened condition, you can force a different creature you can see within 120ft. of yourself to make a DC{{ranger:spellcasting:dc}} Wisdom save. On a failure, the target is Charmed or Frightened (your choice) for 1 minute. The target can repeat the save at the end of each of its turns, ending the effect on itself on a successful save. &#13;
 			In addition, you have advantage on saving throws to avoid or end the Charmed or Frightened condition.</description>
 		</sheet>
 	</element>
@@ -131,11 +131,11 @@
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_RANGER_FEY_WANDERER_MISTY_WANDERER</requirements>
 		<description>
 			<p>You can cast <i>Misty Step</i> without expending a spell slot. You can do so a number of times equal to your Wisdom modifier (minimum of once), and you regain all expended uses when you finish a Long Rest.</p>
-			<p class="indent">In addition, whenever you cast <i>Misty Step</i>, you can bring along one willing creature you can see within 5 feet of you. That creature teleports to an unoccupied space of your choice within 5 feet of your destination space.</p>
+			<p class="indent">In addition, whenever you cast <i>Misty Step</i>, you can bring along one willing creature you can see within 5 feet of yourself. That creature teleports to an unoccupied space of your choice within 5 feet of yourselfr destination space.</p>
 		</description>
 		<sheet alt="Misty Wanderer" usage="{{misty wanderer:usage}}/Long Rest">
 			<description>You can cast Misty Step without expending a spell slot. &#13;
-			In addition, whenever you cast Misty Step, you can bring along one willing creature you can see within 5 feet of you. That creature teleports to an unoccupied space of your choice within 5 feet of your destination space.</description>
+			In addition, whenever you cast Misty Step, you can bring along one willing creature you can see within 5 feet of yourself. That creature teleports to an unoccupied space of your choice within 5 feet of yourselfr destination space.</description>
 		</sheet>
 		<rules>
 			<stat name="misty wanderer:usage" value="1" bonus="base" />

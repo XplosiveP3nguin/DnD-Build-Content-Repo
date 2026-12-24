@@ -55,18 +55,18 @@
 	<element name="Visage of the Astral Self" type="Archetype Feature" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_ARCHETYPE_FEATURE_WAY_OF_THE_ASTRAL_SELF_VISAGE_OF_THE_ASTRAL_SELF">
 		<description>
 			<p><em>6th-level Way of the Astral Self feature</em></p>
-			<p>You can summon the visage of your astral self. As a bonus action, or as a part of the bonus action you take to activate Arms of the Astral Self, you can spend 1 ki point to summon this visage for 10 minutes. It vanishes early if you are incapacitated or die.</p>
+			<p>You can summon the visage of your astral self. As a bonus action, or as part of the bonus action you take to activate Arms of the Astral Self, you can spend 1 ki point to summon this visage for 10 minutes. It vanishes early if you are incapacitated or die.</p>
 			<p class="indent">The spectral visage covers your face like a helmet or mask. You determine its appearance.</p>
 			<p class="indent">While the spectral visage is present, you gain the following benefits:</p>
 			<p class="indent"><strong><em>Astral Sight.</em></strong> You can see normally in darkness, both magical and nonmagical, to a distance of 120 feet.</p>
 			<p class="indent"><strong><em>Wisdom of the Spirit.</em></strong> You have advantage on Wisdom (Insight) and Charisma (Intimidation) checks.</p>
-			<p class="indent"><strong><em>Word of the Spirit.</em></strong> When you speak, you can direct your words to a creature of your choice that you can see within 60 feet of you, making it so only the creature can hear you. Alternatively, you can amplify your voice so that all creatures within 600 feet can hear you.</p>
+			<p class="indent"><strong><em>Word of the Spirit.</em></strong> When you speak, you can direct your words to a creature of your choice that you can see within 60 feet of you, making it so only that creature can hear you. Alternatively, you can amplify your voice so that all creatures within 600 feet can hear you.</p>
 		</description>
 		<sheet action="Bonus Action">
-			<description>As a bonus action, or as a part of the bonus action you take to activate Arms of the Astral Self, you can spend 1 ki point to summon this visage for 10 minutes. It vanishes early if you are incapacitated or die. While the spectral visage is present, you gain the following benefits: &#13;
+			<description>As a bonus action, or as part of the bonus action you take to activate Arms of the Astral Self, you can spend 1 ki point to summon this visage for 10 minutes. It vanishes early if you are incapacitated or die. While the spectral visage is present, you gain the following benefits: &#13;
 			Astral Sight. You can see normally in darkness, both magical and nonmagical, to a distance of 120 feet. &#13;
 			Wisdom of the Spirit. You have advantage on Insight and Intimidation checks. &#13;
-			Word of the Spirit. When you speak, you can direct your words to a creature of your choice that you can see within 60 feet of you, making it so only the creature can hear you. Alternatively, you can amplify your voice so that all creatures within 600 feet can hear you.</description>
+			Word of the Spirit. When you speak, you can direct your words to a creature of your choice that you can see within 60 feet of you, making it so only that creature can hear you. Alternatively, you can amplify your voice so that all creatures within 600 feet can hear you.</description>
 		</sheet>
 	</element>
 	<element name="Body of the Astral Self" type="Archetype Feature" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_ARCHETYPE_FEATURE_WAY_OF_THE_ASTRAL_SELF_BODY_OF_THE_ASTRAL_SELF">
@@ -91,13 +91,13 @@
 	<element name="Awakened Astral Self" type="Archetype Feature" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_ARCHETYPE_FEATURE_WAY_OF_THE_ASTRAL_SELF_AWAKENED_ASTRAL_SELF">
 		<description>
 			<p><em>17th-level Way of the Astral Self feature</em></p>
-			<p>Your connection to your astral self is complete, allowing you to unleash its full potential. As a bonus action, you can spend 5 ki points to summon the arms, visage, adn body of your astral self and awaken it for 10 minutes. This awakening ends early if you are incapacitated or die.</p>
+			<p>Your connection to your astral self is complete, allowing you to unleash its full potential. As a bonus action, you can spend 5 ki points to summon the arms, visage, and body of your astral self and awaken it for 10 minutes. This awakening ends early if you are incapacitated or die.</p>
 			<p class="indent">While your astral self is awakened, you gain the following benefits:</p>
 			<p class="indent"><strong><em>Armor of the Spirit.</em></strong> You gain a +2 bonus to Armor Class.</p>
 			<p class="indent"><strong><em>Astral Barrage.</em></strong> Whenever you use the Extra Attack feature to attack twice, you can instead attack three times if all the attacks are made with your astral arms.</p>
 		</description>
 		<sheet action="Bonus Action">
-			<description>You can spend 5 ki points to summon the arms, visage, adn body of your astral self and awaken it for 10 minutes. This awakening ends early if you are incapacitated or die. 
+			<description>You can spend 5 ki points to summon the arms, visage, and body of your astral self and awaken it for 10 minutes. This awakening ends early if you are incapacitated or die. 
 			While your astral self is awakened, you gain the following benefits: &#13;
 			Armor of the Spirit. You gain a +2 bonus to Armor Class. &#13;
 			Astral Barrage. Whenever you use the Extra Attack feature to attack twice, you can instead attack three times if all the attacks are made with your astral arms.</description>

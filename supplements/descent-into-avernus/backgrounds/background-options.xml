@@ -22,7 +22,7 @@
 		<supports>Background Feature, Optional Background Feature</supports>
 		<description>
 			<p>You’re well-versed in the mannerisms and idiosyncrasies of Baldurian patriars and other nobles, imitating them smoothly enough to convince even the snootiest family heads of your authenticity. You’re skilled at posing as the long-lost heir to some imaginary or extinguished patriar lineage.</p>
-			<p class="indent">Because of your skill in passing yourself off as a patriar, you have a Watch token that allows you alone into the Upper City of Baldur’s Gate. You might be able to bluff others through with you, or even convince members of the Watch that you’re patriar. However, any true test of your authenticity is likely to reveal your deception.</p>
+			<p class="indent">Because of your skill in passing yourself off as a patriar, you have a Watch token that allows you alone into the Upper City of Baldur’s Gate. You might be able to bluff others through with you, or even convince members of the Watch that you’re a patriar. However, any true test of your authenticity is likely to reveal your deception.</p>
 		</description>
 		<sheet alt="Long-Lost Heir" />
 		<rules>
@@ -33,7 +33,7 @@
 		<requirements>ID_BACKGROUND_CRIMINAL</requirements>	
 		<supports>Background Feature, Optional Background Feature</supports>
 		<description>
-			<p>In Baldur’s Gate, crime is just another business. As a result, you can arrange a meeting with a low ranking operative of nearly any business, patriar family, crew, government institution, or—certainly— the Guild. This operative will hear you out and, at their discretion take your information on request up their chain of command. These meetings almost always occur in shady venues.</p>
+			<p>In Baldur’s Gate, crime is just another business. As a result, you can arrange a meeting with a low ranking operative of nearly any business, patriar family, crew, government institution, or—certainly— the Guild. This operative will hear you out and, at their discretion take your information or request up their chain of command. These meetings almost always occur in shady venues.</p>
 		</description>
 		<sheet alt="Criminal Connections" />
 		<rules>
@@ -77,7 +77,7 @@
 		<requirements>ID_BACKGROUND_HERMIT</requirements>
 		<supports>Background Feature, Optional Background Feature</supports>
 		<description>
-			<p>You know the Baldur’s Gate most Baldurians ignore, the dog-eat-dog world of the homeless and unfortunate. You know where to go inside the Lower City, and Outer City for anonymity. In these slums and alley camps, you can get a damp bed and a bad meal, but also a degree of privacy and no questions asked. Living here isn’t comfortable, but it’s unlikely anyone will find you—and you can stay as long as you want.</p>
+			<p>You know the Baldur’s Gate most Baldurians ignore, the dog-eat-dog world of the homeless and unfortunate. You know where to go in the Lower City and Outer City for anonymity. In these slums and alley camps, you can get a damp bed and a bad meal, but also a degree of privacy and no questions asked. Living here isn’t comfortable, but it’s unlikely anyone will find you—and you can stay as long as you want.</p>
 		</description>
 		<sheet alt="The Real City" />
 		<rules>
@@ -99,7 +99,7 @@
 		<requirements>ID_BACKGROUND_OUTLANDER</requirements>
 		<supports>Background Feature, Optional Background Feature</supports>
 		<description>
-			<p>Even after your short time in Baldur’s Gate, you’ve learned the city holds more walls and gates that those the Watch and Flaming Fist patrols. You are known within the city’s immigrant communities. Should you ever need to learn about a foreign land, people, tradition, or history, you know where to find someone with first-hand experience—likely somewhere in the Outer City.</p>
+			<p>Even after your short time in Baldur’s Gate, you’ve learned the city holds more walls and gates than those the Watch and Flaming Fist patrols. You are known within the city’s immigrant communities. Should you ever need to learn about a foreign land, people, tradition, or history, you know where to find someone with first-hand experience—likely somewhere in the Outer City.</p>
 		</description>
 		<sheet alt="Immigrant Experience" />
 		<rules>
@@ -121,7 +121,7 @@
 		<requirements>ID_BACKGROUND_SAILOR</requirements>
 		<supports>Background Feature, Optional Background Feature</supports>
 		<description>
-			<p>You’re familiar with the docks of Baldur’s Gate, the movement of inspectors and tax collectors, the way cargo and coin flows. As a result, it’s easy for you to hustle a load of cargo ashore or see such a cargo onto a cooperative ship without attracting suspicion or taxation. You also know the movements of the Gray Wavers—the Flaming Fist harbor guards—and have a sense of to operate the city’s mechanized cranes.</p>
+			<p>You’re familiar with the docks of Baldur’s Gate, the movement of inspectors and tax collectors, the way cargo and coin flows. As a result, it’s easy for you to hustle a load of cargo ashore or see such a cargo onto a cooperative ship without attracting suspicion or taxation. You also know the movements of the Gray Wavers—the Flaming Fist harbor guards—and have a sense of how to operate the city’s mechanized cranes.</p>
 		</description>
 		<sheet alt="Smuggler’s Sense" />
 		<rules>
@@ -132,9 +132,9 @@
 		<requirements>ID_BACKGROUND_SOLDIER</requirements>
 		<supports>Background Feature, Optional Background Feature</supports>
 		<description>
-			<p>You may choose to currently serve in either the Flaming Fist or the Watch. If you do, you have responsibilities related to your post. For as long as you perform these responsibilities, you gain benefits. If you stop performing your responsibilities, though, you lose access to the benefits and might suffer further fallout. Should you lose these benefits, you main regain them by having an unpleasant conversation with your commanding officer and fulfilling your responsibilities for a month.</p>
-			<p class="indent"><strong><em>Flaming Fist.</em></strong> If you serve in the Flaming Fist, once every ten days, you must report to the Seatower of Balduran for training, and you’re required to take a regular shift patrolling either the Lower City or the Outer City. In return, you have access to the Flaming Fist’s fortresses and a direct line of communication with Flaming Fist officers and other soldiers. You can also pass through the city’s gates without question—although you can’t bring guests into the Upper City as a member of the Watch might. Additionally, you’re always welcome as the Three Old Kegs, where the Three Old Toads are glad to greet you with a smile and a mug of ale.</p>
-			<p class="indent"><strong><em>The Watch.</em></strong> If you serve in the Watch, you’re required to conduct a regular patrol in the Upper City or take a regular shift at its gates, and you must report for training in the Watch Citadel once every ten days. In return, you have access to the Citadel and a direct line of communication with Watch officers and officials. Your word carries considerable weight in the High Hall, and most establishments in the Citadel Streets neighborhood are happy to give you and your friends free meals. Additionally, you can escort people into the Upper City without question, regardless of whether they are patriars or have Watch tokens. Outside the Upper City, however, most people regard you with suspicion, and you generally get a chilly reception while in uniform.</p>
+			<p>You may choose to currently serve in either the Flaming Fist or the Watch. If you do, you have responsibilities related to your post. For as long as you perform these responsibilities, you gain benefits. If you stop performing your responsibilities, though, you lose access to the benefits and might suffer further fallout. Should you lose these benefits, you may regain them by having an unpleasant conversation with your commanding officer and fulfilling your responsibilities for a month.</p>
+			<p class="indent"><strong><em>Flaming Fist.</em></strong> If you serve in the Flaming Fist, once every ten days, you must report to the Seatower of Balduran for training, and you’re required to take a regular shift patrolling either the Lower City or the Outer City. In return, you have access to the Flaming Fist’s fortresses and a direct line of communication with Flaming Fist officers and other soldiers. You can also pass through the city’s gates without question—although you can’t bring guests into the Upper City as a member of the Watch might. Additionally, you’re always welcome at the Three Old Kegs, where the Three Old Toads are glad to greet you with a smile and a mug of ale.</p>
+			<p class="indent"><strong><em>The Watch.</em></strong> If you serve in the Watch, you’re required to conduct a regular patrol in the Upper City or take a regular shift at its gates, and must report for training in the Watch Citadel once every ten days. In return, you have access to the Citadel and a direct line of communication with Watch officers and officials. Your word carries considerable weight in the High Hall, and most establishments in the Citadel Streets neighborhood are happy to give you and your friends free meals. Additionally, you can escort people into the Upper City without question, regardless of whether they are patriars or have Watch tokens. Outside the Upper City, however, most people regard you with suspicion, and you generally get a chilly reception while in uniform.</p>
 		</description>
 		<sheet alt="City Guard" />
 		<rules>
@@ -146,7 +146,7 @@
 		<requirements>ID_BACKGROUND_SOLDIER</requirements>
 		<supports>Baldurs Gate City Guard</supports>
 		<description>
-			<p>If you serve in the Flaming Fist, once every ten days, you must report to the Seatower of Balduran for training, and you’re required to take a regular shift patrolling either the Lower City or the Outer City. In return, you have access to the Flaming Fist’s fortresses and a direct line of communication with Flaming Fist officers and other soldiers. You can also pass through the city’s gates without question—although you can’t bring guests into the Upper City as a member of the Watch might. Additionally, you’re always welcome as the Three Old Kegs, where the Three Old Toads are glad to greet you with a smile and a mug of ale.</p>
+			<p>If you serve in the Flaming Fist, once every ten days, you must report to the Seatower of Balduran for training, and you’re required to take a regular shift patrolling either the Lower City or the Outer City. In return, you have access to the Flaming Fist’s fortresses and a direct line of communication with Flaming Fist officers and other soldiers. You can also pass through the city’s gates without question—although you can’t bring guests into the Upper City as a member of the Watch might. Additionally, you’re always welcome at the Three Old Kegs, where the Three Old Toads are glad to greet you with a smile and a mug of ale.</p>
 		</description>
 		<sheet alt="Flaming Fist" />
 	</element>
@@ -154,7 +154,7 @@
 		<requirements>ID_BACKGROUND_SOLDIER</requirements>
 		<supports>Baldurs Gate City Guard</supports>
 		<description>
-			<p>If you serve in the Watch, you’re required to conduct a regular patrol in the Upper City or take a regular shift at its gates, and you must report for training in the Watch Citadel once every ten days. In return, you have access to the Citadel and a direct line of communication with Watch officers and officials. Your word carries considerable weight in the High Hall, and most establishments in the Citadel Streets neighborhood are happy to give you and your friends free meals. Additionally, you can escort people into the Upper City without question, regardless of whether they are patriars or have Watch tokens. Outside the Upper City, however, most people regard you with suspicion, and you generally get a chilly reception while in uniform.</p>
+			<p>If you serve in the Watch, you’re required to conduct a regular patrol in the Upper City or take a regular shift at its gates, and must report for training in the Watch Citadel once every ten days. In return, you have access to the Citadel and a direct line of communication with Watch officers and officials. Your word carries considerable weight in the High Hall, and most establishments in the Citadel Streets neighborhood are happy to give you and your friends free meals. Additionally, you can escort people into the Upper City without question, regardless of whether they are patriars or have Watch tokens. Outside the Upper City, however, most people regard you with suspicion, and you generally get a chilly reception while in uniform.</p>
 		</description>
 		<sheet alt="The Watch" />
 	</element>

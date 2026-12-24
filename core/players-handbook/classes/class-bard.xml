@@ -49,7 +49,7 @@
 			<ul>
 				<li>(a) a rapier, (b) a longsword, or (c) any simple weapon</li>
 				<li>(a) a diplomat's pack or (b) an entertainer's pack</li>
-				<li>(a) a lute or (b) any other musical intrument</li>
+				<li>(a) a lute or (b) any other musical instrument</li>
 				<li>Leather armor and a dagger</li>
 			</ul>
 			<h5 class="caption">THE BARD</h5>
@@ -276,7 +276,7 @@
 	<element name="Bard College" type="Class Feature" source="Player’s Handbook" id="ID_WOTC_PHB_CLASS_FEATURE_BARD_BARD_COLLEGE">
 		<requirements>!ID_INTERNAL_FEATURE_REPLACEMENT_BARD_BARD_COLLEGE</requirements>
 		<description>
-			<p>At 3rd level, you delve into the advanced techniques of a bard college of your choice, such as the College of Lore. Your choice grants you features at 3rd level and again at 6th and 14th level.</p>
+			<p>At 3rd level, you delve into the advanced techniques of a bard college of your choice: the College of Lore or the College of Valor, both detailed at the end of the class description. Your choice grants you features at 3rd level and again at 6th and 14th level.</p>
 		</description>
 		<sheet display="false" />
 		<rules>

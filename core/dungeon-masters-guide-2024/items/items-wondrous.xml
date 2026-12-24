@@ -24,9 +24,9 @@
 				<tr><td>Honey</td><td>1 gallon</td></tr>
 				<tr><td>Mayonnaise</td><td>2 gallons</td></tr>
 				<tr><td>Oil</td><td>1 quart</td></tr>
-				<tr><td>Vinegar</td><td>2 gallon</td></tr>
-				<tr><td>Water, fresh</td><td>8 gallon</td></tr>
-				<tr><td>Water, salt</td><td>12 gallon</td></tr>
+				<tr><td>Vinegar</td><td>2 gallons</td></tr>
+				<tr><td>Water, fresh</td><td>8 gallons</td></tr>
+				<tr><td>Water, salt</td><td>12 gallons</td></tr>
 				<tr><td>Wine</td><td>1 gallon</td></tr>
 			</table>
 		</description>
@@ -42,7 +42,7 @@
 
 	<element name="Amulet of Health" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_AMULET_OF_HEALTH">
 		<description>
-			<p>Your Constitution score is 19 while you wear this amulet. It has no effect on you if your Constitution is already 19 or higher without it.</p>
+			<p>Your Constitution is 19 while you wear this amulet. It has no effect on you if your Constitution is 19 or higher without it.</p>
 		</description>
 		<setters>
 			<set name="keywords">constitution</set>
@@ -389,7 +389,7 @@
 
 	<element name="Belt of Giant Strength (Hill)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BELT_OF_HILL_GIANT_STRENGTH">
 		<description>
-			<p>While wearing this belt, your Strength score changes to 21. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
+			<p>While wearing this belt, your Strength changes to 21. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
 		</description>
 		<setters>
 			<set name="keywords">ability score set, ability score change</set>
@@ -407,7 +407,7 @@
 
 	<element name="Belt of Giant Strength (Stone)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BELT_OF_STONE_GIANT_STRENGTH">
 		<description>
-			<p>While wearing this belt, your Strength score changes to 23. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
+			<p>While wearing this belt, your Strength changes to 23. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
 		</description>
 		<setters>
 			<set name="keywords">ability score set, ability score change</set>
@@ -425,7 +425,7 @@
 
 	<element name="Belt of Giant Strength (Frost)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BELT_OF_FROST_GIANT_STRENGTH">
 		<description>
-			<p>While wearing this belt, your Strength score changes to 23. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
+			<p>While wearing this belt, your Strength changes to 23. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
 		</description>
 		<setters>
 			<set name="keywords">ability score set, ability score change</set>
@@ -443,7 +443,7 @@
 
 	<element name="Belt of Giant Strength (Fire)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BELT_OF_FIRE_GIANT_STRENGTH">
 		<description>
-			<p>While wearing this belt, your Strength score changes to 25. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
+			<p>While wearing this belt, your Strength changes to 25. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
 		</description>
 		<setters>
 			<set name="keywords">ability score set, ability score change</set>
@@ -461,7 +461,7 @@
 
 	<element name="Belt of Giant Strength (Cloud)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BELT_OF_CLOUD_GIANT_STRENGTH">
 		<description>
-			<p>While wearing this belt, your Strength score changes to 27. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
+			<p>While wearing this belt, your Strength changes to 27. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
 		</description>
 		<setters>
 			<set name="keywords">ability score set, ability score change</set>
@@ -479,7 +479,7 @@
 
 	<element name="Belt of Giant Strength (Storm)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_BELT_OF_STORM_GIANT_STRENGTH">
 		<description>
-			<p>While wearing this belt, your Strength score changes to 29. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
+			<p>While wearing this belt, your Strength changes to 29. The item has no effect on you if your Strength without the belt is equal to or greater than the belt’s score.</p>
 		</description>
 		<setters>
 			<set name="keywords">ability score set, ability score change</set>
@@ -606,7 +606,7 @@
 		</rules>
 	</element>
 	<element name="Dexterity" type="Ability Score Improvement" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ADJUSTED_ABILITY_SCORE_INCREASE_DEXTERITY">
-		<requirements>!ID_WOTC_DMG24_ADJUSTED_ABILITY_SCORE_DECREASE_DEXTERIY</requirements>
+		<requirements>!ID_WOTC_DMG24_ADJUSTED_ABILITY_SCORE_DECREASE_DEXTERITY</requirements>
 		<supports>Book of Vile Darkness Ability Score Increase</supports>
 		<description>
 			<p>Your Dexterity increases by 2 to a maximum of 24.</p>
@@ -934,6 +934,7 @@
 			<set name="category">Wondrous Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Uncommon</set>
+			<set name="attunement">true</set>
 			<set name="cost" currency="gp">400</set>
 		</setters>
 	</element>
@@ -1211,6 +1212,7 @@
 			<set name="category">Wondrous Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Legendary</set>
+			<set name="charges">3</set>
 			<set name="attunement">true</set>
 			<set name="cost" currency="gp">200000</set>
 			<set name="slot">shoulders</set>
@@ -1324,7 +1326,7 @@
 
 	<element name="Crystal Ball" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CRYSTAL_BALL">
 		<description>
-			<p>While touching it, you can cast the <i>Scrying</i> spell (save DC 17) with it.</p>
+			<p>While touching this crystal orb, you can cast <i>Scrying</i> (save DC 17) with it.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_SPELL_SCRYING" />
 			</div>
@@ -1401,7 +1403,7 @@
 
 	<element name="Cube of Force" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_CUBE_OF_FORCE">
 		<description>
-			<p>This cube is about an inch across. Each face has a distinct marking on it. You can press one of those faces, expend the number of charges required for it, and thereby cast the spell associated with it, as shown in the Cube of Force Faces table.</p>
+			<p>This cube is about an inch across. Each face has a distinct marking on it. You can press one of those faces, expend the number of charges required for it, and thereby cast the spell associated with it (save DC 17), as shown in the Cube of Force Faces table.</p>
 			<p class="indent">The cube starts with 10 charges, and it regains 1d6 expended charges daily at dawn.</p>
 			<h5>Cube of Force Faces</h5>
 			<table class="class-features">
@@ -1666,7 +1668,7 @@
 			<p class="indent"><b><i>Fates.</i></b> Reality’s fabric unravels and spins anew, allowing you to avoid or erase one event as if it never happened. You can use the card’s magic as soon as you draw the card or at any other time before you die.</p>
 			<p class="indent" style="margin-bottom:7px"><b><i>Flames.</i></b> A powerful devil becomes your enemy. The devil seeks your ruin and torments you, savoring your suffering before attempting to slay you. This enmity lasts until either you or the devil dies.</p>
 			<div class="sidebar">
-				<h5>A Question of Emnity</h5>
+				<h5>A Question of Enmity</h5>
 				<p>Two of the cards in the <i>Deck of Many Things</i> can earn a character the enmity of another being. With the Flames card, the enmity is overt. The character should experience the devil's malevolent efforts on multiple occasions. Seeking out the fiend shouldn't be a simple task, and the adventurer should clash with the devil's allies and followers a few times before being able to confront the devil.</p>
 				<p class="indent">In the case of the Rogue card, the enmity is secret and should come from someone thought to be a friend or an ally. As Dungeon Master, you should wait for a dramatically appropriate moment to reveal this enmity, leaving the adventurer guessing who is likely to become a betrayer.</p>
 			</div>
@@ -1788,6 +1790,7 @@
 			<set name="category">Wondrous Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Artifact</set>
+			<set name="charges">8</set>
 			<set name="slot">onehand</set>
 			<set name="attunement">true</set>
 		</setters>
@@ -2497,7 +2500,7 @@
 			<p>A <i>Figurine of Wondrous Power</i> is a statuette small enough to fit in a pocket. If you take a Magic action to throw the figurine to a point on the ground within 60 feet of yourself, the figurine becomes a living creature specified in the figurine's description below. If the space where the creature would appear is occupied by other creatures or objects, or if there isn't enough space for the creature, the figurine doesn't become a creature.</p>
 			<p class="indent">The creature is Friendly to you and your allies. It understands your languages, obeys your commands, and takes its turn immediately after you on your Initiative count. If you issue no commands, the creature defends itself but takes no other actions.</p>
 			<p class="indent">The creature exists for a duration specific to each figurine. At the end of the duration, the creature reverts to its figurine form. It reverts to a figurine early if its creature form drops to 0 Hit Points or if you take a Magic action while touching the creature to make it revert to figurine form. When the creature becomes a figurine again, its property can't be used again until a certain amount of time has passed, as specified below.</p>
-			<p class="indent"><b><i>Serpentine Owl (Rare).</i></b> This silver statuette of a raven can become a <b>Raven</b> for up to 12 hours. Once it has been used, it can't be used again until 2 days have passed. While in raven form, the figurine grants you the ability to cast <i>Animal Messenger</i> on it.</p>
+			<p class="indent"><b><i>Silver Raven (Uncommon).</i></b> This silver statuette of a raven can become a <b>Raven</b> for up to 12 hours. Once it has been used, it can't be used again until 2 days have passed. While in raven form, the figurine grants you the ability to cast <i>Animal Messenger</i> on it.</p>
 			<div class="reference">
 				<div element="ID_WOTC_MM25_INFORMATION_RAVEN_STATBLOCK" />
 			</div>
@@ -2541,7 +2544,7 @@
 
 	<element name="Gauntlets of Ogre Power" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_GAUNTLETS_OF_OGRE_POWER">
 		<description>
-			<p>Your Strength score is 19 while you wear these gauntlets. They have no effect on you if your Strength is 19 or higher without them.</p>
+			<p>Your Strength is 19 while you wear these gauntlets. They have no effect on you if your Strength is 19 or higher without them.</p>
 		</description>
 		<setters>
 			<set name="keywords">strength</set>
@@ -2608,7 +2611,7 @@
 
 	<element name="Gloves of Swimming and Climbing" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_GLOVES_OF_SWIMMING_AND_CLIMBING">
 		<description>
-			<p>While wearing these gloves, climbing and swimming don't cost you extra movement, and you gain a +5 bonus to Strength (Athletics) checks made to climb or swim.</p>
+			<p>While wearing these gloves, you have a Climb Speed and a Swim Speed equal to your Speed, and you gain a +5 bonus to Strength (Athletics) checks made to climb or swim.</p>
 		</description>
 		<setters>
 			<set name="keywords">climbing speed, swimming speed, strength, athletics, ability checks, skill checks, checks</set>
@@ -2619,11 +2622,15 @@
 			<set name="cost" currency="gp">400</set>
 			<set name="slot">hands</set>
 		</setters>
+		<rules>
+			<stat name="speed:climb" value="speed" bonus="base" />
+			<stat name="speed:swim" value="speed" bonus="base" />
+		</rules>
 	</element>
 
 	<element name="Gloves of Thievery" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_GLOVES_OF_THIEVERY">
 		<description>
-			<p>These gloves are imperceptible while worn. While wearing them, you gain a +5 bonus to Dexterity (Sleight of Hand) checks and Dexterity checks.</p>
+			<p>These gloves are imperceptible while worn. While wearing them, you gain a +5 bonus to Dexterity (Sleight of Hand) checks.</p>
 		</description>
 		<setters>
 			<set name="keywords">dexterity, sleight of hand, ability checks, skill checks, checks</set>
@@ -2749,6 +2756,7 @@
 			<set name="category">Wondrous Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Common</set>
+			<set name="charges">3</set>
 			<set name="cost" currency="gp">100</set>
 			<set name="slot">head</set>
 		</setters>
@@ -2773,7 +2781,7 @@
 
 	<element name="Headband of Intellect" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_HEADBAND_OF_INTELLECT">
 		<description>
-			<p>Your Intelligence score is 19 while you wear this headband. It has no effect on you if your Intelligence is 19 or higher without it.</p>
+			<p>Your Intelligence is 19 while you wear this headband. It has no effect on you if your Intelligence is 19 or higher without it.</p>
 		</description>
 		<setters>
 			<set name="keywords">intelligence</set>
@@ -3108,7 +3116,7 @@
 	<element name="Instrument of the Bards (Canaith Mandolin)" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_INSTRUMENT_OF_THE_BARDS_CANAITH_MANDOLIN">
 		<description>
 			<p>An <i>Instrument of the Bards</i> is superior to an ordinary instrument in every way. Seven types of these instruments exist, each named after a bard college. A creature that attempts to play the instrument without being attuned to it must succeed on a DC 15 Wisdom saving throw or take 2d4 Psychic damage.</p>
-			<p class="indent">You can play <i>Canaith Mandolin</i> to cast one of the following spells: <i>Fly</i>, <i>Invisibility</i>, <i>Levitate</i>, <i>Protection from Evil and Good</i>, <i>Cure Wounds</i> (level 3), <i>Dispel Magic</i>, and <i>Protection from Energy</i>. Once the <i>Canaith Mandolin</i> has been used to cast a spell, it can't be used to cast that spell again until the next dawn. The spells use your spellcasting ability and spell save DC.</p>
+			<p class="indent">You can play <i>Canaith Mandolin</i> to cast one of the following spells: <i>Fly</i>, <i>Invisibility</i>, <i>Levitate</i>, <i>Protection from Evil and Good</i>, <i>Cure Wounds</i> (level 3), <i>Dispel Magic</i>, and <i>Protection from Energy</i> (Lightning damage only). Once the <i>Canaith Mandolin</i> has been used to cast a spell, it can't be used to cast that spell again until the next dawn. The spells use your spellcasting ability and spell save DC.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_SPELL_FLY" />
 			</div>
@@ -3739,7 +3747,7 @@
 
 	<element name="Manual of Bodily Health" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MANUAL_OF_BODILY_HEALTH">
 		<description>
-			<p>This book contains health and diet tips, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Constitution score increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
+			<p>This book contains health and nutrition tips, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Constitution increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
 		</description>
 		<setters>
 			<set name="keywords">constitution, ability score improvement, ASI</set>
@@ -3758,7 +3766,7 @@
 
 	<element name="Manual of Gainful Exercise" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MANUAL_OF_GAINFUL_EXERCISE">
 		<description>
-			<p>This book describes fitness exercises, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Strength score increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
+			<p>This book describes fitness exercises, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Strength increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
 		</description>
 		<setters>
 			<set name="keywords">strength, ability score improvement, ASI</set>
@@ -3777,9 +3785,9 @@
 
 	<element name="Manual of Clay Golems" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MANUAL_OF_CLAY_GOLEMS">
 		<description>
-			<p>This tome contains information and incantations necessary to make a <b>Clay Golem</b>. To decipher and use the manual, you must be a spellcaster with at least two 5th-level spell slots. A creature that can't use a <i>Manual of Golems</i> and attempts to read it takes 6d6 psychic damage.</p>
+			<p>This tome contains information and incantations necessary to make a <b>Clay Golem</b>. To decipher and use the manual, you must be a spellcaster with at least two level 5 spell slots. A creature that can't use a <i>Manual of Golems</i> and attempts to read it takes 6d6 psychic damage.</p>
 			<p class="indent">To create a <b>Clay Golem</b>, you must spend 30 days, working without interruption with the manual at hand and resting no more than 8 hours per day. You must also pay 65,000 GP to purchase supplies.</p>
-			<p class="indent">Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your spoken commands.</p>
+			<p class="indent">Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your commands.</p>
 			<div class="reference">
 				<div element="ID_WOTC_MM25_INFORMATION_CLAY_GOLEM_STATBLOCK" />
 			</div>
@@ -3795,9 +3803,9 @@
 
 	<element name="Manual of Flesh Golems" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MANUAL_OF_FLESH_GOLEMS">
 		<description>
-			<p>This tome contains information and incantations necessary to make a <b>Flesh Golem</b>. To decipher and use the manual, you must be a spellcaster with at least two 5th-level spell slots. A creature that can't use a <i>Manual of Golems</i> and attempts to read it takes 6d6 psychic damage.</p>
+			<p>This tome contains information and incantations necessary to make a <b>Flesh Golem</b>. To decipher and use the manual, you must be a spellcaster with at least two level 5 spell slots. A creature that can't use a <i>Manual of Golems</i> and attempts to read it takes 6d6 psychic damage.</p>
 			<p class="indent">To create a <b>Flesh Golem</b>, you must spend 60 days, working without interruption with the manual at hand and resting no more than 8 hours per day. You must also pay 50,000 GP to purchase supplies.</p>
-			<p class="indent">Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your spoken commands.</p>
+			<p class="indent">Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your commands.</p>
 			<div class="reference">
 				<div element="ID_WOTC_MM25_INFORMATION_FLESH_GOLEM_STATBLOCK" />
 			</div>
@@ -3813,9 +3821,9 @@
 
 	<element name="Manual of Iron Golems" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MANUAL_OF_IRON_GOLEMS">
 		<description>
-			<p>This tome contains information and incantations necessary to make an <b>Iron Golem</b>. To decipher and use the manual, you must be a spellcaster with at least two 5th-level spell slots. A creature that can't use a <i>Manual of Golems</i> and attempts to read it takes 6d6 psychic damage.</p>
+			<p>This tome contains information and incantations necessary to make an <b>Iron Golem</b>. To decipher and use the manual, you must be a spellcaster with at least two level 5 spell slots. A creature that can't use a <i>Manual of Golems</i> and attempts to read it takes 6d6 psychic damage.</p>
 			<p class="indent">To create an <b>Iron Golem</b>, you must spend 120 days, working without interruption with the manual at hand and resting no more than 8 hours per day. You must also pay 100,000 GP to purchase supplies.</p>
-			<p class="indent">Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your spoken commands.</p>
+			<p class="indent">Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your commands.</p>
 			<div class="reference">
 				<div element="ID_WOTC_MM25_INFORMATION_IRON_GOLEM_STATBLOCK" />
 			</div>
@@ -3831,9 +3839,9 @@
 
 	<element name="Manual of Stone Golems" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MANUAL_OF_STONE_GOLEMS">
 		<description>
-			<p>This tome contains information and incantations necessary to make a <b>Stone Golem</b>. To decipher and use the manual, you must be a spellcaster with at least two 5th-level spell slots. A creature that can't use a <i>Manual of Golems</i> and attempts to read it takes 6d6 psychic damage.</p>
+			<p>This tome contains information and incantations necessary to make a <b>Stone Golem</b>. To decipher and use the manual, you must be a spellcaster with at least two level 5 spell slots. A creature that can't use a <i>Manual of Golems</i> and attempts to read it takes 6d6 psychic damage.</p>
 			<p class="indent">To create a <b>Stone Golem</b>, you must spend 90 days, working without interruption with the manual at hand and resting no more than 8 hours per day. You must also pay 80,000 GP to purchase supplies.</p>
-			<p class="indent">Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your spoken commands.</p>
+			<p class="indent">Once you finish creating the golem, the book is consumed in eldritch flames. The golem becomes animate when the ashes of the manual are sprinkled on it. It is under your control, and it understands and obeys your commands.</p>
 			<div class="reference">
 				<div element="ID_WOTC_MM25_INFORMATION_STONE_GOLEM_STATBLOCK" />
 			</div>
@@ -3849,7 +3857,7 @@
 
 	<element name="Manual of Quickness of Action" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_MANUAL_OF_QUICKNESS_OF_ACTION">
 		<description>
-			<p>This book contains coordination and balance exercises, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Dexterity score increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
+			<p>This book contains coordination and balance exercises, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Dexterity increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
 		</description>
 		<setters>
 			<set name="keywords">dexterity, ability score improvement, ASI</set>
@@ -3881,7 +3889,7 @@
 			<set name="attunement">true</set>
 			<set name="cost" currency="gp">400</set>
 			<set name="slot">neck</set>
-			<set name="charges">3</set>
+			<set name="charges">5</set>
 		</setters>
 	</element>
 
@@ -4775,8 +4783,8 @@
 
 	<element name="Spirit Board" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_SPIRIT_BOARD">
 		<description>
-			<p>This ornate wooden board has the letters of the Common alphabet printed on one side, alongside the words "Yes" and "No" and symbols representing "Weal" and "Woe." The board comes with a heartshaped, wooden planchette. This planchette must be resting on the lettered side of the board for the board's magic to function.</p>
-			<p class="indent">This board has 3 charges and regains 1 expended charge daily at dawn. While touching the planchette, you can take 1 minute to cast one of the spells on the table below. The table indicates how many charges you must expend to cast the spell. As you cast the spell, you call on the spirits of the dead to help guide the planchette across the board's surface, answering your questions by pointing to the letters or words on the board.</p>
+			<p>This ornate wooden board has the letters of the Common alphabet printed on one side, alongside the words "Yes" and "No" and symbols representing "Weal" and "Woe." The board comes with a heart-shaped, wooden planchette. This planchette must be resting on the lettered side of the board for the board's magic to function.</p>
+			<p class="indent">This board has 3 charges and regains 1 expended charge daily at dawn. While touching the planchette, you can take 1 minute to cast one of the spells on the table below. The table indicates how many charges you must expend to cast the spell. As you cast the spell, you call on the spirits of the dead to guide the planchette across the board's surface, answering your questions by pointing to the letters or words on the board.</p>
 			<table>
 				<thead>
 					<tr><td>Spell</td><td>Charge Cost</td></tr>
@@ -4798,6 +4806,7 @@
 			<set name="category">Wondrous Items</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Very Rare</set>
+			<set name="charges">3</set>
 			<set name="cost" currency="gp">40000</set>
 		</setters>
 	</element>
@@ -4949,7 +4958,7 @@
 
 	<element name="Tome of Clear Thought" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_TOME_OF_CLEAR_THOUGHT">
 		<description>
-			<p>This book contains memory and logic exercises, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Intelligence score increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
+			<p>This book contains memory and logic exercises, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Intelligence increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
 		</description>
 		<setters>
 			<set name="keywords">intelligence, ability score improvement, asi</set>
@@ -4968,7 +4977,7 @@
 
 	<element name="Tome of Leadership and Influence" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_TOME_OF_LEADERSHIP_AND_INFLUENCE">
 		<description>
-			<p>This book contains guidelines for influencing and charming others, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Charisma score increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
+			<p>This book contains guidelines for influencing and charming others, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Charisma increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
 		</description>
 		<setters>
 			<set name="keywords">charisma, ability score improvement, asi</set>
@@ -5006,7 +5015,7 @@
 
 	<element name="Tome of Understanding" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_TOME_OF_UNDERSTANDING">
 		<description>
-			<p>This book contains intuition and insight exercises, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Wisdom score increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
+			<p>This book contains intuition and insight exercises, and its words are charged with magic. If you spend 48 hours over a period of 6 days or fewer studying the book's contents and practicing its guidelines, your Wisdom increases by 2, to a maximum of 30. The manual then loses its magic, but regains it in a century.</p>
 		</description>
 		<setters>
 			<set name="keywords">wisdom, ability score improvement, asi</set>

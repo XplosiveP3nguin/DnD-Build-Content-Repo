@@ -129,7 +129,7 @@
 		<extract>
 			<item>ID_WOTC_PHB_ITEM_BACKPACK</item>
 			<item>ID_WOTC_PHB_ITEM_BLANKET</item>
-			<item amount="5">ID_WOTC_PHB_ITEM_CANDLE</item>
+			<item amount="10">ID_WOTC_PHB_ITEM_CANDLE</item>
 			<item>ID_WOTC_PHB_ITEM_TINDERBOX</item>
 			<!-- alms box -->
 			<!-- 2 blocks of incense -->

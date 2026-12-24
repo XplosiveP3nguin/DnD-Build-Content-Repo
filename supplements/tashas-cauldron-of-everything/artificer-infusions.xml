@@ -98,7 +98,6 @@
 			<set name="cost" currency="gp">0</set>
 			<set name="type" addition="light, medium, or heavy">Armor</set>
 			<set name="rarity">Artificer Infusion</set>
-			<set name="charges">4</set>
 			<set name="armor">ID_INTERNAL_ARMOR_GROUP_LIGHT|ID_INTERNAL_ARMOR_GROUP_MEDIUM|ID_INTERNAL_ARMOR_GROUP_HEAVY</set>
 			<set name="name-format">Arcane Propulsion Armor ({{parent}})</set>
 			<set name="attunement">true</set>
@@ -329,7 +328,7 @@
 				<h4 style="margin-top:5px" />
 				<ul class="unstyled">
 					<li><strong>Armor Class</strong> 13 (natural armor)</li>
-					<li><strong>Hit Points</strong> 1 + your Intelligence modifier + your artificer level (the homunculus servant has a number of Hit Dice [d4s] equal to your artificer level)</li>
+					<li><strong>Hit Points</strong> 1 + your Intelligence modifier + your artificer level (the homunculus has a number of Hit Dice [d4s] equal to your artificer level)</li>
 					<li><strong>Speed</strong> 20 ft., fly 30 ft.</li>
 				</ul>
 				<table style="text-align:center;margin-top:10px;margin-bottom:10px">
@@ -342,7 +341,7 @@
 					<li><strong>Damage Immunities</strong> poison</li>
 					<li><strong>Condition Immunities</strong> exhaustion, poisoned</li>
 					<li><strong>Senses</strong> darkvision 60 ft., passive Perception 10 + (PB x 2)</li>
-					<li><strong>Languages</strong> understands the language you speak</li>
+					<li><strong>Languages</strong> understands the languages you speak</li>
 					<li><strong>Challenge</strong> —</li>
 					<li><strong>Proficiency Bonus (PB)</strong> equals your bonus</li>
 				</ul>
@@ -655,7 +654,6 @@
 				<tr><td>Ring of jumping</td><td>Yes</td></tr>
 				<tr><td>Ring of mind shielding</td><td>Yes</td></tr>
 				<tr><td>Slippers of spider climbing</td><td>Yes</td></tr>
-				<tr><td>Ventilating lung</td><td>Yes</td></tr>
 				<tr><td>Winged boots</td><td>Yes</td></tr>
 			</table>
 			<p><strong>Replicable Items (14th-level Artificer)</strong></p>
@@ -664,7 +662,6 @@
 					<tr><td>Magic Item</td><td class="col-20">Attunement</td></tr>
 				</thead>
 				<tr><td>Amulet of health</td><td>Yes</td></tr>
-				<tr><td>Arcane propulsion arm</td><td>Yes</td></tr>
 				<tr><td>Belt of hill giant strength</td><td>Yes</td></tr>
 				<tr><td>Boots of levitation</td><td>Yes</td></tr>
 				<tr><td>Boots of speed</td><td>Yes</td></tr>

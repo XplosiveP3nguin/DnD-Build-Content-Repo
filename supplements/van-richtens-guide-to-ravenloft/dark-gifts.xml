@@ -333,7 +333,7 @@
 		<compendium display="false" />
 		<supports>Spellcasting Ability Mist Walker</supports>
 		<description>
-			<p>You learn the <i>mage hand</i> cantrip if you don’t already know it, and require no components to cast it. The hand created by the spell is shadowy but is not bound to your actual shadow. Your spellcasting ability for this spell is Intelligence.</p>
+			<p>You can cast the <i>misty step</i> spell, requiring no spell slot, and you must finish a long rest before you can cast it this way again. If you have spell slots of 2nd level or higher, you can cast this spell with them. Your spellcasting ability for this spell is Intelligence.</p>
 		</description>
 		<sheet alt="Mist Walker" usage="1/Long Rest">
 			<description>You can cast the misty step spell, requiring no spell slot. If you have spell slots of 2nd level or higher, you can cast this spell with them. Your spellcasting ability for this spell is Intelligence.</description>
@@ -346,7 +346,7 @@
 		<compendium display="false" />
 		<supports>Spellcasting Ability Mist Walker</supports>
 		<description>
-			<p>You learn the <i>mage hand</i> cantrip if you don’t already know it, and require no components to cast it. The hand created by the spell is shadowy but is not bound to your actual shadow. Your spellcasting ability for this spell is Wisdom.</p>
+			<p>You can cast the <i>misty step</i> spell, requiring no spell slot, and you must finish a long rest before you can cast it this way again. If you have spell slots of 2nd level or higher, you can cast this spell with them. Your spellcasting ability for this spell is Wisdom.</p>
 		</description>
 		<sheet alt="Mist Walker" usage="1/Long Rest">
 			<description>You can cast the misty step spell, requiring no spell slot. If you have spell slots of 2nd level or higher, you can cast this spell with them. Your spellcasting ability for this spell is Wisdom.</description>
@@ -359,7 +359,7 @@
 		<compendium display="false" />
 		<supports>Spellcasting Ability Mist Walker</supports>
 		<description>
-			<p>You learn the <i>mage hand</i> cantrip if you don’t already know it, and require no components to cast it. The hand created by the spell is shadowy but is not bound to your actual shadow. Your spellcasting ability for this spell is Charisma.</p>
+			<p>You can cast the <i>misty step</i> spell, requiring no spell slot, and you must finish a long rest before you can cast it this way again. If you have spell slots of 2nd level or higher, you can cast this spell with them. Your spellcasting ability for this spell is Charisma.</p>
 		</description>
 		<sheet alt="Mist Walker" usage="1/Long Rest">
 			<description>You can cast the misty step spell, requiring no spell slot. If you have spell slots of 2nd level or higher, you can cast this spell with them. Your spellcasting ability for this spell is Charisma.</description>

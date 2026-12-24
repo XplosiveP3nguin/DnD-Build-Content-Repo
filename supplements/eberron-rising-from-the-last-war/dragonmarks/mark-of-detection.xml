@@ -52,7 +52,7 @@
 		</description>
 		<sheet usage="1/Long Rest">
 			<description>You can cast the detect magic and detect poison and disease spells with this trait using Wisdom as your spellcasting ability</description>
-			<description level="3">You can cast the detect magic, detect poison and disease, and invisibility spells with this trait using Wisdom as your spellcasting ability</description>
+			<description level="3">You can cast the detect magic, detect poison and disease, and see invisibility spells with this trait using Wisdom as your spellcasting ability</description>
 		</sheet>
 	</element>
 	<element name="Spells of the Mark" type="Racial Trait" source="Eberron: Rising from the Last War" id="ID_WOTC_ERLW_RACIAL_TRAIT_MARK_OF_DETECTION_SPELLS_OF_THE_MARK">

@@ -18,16 +18,16 @@
 			<h4>GIFTED STONEWORKERS</h4>
 			<p>Loxodons are tireless, patient artisans with an unrivaled intuition about their craft. Although they make nurturing spiritual leaders, their gift for stonework is so ingrained that they are often at a loss when they try to impart that knowledge to others. Among the Selesnya, it primarily falls to loxodons to build the guild’s magnificent, cathedral-like arboretum structures.</p>
 			<h4>RELENTLESSLY LOYAL</h4>
-			<p>Loxodons believe in the value of community and life, and thus are most often found in the Selesnya Conclave. Some find fulfillment in the cause of order byjoining the Orzhov Syndicate or the Azorius Senate.</p>
+			<p>Loxodons believe in the value of community and life, and thus are most often found in the Selesnya Conclave. Some find fulfillment in the cause of order by joining the Orzhov Syndicate or the Azorius Senate.</p>
 			<p class="indent">Loxodons believe that the members of a group have a responsibility to look out for each other. Once they have joined a guild or bonded with other individuals in any capacity, loxodons devote themselves to maintaining that bond. They coordinate their efforts and are often willing to sacrifice themselves for the sake of the group. They expect reciprocal loyalty and commitment from the other members of their communities and can be severe in their disappointment when their trust is betrayed.</p>
 			<p class="indent">The primary difference between loxodons who join different guilds is their sense of the size of the community they belong to. For loxodons in the Selesnya Conclave, their community is the world and all living beings in it-everything valuable, meant to live in harmony. and interdependent. For Azorius loxodons, community primarily means a society of different peoples who need adherence to law and order so they can function together. For those in the Orzhov Syndicate, community means the syndicate alone, with its interests taking priority over those of any other group.</p>
 			<h4>LOXODON NAMES</h4>
-			<p>A loxodon’s name includes subtle tones, produced in a loxodon’s resonant nasal chambers, that indicate status, family connection, and community role. Since most non-loxodons can’t distinguish these underlying tones, let alone produce them. loxodons often translate them into titles. such as Hierarch. Revered, Grandmother, Healer, or Saint when interacting with other races.</p>
-			<p><strong>Male Names:</strong>Bayul, Berov, Brooj, Chedu mov, Dobrun, Droozh, Golomov, Heruj, llromov, Kel, Nikoom, Ondros, Radomov, Svetel, Tamuj, Throom, Vasool<br/><strong>Female Names:</strong>Ajj, Boja, Dancu, Dooja, Elyuja, Fanoor, Irij, jasoo, Katrun, Lyooda, Mayja, Radu, Shuja, Soofya, Totoor, Verij, Vesmova. Yoolna, Zarij, Zoorja</p>
+			<p>A loxodon’s name includes subtle tones, produced in a loxodon’s resonant nasal chambers, that indicate status, family connection, and community role. Since most non-loxodons can’t distinguish these underlying tones, let alone produce them. loxodons often translate them into titles, such as Hierarch, Revered, Grandmother, Healer, or Saint when interacting with other races.</p>
+			<p><strong>Male Names:</strong>Bayul, Berov, Brooj, Chedumov, Dobrun, Droozh, Golomov, Heruj, Ilromov, Kel, Nikoom, Ondros, Radomov, Svetel, Tamuj, Throom, Vasool<br/><strong>Female Names:</strong>Ajj, Boja, Dancu, Dooja, Elyuja, Fanoor, Irij, Jasoo, Katrun, Lyooda, Mayja, Radu, Shuja, Soofya, Totoor, Verij, Vesmova, Yoolna, Zarij, Zoorja</p>
 			<h4>LOXODON TRAITS</h4>
-			<p>Your loxodon character has the following traits.</p>
-			<p class="indent"><strong><em>Ability Score Increase.</em></strong> Your Constitution score increases by 2, and your Wisdom score increase by 1.</p>
-			<p class="indent"><strong><em>Age.</em></strong> Loxodons physically mature at the same rate humans do, but they live about 450 years. They highly value the weight of wisdom and experience and are considered young until they reach the age of 60.</p>
+			<p>Your loxodon character has the following racial traits.</p>
+			<p class="indent"><strong><em>Ability Score Increase.</em></strong> Your Constitution score increases by 2, and your Wisdom score increases by 1.</p>
+			<p class="indent"><strong><em>Age.</em></strong> Loxodons physically mature at the same rate as humans, but they live about 450 years. They highly value the weight of wisdom and experience and are considered young until they reach the age of 60.</p>
 			<p class="indent"><strong><em>Alignment.</em></strong> Most loxodons are lawful, believing in the value of a peaceful, ordered life. They also tend toward good.</p>
 			<p class="indent"><strong><em>Size.</em></strong> Loxodons stand between 7 and 8 feet tall. Their massive bodies weigh between 300 and 400 pounds. Your size is Medium.</p>
 			<p class="indent"><strong><em>Powerful Build.</em></strong> You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift.</p>
@@ -40,8 +40,8 @@
 			<p class="indent"><strong><em>Languages.</em></strong> You can speak, read, and write Common and Loxodon.</p>
 		</description>
 		<setters>
-			<set name="names" type="male">Bayul, Berov, Brooj, Chedu mov, Dobrun, Droozh, Golomov, Heruj, llromov, Kel, Nikoom, Ondros, Radomov, Svetel, Tamuj, Throom, Vasool</set>
-			<set name="names" type="female">Ajj, Boja, Dancu, Dooja, Elyuja, Fanoor, Irij, jasoo, Katrun, Lyooda, Mayja, Radu, Shuja, Soofya, Totoor, Verij, Vesmova. Yoolna, Zarij, Zoorja</set>
+			<set name="names" type="male">Bayul, Berov, Brooj, Chedu mov, Dobrun, Droozh, Golomov, Heruj, Ilromov, Kel, Nikoom, Ondros, Radomov, Svetel, Tamuj, Throom, Vasool</set>
+			<set name="names" type="female">Ajj, Boja, Dancu, Dooja, Elyuja, Fanoor, Irij, Jasoo, Katrun, Lyooda, Mayja, Radu, Shuja, Soofya, Totoor, Verij, Vesmova, Yoolna, Zarij, Zoorja</set>
 			<set name="names-format">{{name}}</set>
 			<set name="height" modifier="2d10">6'7"</set>
 			<set name="weight" modifier="2d4">295 lb.</set>

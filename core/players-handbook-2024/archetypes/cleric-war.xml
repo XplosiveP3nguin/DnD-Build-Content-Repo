@@ -93,7 +93,7 @@
 		</sheet>
 	</element>
 
-	<element name="Level 17 : Avatar of Battle" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_WAR_DOMAIN_AVATAR_OF_BATTLE">
+	<element name="Level 17: Avatar of Battle" type="Archetype Feature" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARCHETYPE_FEATURE_WAR_DOMAIN_AVATAR_OF_BATTLE">
 		<requirements>!ID_INTERNAL_PHB24_FEATURE_REPLACEMENT_CLERIC_WAR_DOMAIN_AVATAR_OF_BATTLE</requirements>
 		<description>
 			<p>You gain Resistance to Bludgeoning, Piercing, and Slashing damage.</p>

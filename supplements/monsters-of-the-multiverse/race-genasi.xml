@@ -327,7 +327,7 @@
 			You can cast the burning hands spell with this trait once per long rest. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Intelligence.</description>
 			<description level="5">You know the produce flame cantrip. &#13;
-			You can cast burning hands and flame blade spells with this trait component once each per long rest, without requiring a material. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
+			You can cast the burning hands and flame blade (without requiring a material component) spells with this trait once each per long rest. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Intelligence.</description>
 		</sheet>
 	</element>
@@ -343,7 +343,7 @@
 			You can cast the burning hands spell with this trait once per long rest. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Wisdom.</description>
 			<description level="5">You know the produce flame cantrip. &#13;
-			You can cast burning hands and flame blade spells with this trait component once each per long rest, without requiring a material. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
+			You can cast the burning hands and flame blade (without requiring a material component) spells with this trait once each per long rest. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Wisdom.</description>
 		</sheet>
 	</element>
@@ -359,7 +359,7 @@
 			You can cast the burning hands spell with this trait once per long rest. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Charisma.</description>
 			<description level="5">You know the produce flame cantrip. &#13;
-			You can cast burning hands and flame blade spells with this trait component once each per long rest, without requiring a material. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
+			You can cast the burning hands and flame blade (without requiring a material component) spells with this trait once each per long rest. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Charisma.</description>
 		</sheet>
 	</element>
@@ -435,7 +435,7 @@
 			You can cast the create or destroy water spell with this trait, once per long rest. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Intelligence.</description>
 			<description level="5">You know the acid splash cantrip. &#13;
-			You can also cast create or destroy water spell and the water walk spell with this trait once each per long rest, without requiring a material component. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
+			You can also cast create or destroy water spell and the water walk spell (without requiring a material component) with this trait once each per long rest. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Intelligence.</description>
 		</sheet>
 	</element>
@@ -451,7 +451,7 @@
 			You can cast the create or destroy water spell with this trait, once per long rest.  You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Wisdom.</description>
 			<description level="5">You know the acid splash cantrip. &#13;
-			You can also cast create or destroy water spell and the water walk spell with this trait once each per long rest, without requiring a material component. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
+			You can also cast create or destroy water spell and the water walk spell (without requiring a material component) with this trait once each per long rest. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Wisdom.</description>
 		</sheet>
 	</element>
@@ -467,7 +467,7 @@
 			You can cast the create or destroy water spell with this trait, once per long rest.  You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Charisma.</description>
 			<description level="5">You know the acid splash cantrip. &#13;
-			You can also cast create or destroy water spell and the water walk spell with this trait once each per long rest, without requiring a material component. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
+			You can also cast create or destroy water spell and the water walk spell (without requiring a material component) with this trait once each per long rest. You can also cast these spells using any spell slots you have of the appropriate level. &#13;
 			Your spellcasting ability for these spells is Charisma.</description>
 		</sheet>
 	</element>

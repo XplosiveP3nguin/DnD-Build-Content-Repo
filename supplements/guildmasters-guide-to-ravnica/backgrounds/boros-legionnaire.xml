@@ -55,13 +55,13 @@
 			<select name="Bond" type="List">
 				<item id="1">I would lay down my life for Aurelia and the angels.</item>
 				<item id="2">I owe my life to the Boros captain who took me in when I was living on the streets.</item>
-				<item id="3">My fel low legionnaires are my family.</item>
+				<item id="3">My fellow legionnaires are my family.</item>
 				<item id="4">I wield the same Boros weapon my grandparent did, for the honor of our family.</item>
 				<item id="5">I ran with the Rakdos in my youth, and I’m striving to atone for my past misdeeds.</item>
 				<item id="6">I do what I can to help out the spouse of a comrade who died in battle.</item>
 			</select>
 			<select name="Flaw" type="List">
-				<item id="1">I act bravely when I’m in a group. but I’m a coward when I’m alone.</item>
+				<item id="1">I act bravely when I’m in a group, but I’m a coward when I’m alone.</item>
 				<item id="2">I see everything in clear-cut black and white.</item>
 				<item id="3">I’m just a little fascinated by the ways of the Gruul.</item>
 				<item id="4">I trust the chain of command more than anything more even than my closest friends.</item>

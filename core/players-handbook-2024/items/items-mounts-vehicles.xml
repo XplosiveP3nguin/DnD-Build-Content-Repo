@@ -218,7 +218,7 @@
 
 	<element name="Saddle, Exotic" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_SADDLE_EXOTIC">
 		<description>
-			<p>A saddle comes with a bit, a bridle, reins, and any other equipment needed to use the saddle. An Exotic Saddle allows riding an aquatic or a flying mount.</p>
+			<p>A saddle comes with a bit, a bridle, reins, and any other equipment needed to use the saddle. An Exotic Saddle is required for riding an aquatic or a flying mount.</p>
 		</description>
 		<setters>
 			<set name="category">Mounts &amp; Vehicles</set>

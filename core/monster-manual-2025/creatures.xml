@@ -1998,10 +1998,10 @@
 	<element name="Sting" type="Companion Action" source="Monster Manual (2025)" id="ID_WOTC_MM25_COMPANION_ACTION_PSEUDODRAGON_STING">
 		<compendium display="false" />
 		<description>
-			<p><i>Constitution Saving Throw:</i> DC 12, one creature the pseudodragon can see within 5 feet. <i>Failure:</i> 5 (2d4) Poison damage, and the target has the Poisoned condition for 1 hour. <i>Failure by 5 or More:</i> The Poisoned target also has the Unconscious condition until it takes damage or a creature within 5 feet of it takes an action to shake it awake.</p>
+			<p><i>Constitution Saving Throw:</i> DC 12, one creature the pseudodragon can see within 5 feet. <i>Failure:</i> 5 (2d4) Poison damage, and the target has the Poisoned condition for 1 hour. <i>Failure by 5 or More:</i> While Poisoned, the target also has the Unconscious condition, which ends early if the target takes damage or a creature within 5 feet of it takes an action to wake it.</p>
 		</description>
 		<sheet>
-			<description>Constitution Saving Throw: DC 12, one creature the pseudodragon can see within 5 feet. Failure: 5 (2d4) Poison damage, and the target has the Poisoned condition for 1 hour. Failure by 5 or More: The Poisoned target also has the Unconscious condition until it takes damage or a creature within 5 feet of it takes an action to shake it awake.</description>
+			<description>Constitution Saving Throw: DC 12, one creature the pseudodragon can see within 5 feet. Failure: 5 (2d4) Poison damage, and the target has the Poisoned condition for 1 hour. Failure by 5 or More: While Poisoned, the target also has the Unconscious condition, which ends early if the target takes damage or a creature within 5 feet of it takes an action to wake it.</description>
 		</sheet>
 	</element>
 
@@ -2156,7 +2156,7 @@
 				<li><b>CR</b> 0 (XP 10; PB +2)</li>
 			</ul>
 			<h4 style="margin-top:5px">Traits</h4>
-				<p><b><i>Agile.</i></b> The rat doesn't provoke an Opportunit Attack when it moves out of an enemy's reach..</p>
+				<p><b><i>Agile.</i></b> The rat doesn't provoke an Opportunity Attack when it moves out of an enemy's reach.</p>
 			<h4 style="margin-top:5px">Actions</h4>
 				<p><i><b>Bite.</b> Melee Attack Roll:</i> +2, reach 5 ft. <i>Hit:</i> 1 Piercing damage.</p>
 		</description>
