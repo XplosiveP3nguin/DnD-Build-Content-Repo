@@ -810,6 +810,7 @@
 		<description>
 			<p>The chariot’s riders and creatures pulling the chariot gain a +1 bonus to their AC.</p>
 			<p class="indent">If this magic chariot is pulled by one or more flying creatures, it too can fly.</p>
+			<p class="indent">Mounting the chariot costs 5 feet of movement. Riders have half cover. The chariot moves at the speed of its slowest puller. The creatures pulling it share the same initiative and action.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -1275,5 +1276,18 @@
 			<set name="stackable">true</set>
 			<set name="valuable">true</set>
 		</setters>
+	</element>
+	<element name="Heroic Feat" type="Magic Item" source="Mythic Odysseys of Theros" id="ID_WOTC_MOOT_MAGIC_ITEM_GIFT_HEROIC_FEAT">
+		<description>
+			<p>With your DM's approval, you gain one feat of your choice instead of another supernatural gift.</p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Supernatural Gift</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<select type="Feat" name="Heroic Feat" />
+		</rules>
 	</element>
 </elements>

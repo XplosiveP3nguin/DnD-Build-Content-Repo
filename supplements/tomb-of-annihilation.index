@@ -10,6 +10,7 @@
 	</info>
 	<files>
 		<file name="source.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/tomb-of-annihilation/source.xml" />
+		<file name="items.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/tomb-of-annihilation/items.xml" />
 		<!-- backgrounds -->
 		<file name="background-anthropologist.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/tomb-of-annihilation/backgrounds/background-anthropologist.xml" />
 		<file name="background-archaeologist.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/tomb-of-annihilation/backgrounds/background-archaeologist.xml" />

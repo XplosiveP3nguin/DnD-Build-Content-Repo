@@ -346,4 +346,26 @@
 	</element>
 
 	<element name="Feat Unlocker" type="Grants" source="Sigil and the Outlands" id="ID_WOTC_SATO_GRANTS_FEAT_UNLOCKER" />
+	<element name="Bonus Feats" type="Information" source="Sigil and the Outlands" id="ID_WOTC_SATO_INFORMATION_BONUS_FEATS">
+		<description>
+			<p>If your background doesn't give you a feat, you gain Skilled or Tough.</p>
+		</description>
+	</element>
+	<element name="Bonus Feats" type="Item" source="Sigil and the Outlands" id="ID_WOTC_SATO_ITEM_BONUS_FEATS">
+		<compendium display="false" />
+		<description>
+			<p>Once equipped, this item gives a bonus feat at 1st level. This item is intended for characters in Planescape campaigns.</p>
+			<div class="reference">
+				<div element="ID_WOTC_SATO_INFORMATION_BONUS_FEATS" />
+			</div>
+		</description>
+		<setters>
+			<set name="category">Additional Feature</set>
+			<set name="slot">misc</set>
+			<set name="inventory-hidden">true</set>
+		</setters>
+		<rules>
+			<select type="Feat" name="Bonus Feat (1st Level)" supports="ID_PHB_FEAT_SKILLED|ID_PHB_FEAT_TOUGH" requirements="!ID_INTERNAL_GRANTS_BACKGROUND_WITH_A_FEAT" />
+		</rules>
+	</element>
 </elements>

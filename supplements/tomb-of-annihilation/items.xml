@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<elements>
+	<info>
+		<name>Items</name>
+		<update version="0.0.1">
+			<file name="items.xml" url="https://raw.githubusercontent.com/AuroraLegacy/elements/master/supplements/tomb-of-annihilation/items.xml" />
+		</update>
+	</info>
+	<element name="Canoe" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_CANOE">
+		<description>
+			<p>A canoe for travel by river.</p>
+		</description>
+		<setters>
+			<set name="category">Mounts &amp; Vehicles</set>
+			<set name="cost" currency="gp">50</set>
+			<set name="weight" lb="0" excludeEncumbrance="true">0 lb.</set>
+			<set name="type">Vehicle</set>
+		</setters>
+	</element>
+	<element name="Insect Repellent (incense block)" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_INSECT_REPELLENT_INCENSE">
+		<description>
+			<p>A block of incense that keeps insects away while it burns.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="sp">1</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+	<element name="Insect Repellent (salve)" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_INSECT_REPELLENT_SALVE">
+		<description>
+			<p>A salve that keeps insects away. It holds 20 applications.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">1</set>
+			<set name="weight" lb="0">0 lb.</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
+	<element name="Rain Catcher" type="Item" source="Tomb of Annihilation" id="ID_WOTC_TOA_ITEM_RAIN_CATCHER">
+		<description>
+			<p>A frame and sheet for collecting rainwater to drink.</p>
+		</description>
+		<setters>
+			<set name="category">Adventuring Gear</set>
+			<set name="cost" currency="gp">1</set>
+			<set name="weight" lb="5">5 lb.</set>
+		</setters>
+	</element>
+</elements>

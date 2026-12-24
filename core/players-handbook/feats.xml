@@ -616,9 +616,6 @@
 			<stat name="martial adept:dice:size" value="6" />
 
 			<select type="Archetype Feature" name="Martial Adept" supports="Maneuver,Battle Master" number="2" />
-
-			<!-- battle master -->
-			<stat name="superiority dice:amount" value="1" requirements="ID_ARCHETYPE_FEATURE_BATTLE_MASTER_COMBAT_SUPERIORITY" />
 		</rules>
 	</element>
 

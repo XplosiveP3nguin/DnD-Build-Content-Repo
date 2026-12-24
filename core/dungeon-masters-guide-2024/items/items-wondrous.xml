@@ -1142,6 +1142,7 @@
 			<p>This fine garment is made of black silk interwoven with faint, silvery threads. While wearing it, you gain the following benefits.</p>
 			<p class="indent"><b><i>Poison Resistance.</i></b> You have Resistance to Poison damage.</p>
 			<p class="indent"><b><i>Spider Climb.</i></b> You have a Climb Speed equal to your Speed and can move up, down, and across vertical surfaces and along ceilings, while leaving your hands free.</p>
+			<p class="indent"><b><i>Spider Walk.</i></b> You can't be caught in webs of any sort and can move through webs as if they were Difficult Terrain.</p>
 			<p class="indent"><b><i>Web.</i></b> You can cast <i>Web</i> (save DC 13). The web created by the spell fills twice its normal area. Once used, this property can't be used again until the next dawn.</p>
 		</description>
 		<setters>

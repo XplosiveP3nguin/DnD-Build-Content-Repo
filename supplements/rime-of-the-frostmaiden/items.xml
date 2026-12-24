@@ -618,4 +618,27 @@
 			<set name="valuable">true</set>
 		</setters>
 	</element>
+	<element name="Blessing of the Frostmaiden" type="Magic Item" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_MAGIC_ITEM_BLESSING_OF_THE_FROSTMAIDEN">
+		<description>
+			<p>You have immunity to cold damage. You can also cast <i>cone of cold</i> (save DC 15) with this blessing. Once you do, you must finish a long rest before you can do so again.</p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_IMMUNITY_COLD" />
+		</rules>
+	</element>
+	<element name="Blessing of the Morninglord" type="Magic Item" source="Icewind Dale: Rime of the Frostmaiden" id="ID_WOTC_IDROTF_MAGIC_ITEM_BLESSING_OF_THE_MORNINGLORD">
+		<description>
+			<p>You gain 10 temporary hit points each day at dawn.</p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Blessing</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
 </elements>

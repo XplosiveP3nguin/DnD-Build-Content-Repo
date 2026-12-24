@@ -885,7 +885,7 @@
 
 	<element name="Rations" type="Item" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ITEM_RATIONS">
 		<description>
-			<p>Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. If you don't eat a sufficient amount of food, you risk malnutrition.</p>
+			<p>Rations consist of travel-ready food, including jerky, dried fruit, hardtack, and nuts. See “Malnutrition” in the rules glossary for the risks of not eating.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_RULE_MALNUTRITION" />
 			</div>

@@ -11,7 +11,8 @@
 	<element name="Circle of Spores" type="Archetype" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_ARCHETYPE_DRUID_CIRCLE_OF_SPORES">
 		<supports>Druid Circle</supports>
 		<description>
-			<p>These druids believe that life and death are parts of a grand cycle, with one leading to the other and then back again. Death isn’t the end of life, but instead a change of state that sees life shift into a new form.</p>
+			<p>Druids of the Circle of Spores find beauty in decay. They see within mold and other fungi the ability to transform lifeless material into abundant, albeit somewhat strange, life.</p>
+			<p class="indent">These druids believe that life and death are parts of a grand cycle, with one leading to the other and then back again. Death isn’t the end of life, but instead a change of state that sees life shift into a new form.</p>
 			<p class="indent">Druids of this circle have a complex relationship with the undead. They see nothing inherently wrong with undeath, which they consider to be a companion to life and death. But these druids believe that the natural cycle is healthiest when each segment of it is vibrant and changing. Undead that seek to replace all life with undeath, or that try to avoid passing to a final rest, violate the cycle and must be thwarted.</p>
 			<div element="ID_WOTC_TCOE_ARCHETYPE_FEATURE_CIRCLE_OF_SPORES_CIRCLE_SPELLS" />
 			<div element="ID_WOTC_TCOE_ARCHETYPE_FEATURE_CIRCLE_OF_SPORES_HALO_OF_SPORES" />

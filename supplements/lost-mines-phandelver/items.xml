@@ -15,7 +15,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="slot">body</set>
 			<set name="type" addition="breastplate">Armor</set>
-			<set name="rarity">Uncommon</set>
+			<set name="rarity">Rare</set>
 			<set name="enhancement">1</set>
 			<set name="armor">Breastplate</set>
 		</setters>
@@ -32,7 +32,7 @@
 			<set name="category">Magic Weapons</set>
 			<set name="cost" currency="gp">0</set>
 			<set name="type" addition="battleaxe">Weapon</set>
-			<set name="rarity"></set>
+			<set name="rarity">Uncommon</set>
 			<set name="weapon">Battleaxe</set>
 			<set name="enhancement">1</set>
 		</setters>

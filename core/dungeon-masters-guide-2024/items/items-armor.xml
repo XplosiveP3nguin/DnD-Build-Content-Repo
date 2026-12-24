@@ -16,7 +16,7 @@
 			<set name="keywords">medium, heavy</set>
 			<set name="category">Magic Armor</set>
 			<set name="type" addition="Any Medium or Heavy, Except Hide Armor">Armor</set>
-			<set name="armor">(ID_INTERNAL_ARMOR_GROUP_MEDIUM||ID_INTERNAL_ARMOR_GROUP_HEAVY),!Hide</set>
+			<set name="armor">(ID_INTERNAL_ARMOR_GROUP_MEDIUM||ID_INTERNAL_ARMOR_GROUP_HEAVY),!Hide Armor</set>
 			<set name="rarity">Uncommon</set>
 			<set name="cost" currency="gp">400</set>
 			<set name="slot">body</set>
@@ -120,7 +120,7 @@
 			<set name="keywords">plate, magic action, resistance, bludgeoning, piercing, slashing, immunity</set>
 			<set name="category">Magic Armor</set>
 			<set name="type" addition="Plate Armor">Armor</set>
-			<set name="armor">Plate</set>
+			<set name="armor">Plate Armor</set>
 			<set name="rarity">Legendary</set>
 			<set name="attunement">true</set>
 			<set name="cost" currency="gp">201500</set>
@@ -688,7 +688,7 @@
 			<set name="keywords">armor class, ac, enhancement, reaction</set>
 			<set name="category">Magic Armor</set>
 			<set name="type" addition="Half Plate Armor">Armor</set>
-			<set name="armor">Half Plate</set>
+			<set name="armor">Half Plate Armor</set>
 			<set name="cost" currency="gp">40750</set>
 			<set name="rarity">Very Rare</set>
 			<set name="enhancement">2</set>
@@ -707,7 +707,7 @@
 			<set name="keywords">armor class, ac, enhancement, reaction</set>
 			<set name="category">Magic Armor</set>
 			<set name="type" addition="Plate Armor">Armor</set>
-			<set name="armor">Plate</set>
+			<set name="armor">Plate Armor</set>
 			<set name="cost" currency="gp">41500</set>
 			<set name="rarity">Very Rare</set>
 			<set name="enhancement">2</set>
@@ -1008,7 +1008,7 @@
 			<set name="keywords">ac, armor class, bonus action</set>
 			<set name="category">Magic Armor</set>
 			<set name="type" addition="Studded Leather Armor">Armor</set>
-			<set name="armor">Studded Leather</set>
+			<set name="armor">Studded Leather Armor</set>
 			<set name="enhancement">1</set>
 			<set name="rarity">Rare</set>
 			<set name="cost" currency="gp">4045</set>
@@ -1048,7 +1048,7 @@
 			<set name="keywords">medium, heavy</set>
 			<set name="category">Magic Armor</set>
 			<set name="type" addition="Any Medium or Heavy, Except Hide Armor">Armor</set>
-			<set name="armor">(ID_INTERNAL_ARMOR_GROUP_MEDIUM||ID_INTERNAL_ARMOR_GROUP_HEAVY),!Hide</set>
+			<set name="armor">(ID_INTERNAL_ARMOR_GROUP_MEDIUM||ID_INTERNAL_ARMOR_GROUP_HEAVY),!Hide Armor</set>
 			<set name="rarity">Uncommon</set>
 			<set name="cost" currency="gp">400</set>
 			<set name="slot">body</set>
@@ -1071,7 +1071,7 @@
 			<set name="keywords">magic action, cooldown</set>
 			<set name="category">Magic Armor</set>
 			<set name="type" addition="Half Plate Armor">Armor</set>
-			<set name="armor">Half Plate</set>
+			<set name="armor">Half Plate Armor</set>
 			<set name="rarity">Legendary</set>
 			<set name="attunement">true</set>
 			<set name="cost" currency="gp">200750</set>
@@ -1090,7 +1090,7 @@
 			<set name="keywords">magic action, cooldown</set>
 			<set name="category">Magic Armor</set>
 			<set name="type" addition="Plate Armor">Armor</set>
-			<set name="armor">Plate</set>
+			<set name="armor">Plate Armor</set>
 			<set name="rarity">Legendary</set>
 			<set name="attunement">true</set>
 			<set name="cost" currency="gp">201500</set>

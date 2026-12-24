@@ -93,7 +93,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Uncommon</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="to store a spell">true</set>
 		</setters>
 	</element>
 	<element name="Spell Gem, Lapis Lazuli" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_SPELL_GEM_LAPIS_LAZULI">		
@@ -126,7 +126,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Uncommon</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="to store a spell">true</set>
 		</setters>
 	</element>
 	<element name="Spell Gem, Quartz" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_SPELL_GEM_QUARTZ">		
@@ -159,7 +159,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Rare</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="to store a spell">true</set>
 		</setters>
 	</element>
 	<element name="Spell Gem, Bloodstone" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_SPELL_GEM_BLOODSTONE">		
@@ -192,7 +192,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Rare</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="to store a spell">true</set>
 		</setters>
 	</element>
 	<element name="Spell Gem, Amber" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_SPELL_GEM_AMBER">		
@@ -225,7 +225,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Very Rare</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="to store a spell">true</set>
 		</setters>
 	</element>
 	<element name="Spell Gem, Jade" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_SPELL_GEM_JADE">		
@@ -258,7 +258,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Very Rare</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="to store a spell">true</set>
 		</setters>
 	</element>
 	<element name="Spell Gem, Topaz" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_SPELL_GEM_TOPAZ">		
@@ -291,7 +291,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Very Rare</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="to store a spell">true</set>
 		</setters>
 	</element>
 	<element name="Spell Gem, Star Ruby" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_SPELL_GEM_STAR_RUBY">		
@@ -324,7 +324,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Legendary</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="to store a spell">true</set>
 		</setters>
 	</element>
 	<element name="Spell Gem, Ruby" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_SPELL_GEM_RUBY">		
@@ -357,7 +357,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Legendary</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="to store a spell">true</set>
 		</setters>
 	</element>
 	<element name="Spell Gem, Diamond" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_SPELL_GEM_DIAMOND">		
@@ -390,7 +390,7 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="type">Wondrous Item</set>
 			<set name="rarity">Legendary</set>
-			<set name="attunement">true</set>
+			<set name="attunement" addition="to store a spell">true</set>
 		</setters>
 	</element>
 	<element name="Stonespeaker Crystal" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_STONESPEAKER_CRYSTAL">		

@@ -9,6 +9,7 @@
 
 	<element name="Rewarded" type="Background" source="The Book of Many Things" id="ID_WOTC_BOMT_BACKGROUND_REWARDED">
 		<description>
+			<p>Your life was hard until sudden good fortune changed it. Now you have left that comfort behind to seek adventure.</p>
 			<ul class="unstyled">
 				<li><strong>Skill Proficiencies:</strong> Insight, Persuasion</li>
 				<li><strong>Languages:</strong> One of your choice</li>

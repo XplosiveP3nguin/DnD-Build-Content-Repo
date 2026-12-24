@@ -21,4 +21,17 @@
 			<set name="release">20150407</set>
 		</setters>
 	</element>
+	<!-- the free PDF that goes with the adventure: the aarakocra is only in there -->
+	<element name="Elemental Evil Player’s Companion" type="Source" source="Core" id="ID_WOTC_SOURCE_ELEMENTAL_EVIL_PLAYERS_COMPANION">
+		<description>
+			<p>The free player’s supplement to Princes of the Apocalypse.</p>
+		</description>
+		<setters>
+			<set name="abbreviation">EEPC</set>
+			<set name="author" abbreviation="WOTC" url="http://dnd.wizards.com">Wizards of the Coast</set>
+			<set name="official">true</set>
+			<set name="supplement">true</set>
+			<set name="release">20150310</set>
+		</setters>
+	</element>
 </elements>

@@ -15,7 +15,7 @@
 		<setters>
 			<set name="category">Equipment Packs</set>
 			<set name="cost" currency="gp">16</set>
-			<set name="weight" lb="10">10 lbs.</set>
+			<set name="weight" lb="47.5">47.5 lb.</set>
 		</setters>
 		<extract>
 			<item>ID_WOTC_PHB_ITEM_BACKPACK</item>
@@ -41,7 +41,7 @@
 		<setters>
 			<set name="category">Equipment Packs</set>
 			<set name="cost" currency="gp">39</set>
-			<set name="weight" lb="10">10 lbs.</set>
+			<set name="weight" lb="36">36 lb.</set>
 		</setters>
 		<extract>
 			<item>ID_WOTC_PHB_ITEM_CHEST</item>
@@ -64,7 +64,7 @@
 		<setters>
 			<set name="category">Equipment Packs</set>
 			<set name="cost" currency="gp">12</set>
-			<set name="weight" lb="10">10 lbs.</set>
+			<set name="weight" lb="61.5">61.5 lb.</set>
 		</setters>
 		<extract>
 			<item>ID_WOTC_PHB_ITEM_BACKPACK</item>
@@ -85,7 +85,7 @@
 		<setters>
 			<set name="category">Equipment Packs</set>
 			<set name="cost" currency="gp">40</set>
-			<set name="weight" lb="10">10 lbs.</set>
+			<set name="weight" lb="38">38 lb.</set>
 		</setters>
 		<extract>
 			<item>ID_WOTC_PHB_ITEM_BACKPACK</item>
@@ -104,7 +104,7 @@
 		<setters>
 			<set name="category">Equipment Packs</set>
 			<set name="cost" currency="gp">10</set>
-			<set name="weight" lb="10">10 lbs.</set>
+			<set name="weight" lb="59">59 lb.</set>
 		</setters>
 		<extract>
 			<item>ID_WOTC_PHB_ITEM_BACKPACK</item>
@@ -124,7 +124,7 @@
 		<setters>
 			<set name="category">Equipment Packs</set>
 			<set name="cost" currency="gp">19</set>
-			<set name="weight" lb="10">10 lbs.</set>
+			<set name="weight" lb="18">18 lb.</set>
 		</setters>
 		<extract>
 			<item>ID_WOTC_PHB_ITEM_BACKPACK</item>
@@ -146,7 +146,7 @@
 		<setters>
 			<set name="category">Equipment Packs</set>
 			<set name="cost" currency="gp">40</set>
-			<set name="weight" lb="10">10 lbs.</set>
+			<set name="weight" lb="10">10 lb.</set>
 		</setters>
 		<extract>
 			<description>Includes a backpack, a book of lore, a bottle of ink, an ink pen, 10 sheets of parchment, a little bag of sand, and a small knife.</description>

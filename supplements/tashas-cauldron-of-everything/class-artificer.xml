@@ -222,7 +222,7 @@
 			<p><em>2nd-level artificer feature</em></p>
 			<p>You've gained the ability to imbue mundane items with certain magical infusions, turning those objects into magic items.</p>
 			<h5>INFUSIONS KNOWN</h5>
-			<p>When you gain this feature, pick four artificer infusions to learn, choosing from the "Artificer Infusions" section at the end of the class’s description. You learn additional infusions of your choice when you reach certain levels in this class, as shown in the Infusions Known column of the Artificer table.</p>
+			<p>When you gain this feature, pick four artificer infusions to learn, choosing from the "Artificer Infusions" section at the end of the class’s description. You learn additional infusions of your choice when you reach certain levels in this class, as shown in the Infusions Known column of the Artificer table. Unless an infusion’s description says otherwise, you can’t learn that infusion more than once.</p>
 			<p class="indent">Whenever you gain a level in this class, you can replace one of the artificer infusions you learned with a new one.</p>
 			<h5>INFUSING AN ITEM</h5>
 			<p>Whenever you finish a long rest, you can touch a nonmagical object and imbue it with one of your artificer infusions, turning it into a magic item. An infusion works on only certain kinds of objects, as specified in the infusion’s description. If the item requires attunement, you can attune yourself to it the instant you infuse the item. If you decide to attune to the item later, you must do so using the normal process for attunement (see the attunement rules in the <i>Dungeon Master’s Guide</i>).</p>

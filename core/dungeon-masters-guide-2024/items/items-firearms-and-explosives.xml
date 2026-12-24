@@ -270,7 +270,7 @@
 
 	<element name="Energy Cell" type="Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_ITEM_ENERGY_CELL">
 		<description>
-			<p>Futuristic firearms are powered by a special type of ammunition called energy cells. An energy cell contains enough power for all the shots its firearm can make.</p>
+			<p>Futuristic firearms use Energy Cells, which become depleted as the weapon is fired. The DM may allow a depleted Energy Cell to be recharged.</p>
 		</description>
 		<setters>
 			<set name="category">Ammunition</set>

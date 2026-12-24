@@ -16,6 +16,7 @@
 			<p class="indent">Owing to the hostility of their Underdark neighbors, particularly the drow, the settlements and kingdoms of svirfneblin are in constant danger of being relocated, conquered, or destroyed. Such was the fate of Blingdenstone, one of the grandest deep gnome strongholds, which existed for more than two thousand years until it was overrun a little more than a century ago by the dark elves of Menzoberranzan. The deep gnomes recently reclaimed their old home, and now struggle to rid it of malign influences that have crept into the tunnels and warrens in their absence.</p>
 			<p class="indent">Deep gnomes are lean with dark, earthen skin tones of gray. Males are bald and beardless, while females have hair on their heads. Both sexes have little or no body hair and a stone-like look to their skin.</p>
 			<p class="indent">Deep gnome adventurers are just as curious and daring as those of other races. Some find their purpose living among other subterranean races, and a few make their way to the surface. Those who study the arcane arts of illusion in particular often range far from home, seeking knowledge unavailable in their own lands.</p>
+			<p class="indent">Svirfneblin weigh 80 to 120 pounds, are fully grown by 25 and live 200 to 250 years.</p>
 			<p>
 				<span class="feature">Ability Score Increase.</span>Your Dexterity score increases by 1.<br />
 				<span class="feature">Superior Darkvision.</span>Your darkvision has a radius of 120 feet.<br />
@@ -24,6 +25,10 @@
 			</p>
 		</description>
 		<sheet display="false" />
+		<setters>
+			<set name="height" modifier="2d4">2'11"</set>
+			<set name="weight" modifier="1d4">80 lb.</set>
+		</setters>
 		<rules>
 			<stat name="dexterity" value="1" requirements="!(ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI||ID_INTERNAL_GRANTS_BACKGROUND_ASI)" />
 			<select type="Ability Score Improvement" name="Custom Ability Score Improvement +1 (Svirfneblin)" supports="Custom Ability Score Increase 1" requirements="ID_WOTC_TCOE_OPTION_CUSTOMIZED_ASI,!ID_INTERNAL_GRANTS_BACKGROUND_ASI" />

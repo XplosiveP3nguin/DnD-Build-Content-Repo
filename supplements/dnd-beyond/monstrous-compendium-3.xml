@@ -62,7 +62,9 @@
 	</element>
 
 	<element name="Wolf of the Overworld" type="Companion" source="Monstrous Compendium Volume Three: Minecraft Creatures" id="ID_WOTC_MCV3_COMPANION_WOLF_OF_THE_OVERWORLD">
-		<description />
+		<description>
+			<p>Wolves of the Overworld roam wild, but they can be tamed. Wild or tame, they hate skeletons.</p>
+		</description>
 		<setters>
 			<set name="size">Medium</set>
 			<set name="type">Beast</set>

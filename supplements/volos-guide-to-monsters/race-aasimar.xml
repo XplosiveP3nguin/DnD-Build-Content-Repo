@@ -26,6 +26,8 @@
 			<p>Despite its celestial origin, an aasimar is mortal and possesses free will. Most aasimar follow their ordained path, but some grow to see their abilities as a curse. These disaffected aasimar are typically content to turn away from the world, but a few become agents of evil. In their minds, their exposure to celestial powers amounted to little more than brainwashing.</p>
 			<p class="indent">Evil aasimar make deadly foes. The radiant power they once commanded becomes corrupted into a horrid, draining magic. And their angelic guides abandon them.</p>
 			<p class="indent">Even aasimar wholly dedicated to good sometimes feel torn between two worlds. The angels that guide them see the world from a distant perch. An aasimar who wishes to stop and help a town recover from a drought might be told by an angelic guide to push forward on a greater quest. To a distant angel, saving a few commoners might pale in comparison to defeating a cult of Orcus. An aasimar's guide is wise but not infallible.</p>
+			<h4>AASIMAR NAMES</h4>
+			<p>Most aasimar have human parents and use the naming customs of the culture they grew up in.</p>
 			<h4>AASIMAR TRAITS</h4>
 			<p>Your aasimar character has the following racial traits.<br />
 				<span class="feature">Ability Score Increase.</span>Your Charisma score increases by 2.<br />
@@ -175,6 +177,7 @@
 		<supports>Aasimar</supports>
 		<description>
 			<p>An aasimar who was touched by dark powers as a youth or who turns to evil in early adulthood can become one of the fallen-a group of aasimar whose inner light has been replaced by shadow.</p>
+			<p class="indent">With your DM's consent, an aasimar who turns to evil can change to this subrace, and a fallen aasimar who turns to good can change to another.</p>
 			<p>
 				<span class="feature">Ability Score Increase.</span>Your Strength score increases by 1.<br />
 				<span class="feature">Necrotic Shroud.</span>Starting at 3rd level, you can use your action to unleash the divine energy within yourself, causing your eyes to turn into pools of darkness and two skeletal, ghostly, flightless wings to sprout from your back. The instant you transform, other creatures within 10 feet of you that can see you must each succeed on a Charisma saving throw (DC 8 + your proficiency bonus + your Charisma modifier) or become frightened of you until the end of your next turn. Your transformation lasts for 1 minute or until you end it as a bonus action. During it, once on each of your turns, you can deal extra necrotic damage to one target when you deal damage to it with an attack or a spell. The extra necrotic damage equals your level. Once you use this trait, you can't use it again until you finish a long rest.<br />

@@ -58,7 +58,7 @@
 	<element name="Lesser Hammock of Worlds" type="Magic Item" source="Journeys Through the Radiant Citadel" id="ID_WOTC_JTRC_MAGIC_ITEM_LESSER_HAMMOCK_OF_WORLDS">
 		<description>
 			<p>The Hammock of Worlds is a colorful hammock woven with traditional Ataguan designs.</p>
-			<p class="indent">You can use an action to unfold and place the lesser version of the Hammock of Worlds on a solid surface, whereupon it creates a two-way portal to the Ghost Orchid Tepui in the Feywild. You can use an action to close an open portal by taking hold of the edges of the cloth and folding it up. Once the lesser version of the Hammock of Worlds has opened a portal, it can't do so again for 1d8 hours.</p>
+			<p class="indent">You can use an action to unfold and place the lesser version of the Hammock of Worlds on a solid surface, whereupon it works like a <i>well of many worlds</i>, except that you can make it connect reliably to the Ghost Orchid Tepui in the Feywild. You can use an action to close an open portal by taking hold of the edges of the cloth and folding it up. Once the lesser version of the Hammock of Worlds has opened a portal, it can't do so again for 1d8 hours.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -77,6 +77,46 @@
 				<li>The next time you end your turn paralyzed or restrained, that condition ends on you. This benefit then ends.</li>
 			</ul>
 			<p>After you expend a charge, you can't do so again until you finish a long rest. Once all its charges have been expended, the charm vanishes from you.</p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+	<element name="Guidance of the Remembered" type="Magic Item" source="Journeys Through the Radiant Citadel" id="ID_WOTC_JTRC_MAGIC_ITEM_GUIDANCE_OF_THE_REMEMBERED">
+		<description>
+			<p>During a long rest, you can cast <i>speak with dead</i> to contact a dead friend or relative. The charm then vanishes from you.</p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+	<element name="Memory of the Ancestors" type="Magic Item" source="Journeys Through the Radiant Citadel" id="ID_WOTC_JTRC_MAGIC_ITEM_MEMORY_OF_THE_ANCESTORS">
+		<description>
+			<p>One weapon you own becomes a <i>weapon of warning</i> for 9 days. The charm then vanishes from you.</p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+	<element name="Ninuno's Mark" type="Magic Item" source="Journeys Through the Radiant Citadel" id="ID_WOTC_JTRC_MAGIC_ITEM_NINUNOS_MARK">
+		<description>
+			<p>Once per day, you can cast <i>augury</i> or <i>speak with plants</i>. After three uses, the charm vanishes from you.</p>
+		</description>
+		<setters>
+			<set name="category">Supernatural Gifts</set>
+			<set name="type">Charm</set>
+			<set name="slot">gift</set>
+		</setters>
+	</element>
+	<element name="Seasoul Touched" type="Magic Item" source="Journeys Through the Radiant Citadel" id="ID_WOTC_JTRC_MAGIC_ITEM_SEASOUL_TOUCHED">
+		<description>
+			<p>As an action, you can cast <i>gaseous form</i> without components. After three uses, the charm vanishes from you.</p>
 		</description>
 		<setters>
 			<set name="category">Supernatural Gifts</set>

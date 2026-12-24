@@ -25,6 +25,7 @@
 				<tr><td>Start a fire</td><td>15</td></tr>
 				<tr><td>Neutralize acid</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -51,6 +52,7 @@
 				<tr><td>Identify alcohol</td><td>15</td></tr>
 				<tr><td>Ignore effects of alcohol</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -77,6 +79,7 @@
 				<tr><td>Spot forged text</td><td>15</td></tr>
 				<tr><td>Forge a signature</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -106,6 +109,7 @@
 				<tr><td>Find a weak point in a wooden wall</td><td>15</td></tr>
 				<tr><td>Pry apart a door</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -133,6 +137,7 @@
 				<tr><td>Discern that a map is fake</td><td>15</td></tr>
 				<tr><td>Fill in a missing part of a map</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -158,6 +163,7 @@
 				<tr><td>Determine a shoe’s age and origin</td><td>10</td></tr>
 				<tr><td>Find a hidden compartment in a boot heel</td><td>15</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -185,6 +191,7 @@
 				<tr><td>Spot poison or impurities in food</td><td>15</td></tr>
 				<tr><td>Create a gourmet meal</td><td>15</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -213,6 +220,7 @@
 				<tr><td>Spot a disguise being used by someone else</td><td>15</td></tr>
 				<tr><td>Copy a humanoid’s appearance</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -240,6 +248,7 @@
 				<tr><td>Mimic handwriting</td><td>15</td></tr>
 				<tr><td>Duplicate a wax seal</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -264,6 +273,7 @@
 				<tr><td>Identify source of glass</td><td>10</td></tr>
 				<tr><td>Determine what a glass object once held</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -290,6 +300,7 @@
 				<tr><td>Find plants</td><td>15</td></tr>
 				<tr><td>Identify poison</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -314,6 +325,7 @@
 				<tr><td>Modify a gem's appearance</td><td>15</td></tr>
 				<tr><td>Determine a gem's history</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -338,6 +350,7 @@
 				<tr><td>Modify a leather item’s appearance</td><td>10</td></tr>
 				<tr><td>Determine a leather item’s history</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -363,6 +376,7 @@
 				<tr><td>Chisel a small hole in a stone wall</td><td>10</td></tr>
 				<tr><td>Find a weak point in a stone wall</td><td>15</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -386,6 +400,7 @@
 				<tr><td>Plot a course</td><td>10</td></tr>
 				<tr><td>Discover your position on a nautical chart</td><td>15</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -410,6 +425,7 @@
 				<tr><td>Paint an accurate portrait</td><td>10</td></tr>
 				<tr><td>Create a painting with a hidden message</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -436,6 +452,7 @@
 				<tr><td>Spot a poisoned object</td><td>10</td></tr>
 				<tr><td>Determine the effects of a poison</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -461,6 +478,7 @@
 				<tr><td>Create a serviceable pot</td><td>15</td></tr>
 				<tr><td>Find a weak point in a ceramic object</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -486,6 +504,7 @@
 				<tr><td>Repair a suit of armor</td><td>15</td></tr>
 				<tr><td>Sunder a nonmagical metal object</td><td>15</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -510,6 +529,7 @@
 				<tr><td>Pick a lock</td><td>Varies</td></tr>
 				<tr><td>Disable a trap</td><td>Varies</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -535,6 +555,7 @@
 				<tr><td>Repair an item in half the time</td><td>15</td></tr>
 				<tr><td>Improvise a temporary item using scraps</td><td>20</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -561,6 +582,7 @@
 				<tr><td>Mend a hole in a piece of cloth</td><td>10</td></tr>
 				<tr><td>Tailor an outfit</td><td>15</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 		<setters>
 			<set name="category">Tools</set>
@@ -581,6 +603,7 @@
 			<h5>WOODCARVER’S TOOLS</h5>
 			<table>
 				<thead>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 					<tr><td>Activity</td><td class="col-10">DC</td></tr></thead><tr><td>Craft a small wooden figurine</td><td>10</td></tr><tr><td>Carve an intricate pattern in wood</td><td>15</td></tr></table></description><setters>
 			<set name="category">Tools</set>
 			<set name="cost" currency="gp">1</set>
@@ -654,6 +677,7 @@
 				<tr><td>Catch a player cheating</td><td>15</td></tr>
 				<tr><td>Gain insight into an Opponent’s personality</td><td>15</td></tr>
 			</table>
+			<p class="indent"><em>From Xanathar’s Guide to Everything.</em></p>
 		</description>
 	</element>
 	<element name="Land and Water Vehicles" type="Support" source="Player’s Handbook" id="ID_WOTC_PHB_ITEM_TOOL_LAND_AND_WATER_VEHICLES">

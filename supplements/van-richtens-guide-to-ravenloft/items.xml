@@ -76,7 +76,7 @@
 		</setters>
 	</element>
 
-	<element name="Sword of Vengeance" type="Magic Item" source="Van Richten's Guide To Ravenloft" id="ID_WOTC_VRGTR_MAGIC_ITEM_SWORD_OF_VENGEANCE">
+	<element name="Oathmaker" type="Magic Item" source="Van Richten's Guide To Ravenloft" id="ID_WOTC_VRGTR_MAGIC_ITEM_SWORD_OF_VENGEANCE">
 		<description>
 			<p>You gain a +1 bonus to attack and damage rolls made with this magic weapon.</p>
 			<p class="indent"><strong><em>Curse. </em></strong>This sword is cursed and possessed by a vengeful spirit. Becoming attuned to it extends the curse to you. As long as you remain cursed, you are unwilling to part with the sword, keeping it on your person at all times. While attuned to this weapon, you have disadvantage on attack rolls made with weapons other than this one.</p>
@@ -93,7 +93,6 @@
 			<set name="enhancement">1</set>
 			<set name="cursed">true</set>
 			<set name="weapon">ID_INTERNAL_WEAPON_GROUP_SWORDS</set>
-			<set name="name-format">{{parent}} of Vengeance</set>
 		</setters>
 	</element>
 

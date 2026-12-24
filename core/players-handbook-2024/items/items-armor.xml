@@ -8,7 +8,7 @@
 		</update>
 	</info>
 
-	<element name="Padded" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_LIGHT_PADDED">
+	<element name="Padded Armor" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_LIGHT_PADDED">
 		<supports>ID_INTERNAL_ARMOR_GROUP_LIGHT</supports>
 		<description>
 			<p class="flavor">1 Minute to Don or Doff</p>
@@ -30,7 +30,7 @@
 		</rules>
 	</element>
 
-	<element name="Leather" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_LIGHT_LEATHER">
+	<element name="Leather Armor" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_LIGHT_LEATHER">
 		<supports>ID_INTERNAL_ARMOR_GROUP_LIGHT</supports>
 		<description>
 			<p class="flavor">1 Minute to Don or Doff</p>
@@ -50,7 +50,7 @@
 		</rules>
 	</element>
 
-	<element name="Studded Leather" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_LIGHT_STUDDED_LEATHER">
+	<element name="Studded Leather Armor" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_LIGHT_STUDDED_LEATHER">
 		<supports>ID_INTERNAL_ARMOR_GROUP_LIGHT</supports>
 		<description>
 			<p class="flavor">1 Minute to Don or Doff</p>
@@ -70,7 +70,7 @@
 		</rules>
 	</element>
 
-	<element name="Hide" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_MEDIUM_HIDE_ARMOR">
+	<element name="Hide Armor" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_MEDIUM_HIDE_ARMOR">
 		<supports>ID_INTERNAL_ARMOR_GROUP_MEDIUM</supports>
 		<description>
 			<p class="flavor">5 Minutes to Don and 1 Minute to Doff</p>
@@ -152,7 +152,7 @@
 		</rules>
 	</element>
 
-	<element name="Half Plate" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_MEDIUM_HALF_PLATE">
+	<element name="Half Plate Armor" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_MEDIUM_HALF_PLATE">
 		<supports>ID_INTERNAL_ARMOR_GROUP_MEDIUM</supports>
 		<description>
 			<p class="flavor">5 Minutes to Don and 1 Minute to Doff</p>
@@ -219,7 +219,7 @@
 		</rules>
 	</element>
 
-	<element name="Splint" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_HEAVY_SPLINT">
+	<element name="Splint Armor" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_HEAVY_SPLINT">
 		<supports>ID_INTERNAL_ARMOR_GROUP_HEAVY</supports>
 		<description>
 			<p class="flavor">10 Minutes to Don and 5 Minutes to Doff</p>
@@ -243,7 +243,7 @@
 		</rules>
 	</element>
 
-	<element name="Plate" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_HEAVY_PLATE">
+	<element name="Plate Armor" type="Armor" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_ARMOR_HEAVY_PLATE">
 		<supports>ID_INTERNAL_ARMOR_GROUP_HEAVY</supports>
 		<description>
 			<p class="flavor">10 Minutes to Don and 5 Minutes to Doff</p>

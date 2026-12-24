@@ -644,4 +644,32 @@
 			<set name="charges">3</set>
 		</setters>
 	</element>
+	<!-- not magic, but made on another weapon as magic ones are -->
+	<element name="Adamantine Weapon" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_ADAMANTINE_WEAPON">
+		<description>
+			<p>When this hits an object, the hit is a critical hit.</p>
+			<p class="indent">Any melee weapon can be adamantine. It costs 500 gp more than normal.</p>
+		</description>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="type" addition="Any">Melee Weapon</set>
+			<set name="weapon">ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE||ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE</set>
+			<set name="cost" currency="gp">500</set>
+			<set name="name-format">Adamantine {{parent}}</set>
+		</setters>
+	</element>
+	<element name="Adamantine Ammunition" type="Magic Item" source="Xanathar’s Guide to Everything" id="ID_WOTC_XGTE_MAGIC_ITEM_AMMUNITION_ADAMANTINE">
+		<description>
+			<p>When this hits an object, the hit is a critical hit.</p>
+			<p class="indent">Ten pieces of ammunition can be adamantine. They cost 500 gp more than normal.</p>
+		</description>
+		<setters>
+			<set name="keywords">arrow, bolt, bullet</set>
+			<set name="category">Ammunition</set>
+			<set name="type" addition="Any Ammunition">Weapon</set>
+			<set name="cost" currency="gp">500</set>
+			<set name="name-format">Adamantine {{parent}}</set>
+			<set name="stackable">true</set>
+		</setters>
+	</element>
 </elements>

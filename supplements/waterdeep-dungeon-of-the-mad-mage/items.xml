@@ -85,6 +85,7 @@
 	<element name="Dagger of Guitar Solos" type="Magic Item" source="Waterdeep: Dungeon of the Mad Mage" id="ID_WOTC_WDMM_MAGIC_ITEM_DAGGER_OF_GUITAR_SOLOS">
 		<description>
 			<p>This drow-made dagger is decorated with silver web filigree. It magically plays a fragment of a guitar solo when struck or used to strike a foe.</p>
+			<p class="indent"><em>The book gives no rarity. Rare is assumed from the price of 750 gp.</em></p>
 		</description>
 		<setters>
 			<set name="keywords">dagger</set>
@@ -121,7 +122,7 @@
 	</element>
 	<element name="Falkir’s Helm of Pigheadedness" type="Magic Item" source="Waterdeep: Dungeon of the Mad Mage" id="ID_WOTC_WDMM_MAGIC_ITEM_FALKIRS_HELM_OF_PIGHEADEDNESS">
 		<description>
-			<p>This steel helm is shaped like the head of a boar. Once you don the helm, it can’t be removed until you die or until a remove curse spell or similar magic is cast on it. If you wear the helm and are a humanoid, you gain the following flaw until the helm is removed: "I’m exceedingly stubborn and think I’m right all the time." (This flaw supersedes any conflicting flaw.)</p>
+			<p>This steel helm is shaped like the head of a boar. The helm is cursed. Once you don it, it can’t be removed until you die or until a remove curse spell or similar magic is cast on it. If you wear the helm and are a humanoid, you gain the following flaw until the helm is removed: "I’m exceedingly stubborn and think I’m right all the time." (This flaw supersedes any conflicting flaw.)</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>
@@ -220,6 +221,7 @@
 	<element name="Mind Flayer Skull" type="Magic Item" source="Waterdeep: Dungeon of the Mad Mage" id="ID_WOTC_WDMM_MAGIC_ITEM_MIND_FLAYER_SKULL">
 		<description>
 			<p>While you have the skull in your possession, you are invisible to mind flayers, as is anything you are wearing or carrying.</p>
+			<p class="indent">The skull turns to dust 1d10 days after it is taken from the statue.</p>
 		</description>
 		<setters>
 			<set name="category">Wondrous Items</set>

@@ -166,7 +166,7 @@
 		</setters>
 	</element>
 
-	<element name="Powered Armor" type="Item" source="Quests from the Infinite Staircase" id="ID_WOTC_QIS_ITEM_POWERED_ARMOR">
+	<element name="Powered Armor" type="Magic Item" source="Quests from the Infinite Staircase" id="ID_WOTC_QIS_ITEM_POWERED_ARMOR">
 		<description>
 			<p>This suit of technologically advanced plate armor includes an under-suit that can fully seal, a helmet with a full face mask and crystal lenses in the eyeholes, and a set of gauntlets. The armor is powered by an energy cell stored in a compartment on the thigh plate.</p>
 			<p class="indent">Placing a full energy cell in the armor gives the armor 24 charges. A suit of powered armor functions as a suit of normal plate armor, even when it has 0 charges remaining.</p>
@@ -180,9 +180,11 @@
 		</description>
 		<setters>
 			<set name="keywords">technology, action, advantage, strength, checks, reaction, force, carry capacity, carrying capacity, bonus action, fly speed, flying speed, charges</set>
-			<set name="category">Adventuring Gear</set>
+			<set name="category">Magic Armor</set>
 			<set name="cost" currency="gp">0</set>
-			<set name="slot">misc</set>
+			<set name="slot">body</set>
+			<set name="type" addition="plate">Armor</set>
+			<set name="armor">Plate</set>
 		</setters>
 	</element>
 

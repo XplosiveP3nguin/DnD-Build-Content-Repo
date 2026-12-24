@@ -2047,7 +2047,7 @@
 	</element>
 
 	<element name="Weapon Proficiency (Unarmed Strike)" type="Proficiency" source="Aurora Legacy Essentials" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_UNARMED_STRIKE">
-		<supports>Weapon, Simple, Melee</supports>
+		<supports>Melee</supports>
 	</element>
 
 	<element name="Weapon Proficiency (Dart)" type="Proficiency" source="Aurora Legacy Essentials" id="ID_PROFICIENCY_WEAPON_PROFICIENCY_DART">

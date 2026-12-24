@@ -754,7 +754,7 @@
 			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
 		</rules>
 	</element>
-	<element name="Amphibious" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_GIANT_CRAB_AMPHIBIOUS">
+	<element name="Amphibious" type="Companion Trait" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_TRAIT_GIANT_CRAB_AMPHIBIOUS">
 		<description>
 			<p>The crab can breathe air and water.</p>
 		</description>
@@ -762,7 +762,7 @@
 			<description>The crab can breathe air and water.</description>
 		</sheet>
 	</element>
-	<element name="Claw" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_CRAB_CLAW">
+	<element name="Claw" type="Companion Action" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_CRAB_CLAW">
 		<description>
 			<p>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) bludgeoning damage, and the target is grappled (escape DC 11). The crab has two claws, each of which can grapple only one target.</p>
 		</description>
@@ -844,7 +844,7 @@
 			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
 		</rules>
 	</element>
-	<element name="Amphibious" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_GIANT_FROG_AMPHIBIOUS">
+	<element name="Amphibious" type="Companion Trait" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_TRAIT_GIANT_FROG_AMPHIBIOUS">
 		<description>
 			<p>The frog can breathe air and water</p>
 		</description>
@@ -852,7 +852,7 @@
 			<description>The frog can breathe air and water</description>
 		</sheet>
 	</element>
-	<element name="Standing Leap" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_GIANT_FROG_STANDING_LEAP">
+	<element name="Standing Leap" type="Companion Trait" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_TRAIT_GIANT_FROG_STANDING_LEAP">
 		<description>
 			<p>The frog's long jump is up to 20 ft. and its high jump is up to 10 ft., with or without a running start.</p>
 		</description>
@@ -860,7 +860,7 @@
 			<description>The frog's long jump is up to 20 ft. and its high jump is up to 10 ft., with or without a running start.</description>
 		</sheet>
 	</element>
-	<element name="Bite" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_FROG_BITE">
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_FROG_BITE">
 		<description>
 			<p>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage, and the target is grappled (escape DC 11). Until this grapple ends, the target is restrained, and the frog can't bite another target.</p>
 		</description>
@@ -868,7 +868,7 @@
 			<description>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 4 (1d6 + 1) piercing damage, and the target is grappled (escape DC 11). Until this grapple ends, the target is restrained, and the frog can't bite another target.</description>
 		</sheet>
 	</element>
-	<element name="Swallow" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_FROG_SWALLOW">
+	<element name="Swallow" type="Companion Action" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_FROG_SWALLOW">
 		<description>
 			<p>The frog makes one bite attack against a Small or smaller target it is grappling. If the attack hits, the target is swallowed, and the grapple ends. The swallowed target is blinded and restrained, it has total cover against attacks and other effects outside the frog, and it takes 5 (2d4) acid damage at the start of each of the frog's turns. The frog can have only one target swallowed at a time. If the frog dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 5 ft. of movement, exiting prone.</p>
 		</description>
@@ -990,7 +990,7 @@
 			<stat name="companion:speed" value="30" bonus="base" />
 		</rules>
 	</element>
-	<element name="Bite" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_RAT__DISEASED_BITE">
+	<element name="Bite" type="Companion Action" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_ACTION_GIANT_RAT__DISEASED_BITE">
 		<description>
 			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 4 (1d4 + 2) piercing damage. If the target is a creature, it must succeed on a DC 10 Constitution saving throw or contract a disease. Until the disease is cured, the target can't regain hit points except by magical means, and the target's hit point maximum decreases by 3 (1d6) every 24 hours. If the target's hit point maximum drops to 0 as a result of this disease, the target dies.</p>
 		</description>
@@ -1169,7 +1169,7 @@
 			<stat name="companion:speed" value="40" bonus="base" />
 		</rules>
 	</element>
-	<element name="Charge" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_GOAT_CHARGE">
+	<element name="Charge" type="Companion Trait" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_TRAIT_GOAT_CHARGE">
 		<description>
 			<p>If the goat moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 2 (1d4) bludgeoning damage. If the target is a creature, it must succeed on a DC 10 Strength saving throw or be knocked prone.</p>
 		</description>
@@ -1177,7 +1177,7 @@
 			<description>If the goat moves at least 20 ft. straight toward a target and then hits it with a ram attack on the same turn, the target takes an extra 2 (1d4) bludgeoning damage. If the target is a creature, it must succeed on a DC 10 Strength saving throw or be knocked prone.</description>
 		</sheet>
 	</element>
-	<element name="Sure-Footed" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_GOAT_SURE_FOOTED">
+	<element name="Sure-Footed" type="Companion Trait" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_TRAIT_GOAT_SURE_FOOTED">
 		<description>
 			<p>The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.</p>
 		</description>
@@ -1185,7 +1185,7 @@
 			<description>The goat has advantage on Strength and Dexterity saving throws made against effects that would knock it prone.</description>
 		</sheet>
 	</element>
-	<element name="Ram" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_GOAT_RAM">
+	<element name="Ram" type="Companion Action" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_ACTION_GOAT_RAM">
 		<description>
 			<p>Melee Weapon Attack: +3 to hit, reach 5 ft., one target. Hit: 3 (1d4 + 1) bludgeoning damage.</p>
 		</description>
@@ -1497,7 +1497,7 @@
 			<stat name="companion:stealth:proficiency" value="companion:proficiency" bonus="base" />
 		</rules>
 	</element>
-	<element name="Hold Breath" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_OCTOPUS_HOLD_BREATH">
+	<element name="Hold Breath" type="Companion Trait" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_TRAIT_OCTOPUS_HOLD_BREATH">
 		<description>
 			<p>While out of water, the octopus can hold its breath for 30 minutes.</p>
 		</description>
@@ -1505,7 +1505,7 @@
 			<description>While out of water, the octopus can hold its breath for 30 minutes.</description>
 		</sheet>
 	</element>
-	<element name="Underwater Camouflage" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_OCTOPUS_UNDERWATER_CAMOUFLAGE">
+	<element name="Underwater Camouflage" type="Companion Trait" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_TRAIT_OCTOPUS_UNDERWATER_CAMOUFLAGE">
 		<description>
 			<p>The octopus has advantage on Dexterity (Stealth) checks made while underwater.</p>
 		</description>
@@ -1513,7 +1513,7 @@
 			<description>The octopus has advantage on Dexterity (Stealth) checks made while underwater.</description>
 		</sheet>
 	</element>
-	<element name="Water Breathing" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_OCTOPUS_WATER_BREATHING">
+	<element name="Water Breathing" type="Companion Trait" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_TRAIT_OCTOPUS_WATER_BREATHING">
 		<description>
 			<p>The octopus can breathe only underwater.</p>
 		</description>
@@ -1521,7 +1521,7 @@
 			<description>The octopus can breathe only underwater.</description>
 		</sheet>
 	</element>
-	<element name="Tentacles" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_OCTOPUS_TENTACLES">
+	<element name="Tentacles" type="Companion Action" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_ACTION_OCTOPUS_TENTACLES">
 		<description>
 			<p>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 1 bludgeoning damage, and the target is grappled (escape DC 10). Until this grapple ends, the octopus can't use its tentacles on another target.</p>
 		</description>
@@ -1529,7 +1529,7 @@
 			<description>Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 1 bludgeoning damage, and the target is grappled (escape DC 10). Until this grapple ends, the octopus can't use its tentacles on another target.</description>
 		</sheet>
 	</element>
-	<element name="Ink Cloud" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_OCTOPUS_INK_CLOUD">
+	<element name="Ink Cloud" type="Companion Action" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_ACTION_OCTOPUS_INK_CLOUD">
 		<description>
 			<p>A 5-foot-radius cloud of ink extends all around the octopus if it is underwater. The area is heavily obscured for 1 minute, although a significant current can disperse the ink. After releasing the ink, the octopus can use the Dash action as a bonus action.</p>
 		</description>
@@ -2028,7 +2028,7 @@
 			<stat name="companion:speed:swim" value="20" bonus="base" />
 		</rules>
 	</element>
-	<element name="Water Breathing" type="Companion Trait" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_TRAIT_SEA_HORSE_WATER_BREATHING">
+	<element name="Water Breathing" type="Companion Trait" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_TRAIT_SEA_HORSE_WATER_BREATHING">
 		<description>
 			<p>The sea horse can breathe only underwater.</p>
 		</description>
@@ -2126,7 +2126,7 @@
 			<stat name="companion:speed:fly" value="40" bonus="base" />
 		</rules>
 	</element>
-	<element name="Blood Drain" type="Companion Action" source="Player’s Handbook" id="ID_WOTC_PHB_COMPANION_ACTION_STIRGE_BLOOD_DRAIN">
+	<element name="Blood Drain" type="Companion Action" source="Monster Manual" id="ID_WOTC_PHB_COMPANION_ACTION_STIRGE_BLOOD_DRAIN">
 		<description>
 			<p>Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 5 (1d4 + 3) piercing damage, and the stirge attaches to the target. While attached, the stirge doesn't attack. Instead, at the start of each of the stirge's turns, the target loses 5 (1d4 + 3) hit points due to blood loss.</p>
 			<p class="indent">The stirge can detach itself by spending 5 feet of its movement. It does so after it drains 10 hit points of blood from the target or the target dies. A creature, including the target, can use its action to detach the stirge.</p>

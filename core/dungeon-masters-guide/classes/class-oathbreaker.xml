@@ -19,6 +19,7 @@
 			<div element="ID_DMG_ARCHETYPE_FEATURE_OATHBREAKER_AURA_OF_HATE" />
 			<div element="ID_DMG_ARCHETYPE_FEATURE_OATHBREAKER_SUPERNATURAL_RESISTANCE" />
 			<div element="ID_DMG_ARCHETYPE_FEATURE_OATHBREAKER_DREAD_LORD" />
+			<p class="indent">With the DM's approval, an Oathbreaker who completes a quest to atone can lose the Oathbreaker features and take a new oath.</p>
 		</description>
 		<sheet display="false">
 			<description>An Oathbreaker is a paladin who breaks his or her sacred oaths to pursue some dark ambition or serve an evil power.</description>

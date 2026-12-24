@@ -9,6 +9,7 @@
 
 	<element name="Ruined" type="Background" source="The Book of Many Things" id="ID_WOTC_BOMT_BACKGROUND_RUINED">
 		<description>
+			<p>You once had a comfortable life, and you lost it. Desperation has pushed you into adventuring.</p>
 			<ul class="unstyled">
 				<li><strong>Skill Proficiencies:</strong> Stealth, Survival</li>
 				<li><strong>Languages:</strong> One of your choice</li>
