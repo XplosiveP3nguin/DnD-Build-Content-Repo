@@ -60,6 +60,9 @@
 			<stat name="group recovery:range" value="30" bonus="base" />
 			<stat name="group recovery:range" value="60" bonus="base" level="18" />
 		</rules>
+		<app>
+			<also beside="Second Wind" dice="1d4+{{level:fighter}}" gives="healing">Each of up to {{group recovery:allies}} allies within {{group recovery:range}} feet, once per Short or Long Rest.</also>
+		</app>
 	</element>
 
 	<element name="Level 7: Team Tactics" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_TEAM_TACTICS">
@@ -70,6 +73,9 @@
 		<sheet alt="Team Tactics">
 			<description>Allies you choose with Group Recovery have Advantage on D20 Tests until the start of your next turn. [FRHF]</description>
 		</sheet>
+		<app>
+			<also beside="Group Recovery, Second Wind">Allies you choose with Group Recovery have Advantage on D20 Tests until your next turn starts.</also>
+		</app>
 	</element>
 
 	<element name="Level 10: Rallying Surge" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_FIGHTER_BANNERET_RALLYING_SURGE">

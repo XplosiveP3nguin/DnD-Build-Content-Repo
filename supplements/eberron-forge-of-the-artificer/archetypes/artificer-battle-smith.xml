@@ -123,6 +123,10 @@
 			<stat name="arcane jolt:dice" value="2" bonus="base" />
 			<stat name="arcane jolt:dice" value="4" bonus="base" level="15" />
 		</rules>
+		<app>
+			<also name="Destructive Energy" dice="{{arcane jolt:dice}}d6" type="force" gives="damage" spends="true" />
+			<also name="Restorative Energy" dice="{{arcane jolt:dice}}d6" gives="healing" spends="true" />
+		</app>
 	</element>
 
 	<element name="Level 15: Improved Defender" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_IMPROVED_DEFENDER">
@@ -134,6 +138,9 @@
 		<sheet alt="Improved Defender">
 			<description>When your Steel Defender uses Deflect Attack, the attacker takes 1d4+{{intelligence:modifier}} Force damage. [EFA]</description>
 		</sheet>
+		<app>
+			<also name="Improved Deflection" beside="Deflect Attack" dice="1d4+{{intelligence:modifier}}" type="force" gives="damage">The attacker takes 1d4 + {{intelligence:modifier}} Force damage.</also>
+		</app>
 	</element>
 
 	<element name="Steel Defender" type="Companion" source="Eberron: Forge of the Artificer" id="ID_EFA_COMPANION_STEEL_DEFENDER">

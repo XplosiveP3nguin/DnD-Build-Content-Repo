@@ -61,6 +61,16 @@
 		<sheet alt="Panache">
 			<description>Cunning Strike options (DC {{cunning strike:dc}} Wis save). Goad (1d6): until the end of its next turn, the target has Disadvantage on attacks and can’t make Opportunity Attacks against anyone but you. Awe (3d6): creatures you choose within 30 ft. are Charmed until the end of your next turn. [DWOW]</description>
 		</sheet>
+		<rules>
+			<stat name="panache:goad" value="sneak-attack:count" />
+			<stat name="panache:goad" value="-1" />
+			<stat name="panache:awe" value="sneak-attack:count" />
+			<stat name="panache:awe" value="-3" />
+		</rules>
+		<app>
+			<also name="Goad" beside="Sneak Attack" dice="{{panache:goad}}d6" gives="damage" spends="true">Sneak Attack for 1d6 less. DC {{cunning strike:dc}} Wisdom save, or until its next turn ends the target has Disadvantage on attack rolls against anyone but you and can’t make Opportunity Attacks against them.</also>
+			<also name="Awe" beside="Sneak Attack" dice="{{panache:awe}}d6" gives="damage" spends="true">Sneak Attack for 3d6 less. Creatures you choose within 30 feet: DC {{cunning strike:dc}} Wisdom save, or Charmed until your next turn ends.</also>
+		</app>
 	</element>
 
 	<element name="Level 13: Dashing Strikes" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_DASHING_STRIKES">
@@ -73,6 +83,15 @@
 		<sheet alt="Dashing Strikes">
 			<description>Cunning Strike options. Invigorate (2d6): a creature you can see within 30 ft. adds 1d6 to attack rolls and saves until the end of its next turn. Parrying Stance (2d6): add 1d6 to your AC until the start of your next turn. [DWOW]</description>
 		</sheet>
+		<rules>
+			<stat name="dashing strikes:dice" value="sneak-attack:count" />
+			<stat name="dashing strikes:dice" value="-2" />
+		</rules>
+		<app>
+			<also name="Invigorate or Parrying Stance" beside="Sneak Attack" dice="{{dashing strikes:dice}}d6" gives="damage" spends="true">Sneak Attack for 2d6 less. Invigorate: a creature within 30 feet adds 1d6 to its attack rolls and saves until its next turn ends. Parrying Stance: switch it on at Dashing Strikes.</also>
+			<switch name="Parrying Stance" turn="next" ac="1d6">Until your next turn starts.</switch>
+			<switch name="Invigorate" turn="next" roll="1d6" on="attacks, saves">When the creature you picked is you.</switch>
+		</app>
 	</element>
 
 	<element name="Level 17: Master Duelist" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_ROGUE_SWASHBUCKLER_MASTER_DUELIST">

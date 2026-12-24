@@ -115,7 +115,16 @@
 			<p class="indent"><b><i>Unholy.</i></b> The target is cursed until your next turn ends. It subtracts 1d6 from the next save it makes, which ends the curse.</p>
 			<p><i>Source: World of Warcraft, Chapter 1, p. 12-13</i></p>
 		</description>
-		<sheet display="false" />
+		<sheet alt="Runic Power" usage="Channel Divinity">
+			<description>Right after you cast Rune Strike, spend a use of Channel Divinity for the benefit of your weapon’s rune. [DWOW]</description>
+		</sheet>
+		<app>
+			<also name="Frost" dice="2d6" type="cold" gives="damage" spends="true" requirements="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_RUNE_FROST||ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_ASPECT_OF_THE_HORSEMEN">The target and each enemy in a 10-foot Emanation from it.</also>
+			<also name="Unholy" dice="1d6" spends="true" requirements="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_RUNE_UNHOLY||ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_ASPECT_OF_THE_HORSEMEN">Taken off the next save the target makes before your next turn ends.</also>
+			<also name="Runic Power" beside="Rune Strike" requirements="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_RUNE_BLOOD||ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_ASPECT_OF_THE_HORSEMEN">Spend a use of Channel Divinity to regain Hit Points equal to the Necrotic damage dealt.</also>
+			<also name="Runic Power" beside="Rune Strike" requirements="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_RUNE_FROST||ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_ASPECT_OF_THE_HORSEMEN">Spend a use of Channel Divinity: the target and each enemy in a 10-foot Emanation from it take 2d6 Cold damage.</also>
+			<also name="Runic Power" beside="Rune Strike" requirements="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_RUNE_UNHOLY||ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_ASPECT_OF_THE_HORSEMEN">Spend a use of Channel Divinity to curse the target: 1d6 off its next save before your next turn ends.</also>
+		</app>
 	</element>
 
 	<element name="Level 5: Faithful Steed" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_FAITHFUL_STEED">
@@ -124,9 +133,13 @@
 			<p class="indent"><b><i>Ghostly Stride (Recharges after a Long Rest).</i></b> This turn, steed and rider can pass through creatures and objects as though they were Difficult Terrain. Both take 5 (1d10) Force damage if they finish the turn inside an object.</p>
 			<p><i>Source: World of Warcraft, Chapter 1, p. 12-13</i></p>
 		</description>
-		<sheet alt="Faithful Steed">
+		<sheet alt="Ghostly Stride" action="Bonus Action" usage="1/Long Rest">
 			<description>Your Find Steed mount can be Undead: Otherworldly Slam deals Necrotic, and as a Bonus Action (1/Long Rest) steed and rider treat creatures and objects as Difficult Terrain this turn, taking 1d10 Force damage if they end inside an object. [DWOW]</description>
 		</sheet>
+		<app>
+			<also name="Inside an object" dice="1d10" type="force" gives="damage">Steed and rider each, if they finish the turn inside an object.</also>
+			<also name="Undead steed" beside="Find Steed">Your steed can be Undead. Its Otherworldly Slam then deals Necrotic damage, and it has Ghostly Stride once per Long Rest.</also>
+		</app>
 	</element>
 
 	<element name="Level 7: Aura of Deathly Endurance" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_EBON_BLADE_AURA_OF_DEATHLY_ENDURANCE">

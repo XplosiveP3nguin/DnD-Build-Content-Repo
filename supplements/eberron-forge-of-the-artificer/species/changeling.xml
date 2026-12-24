@@ -48,5 +48,8 @@
 		<sheet action="Action">
 			<description>Change your appearance, voice, and size (Medium or Small) until you use an action to revert. Statistics, clothes and gear don’t change. While shape-shifted, you have Advantage on Charisma checks. [EFA]</description>
 		</sheet>
+		<app>
+			<switch advantage="Charisma checks">You look and sound like someone else.</switch>
+		</app>
 	</element>
 </elements>

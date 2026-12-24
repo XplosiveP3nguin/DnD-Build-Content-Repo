@@ -72,5 +72,9 @@
 			<description>Shadow of the New Moon. When you use Inspired Eclipse, the creature receiving the die can also turn Invisible until the start of its next turn and immediately take a Reaction to teleport up to 30 feet to a free space it can see.
 Vibrance of the Full Moon. For Lunar Vitality, you can roll 1d6 instead of spending a Bardic Inspiration die. [FRHF]</description>
 		</sheet>
+		<app>
+			<also name="Lunar Vitality" beside="Moon’s Inspiration, healing spells" dice="1d6" gives="healing">Once per turn, 1d6 more healing without spending a die. That creature’s Speed is 10 feet more until its next turn ends.</also>
+			<also name="Shadow of the New Moon" beside="Moon’s Inspiration">With Inspired Eclipse, the creature receiving the die can also turn Invisible until its next turn starts, and take a Reaction to teleport up to 30 feet.</also>
+		</app>
 	</element>
 </elements>

@@ -42,6 +42,10 @@
 			<stat name="form of dread:uses" value="1" bonus="base" />
 			<stat name="form of dread:uses" value="charisma:modifier" bonus="base" />
 		</rules>
+		<app>
+			<switch name="Form of Dread" minutes="1" temp-hp="1d10+{{level:warlock}}" immune="Frightened">Once per turn when you hit with an attack roll, the target makes a DC {{warlock:spellcasting:dc}} Wisdom save or is Frightened until your next turn ends.</switch>
+			<switch name="Form of Dread" minutes="1" temp-hp="1d10+{{level:warlock}}" immune="Frightened" resist="Bludgeoning, Piercing, Slashing" fly="speed" requirements="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_SUPERIOR_DREAD">Once per turn when you hit with an attack roll, the target makes a DC {{warlock:spellcasting:dc}} Wisdom save or is Frightened until your next turn ends. You hover, and can move through creatures and objects. Your Conjuration and Necromancy Warlock spells need no components, unless they cost something.</switch>
+		</app>
 	</element>
 
 	<element name="Level 3: Undead Spells" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_WARLOCK_UNDEAD_PATRON_UNDEAD_SPELLS">
@@ -106,5 +110,8 @@ Undead Endurance. You don’t need sleep and magic can’t make you sleep. Dehyd
 		<sheet alt="Superior Dread">
 			<description>In your Form of Dread: Resistance to Bludgeoning, Piercing, and Slashing damage; Fly {{speed}} ft. (hover); Conjuration and Necromancy Warlock spells need no components except costly or consumed materials. Move through creatures and objects as Difficult Terrain (1d10 Force damage if you end your turn inside one). [RHW]</description>
 		</sheet>
+		<app>
+			<also name="Inside an object" dice="1d10" type="force" gives="damage" />
+		</app>
 	</element>
 </elements>

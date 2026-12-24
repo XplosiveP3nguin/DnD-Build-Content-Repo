@@ -41,6 +41,9 @@
 		<sheet>
 			<description>You have Advantage on attack rolls while you are Bloodied. [DWOW]</description>
 		</sheet>
+		<app>
+			<advantage on="attacks" bloodied="true" />
+		</app>
 	</element>
 
 	<element name="Troll Healing" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TROLL_TROLL_HEALING">
@@ -51,6 +54,9 @@
 		<sheet>
 			<description>Hit Point Dice you spend after a Short Rest restore their maximum + your Constitution modifier. [DWOW]</description>
 		</sheet>
+		<app>
+			<hit-dice highest="true" />
+		</app>
 	</element>
 
 	<element name="Troll Lineage" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TROLL_TROLL_LINEAGE">

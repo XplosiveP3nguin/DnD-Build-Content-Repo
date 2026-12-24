@@ -38,6 +38,17 @@
 			<description>When you spend 1+ Sorcery Points as part of a Magic action or Bonus Action on your turn: you or a creature within 30 ft. gains 1d4+{{charisma:modifier}} Temporary HP, or a creature within 30 ft. takes 1d4 Fire or Radiant damage. [FRHF]</description>
 			<description level="14">When you spend 1+ Sorcery Points as part of a Magic action or Bonus Action on your turn: you or a creature within 30 ft. gains 1d4+{{charisma:modifier}}+{{level:sorcerer}} Temporary HP, or a creature within 30 ft. takes 1d8 Fire or Radiant damage. [FRHF]</description>
 		</sheet>
+		<rules>
+			<stat name="spellfire burst:die" value="4" bonus="base" />
+			<stat name="spellfire burst:die" value="8" bonus="base" requirements="ID_FRHF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SORCERY_HONED_SPELLFIRE" />
+			<stat name="spellfire burst:thp" value="charisma:modifier" />
+			<stat name="spellfire burst:thp" value="level:sorcerer" requirements="ID_FRHF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SORCERY_HONED_SPELLFIRE" />
+		</rules>
+		<app>
+			<also name="Bolstering Flames (you)" dice="1d4+{{spellfire burst:thp}}" gives="temp-hp" to="self" spends="true" />
+			<also name="Bolstering Flames (ally)" dice="1d4+{{spellfire burst:thp}}" gives="temp-hp" spends="true" />
+			<also name="Radiant Fire" dice="1d{{spellfire burst:die}}" type="fire or radiant" gives="damage" spends="true" />
+		</app>
 	</element>
 
 	<element name="Level 3: Spellfire Spells" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SORCERY_SPELLFIRE_SPELLS">
@@ -79,7 +90,9 @@
 			<p>Bolstering Flames also adds your Sorcerer level to its Temporary Hit Points, and Radiant Fire deals 1d8 damage.</p>
 			<p><i>Source: Forgotten Realms: Heroes of Faerûn, Chapter 1, p. 24-25</i></p>
 		</description>
-		<sheet display="false" />
+		<sheet alt="Honed Spellfire">
+			<description>Bolstering Flames also adds your Sorcerer level, and Radiant Fire deals 1d8 damage. [FRHF]</description>
+		</sheet>
 	</element>
 
 	<element name="Level 18: Crown of Spellfire" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_SORCERER_SPELLFIRE_SORCERY_CROWN_OF_SPELLFIRE">

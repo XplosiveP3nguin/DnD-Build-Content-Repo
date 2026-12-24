@@ -39,6 +39,9 @@ Distract. Until your next turn starts, the target has Disadvantage on attack rol
 Hinder. You can use the Slow mastery property on top of another mastery property you are using with that weapon.
 Strike. The target takes 1d4 more Cold, Fire, or Lightning damage (your choice). [DWOW]</description>
 		</sheet>
+		<app>
+			<hit name="Spiritual Protectors" dice="1d4" type="cold, fire or lightning" with="all">While raging, choose one: this damage, the Slow mastery property as well, or Disadvantage on its attack rolls against anyone but you until your next turn.</hit>
+		</app>
 	</element>
 
 	<element name="Level 6: Spirit Shield" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_SPIRIT_SHIELD">

@@ -97,7 +97,12 @@
 			<stat name="soul fragments:count" value="soul fragments:wisdom" />
 			<stat name="soul fragments:count" value="1" level="13" />
 			<stat name="soul fragments:count" value="1" level="17" />
+			<stat name="soul cleave:dice" value="1" bonus="base" />
+			<stat name="soul cleave:dice" value="2" bonus="base" requirements="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SOUL_SHATTER" />
 		</rules>
+		<app>
+			<also name="Soul Cleave" dice="{{soul cleave:dice}}d12+{{wisdom:modifier}}" type="psychic" gives="damage" spends="true" />
+		</app>
 	</element>
 
 	<element name="Level 3: Spectral Sight" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SPECTRAL_SIGHT">
@@ -126,6 +131,11 @@ Once per turn when you hit it with a weapon or Ranger spell attack roll, you can
 Aura of Pain. It subtracts 1d4 from its next save before your next turn ends.
 Chaos Strike. It takes 1d8 more Fire damage. [DWOW]</description>
 		</sheet>
+		<app>
+			<hit name="Chaos Strike" dice="1d8" type="fire" with="all">Once per turn, against a creature under your Hunter’s Mark. Or choose Aura of Pain.</hit>
+			<also name="Aura of Pain" dice="1d4">Instead of Chaos Strike: taken off the target’s next save before your next turn ends.</also>
+			<also beside="Hunter’s Mark">The target has Disadvantage on attack rolls against anyone but you.</also>
+		</app>
 	</element>
 
 	<element name="Level 11: Illidari Knowledge" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_ILLIDARI_KNOWLEDGE">
@@ -172,7 +182,12 @@ Chaos Strike. It takes 1d8 more Fire damage. [DWOW]</description>
 			<p>Soul Cleave deals 2d12 + your Wisdom modifier damage. Also, if you have no soul fragments when you roll Initiative, you regain one.</p>
 			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
 		</description>
-		<sheet display="false" />
+		<sheet alt="Soul Shatter">
+			<description>Soul Cleave deals 2d12+{{wisdom:modifier}} damage. If you have no soul fragments when you roll Initiative, you regain one. [DWOW]</description>
+		</sheet>
+		<app>
+			<regain uses="Soul Fragments" initiative="1" />
+		</app>
 	</element>
 
 	<element name="Level 18: Improved Spectral Sight" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_IMPROVED_SPECTRAL_SIGHT">

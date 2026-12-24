@@ -138,13 +138,21 @@ Once per Long Rest when you target yourself with it, you can improve it. You the
 			<p><i>Source: Arcana Unleashed, Chapter 1 (PDF p. 25)</i></p>
 			<div class="reference"><div element="ID_WOTC_PHB24_SPELL_RAISE_DEAD" /></div>
 		</description>
-		<sheet alt="Master Transmuter" action="Magic Action">
+		<sheet alt="Master Transmuter" action="Magic Action" usage="1/Long Rest">
 			<description>While carrying your Transmuter’s Stone, you can take a Magic action to drain it for one effect. The stone then crumbles unless you also spend a level 7+ slot.
 Major Transformation. After 10 minutes of handling, turn a nonmagical object (up to a 10-foot Cube or eight connected 5-foot Cubes) into another of similar size and mass and equal or lower value.
 Panacea. A creature you touch regains half its Hit Point maximum (round down) and is freed of magical contagions, curses (including Attunement to a cursed item), and the Poisoned and Petrified conditions.
 Restore Life. Cast Raise Dead without a slot, using the stone as its Material components.
 Restore Youth. A willing creature you touch loses all Exhaustion and looks 3d10 years younger for good, no younger than a young adult. [ARCU]</description>
 		</sheet>
+		<app>
+			<also name="Panacea (you)" gives="half-hp" />
+			<also name="Restore Youth (you)" gives="exhaustion" />
+			<also name="Years younger" dice="3d10" />
+		</app>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_RAISE_DEAD" spellcasting="Wizard" prepared="true" />
+		</rules>
 	</element>
 
 	<element name="Darkvision" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_TRANSMUTERS_STONE_DARKVISION">

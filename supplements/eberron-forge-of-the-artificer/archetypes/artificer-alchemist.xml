@@ -98,6 +98,14 @@
 		<sheet alt="Alchemical Savant">
 			<description>When you cast a spell with Alchemist’s Supplies as your focus, add your Intelligence modifier (minimum +1) to one of its rolls that restores Hit Points or deals Acid, Fire, or Poison damage. [EFA]</description>
 		</sheet>
+		<rules>
+			<stat name="alchemical savant" value="1" bonus="base" />
+			<stat name="alchemical savant" value="intelligence:modifier" bonus="base" />
+		</rules>
+		<app>
+			<spell-damage value="alchemical savant" spells="acid, fire, poison" caster="Artificer" once="true" />
+			<spell-healing value="alchemical savant" caster="Artificer" />
+		</app>
 	</element>
 
 	<element name="Level 9: Restorative Reagents" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ALCHEMIST_RESTORATIVE_REAGENTS">

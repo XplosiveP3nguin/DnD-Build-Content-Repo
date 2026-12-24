@@ -76,6 +76,10 @@
 Grave Resilience. Using Arcane Recovery also removes one Exhaustion level.
 Overwhelming Necrosis. Your Wizard spells and features ignore Resistance to Necrotic damage. [ARCU]</description>
 		</sheet>
+		<app>
+			<also name="Grave Resilience" beside="Arcane Recovery" gives="exhaustion">Using it also removes one Exhaustion level, while you hold your spellbook.</also>
+			<also name="Overwhelming Necrosis" beside="necrotic spells">Your Wizard spells ignore Resistance to Necrotic damage, while you hold your spellbook.</also>
+		</app>
 	</element>
 
 	<element name="Level 6: Undead Thralls" type="Archetype Feature" source="Arcana Unleashed" id="ID_ARCU_ARCHETYPE_FEATURE_WIZARD_NECROMANCER_UNDEAD_THRALLS">

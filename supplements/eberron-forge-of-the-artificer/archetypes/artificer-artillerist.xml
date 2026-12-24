@@ -86,6 +86,11 @@
 			<stat name="eldritch cannon:mod" value="1" bonus="base" />
 			<stat name="eldritch cannon:mod" value="intelligence:modifier" bonus="base" />
 		</rules>
+		<app>
+			<also name="Flamethrower" dice="{{eldritch cannon:dice}}d8" type="fire" gives="damage" />
+			<also name="Force Ballista" dice="{{eldritch cannon:dice}}d8" type="force" gives="damage" />
+			<also name="Protector" dice="{{eldritch cannon:thp}}d8+{{eldritch cannon:mod}}" gives="temp-hp" />
+		</app>
 	</element>
 
 	<element name="Level 5: Arcane Firearm" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_ARCANE_FIREARM">
@@ -96,6 +101,9 @@
 		<sheet alt="Arcane Firearm">
 			<description>After a Long Rest, you can use Woodcarver’s Tools to carve sigils into a Rod, Staff, Wand, or Martial Ranged weapon, making it your Arcane Firearm until you carve another. It works as your Artificer spellcasting focus, and when you cast an Artificer spell through it, you add 1d8 to one of the spell’s damage rolls. [EFA]</description>
 		</sheet>
+		<app>
+			<spell-damage dice="1d8" caster="Artificer" once="true" />
+		</app>
 	</element>
 
 	<element name="Level 9: Explosive Cannon" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_EXPLOSIVE_CANNON">
@@ -107,6 +115,9 @@
 		<sheet alt="Explosive Cannon" action="Reaction">
 			<description>When your cannon takes damage while you are within 60 ft., destroy it: creatures within 20 ft. make a Dex save, 3d10 Force or half. [EFA]</description>
 		</sheet>
+		<app>
+			<also name="Detonate" dice="3d10" type="force" gives="damage" />
+		</app>
 	</element>
 
 	<element name="Level 15: Fortified Position" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARTILLERIST_FORTIFIED_POSITION">

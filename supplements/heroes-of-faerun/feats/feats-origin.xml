@@ -104,6 +104,10 @@
 		<sheet>
 			<description>Once per turn on a Critical Hit, give Heroic Inspiration to an ally within 30 ft. When an enemy damages your ally within 5 ft. of you, gain Advantage on your next attack roll against it before the end of your next turn. [FRHF]</description>
 		</sheet>
+		<app>
+			<also name="Inspiring Strike" beside="critical hits">Once per turn, an ally within 30 feet who can see or hear you gains Heroic Inspiration if it lacks it.</also>
+			<switch name="Reassert Honor" turn="next" advantage="attacks" once="true">On your next attack roll against the enemy that damaged your ally.</switch>
+		</app>
 	</element>
 
 	<element name="Purple Dragon Rook" type="Feat" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_FEAT_PURPLE_DRAGON_ROOK">
@@ -196,5 +200,9 @@
 		<sheet>
 			<description>Roll Opportunity Attack damage twice and use either result. When you roll Initiative, spend Heroic Inspiration to give yourself and your allies Advantage on the roll. [FRHF]</description>
 		</sheet>
+		<app>
+			<also name="Opportunity Attack" beside="attacks">roll its damage dice twice, and use either</also>
+			<advantage name="Family First" on="initiative" when="if you spend Heroic Inspiration, for you and your allies" />
+		</app>
 	</element>
 </elements>

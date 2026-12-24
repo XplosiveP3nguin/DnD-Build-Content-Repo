@@ -83,6 +83,10 @@
 		</sheet>
 		<rules>
 			<select type="Companion" name="Reanimated Companion" supports="ID_RHW_COMPANION_REANIMATED_COMPANION" />
+			<stat name="death burst:dice" value="2" bonus="base" />
+			<stat name="death burst:dice" value="4" bonus="base" requirements="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_IMPROVED_REANIMATION" />
+			<stat name="death burst:bonus" value="0" bonus="base" />
+			<stat name="death burst:bonus" value="intelligence:modifier" bonus="base" requirements="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MODIFICATION_BLOATED" />
 		</rules>
 	</element>
 
@@ -105,6 +109,9 @@
 		<sheet alt="Improved Reanimation">
 			<description>Your companion’s Death Burst deals 4d4, and its Necrotic damage ignores Resistance. [RHW]</description>
 		</sheet>
+		<app>
+			<also beside="Death Burst, Dreadful Swipe">Its Necrotic damage ignores Resistance.</also>
+		</app>
 	</element>
 
 	<element name="Level 9: Macabre Modifications" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MACABRE_MODIFICATIONS">
@@ -142,6 +149,9 @@
 		<sheet alt="Modification: Arcane Conduit">
 			<description>Cast spells from the companion’s space, using your own senses. Once per turn while it is within 120 ft., add {{intelligence:modifier}} to one damage roll of an Evocation or Necromancy Artificer spell. [RHW]</description>
 		</sheet>
+		<app>
+			<spell-damage value="intelligence:modifier" spells="Evocation, Necromancy" caster="Artificer" once="true" />
+		</app>
 	</element>
 
 	<element name="Ferocity" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MODIFICATION_FEROCITY">
@@ -166,6 +176,10 @@
 		<sheet alt="Modification: Bloated">
 			<description>Companion is Large. Dreadful Swipe pushes a Large or smaller target up to 10 ft. Death Burst deals {{intelligence:modifier}} extra damage. [RHW]</description>
 		</sheet>
+		<app>
+			<companion name="Reanimated Companion" size="Large" />
+			<also name="Bloated" beside="Dreadful Swipe">Pushes a Large or smaller creature it hits up to 10 feet away.</also>
+		</app>
 	</element>
 
 	<element name="Gaunt" type="Archetype Feature" source="Ravenloft: The Horrors Within" id="ID_RHW_ARCHETYPE_FEATURE_ARTIFICER_REANIMATOR_MODIFICATION_GAUNT">
@@ -247,6 +261,9 @@
 		<sheet>
 			<description>It explodes on death. Creatures in a 10-foot Emanation around it make a Dexterity save against your spell save DC, taking 2d4 Necrotic damage (4d4 from Artificer level 9) on a failure or half on a success. If it is Bloated, you can add your Intelligence modifier. [RHW]</description>
 		</sheet>
+		<app>
+			<also dice="{{death burst:dice}}d4+{{death burst:bonus}}" type="necrotic" gives="damage" />
+		</app>
 	</element>
 
 	<element name="Lightning Absorption" type="Companion Trait" source="Ravenloft: The Horrors Within" id="ID_RHW_COMPANION_TRAIT_REANIMATED_COMPANION_LIGHTNING_ABSORPTION">

@@ -60,6 +60,11 @@
 			<description>1 minute; ends if you are Incapacitated or deal Radiant damage with a spell. Hide as a Bonus Action in Dim Light or Darkness. Add 1d6 to one damage roll of a slotted spell that deals Necrotic or Psychic damage. [DWOW]</description>
 			<description level="17">1 minute; ends if you are Incapacitated or deal Radiant damage with a spell. Hide as a Bonus Action in Dim Light or Darkness. Add 1d6 to one damage roll of a slotted spell that deals Necrotic or Psychic damage; a creature within 30 ft. regains that much HP. [DWOW]</description>
 		</sheet>
+		<app>
+			<switch minutes="1">In Dim Light or Darkness you can Hide as a Bonus Action. It ends early if you are Incapacitated or deal Radiant damage with a spell.</switch>
+			<also name="Void Empowerment" beside="necrotic spells, psychic spells" dice="1d6" gives="damage">While in Shadowform, 1d6 more on one damage roll of a spell cast with a slot.</also>
+			<also name="Void Empowerment" beside="necrotic spells, psychic spells" dice="1d6" gives="damage" requirements="ID_DWOW_ARCHETYPE_FEATURE_CLERIC_SHADOW_DOMAIN_VAMPIRIC_EMBRACE">While in Shadowform, 1d6 more on one damage roll of a spell cast with a slot. Vampiric Embrace: a creature you choose within 30 feet regains that many Hit Points.</also>
+		</app>
 	</element>
 
 	<element name="Level 3: Devouring Plague" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_CLERIC_SHADOW_DOMAIN_DEVOURING_PLAGUE">
@@ -92,6 +97,8 @@
 			<p>When you roll Shadowform’s 1d6 of extra damage, a creature you choose within 30 feet regains that many Hit Points.</p>
 			<p><i>Source: World of Warcraft, Chapter 1, p. 53-54</i></p>
 		</description>
-		<sheet display="false" />
+		<sheet alt="Vampiric Embrace">
+			<description>When you roll Shadowform’s 1d6 of extra damage, a creature you choose within 30 feet regains that many Hit Points. [DWOW]</description>
+		</sheet>
 	</element>
 </elements>

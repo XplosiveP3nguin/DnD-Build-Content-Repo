@@ -41,6 +41,9 @@
 		<sheet>
 			<description>Your Unarmed Strikes can deal 1d6+{{strength:modifier}} Piercing damage instead of their normal damage. [DWOW]</description>
 		</sheet>
+		<app>
+			<weapon name="Horns" dice="1d6" type="piercing">an Unarmed Strike</weapon>
+		</app>
 	</element>
 
 	<element name="Goring Rush" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_TAUREN_GORING_RUSH">

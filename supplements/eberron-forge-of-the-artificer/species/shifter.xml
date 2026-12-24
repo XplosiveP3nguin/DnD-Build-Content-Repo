@@ -56,6 +56,13 @@
 			<stat name="shifting:efa temp hp" value="proficiency" />
 			<select type="Racial Trait" name="Shifting Option" supports="EFA Shifting Option" />
 		</rules>
+		<app>
+			<switch name="Shifting" minutes="1" temp-hp="shifting:efa temp hp">You look more bestial.</switch>
+			<switch name="Shifting" minutes="1" temp-hp="1d6+{{shifting:efa temp hp}}" ac="1" requirements="ID_EFA_RACIAL_TRAIT_SHIFTER_BEASTHIDE">Beasthide: +1 AC.</switch>
+			<switch name="Shifting" minutes="1" temp-hp="shifting:efa temp hp" requirements="ID_EFA_RACIAL_TRAIT_SHIFTER_LONGTOOTH">Longtooth: strike with your fangs now, and as a Bonus Action on your other turns.</switch>
+			<switch name="Shifting" minutes="1" temp-hp="shifting:efa temp hp" speed="10" requirements="ID_EFA_RACIAL_TRAIT_SHIFTER_SWIFTSTRIDE">Swiftstride: when a creature ends its turn within 5 feet, you can take a Reaction to move up to 10 feet without provoking Opportunity Attacks.</switch>
+			<switch name="Shifting" minutes="1" temp-hp="shifting:efa temp hp" advantage="Wisdom checks" requirements="ID_EFA_RACIAL_TRAIT_SHIFTER_WILDHUNT">Wildhunt: no creature within 30 feet can have Advantage on attack rolls against you unless you are Incapacitated.</switch>
+		</app>
 	</element>
 
 	<element name="Beasthide" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_SHIFTER_BEASTHIDE">
@@ -80,6 +87,9 @@
 		<sheet alt="Shifting: Longtooth">
 			<description>When you shift, and as a Bonus Action on your other turns while shifted, you can make an Unarmed Strike with your fangs. If it deals damage, you can deal 1d6 + your Strength modifier Piercing damage instead of its normal damage. [EFA]</description>
 		</sheet>
+		<app>
+			<weapon name="Fangs" dice="1d6" type="piercing">an Unarmed Strike while shifted, as a Bonus Action</weapon>
+		</app>
 	</element>
 
 	<element name="Swiftstride" type="Racial Trait" source="Eberron: Forge of the Artificer" id="ID_EFA_RACIAL_TRAIT_SHIFTER_SWIFTSTRIDE">

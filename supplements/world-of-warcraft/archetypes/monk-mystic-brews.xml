@@ -51,6 +51,10 @@
 		<sheet alt="Drunken Technique">
 			<description>When you spend a Focus Point on Patient Defense, your Speed increases by 10 feet until the turn ends, and you can make one Unarmed Strike right after the Bonus Action. [DWOW]</description>
 		</sheet>
+		<app>
+			<switch turn="true" speed="10">Make one Unarmed Strike right after the Bonus Action.</switch>
+			<also beside="Patient Defense">When you spend a Focus Point on it, your Speed is 10 feet more until the turn ends, and you can make one Unarmed Strike.</also>
+		</app>
 	</element>
 
 	<element name="Level 6: Tipsy Sway" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_TIPSY_SWAY">
@@ -131,6 +135,12 @@ Redirect Attack. When an enemy’s melee attack roll misses you, you can take a 
 		<sheet alt="Mystic Brew: Heavenly Spirit">
 			<description>Resistance to two of Cold, Necrotic, Psychic, and Radiant damage (your choice). [DWOW]</description>
 		</sheet>
+		<app>
+			<switch name="Cold" minutes="60" resist="Cold">Heavenly Spirit: you have two of these at a time. 8 hours if you spent 1 Focus Point on the brew.</switch>
+			<switch name="Necrotic" minutes="60" resist="Necrotic">Heavenly Spirit: you have two of these at a time. 8 hours if you spent 1 Focus Point on the brew.</switch>
+			<switch name="Psychic" minutes="60" resist="Psychic">Heavenly Spirit: you have two of these at a time. 8 hours if you spent 1 Focus Point on the brew.</switch>
+			<switch name="Radiant" minutes="60" resist="Radiant">Heavenly Spirit: you have two of these at a time. 8 hours if you spent 1 Focus Point on the brew.</switch>
+		</app>
 	</element>
 
 	<element name="Refreshing Dip" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_MONK_WARRIOR_OF_MYSTIC_BREWS_BREW_REFRESHING_DIP">

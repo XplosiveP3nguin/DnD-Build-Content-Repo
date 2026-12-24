@@ -54,6 +54,9 @@
 		<sheet alt="Hunter’s Rime">
 			<description>When you cast Hunter’s Mark, gain 1d10+{{level:ranger}} Temporary HP. The marked creature can’t take the Disengage action. [FRHF]</description>
 		</sheet>
+		<app>
+			<also beside="Hunter’s Mark" dice="1d10+{{level:ranger}}" gives="temp-hp" to="self">The marked creature can’t take the Disengage action.</also>
+		</app>
 	</element>
 
 	<element name="Level 3: Winter Walker Spells" type="Archetype Feature" source="Forgotten Realms: Heroes of Faerûn" id="ID_FRHF_ARCHETYPE_FEATURE_RANGER_WINTER_WALKER_WINTER_WALKER_SPELLS">

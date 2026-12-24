@@ -41,6 +41,9 @@
 		<sheet>
 			<description>You have Resistance to Bludgeoning damage from falling. [DWOW]</description>
 		</sheet>
+		<app>
+			<defence resist="Bludgeoning from falling" />
+		</app>
 	</element>
 
 	<element name="Inner Peace" type="Racial Trait" source="World of Warcraft" id="ID_DWOW_RACIAL_TRAIT_PANDAREN_INNER_PEACE">

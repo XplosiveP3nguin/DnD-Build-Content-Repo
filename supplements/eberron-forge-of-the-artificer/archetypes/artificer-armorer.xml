@@ -123,7 +123,9 @@
 			<p class="indent"><b><i>Infiltrator.</i></b> Lightning Launcher deals 2d6. Creatures it damages glow until the start of your next turn, shedding Dim Light for 5 feet, and have Disadvantage on attack rolls against you. As a Bonus Action, you can also gain a Fly Speed equal to twice your Speed until the turn ends, a number of times equal to your Intelligence modifier (minimum once) per Long Rest.</p>
 			<p><i>Source: Eberron: Forge of the Artificer, Chapter 1, p. 14-16</i></p>
 		</description>
-		<sheet display="false" />
+		<sheet alt="Perfected Armor">
+			<description>Your armor model improves; its new numbers are with the model. [EFA]</description>
+		</sheet>
 	</element>
 
 	<element name="Dreadnaught" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_MODEL_DREADNAUGHT">
@@ -141,6 +143,10 @@
 			<stat name="giant stature:uses" value="1" bonus="base" />
 			<stat name="giant stature:uses" value="intelligence:modifier" bonus="base" />
 		</rules>
+		<app>
+			<switch name="Giant Stature" minutes="1">Your reach is 5 feet more, and you are Large if there is room.</switch>
+			<switch name="Giant Stature" minutes="1" advantage="Strength checks, Strength saves" requirements="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_PERFECTED_ARMOR">Your reach is 10 feet more, and you are Large or Huge if there is room.</switch>
+		</app>
 	</element>
 
 	<element name="Guardian" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_MODEL_GUARDIAN">
@@ -158,6 +164,9 @@
 			<stat name="guardian pull:uses" value="1" bonus="base" />
 			<stat name="guardian pull:uses" value="intelligence:modifier" bonus="base" />
 		</rules>
+		<app>
+			<also name="Defensive Field" dice="level:artificer" gives="temp-hp" to="self">Bonus Action while Bloodied. They go away if you take the armor off.</also>
+		</app>
 	</element>
 
 	<element name="Infiltrator" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_MODEL_INFILTRATOR">
@@ -176,6 +185,11 @@
 			<stat name="innate speed" value="5" bonus="powered steps" alt="Powered Steps" />
 			<stat name="infiltrator flight:uses" value="1" bonus="base" />
 			<stat name="infiltrator flight:uses" value="intelligence:modifier" bonus="base" />
+			<stat name="infiltrator flight:speed" value="speed" />
+			<stat name="infiltrator flight:speed" value="speed" />
 		</rules>
+		<app>
+			<switch name="Flight" turn="true" fly="infiltrator flight:speed" requirements="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_ARMORER_PERFECTED_ARMOR">You fly at twice your Speed until the turn ends.</switch>
+		</app>
 	</element>
 </elements>

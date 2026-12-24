@@ -78,6 +78,9 @@
 Awareness. It adds 1d4 to Initiative rolls.
 Positioning. It knows where the other holders on its plane are, and it can target them with spells and effects that need sight, ignoring sight and cover, if they are in range. [EFA]</description>
 		</sheet>
+		<app>
+			<switch name="Magical map" roll="1d4" on="initiative">You carry one of your maps: 1d4 more on Initiative. You know where the other holders are, and can target them without seeing them.</switch>
+		</app>
 	</element>
 
 	<element name="Level 3: Mapping Magic" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_MAPPING_MAGIC">
@@ -103,6 +106,11 @@ Positioning. It knows where the other holders on its plane are, and it can targe
 		<sheet alt="Guided Precision">
 			<description>Once per turn when you cast one of your Cartographer Spells or hit a creature affected by your Faerie Fire, you can add your Intelligence modifier to one of the damage rolls. Damage also can’t break your Concentration on Faerie Fire. [EFA]</description>
 		</sheet>
+		<app>
+			<spell-damage value="intelligence:modifier" spells="Faerie Fire, Guiding Bolt, Healing Word, Locate Object, Mind Spike, Call Lightning, Clairvoyance, Banishment, Locate Creature, Scrying, Teleportation Circle" caster="Artificer" once="true" />
+			<hit dice="{{intelligence:modifier}}" with="all">Once per turn, against a creature affected by your Faerie Fire.</hit>
+			<also beside="Faerie Fire">Damage can’t break your Concentration on it.</also>
+		</app>
 	</element>
 
 	<element name="Level 9: Ingenious Movement" type="Archetype Feature" source="Eberron: Forge of the Artificer" id="ID_EFA_ARCHETYPE_FEATURE_ARTIFICER_CARTOGRAPHER_INGENIOUS_MOVEMENT">

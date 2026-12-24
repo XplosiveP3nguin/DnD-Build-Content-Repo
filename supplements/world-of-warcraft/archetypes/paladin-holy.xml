@@ -66,6 +66,9 @@
 		<sheet alt="Lightbringer’s Aura">
 			<description>When you restore Hit Points to a Bloodied creature in your Aura of Protection with a spell or Lay On Hands, it regains 1d6 more. [DWOW]</description>
 		</sheet>
+		<app>
+			<also beside="Lay On Hands, healing spells" dice="1d6" gives="healing">1d6 more for a Bloodied creature in your Aura of Protection.</also>
+		</app>
 	</element>
 
 	<element name="Level 15: Infusion of Light" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_PALADIN_OATH_OF_THE_HOLY_INFUSION_OF_LIGHT">
