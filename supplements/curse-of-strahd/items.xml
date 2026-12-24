@@ -181,6 +181,9 @@
 			<set name="weapon">Longsword</set>
 			<set name="attunement">true</set>
 			<set name="enhancement">2</set>
+			<set name="damage-type">radiant</set>
+			<set name="properties">Finesse</set>
+			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGSWORD||ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTSWORD</set>
 		</setters>
 	</element>
 	<element name="Treebane" type="Magic Item" source="Curse of Strahd" id="ID_WOTC_COS_MAGIC_ITEM_TREEBANE">		

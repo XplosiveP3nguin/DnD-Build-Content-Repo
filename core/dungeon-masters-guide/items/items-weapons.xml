@@ -258,6 +258,9 @@
 			<set name="rarity">Rare</set>
 			<set name="enhancement">2</set>
 			<set name="weapon">Longsword</set>
+			<set name="damage-type">radiant</set>
+			<set name="properties">Finesse</set>
+			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGSWORD||ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTSWORD</set>
 		</setters>
 	</element>
 	<element name="Sword of Life Stealing" type="Magic Item" source="Dungeon Master’s Guide" id="ID_WOTC_DMG_MAGIC_ITEM_SWORD_OF_LIFE_STEALING">

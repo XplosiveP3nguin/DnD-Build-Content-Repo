@@ -363,6 +363,7 @@
 			<set name="attunement">true</set>
 			<set name="enhancement">1</set>
 			<set name="weapon">Musket</set>
+			<set name="damage-type">radiant</set>
 		</setters>
 	</element>
 
@@ -530,6 +531,7 @@
 			<set name="attunement">true</set>
 			<set name="enhancement">2</set>
 			<set name="weapon">Morningstar</set>
+			<set name="damage-type">necrotic</set>
 		</setters>
 	</element>
 
@@ -642,6 +644,7 @@
 			<set name="rarity">Very Rare</set>
 			<set name="enhancement">1</set>
 			<set name="weapon">Pistol</set>
+			<set name="damage-type">thunder</set>
 		</setters>
 	</element>
 

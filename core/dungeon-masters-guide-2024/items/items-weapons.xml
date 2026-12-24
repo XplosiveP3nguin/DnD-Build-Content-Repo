@@ -1102,6 +1102,8 @@
 			<set name="enhancement">2</set>
 			<set name="cost" currency="gp">4015</set>
 			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGSWORD||ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTSWORD</set>
+			<set name="damage-type">radiant</set>
+			<set name="properties">Finesse</set>
 		</setters>
 	</element>
 

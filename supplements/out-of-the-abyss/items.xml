@@ -11,6 +11,7 @@
 	<element name="Dawnbringer" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_DAWNBRINGER">		
 		<description>		
 			<p>Lost for ages in the Underdark, <em>Dawnbringer</em> appears to be a gilded longsword hilt. While grasping the hilt you can use a bonus action to make a blade of pure radiance spring from the hilt, or cause the blade to disappear. <em>Dawnbringer</em> has all the properties of a <em>sun blade</em>.</p>
+			<p class="indent">As a <em>sun blade</em>, it has the finesse property, and you are proficient with it if you are proficient with shortswords or longswords. It gives a +2 bonus to attack and damage rolls and deals radiant damage instead of slashing damage. When you hit an undead with it, that target takes an extra 1d8 radiant damage.</p>
 			<p class="indent">While holding the weapon, you can use an action to touch a creature with the blade and cast lesser restoration on that creature. Once used, this ability can't be used again until the next dawn.</p>
 			<p class="indent"><strong><em>Sentience.</em></strong> <em>Dawnbringer</em> is a sentient neutral good weapon with an Intelligence of 12, a Wisdom of 15, and a Charisma of 14. It has hearing and darkvision out to a range of 120 feet.</p>
 			<p class="indent">The sword can speak, read, and understand Common, and it can communicate with its wielder telepathically. Its voice is kind and feminine. It knows every language you know while you're attuned to it.</p>
@@ -25,6 +26,9 @@
 			<set name="attunement" addition="by a creature of non-evil alignment">true</set>
 			<set name="weapon">Longsword</set>
 			<set name="enhancement">2</set>
+			<set name="damage-type">radiant</set>
+			<set name="properties">Finesse</set>
+			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_LONGSWORD||ID_PROFICIENCY_WEAPON_PROFICIENCY_SHORTSWORD</set>
 		</setters>
 	</element>
 	<element name="Piwafwi (Cloak of Elvenkind)" type="Magic Item" source="Out of the Abyss" id="ID_WOTC_OOTA_MAGIC_ITEM_PIWAFWI">		

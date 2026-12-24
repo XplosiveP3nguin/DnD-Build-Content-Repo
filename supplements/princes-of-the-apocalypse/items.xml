@@ -288,6 +288,7 @@
 			<set name="attunement">true</set>
 			<set name="weapon">Spear</set>
 			<set name="enhancement">2</set>
+			<set name="properties">Finesse</set>
 		</setters>
 		<rules>
 			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_LIGHTNING" />
