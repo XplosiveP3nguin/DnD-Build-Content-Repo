@@ -151,7 +151,7 @@
 	
 	<element name="Knight of Solamnia" type="Background" source="Unearthed Arcana: Heroes of Krynn Revisited" id="ID_WOTC_UA20220425_BACKGROUND_KNIGHT_OF_SOLAMNIA">
 		<description>
-			<p>You have trained to be a valorous warrior known as a Knight of Solamnia. Strict rules guide your every action, and you work to uphold them as you strive to defend the weak and oppose all forms of evil. Your honor is as important to you as your life.</p>
+			<p>You have trained to be a valorous warrior known as a Knight of Solamnia. Strict rules guide your every action, and you work to uphold them as you strive to defend the weak and oppose evil. Your honor is as important to you as your life.</p>
 			<p class="indent"></p>
 			<ul class="unstyled">
 				<li><strong>Skill Proficiencies:</strong> Athletics, Survival</li>
@@ -183,7 +183,7 @@
 				</thead>
 				<tr><td>1</td><td>A flat silver disk you record your heroics upon</td></tr>
 				<tr><td>2</td><td>A piece of a fallen knight's armor</td></tr>
-				<tr><td>3</td><td>A pendant featuring a crown, a rose, a sword, or combination of all three</td></tr>
+				<tr><td>3</td><td>A pendant featuring a crown, a rose, a sword, or a combination of all three</td></tr>
 				<tr><td>4</td><td>The pommel of your mentor's sword</td></tr>
 				<tr><td>5</td><td>A meaningful favor from someone you defended perhaps a handkerchief or glove</td></tr>
 				<tr><td>6</td><td>A brass locket with a sketch of a silver dragon inside</td></tr>
@@ -233,7 +233,7 @@
 	<element name="Mage of High Sorcery" type="Background" source="Unearthed Arcana: Heroes of Krynn Revisited" id="ID_WOTC_UA20220425_BACKGROUND_MAGE_OF_HIGH_SORCERY">
 		<description>
 			<p>Your talent for magic came to the attention of the Mages of High Sorcery, an organization of spellcasters that study magic and prevent its misuse. You've trained among the Mages, but whether or not you'll face the dangerous tests required to become a true member of the group remains to be determined. Your passion for studying magic has likely already predisposed you toward one of the organization's three orders: the benevolent Order of the White Robes, the balance-pursuing Order of the Red Robes, or the ruthless Order of the Black Robes.</p>
-			<p class="indent">In the world of Krynn, many refer to the Mages of High Sorcery as the Wizards of High Sorcery. The organization accepts more than wizards, though, with bards, sorcerers, warlocks, and other spellcasters included among their ranks.</p>
+			<p class="indent">In the world of Krynn, many refer to the Mages of High Sorcery as the Wizards of High Sorcery. The organization accepts more than wizards, though, with sorcerers, warlocks, and other spellcasters included among their ranks.</p>
 			<ul class="unstyled">
 				<li><strong>Skill Proficiencies:</strong> Arcana, History</li>
 				<li><strong>Languages:</strong> Two of your choice</li>
@@ -241,7 +241,7 @@
 			</ul>
 			<div element="ID_WOTC_UA20220425_BACKGROUND_FEATURE_INITIATE_OF_HIGH_SORCERY" />
 			<h5>BUILDING A MAGE OF HIGH SORCERY CHARACTER</h5>
-			<p>Mages of High Sorcery are typically bards, wizards, or warlocks and might have any subclass. Spellcasters who gain their magic through devotion or who possess innate magic are less likely to be welcomed among the traditionalist mages. Nevertheless, the Mages of High Sorcery are shrewd, and they rarely let unique opportunities or individuals pass them by. Even members of martial classes who train in magic might find a rare place among the group's three orders.</p>
+			<p>Mages of High Sorcery are typically sorcerers, warlocks, or wizards and might have any subclass. Spellcasters who gain their magic through devotion or who possess innate magic are less likely to be welcomed among the traditionalist mages. Nevertheless, the Mages of High Sorcery are shrewd, and they rarely let unique opportunities or individuals pass them by. Even members of martial classes who train in magic might find a rare place among the group's three orders.</p>
 			<p class="indent"><strong><em>Suggested Characteristics.</em></strong> The study of magic drives the Mages of High Sorcery. Consider which of the group's three orders you aspire to join. The Mage of High Sorcery Personality Traits table suggests traits you might adopt for your character.</p>
 			<h5>Mage of High Sorcery Personality Traits</h5>
 			<table>
@@ -514,10 +514,10 @@
 	<element name="Protective Ward" type="Feat Feature" source="Unearthed Arcana: Heroes of Krynn Revisited" id="ID_WOTC_UA20220425_FEAT_FEATURE_ADEPT_OF_THE_WHITE_ROBES_PROTECTIVE_WARD">
 		<compendium display="false" />
 		<description>
-			<p>When you or a creature you can see within 30 feet of you takes damage, you can expend a spell slot and weave protective magic around the target. Roll a number of d6s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + your spellcasting ability modifier.</p>
+			<p>When you or a creature you can see within 30 feet of you takes damage, you can use your reaction to expend a spell slot and weave protective magic around the target. Roll a number of d6s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + your spellcasting ability modifier.</p>
 		</description>
 		<sheet action="Reaction">
-			<description>When you or a creature you can see within 30 feet of you takes damage, you can expend a spell slot and weave protective magic around the target. Roll a number of d6s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + {{ua:adept of the white robes:ability}}.</description>
+			<description>When you or a creature you can see within 30 feet of you takes damage, you can use your reaction to expend a spell slot and weave protective magic around the target. Roll a number of d6s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + {{ua:adept of the white robes:ability}}.</description>
 		</sheet>
 	</element>
 

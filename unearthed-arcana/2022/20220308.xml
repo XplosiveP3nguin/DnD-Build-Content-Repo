@@ -780,10 +780,10 @@
 	<element name="Protective Ward" type="Feat Feature" source="Unearthed Arcana: Heroes of Krynn" id="ID_WOTC_UA20220308_FEAT_FEATURE_ADEPT_OF_THE_WHITE_ROBES_PROTECTIVE_WARD">
 		<compendium display="false" />
 		<description>
-			<p>When you or a creature you can see within 30 feet of you takes damage, you can expend a spell slot and weave protective magic around the target. Roll a number of d4s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + your spellcasting ability modifier.</p>
+			<p>When you or a creature you can see within 30 feet of you takes damage, you can use your reaction to expend a spell slot and weave protective magic around the target. Roll a number of d4s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + your spellcasting ability modifier.</p>
 		</description>
 		<sheet action="Reaction">
-			<description>When you or a creature you can see within 30 feet of you takes damage, you can expend a spell slot and weave protective magic around the target. Roll a number of d4s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + {{ua:adept of the white robes:ability}}.</description>
+			<description>When you or a creature you can see within 30 feet of you takes damage, you can use your reaction to expend a spell slot and weave protective magic around the target. Roll a number of d4s equal to the level of the spell slot expended and reduce the damage the target takes by the total rolled on those dice + {{ua:adept of the white robes:ability}}.</description>
 		</sheet>
 	</element>
 

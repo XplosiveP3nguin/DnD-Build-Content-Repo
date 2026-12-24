@@ -295,7 +295,7 @@
 
 	<element name="Reckless Casting" type="Archetype Feature" source="Unearthed Arcana: Three Subclasses" id="ID_WOTC_UA_ARCHETYPE_FEATURE_SCHOOL_INVENTION_RECKLESS_CASTING">
 		<description>
-			<p>Starting at 2nd level, you may attempt to cast a spell you don't have prepared. When you use this ability, you use your action and choose one of the following options:</p>
+			<p>Starting at 2nd level, you can attempt to cast a spell you don't have prepared. When you use this ability, you use your action and choose one of the following options:</p>
 			<ul>
 				<li>Roll on the Reckless Casting table for cantrips and cast the resulting spell as part of this action.</li>
 				<li>Expend a spell slot and roll twice on the Reckless Casting table for its level, or the 5th level table if the slot is 6th level or higher. Pick which of the two results you want to use and cast the resulting spell as part of this action.</li>

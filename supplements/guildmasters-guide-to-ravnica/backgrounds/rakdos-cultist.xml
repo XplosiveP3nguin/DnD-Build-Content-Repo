@@ -12,7 +12,7 @@
 	<element name="Rakdos Cultist" type="Background" source="Guildmasters’ Guide to Ravnica" id="ID_WOTC_GGTR_BACKGROUND_RAKDOS_CULTIST">
 		<description>
 			<p>You're an entertainer at heart. a performer with a flair for the dramatic and a love of the spotlight. You've spent years honing your craft, mastering a demanding set of skills so you can perform them with panache and make them look easy. The wild applause, the screams of the crowds, the mayhem and terror spreading into the streets-this is what you live for.</p>
-			<p class="indent">You're also a member of a cult devoted to an ancient demon who delights in vio le nce and chaos. It just so happens that Rakdos loves a good show, and your highest aspiration is to please the Defiler, the Lord of Riots, with your own performance.</p>
+			<p class="indent">You're also a member of a cult devoted to an ancient demon who delights in violence and chaos. It just so happens that Rakdos loves a good show, and your highest aspiration is to please the Defiler, the Lord of Riots, with your own performance.</p>
 			<ul class="unstyled">
 				<li><strong>Skill Proficiencies:</strong> Acrobatics, Performance</li>
 				<li><strong>Tool Proficiencies:</strong> One type of musical instrument</li>

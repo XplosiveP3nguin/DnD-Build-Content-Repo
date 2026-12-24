@@ -9,7 +9,7 @@
 
 	<element name="Unearthed Arcana: Draconic Options" type="Source" source="Core" id="ID_WOTC_SOURCE_UNEARTHED_ARCANA_20210414">
 		<description>
-			<p>Harness the power of dragons in this installment of Unearthed Arcana! This playtest document presents race, feat, and spell options related to dragons in Dungeons &amp; Dragons. First is a trio of draconic race options presented as an alternative to the dragonborn race in the <i>Unearthed Arcana: Draconic Options</i>, as well as a fresh look at the kobold race. Then comes a handful of feat options that reflect a connection to draconic power. Finally, an assortment of spells—many of them bearing the names of famous or infamous dragons—offer a variety of approaches to manifesting dragon magic.</p>
+			<p>Harness the power of dragons in this installment of Unearthed Arcana! This playtest document presents race, feat, and spell options related to dragons in Dungeons &amp; Dragons. First is a trio of draconic race options presented as an alternative to the dragonborn race in the <i>Player’s Handbook</i>, as well as a fresh look at the kobold race. Then comes a handful of feat options that reflect a connection to draconic power. Finally, an assortment of spells—many of them bearing the names of famous or infamous dragons—offer a variety of approaches to manifesting dragon magic.</p>
 		</description>
 		<setters>
 			<set name="abbreviation">UA20210414</set>

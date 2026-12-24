@@ -483,7 +483,7 @@
 		<supports>Arcane Tradition</supports>
 		<description>
 			<p>Lore Mastery is an arcane tradition fixated on understanding the underlying mechanics of magic. It is the most academic of all arcane traditions. The promise of uncovering new knowledge or proving (or discrediting) a theory of magic is usually required to rouse its practitioners from their laboratories, academies, and archives to pursue a life of adventure.</p>
-			<p class="indent">Known as savants, followers of this tradition are a bookish lot who see beauty and mystery in the application of magic. The results of a spell are less interesting to them than the process that creates it. Some savants take haughty attitude toward those who follow a tradition focused on a single school of magic, seeing them as provincial and lacking the sophistication needed to master true magic. Other savants are generous teachers, countering ignorance and deception with deep knowledge and good humor.</p>
+			<p class="indent">Known as savants, followers of this tradition are a bookish lot who see beauty and mystery in the application of magic. The results of a spell are less interesting to them than the process that creates it. Some savants take a haughty attitude toward those who follow a tradition focused on a single school of magic, seeing them as provincial and lacking the sophistication needed to master true magic. Other savants are generous teachers, countering ignorance and deception with deep knowledge and good humor.</p>
 			<div element="ID_WOTC_UA_ARCHETYPE_LORE_MASTERY_LORE_MASTER" />
 			<div element="ID_WOTC_UA_ARCHETYPE_LORE_MASTERY_SPELL_SECRETS" />
 			<div element="ID_WOTC_UA_ARCHETYPE_LORE_MASTERY_ALCHEMICAL_CASTING" />
@@ -504,10 +504,10 @@
 	<element name="Lore Master" type="Archetype Feature" source="Unearthed Arcana: Warlock and Wizard" id="ID_WOTC_UA_ARCHETYPE_LORE_MASTERY_LORE_MASTER">
 		<description>
 			<p>Starting at 2nd level, you become a compendium of knowledge on a vast array of topics. Your proficiency bonus is doubled for any ability check you make that uses the Arcana, History, Nature, or Religion skill if you are proficient in that skill.</p>
-			<p class="indent">In addition, your analytical abilities are so well-honed that your initiative in combat can be driven by mental agility, rather than physical ability. When you roll initiative, you choose either an Intelligence check or a Dexterity check.</p>
+			<p class="indent">In addition, your analytical abilities are so well-honed that your initiative in combat can be driven by mental agility, rather than physical ability. When you roll initiative, it is either an Intelligence check or a Dexterity check.</p>
 		</description>
 		<sheet>
-			<description>When you roll initiative, you choose either an Intelligence check or a Dexterity check.</description>
+			<description>When you roll initiative, it is either an Intelligence check or a Dexterity check.</description>
 		</sheet>
 		<rules>
 		<stat name="arcana:proficiency" value="proficiency" bonus="double" requirements="ID_PROFICIENCY_SKILL_ARCANA" />
@@ -521,17 +521,17 @@
 		<description>
 			<p>At 2nd level, you master the first in a series of arcane secrets uncovered by your extensive studies.</p>
 			<p class="indent">When you cast a spell with a spell slot and the spell deals acid, cold, fire, force, lightning, necrotic, radiant, or thunder damage, you can substitute that damage type with one other type from that list (you can change only one damage type per casting of a spell). You replace one energy type for another by altering the spell's formula as you cast it.</p>
-			<p class="indent">When you cast a spell with a spell slot and the spell requires a saving throw, you can change saving throw from one ability score to another of your choice. Once you change a saving throw in this way, you can't do so again until you finish a short or long rest.</p>
+			<p class="indent">When you cast a spell with a spell slot and the spell requires a saving throw, you can change the saving throw from one ability score to another of your choice. Once you change a saving throw in this way, you can't do so again until you finish a short or long rest.</p>
 		</description>
 		<sheet>
-			<description>When you cast a spell with a spell slot that deals acid, cold, fire, force, lightning, necrotic, radiant, or thunder damage, you can substitute that damage type with one other type from that list (you can change only one damage type per casting of a spell). When you cast a spell that requires a saving throw, you can change saving throw from one ability score to another of your choice. Once you change a saving throw in this way, you can't do so again until you finish a short or long rest.</description>
+			<description>When you cast a spell with a spell slot that deals acid, cold, fire, force, lightning, necrotic, radiant, or thunder damage, you can substitute that damage type with one other type from that list (you can change only one damage type per casting of a spell). When you cast a spell that requires a saving throw, you can change the saving throw from one ability score to another of your choice. Once you change a saving throw in this way, you can't do so again until you finish a short or long rest.</description>
 		</sheet>
 	</element>
 	<element name="Alchemical Casting" type="Archetype Feature" source="Unearthed Arcana: Warlock and Wizard" id="ID_WOTC_UA_ARCHETYPE_LORE_MASTERY_ALCHEMICAL_CASTING">
 		<description>
 			<p>At 6th level, you learn to augment spells in a variety of ways. When you cast a spell with a spell slot, you can expend one additional spell slot to augment its effects for this casting, mixing the raw stuff of magic into your spell slot you expend.</p>
 			<p class="indent">An additional 1st-level spell slot can increase the spell's raw force. If you roll damage for the spell when you cast it, increase the damage against every target by 2d10 force damage. If the spell can deal damage on more than one turn, it deals this extra force damage only on the turn you cast the spell.</p>
-			<p class="indent">An additional 2nd-level spell slot can increase the spell's range. If the spell's range is at least 30 feet, it becomes 1 miles.</p>
+			<p class="indent">An additional 2nd-level spell slot can increase the spell's range. If the spell's range is at least 30 feet, it becomes 1 mile.</p>
 			<p class="indent">An additional 3rd-level spell slot can increase the spell's potency. Increase the spell's save DC by 2.</p>
 		</description>
 		<sheet>
@@ -540,7 +540,7 @@
 	</element>
 	<element name="Prodigious Memory" type="Archetype Feature" source="Unearthed Arcana: Warlock and Wizard" id="ID_WOTC_UA_ARCHETYPE_LORE_MASTERY_PRODIGIOUS_MEMORY">
 		<description>
-			<p>At 10th level, you have attained greater mastery of spell preparation. As a bonus action you can replace one spell you have prepared with another spell from your spellbook. You can't use this feature again until you finish a short or long rest.</p>
+			<p>At 10th level, you have attained a greater mastery of spell preparation. As a bonus action you can replace one spell you have prepared with another spell from your spellbook. You can't use this feature again until you finish a short or long rest.</p>
 		</description>
 		<sheet action="Bonus Action" usage="1/Short Rest">
 			<description>You can replace one spell you have prepared with another spell from your spellbook.</description>
@@ -548,11 +548,11 @@
 	</element>
 	<element name="Master of Magic" type="Archetype Feature" source="Unearthed Arcana: Warlock and Wizard" id="ID_WOTC_UA_ARCHETYPE_LORE_MASTERY_MASTER_OF_MAGIC">
 		<description>
-			<p>At 14th level, your knowledge of magic allows you to duplicate almost any spell. As a bonus action, you can call to mind the ability to cast spell of your choice from any class's spell list. The spell must be of a level for which you have spell slots, you mustn't have it prepared, and you follow normal rules for casting it, including expending a spell slot. If the spell isn't a wizard spell, it counts as a wizard spell when you cast it. The ability to cast the spell vanishes from your mind when you cast it or when current turn ends.</p>
+			<p>At 14th level, your knowledge of magic allows you to duplicate almost any spell. As a bonus action, you can call to mind the ability to cast one spell of your choice from any class's spell list. The spell must be of a level for which you have spell slots, you mustn't have it prepared, and you follow the normal rules for casting it, including expending a spell slot. If the spell isn't a wizard spell, it counts as a wizard spell when you cast it. The ability to cast the spell vanishes from your mind when you cast it or when the current turn ends.</p>
 				<p class="indent">You can't use this feature again until you finish a long rest.</p>
 		</description>
 		<sheet action="Bonus Action" usage="1/Long Rest">
-			<description>You can call to mind the ability to cast spell of your choice from any class's spell list. The spell must be of a level for which you have spell slots, you mustn't have it prepared, and you follow normal rules for casting it, including expending a spell slot.</description>
+			<description>You can call to mind the ability to cast one spell of your choice from any class's spell list. The spell must be of a level for which you have spell slots, you mustn't have it prepared, and you follow the normal rules for casting it, including expending a spell slot.</description>
 		</sheet>
 	</element>
 </elements>

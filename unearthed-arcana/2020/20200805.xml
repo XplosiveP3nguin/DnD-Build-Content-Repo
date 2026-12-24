@@ -97,7 +97,7 @@
 	</element>
 	<element name="Spirit Session" type="Archetype Feature" source="Unearthed Arcana: Subclasses, Part 4" id="ID_WOTC_UA20200805_ARCHETYPE_FEATURE_COLLEGE_OF_SPIRITS_SPIRIT_SESSION">
 		<description>
-			<p><em>6rd-level College of Spirits feature</em></p>
+			<p><em>6th-level College of Spirits feature</em></p>
 			<p>You can channel spirits to gain insights into magic. You can conduct an hour-long ritual channeling spirits (which can be done during a short or long rest) using your Spiritual Focus.</p>
 			<p class="indent">You can conduct the ritual with a number of creatures equal to your proficiency bonus (including yourself). At the end of the ritual, you temporarily learn one spell of your choice from any class.</p>
 			<p class="indent">The spell you choose must be of a level equal to the number of creatures that conducted the ritual or less, the spell must of a level you can cast, and it must be in the school of divination or necromancy. The chosen spell counts as a bard spell for you but doesn’t count against the number of bard spells you know.</p>

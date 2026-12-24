@@ -224,7 +224,7 @@
 	<element name="Battle Smith" type="Archetype" source="Unearthed Arcana: The Artificer Returns" id="ID_WOTC_UA20190514_ARCHETYPE_ARTIFICER_BATTLE_SMITH">
 		<supports>UA Artificer Specialist</supports>
 		<description>
-			<p>Armies require protection, and someone has to put things back together if defenses fail. A combination of protector and medic, a Battle Smith is an expert at defending others and repairing both material and personnel. To aid in their work, Battle Smiths are usually accompanied by an iron defender, a protective companion of their own creation. Many soldiers tell stories of nearly dying before being saved by a Battle Smith and an iron defender.</p>
+			<p>Armies require protection, and someone has to put things back together if defenses fail. A combination of protector and medic, a Battle Smith is an expert at defending others and repairing both materiel and personnel. To aid in their work, Battle Smiths are usually accompanied by an iron defender, a protective companion of their own creation. Many soldiers tell stories of nearly dying before being saved by a Battle Smith and an iron defender.</p>
 			<p class="indent">Battle Smiths played a key role in House Cannith’s work on battle constructs and the original warforged, and after the Last War, these artificers led efforts to aid those who were injured in the war’s horrific battles.</p>
 			<div element="ID_WOTC_UA20190514_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_TOOLS_OF_THE_TRADE" />
 			<div element="ID_WOTC_UA20190514_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_BATTLE_SMITH_SPELLS" />
@@ -234,10 +234,10 @@
 			<div element="ID_WOTC_UA20190514_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_IMPROVED_DEFENDER" />
 		</description>
 		<setters>
-			<set name="short">An expert at defending others and repairing both material and personnel.</set>
+			<set name="short">An expert at defending others and repairing both materiel and personnel.</set>
 		</setters>
 		<sheet display="false">
-			<description>An expert at defending others and repairing both material and personnel.</description>
+			<description>An expert at defending others and repairing both materiel and personnel.</description>
 		</sheet>
 		<rules>
 			<grant type="Archetype Feature" id="ID_WOTC_UA20190514_ARCHETYPE_FEATURE_ARTIFICER_BATTLE_SMITH_TOOLS_OF_THE_TRADE" level="3" />

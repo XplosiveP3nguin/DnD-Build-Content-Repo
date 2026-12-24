@@ -50,7 +50,7 @@
 	<element name="Merfolk (Blue)" type="Sub Race" source="Plane Shift: Ixalan" id="ID_WOTC_PSI_CREED_BLUE_CREED">
 		<supports>Merfolk Creed</supports>
 		<description>
-			<p>Blue merfolk often have burgundy or magenta on their faces and chests, with lighter shades of blue and purple elsewhere. Their eyes are red, orange, or blue, and their long, thin, and elegant fins resemble scarves or veils of fine fabric. They swim easily, even upstream, and clamber over rocks and through rapids with ease. They prefer to dwell in shallow BLUEs, but spend a fair amount of time on land as well.</p>
+			<p>Blue merfolk often have burgundy or magenta on their faces and chests, with lighter shades of blue and purple elsewhere. Their eyes are red, orange, or blue, and their long, thin, and elegant fins resemble scarves or veils of fine fabric. They swim easily, even upstream, and clamber over rocks and through rapids with ease. They prefer to dwell in shallow waters, but spend a fair amount of time on land as well.</p>
 			<p class="indent"><b><i>Ability Score Increase. </i></b>Your Intelligence increases by 2.</p>
 			<p class="indent"><b><i>Lore of the Waters. </i></b>You gain proficiency in History and Nature.</p>
 			<p class="indent"><b><i>Cantrip. </i></b>You know one cantrip of your choice from the wizard spell list. Intelligence is your spellcasting ability for it.</p>

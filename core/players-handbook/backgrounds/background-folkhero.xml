@@ -30,7 +30,7 @@
 				<tr><td>5</td><td>I led a militia to fight off an invading army.</td></tr>
 				<tr><td>6</td><td>I broke into a tyrant’s castle and stole weapons to arm the people.</td></tr>
 				<tr><td>7</td><td>I trained the peasantry to use farm implements as weapons against a tyrant’s soldiers.</td></tr>
-				<tr><td>8</td><td>A lord rescinded an unpopular decree after I led a symbolic act of protect against it.</td></tr>
+				<tr><td>8</td><td>A lord rescinded an unpopular decree after I led a symbolic act of protest against it.</td></tr>
 				<tr><td>9</td><td>A celestial, fey, or similar creature gave me a blessing or revealed my secret origin.</td></tr>
 				<tr><td>10</td><td>Recruited into a lord’s army, I rose to leadership and was commended for my heroism.</td></tr>
 			</table>
@@ -56,7 +56,7 @@
 				<item id="5">I led a militia to fight off an invading army.</item>
 				<item id="6">I broke into a tyrant’s castle and stole weapons to arm the people.</item>
 				<item id="7">I trained the peasantry to use farm implements as weapons against a tyrant’s soldiers.</item>
-				<item id="8">A lord rescinded an unpopular decree after I led a symbolic act of protect against it.</item>
+				<item id="8">A lord rescinded an unpopular decree after I led a symbolic act of protest against it.</item>
 				<item id="9">A celestial, fey, or similar creature gave me a blessing or revealed my secret origin.</item>
 				<item id="10">Recruited into a lord’s army, I rose to leadership and was commended for my heroism.</item>
 			</select>

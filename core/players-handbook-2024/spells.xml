@@ -95,7 +95,7 @@
 	<element name="Animal Friendship" type="Spell" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_SPELL_ANIMAL_FRIENDSHIP">
 		<supports>Bard, Druid, Ranger, Spell Saving Throw</supports>
 		<description>
-			<p>Target a Beast that you can see within range. The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration. If you or one of your allies deals damage to the target, the spells ends.</p>
+			<p>Target a Beast that you can see within range. The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration. If you or one of your allies deals damage to the target, the spell ends.</p>
 			<p class="indent"><b><i>Using a Higher-Level Spell Slot.</i></b> You can target one additional Beast for each spell slot level above 1.</p>
 		</description>
 		<setters>
@@ -708,7 +708,7 @@
 		<supports>Artificer, Sorcerer, Wizard, Damaging Spell, Spell Saving Throw</supports>
 		<description>
 			<p>You create a Large hand of shimmering magical energy in an unoccupied space that you can see within range. The hand lasts for the duration, and it moves at your command, mimicking the movements of your own hand.</p>
-			<p class="indent">The hand an object that has AC 20 and Hit Points equal to your Hit Point maximum. If it drops to 0 Hit Points, the spell ends. The hand doesn’t occupy its space.</p>
+			<p class="indent">The hand is an object that has AC 20 and Hit Points equal to your Hit Point maximum. If it drops to 0 Hit Points, the spell ends. The hand doesn’t occupy its space.</p>
 			<p class="indent">When you cast the spell and as a Bonus Action on your later turns, you can move the hand up to 60 feet and then cause one of the following effects:</p>
 			<ul class="unstyled" style="text-indent:-1em; margin-left:1em; margin-bottom: 1em">
 				<li><strong>Clenched Fist.</strong> The hand strikes a target within 5 feet of it. Make a melee spell attack. On a hit, the target takes 5d8 Force damage.</li>
@@ -737,7 +737,7 @@
 		<supports>Cleric, Damaging Spell, Damaging Spell, Spell Saving Throw</supports>
 		<description>
 			<p>You create a wall of whirling blades made of magical energy. The wall appears within range and lasts for the duration. You make a straight wall up to 100 feet long, 20 feet high, and 5 feet thick, or a ringed wall up to 60 feet in diameter, 20 feet high, and 5 feet thick. The wall provides Three-Quarters Cover, and its space is Difficult Terrain.</p>
-			<p class="indent">Any creature in the wall's space makes a Dexterity saving throw, taking 6d10 Force damage on a failed save or half much damage on a successful one. A creature also makes that save if it enters the wall’s space or end it turn there. A creature makes that save only once per turn.</p>
+			<p class="indent">Any creature in the wall's space makes a Dexterity saving throw, taking 6d10 Force damage on a failed save or half as much damage on a successful one. A creature also makes that save if it enters the wall’s space or ends its turn there. A creature makes that save only once per turn.</p>
 		</description>
 		<setters>
 			<set name="keywords">wall, force, damage, difficult terrain, cover, dexterity, save, blade wall</set>
@@ -5619,7 +5619,7 @@
 	<element name="Polymorph" type="Spell" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_SPELL_POLYMORPH">
 		<supports>Bard, Druid, Sorcerer, Wizard, Spell Saving Throw</supports>
 		<description>
-			<p>You attempt to transform a creature that you can see within range into a Beast. The target must succeed on a Wisdom saving throw or shape-shift into Beast form for the duration. That form can be any Beast you choose that has a Challenge Rating equal to or less than the target’s (or the target’s level if it doesn’t have a Challenge Rating). The target’s game statistics are replaced by the stat block of the chosen Beast, but the target retains its alignment, personality, creature type, Hit Points, and Hit Point Dice.</p>
+			<p>You attempt to transform a creature that you can see within range into a Beast. The target must succeed on a Wisdom saving throw or shape-shift into a Beast form for the duration. That form can be any Beast you choose that has a Challenge Rating equal to or less than the target’s (or the target’s level if it doesn’t have a Challenge Rating). The target’s game statistics are replaced by the stat block of the chosen Beast, but the target retains its alignment, personality, creature type, Hit Points, and Hit Point Dice.</p>
 			<p class="indent">The target gains a number of Temporary Hit Points equal to the Hit Points of the Beast form. These Temporary Hit Points vanish if any remain when the spell ends. The spell ends early on the target if it has no Temporary Hit Points left.</p>
 			<p class="indent">The target is limited in the actions it can perform by the anatomy of its new form, and it can’t speak or cast spells.</p>
 			<p class="indent">The target’s gear melds into the new form. The creature can’t use or otherwise benefit from any of that equipment.</p>
@@ -6986,7 +6986,7 @@
 	<element name="Suggestion" type="Spell" source="Player’s Handbook (2024)" id="ID_WOTC_PHB24_SPELL_SUGGESTION">
 		<supports>Bard, Sorcerer, Warlock, Wizard, Spell Saving Throw</supports>
 		<description>
-			<p>You suggest a course of activity—described in no more than 25 words—to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to the target or it allies. For example, you could say, "Fetch the key to the cult's treasure vault, and give the key to me." Or you could say, "Stop fighting, leave this library peacefully, and don't return."</p>
+			<p>You suggest a course of activity—described in no more than 25 words—to one creature you can see within range that can hear and understand you. The suggestion must sound achievable and not involve anything that would obviously deal damage to the target or its allies. For example, you could say, "Fetch the key to the cult's treasure vault, and give the key to me." Or you could say, "Stop fighting, leave this library peacefully, and don't return."</p>
 			<p class="indent">The target must succeed on a Wisdom saving throw or have the Charmed condition for the duration or until you or your allies deal damage to the target. The Charmed target pursues the suggestion to the best of its ability. The suggested activity can continue for the entire duration, but if the suggested activity can be completed in a shorter time, the spell ends for the target upon completing it.</p>
 		</description>
 		<setters>

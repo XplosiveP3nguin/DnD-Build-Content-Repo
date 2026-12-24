@@ -1008,7 +1008,7 @@
 	<element name="Speed: Swim +10 Feet" type="Item" source="Internal" id="ID_INTERNAL_ITEM_SWIM_10">
 		<description>
 			<p><i>You can equip this item to “enable” it. It remains hidden from the inventory on your character sheet.</i></p>
-			<p>You have an additional 10 feet of smiming speed.</p>
+			<p>You have an additional 10 feet of swimming speed.</p>
 		</description>
 		<setters>
 			<set name="category">Additional Feature</set>

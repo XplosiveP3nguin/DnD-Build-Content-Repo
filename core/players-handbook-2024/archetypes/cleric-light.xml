@@ -100,7 +100,7 @@
 			<p class="indent">You can use this feature a number of times equal to your Wisdom modifier (minimum of once). You regain all expended uses when you finish a Long Rest.</p>
 		</description>
 		<sheet alt="Corona of Light" action="Action" usage="{{corona of light:usage}}/Long Rest">
-			<description>You cause yourself to magically emit an aura of sunlight that lasts for 1 minute or until you dismiss it. You emit Bright Light in a 60-foot radius and Dim Light for an additional 30 feet. Your enemies in the Bright Light have Disadvantage on saving throws against your Radiance of the Dawn and any spell that deals Fire or Radiant damage..</description>
+			<description>You cause yourself to magically emit an aura of sunlight that lasts for 1 minute or until you dismiss it. You emit Bright Light in a 60-foot radius and Dim Light for an additional 30 feet. Your enemies in the Bright Light have Disadvantage on saving throws against your Radiance of the Dawn and any spell that deals Fire or Radiant damage.</description>
 		</sheet>
 		<rules>
 			<stat name="corona of light:usage" value="1" bonus="base" />

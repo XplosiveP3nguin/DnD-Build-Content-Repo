@@ -356,7 +356,7 @@
 				<thead>
 					<tr><td>Spell</td><td>Charge Cost</td></tr>
 				</thead>
-				<tr><td><i>Cure Wounds</i></td><td>1 per spell level (maximum 4 for a level 4 spell)</td></tr>
+				<tr><td><i>Cure Wounds</i></td><td>1 charge per spell level (maximum 4 for a level 4 spell)</td></tr>
 				<tr><td><i>Lesser Restoration</i></td><td>2</td></tr>
 				<tr><td><i>Mass Cure Wounds</i></td><td>5</td></tr>
 			</table>

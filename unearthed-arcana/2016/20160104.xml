@@ -90,7 +90,7 @@
 		</description>
 		<sheet>
 			<description>Expend one use of Bardic Inspiration after you fail a check, saving throw, or attack roll. Roll a d{{bardic-inspiration:dice}} and add it to the number rolled.
-		If this causes you to succeed, write down the number you rolled. You cannot use this ability again until the DM applies that number as a penalty to an attack or check you make. If this causes you to miss a roll, describe an embarrasing gaffe or mistake you make as part of the action you were trying to do.</description>
+		If this causes you to succeed, write down the number you rolled. You cannot use this ability again until the DM applies that number as a penalty to an attack or check you make. If this causes you to miss a roll, describe an embarrassing gaffe or mistake you make as part of the action you were trying to do.</description>
 		</sheet>
 	</element>
 			

@@ -131,10 +131,10 @@
 
 	<element name="Multiattack" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WEREBEAR_MULTIATTACK">
 		<description>
-			<p>In bear form, you makes two claw attacks. In humanoid form, you attack normally. In hybrid form, you can attack like a bear or a humanoid. </p>
+			<p>In bear form, you make two claw attacks. In humanoid form, you attack normally. In hybrid form, you can attack like a bear or a humanoid. </p>
 		</description>
 		<sheet action="Action">
-			<description>In bear form, you makes two claw attacks. In humanoid form, you attack normally. In hybrid form, you can attack like a bear or a humanoid.</description>
+			<description>In bear form, you make two claw attacks. In humanoid form, you attack normally. In hybrid form, you can attack like a bear or a humanoid.</description>
 		</sheet>
 	</element>
 
@@ -241,7 +241,7 @@
 
 	<element name="Natural Weapon" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WEREBOAR_WEAPON">
 		<description>
-			<p>In your boar or hybrid form you gain a natural weapon which you are considered proficienct with:</p>
+			<p>In your boar or hybrid form you gain a natural weapon which you are considered proficient with:</p>
 			<ul>
 			<li>Tusks: Melee Weapon Attack, 2d6 + Strength piercing damage.</li>
 			</ul>
@@ -343,7 +343,7 @@
 
 	<element name="Natural Weapon" type="Racial Trait" source="Monster Manual" id="ID_WOTC_MM_RACIAL_TRAIT_WERERAT_WEAPON">
 		<description>
-			<p>In your rat or hybrid form you gain a natural weapon which you are considered proficienct with:</p>
+			<p>In your rat or hybrid form you gain a natural weapon which you are considered proficient with:</p>
 			<ul>
 			<li>Bite: Melee Weapon Attack, 1d4 + Strength piercing damage.</li>
 			</ul>

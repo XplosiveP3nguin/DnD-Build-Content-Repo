@@ -110,7 +110,7 @@
 
 	<element name="Rod of Resurrection" type="Magic Item" source="Dungeon Master’s Guide (2024)" id="ID_WOTC_DMG24_MAGIC_ITEM_ROD_OF_RESURRECTION">
 		<description>
-			<p>The rod has 5 charges. While you hold it, you can cast one of the following spells from it: <i>Heal</i> (1 charge) or <i>Resurrection</i> (5 charges).</p>
+			<p>The rod has 5 charges. While you hold it, you can cast one of the following spells from it: <i>Heal</i> (expends 1 charge) or <i>Resurrection</i> (expends 5 charges).</p>
 			<p class="indent">The rod regains 1 expended charge daily at dawn. If you expend the last charge, roll 1d20. On a 1, the rod disappears in a harmless burst of radiance.</p>
 			<div class="reference">
 				<div element="ID_WOTC_PHB24_SPELL_HEAL" />

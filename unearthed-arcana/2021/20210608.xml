@@ -9,7 +9,7 @@
 
 	<element name="Unearthed Arcana: Mages of Strixhaven" type="Source" source="Core" id="ID_WOTC_SOURCE_UNEARTHED_ARCANA_20210608">
 		<description>
-			<p>Become a student of magic in this installment of <i>Unearthed Arcana</i>! This playtest document presents five subclasses for Dungeons &amp; Dragons. Each of these subclasses allows you to play a mage associated with one of the five colleges of Strixhaven, a university of magic. These subclasses are special, with each one being available to more than one class.</p>
+			<p>Become a student of magic in this installment of <i>Unearthed Arcana</i>! This playtest document presents five subclasses for Dungeons &amp; Dragons. Each of these subclasses allows you to play a mage associated with one of the five colleges of Strixhaven, a university of magic. These subclasses are special, in that each one is available to more than one class.</p>
 		</description>
 		<setters>
 			<set name="abbreviation">UA20210608</set>
@@ -257,7 +257,7 @@
 				<li><strong>Damage Immunities</strong> poison</li>
 				<li><strong>Condition Immunities</strong> charmed, exhaustion</li>
 				<li><strong>Senses</strong> passive Perception 12 + (PB × 2)</li>
-				<li><strong>Languages</strong> understands the languages you speak</li>
+				<li><strong>Languages</strong> speaks and understands the languages you speak</li>
 				<li><strong>Challenge</strong> —</li>
 				<li><strong>Proficiency Bonus (PB)</strong> equals your bonus</li>
 			</ul>

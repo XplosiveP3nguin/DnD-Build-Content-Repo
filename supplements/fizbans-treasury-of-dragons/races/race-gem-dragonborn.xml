@@ -77,7 +77,7 @@
 			<div element="ID_WOTC_FTOD_RACIAL_TRAIT_GEM_DRAGONBORN_GEM_ANCESTRY" />
 		</description>
 		<sheet alt="Gem Ancestry">
-			<description>Your ancestor was a amethyst dragon. Your Gem Ancestry damage type is force.</description>
+			<description>Your ancestor was an amethyst dragon. Your Gem Ancestry damage type is force.</description>
 		</sheet>
 		<rules>
 			<stat name="gem ancestry:damage type" value="Force" inline="true" />
@@ -103,7 +103,7 @@
 			<div element="ID_WOTC_FTOD_RACIAL_TRAIT_GEM_DRAGONBORN_GEM_ANCESTRY" />
 		</description>
 		<sheet alt="Gem Ancestry">
-			<description>Your ancestor was a emerald dragon. Your Gem Ancestry damage type is psychic.</description>
+			<description>Your ancestor was an emerald dragon. Your Gem Ancestry damage type is psychic.</description>
 		</sheet>
 		<rules>
 			<stat name="gem ancestry:damage type" value="Psychic" inline="true" />

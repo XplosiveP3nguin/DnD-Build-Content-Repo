@@ -123,7 +123,7 @@
     <element name="Aberrations" type="Feat Feature" source="Unearthed Arcana: Feats for Races" id="ID_WOTC_UA20170424_FEAT_GRUDGE_BEARER_ABERRATIONS">
         <supports>Hated Foe</supports>
         <description>
-            <p>Aberrations are utterly alien beings. Many of them have innate magical abilities drawn from the creature's alien mind rather than the mystical forces of the world. The quintessential aberrations are aboleths, beholders, mind fiayers, and slaadi.</p>
+            <p>Aberrations are utterly alien beings. Many of them have innate magical abilities drawn from the creature's alien mind rather than the mystical forces of the world. The quintessential aberrations are aboleths, beholders, mind flayers, and slaadi.</p>
         </description>
         <sheet>
             <description></description>
@@ -211,7 +211,7 @@
         <compendium display="false" />
         <supports>Hated Foe</supports>
         <description>
-            <p>Monstrosities are monsters in the strictest sense—frightening creatures that are not ordinary, not truly natural, and almost never benign. Some are the results of magical experimentation gone awry (such as owl bears), and others ,are the product-of terrible curses (including minotaurs and yuan-ti). They defy categorization, and in some sense serve as a catch-all category for creatures that don't fit into any other type.</p>
+            <p>Monstrosities are monsters in the strictest sense—frightening creatures that are not ordinary, not truly natural, and almost never benign. Some are the results of magical experimentation gone awry (such as owl bears), and others, are the product of terrible curses (including minotaurs and yuan-ti). They defy categorization, and in some sense serve as a catch-all category for creatures that don't fit into any other type.</p>
         </description>
         <sheet>
             <description></description>

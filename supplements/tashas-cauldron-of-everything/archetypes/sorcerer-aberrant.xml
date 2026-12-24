@@ -60,7 +60,7 @@
 			</table>
 		</description>
 		<sheet>
-			<description>Whenever you gain a sorcerer level, you can replace one spell you gained from this feature with another spell of the same level. The new spell must be a divination or a enchantment spell from the sorcerer, warlock, or wizard spell list.</description>
+			<description>Whenever you gain a sorcerer level, you can replace one spell you gained from this feature with another spell of the same level. The new spell must be a divination or an enchantment spell from the sorcerer, warlock, or wizard spell list.</description>
 		</sheet>
 		<rules>
 			<select type="Spell" name="Cantrip (Psionic Spells)" supports="0,(Divination||Enchantment),(Sorcerer||Warlock||Wizard)" level="1" default="ID_WOTC_TCOE_SPELL_MIND_SLIVER" spellcasting="Sorcerer" allowReplace="false" />

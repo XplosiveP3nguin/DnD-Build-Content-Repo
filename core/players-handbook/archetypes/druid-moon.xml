@@ -63,7 +63,7 @@
 			<p>Starting at 6th level, your attacks in beast form count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.</p>
 		</description>
 		<sheet>
-			<description>Your attacks in beast form count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage..</description>
+			<description>Your attacks in beast form count as magical for the purpose of overcoming resistance and immunity to nonmagical attacks and damage.</description>
 		</sheet>
 	</element>
 	<element name="Elemental Wild Shape" type="Archetype Feature" source="Player’s Handbook" id="ID_WOTC_PHB_ARCHETYPE_FEATURE_CIRCLE_MOON_ELEMENTAL_WILD_SHAPE">

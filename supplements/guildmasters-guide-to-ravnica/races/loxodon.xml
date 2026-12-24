@@ -40,7 +40,7 @@
 			<p class="indent"><strong><em>Languages.</em></strong> You can speak, read, and write Common and Loxodon.</p>
 		</description>
 		<setters>
-			<set name="names" type="male">Bayul, Berov, Brooj, Chedu mov, Dobrun, Droozh, Golomov, Heruj, Ilromov, Kel, Nikoom, Ondros, Radomov, Svetel, Tamuj, Throom, Vasool</set>
+			<set name="names" type="male">Bayul, Berov, Brooj, Chedumov, Dobrun, Droozh, Golomov, Heruj, Ilromov, Kel, Nikoom, Ondros, Radomov, Svetel, Tamuj, Throom, Vasool</set>
 			<set name="names" type="female">Ajj, Boja, Dancu, Dooja, Elyuja, Fanoor, Irij, Jasoo, Katrun, Lyooda, Mayja, Radu, Shuja, Soofya, Totoor, Verij, Vesmova, Yoolna, Zarij, Zoorja</set>
 			<set name="names-format">{{name}}</set>
 			<set name="height" modifier="2d10">6'7"</set>

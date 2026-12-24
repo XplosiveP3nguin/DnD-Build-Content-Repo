@@ -40,13 +40,13 @@
 	<element name="Note of Potential" type="Archetype Feature" source="Unearthed Arcana: Subclasses, Part 2" id="ID_WOTC_UA20200206_ARCHETYPE_FEATURE_CREATION_NOTE_OF_POTENTIAL">
 		<description>
 			<p><em>3rd-level College of Creation feature</em></p>
-			<p>You can manipulate the Song of Creation to summon a floating musical note of possibility: Whenever you give a creature a Bardic Inspiration die, you can create a Note of Potential. The note orbits within 5 feet of the creature. The note is a Tiny object that is intangible and invulnerable, and it lasts until the creature rolls the Bardic Inspiration die. A creature with a note can use it in the following ways.</p>
+			<p>You can manipulate the Song of Creation to summon a floating musical note of possibility: Whenever you give a creature a Bardic Inspiration die, you can create a Note of Potential. The note orbits within 5 feet of the creature. The note is a Tiny object that is intangible and invulnerable, and it lasts until the Bardic Inspiration die is lost. A creature with a note can use it in the following ways.</p>
 			<p class="indent"><strong><em>Note of Destruction.</em></strong> Immediately after the creature rolls the Bardic Inspiration die to add it to an attack roll, the creature can expend the note to create a burst of sound. Each other creature within 5 feet of it must succeed on a Constitution saving throw against your spell save DC or take thunder damage equal to the number rolled on the Bardic Inspiration die.</p>
 			<p class="indent"><strong><em>Note of Protection.</em></strong> Immediately after the creature rolls the Bardic Inspiration die and adds it to a saving throw, the creature can expend the note to gain temporary hit points equal to the number rolled on the Bardic Inspiration die + your Charisma modifier, provided the creature doesn't already have temporary hit points.</p>
 			<p class="indent"><strong><em>Note of Ingenuity.</em></strong> When the creature rolls the Bardic Inspiration die to add it to an ability check, the creature can expend the note to roll the Bardic Inspiration die again and choose which roll to use.</p>
 		</description>
 		<sheet>
-			<description>Whenever you give a creature a Bardic Inspiration die, you can create a Note of Potential. The note orbits within 5 feet of the creature. The note is a Tiny object that is intangible and invulnerable, and it lasts until the creature rolls the Bardic Inspiration die. A creature with a note can use it in the following ways.</description>
+			<description>Whenever you give a creature a Bardic Inspiration die, you can create a Note of Potential. The note orbits within 5 feet of the creature. The note is a Tiny object that is intangible and invulnerable, and it lasts until the Bardic Inspiration die is lost. A creature with a note can use it in the following ways.</description>
 		</sheet>
 		<rules>
 			<grant type="Archetype Feature" id="ID_WOTC_UA20200206_ARCHETYPE_FEATURE_CREATION_NOTE_OF_DESTRUCTION" />
@@ -140,7 +140,7 @@
 		<supports>UA20200206 Dancing Item</supports>
 		<requirements>ID_WOTC_UA20200206_ARCHETYPE_BARD_COLLEGE_OF_CREATION</requirements>
 		<description>
-			<p>Your mastery over the Song of Creation allows you to bring items to life.</p>
+			<p>Your mastery over the Song of Creation allows you to magically bring items to life.</p>
 		</description>
 		<setters>
 			<set name="strength">18</set>
@@ -179,7 +179,7 @@
 		<supports>UA20200206 Dancing Item</supports>
 		<requirements>ID_WOTC_UA20200206_ARCHETYPE_BARD_COLLEGE_OF_CREATION</requirements>
 		<description>
-			<p>Your mastery over the Song of Creation allows you to bring items to life.</p>
+			<p>Your mastery over the Song of Creation allows you to magically bring items to life.</p>
 		</description>
 		<setters>
 			<set name="strength">18</set>
@@ -219,7 +219,7 @@
 		<supports>UA20200206 Dancing Item</supports>
 		<requirements>ID_WOTC_UA20200206_ARCHETYPE_BARD_COLLEGE_OF_CREATION</requirements>
 		<description>
-			<p>Your mastery over the Song of Creation allows you to bring items to life.</p>
+			<p>Your mastery over the Song of Creation allows you to magically bring items to life.</p>
 		</description>
 		<setters>
 			<set name="strength">18</set>
@@ -259,7 +259,7 @@
 		<supports>UA20200206 Dancing Item</supports>
 		<requirements>ID_WOTC_UA20200206_ARCHETYPE_BARD_COLLEGE_OF_CREATION</requirements>
 		<description>
-			<p>Your mastery over the Song of Creation allows you to bring items to life.</p>
+			<p>Your mastery over the Song of Creation allows you to magically bring items to life.</p>
 		</description>
 		<setters>
 			<set name="strength">18</set>
@@ -539,7 +539,7 @@
 	<element name="Trance of Order" type="Archetype Feature" source="Unearthed Arcana: Subclasses, Part 2" id="ID_WOTC_UA20200206_ARCHETYPE_FEATURE_CLOCKWORK_TRANCE_OF_ORDER">
 		<description>
 			<p><em>14th-level Clockwork Soul feature</em></p>
-			<p>You gain the ability to enter a state of clockwork consciousness as an action. For the next minute, attack rolls against you can’t benefit from advantage, and whenever you make an attack roll, an ability check, or a saving throw, you can treat a d20 roll of 9 or lower as a 10.</p>
+			<p>You gain the ability to enter a state of clockwork consciousness as a bonus action. For the next minute, attack rolls against you can’t benefit from advantage, and whenever you make an attack roll, an ability check, or a saving throw, you can treat a d20 roll of 9 or lower as a 10.</p>
 			<p class="indent">Once you use this action, you can’t use it again until you finish a long rest or until you expend 5 sorcery points to use it again.</p>
 		</description>
 		<sheet action="Action" usage="1/Long Rest">

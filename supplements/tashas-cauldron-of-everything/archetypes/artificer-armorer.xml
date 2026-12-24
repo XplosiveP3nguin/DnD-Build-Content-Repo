@@ -152,7 +152,7 @@
 			<p>As a bonus action, you can gain temporary hit points equal to your level in this class, replacing any temporary hit points you already have. You lose these temporary hit points if you doff the armor. You can use this bonus action a number of times equal to your proficiency bonus, and you regain all expended uses when you finish a long rest.</p>
 		</description>
 		<sheet action="Bonus Action" usage="{{proficiency}}/Long Rest">
-			<description>You can gain {{level:artificer}} temporary hps, replacing any temporary hps you already have. You lose these temporary hps if you doff the armor.</description>
+			<description>You can gain {{level:artificer}} temporary hit points, replacing any temporary hit points you already have. You lose these temporary hps if you doff the armor.</description>
 		</sheet>
 	</element>
 	<element name="Infiltrator" type="Archetype Feature" source="Tasha’s Cauldron of Everything" id="ID_WOTC_TCOE_ARCHETYPE_FEATURE_ARMORER_ARMOR_MODEL_INFILTRATOR">

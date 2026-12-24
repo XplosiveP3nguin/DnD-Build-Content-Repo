@@ -211,12 +211,12 @@
 			<p>You have achieved a penetrating precision in combat, granting you the following benefits:</p>
 			<ul>
 				<li>Increase your Strength or Dexterity by 1, to a maximum of 20.</li>
-				<li>Once per turn, when you hit a creature with an attack that deals piercing damage against a creature, you can reroll one of the attack’s damage dice, and you must use the new roll.</li>
+				<li>Once per turn, when you hit a creature with an attack that deals piercing damage you can reroll one of the attack’s damage dice, and you must use the new roll.</li>
 				<li>When you score a critical hit that deals piercing damage to a creature, you can roll one additional damage die when determining the extra piercing damage the target takes.</li>
 			</ul>
 		</description>
 		<sheet>
-			<description>Once per turn, when you hit a creature with an attack that deals piercing damage against a creature, you can reroll one of the attack’s damage dice, and you must use the new roll.
+			<description>Once per turn, when you hit a creature with an attack that deals piercing damage you can reroll one of the attack’s damage dice, and you must use the new roll.
 			When you score a critical hit that deals piercing damage to a creature, you can roll one additional damage die when determining the extra piercing damage the target takes.</description>
 		</sheet>
 		<rules>
@@ -231,13 +231,13 @@
 			<ul>
 				<li>When you make a damage roll, you ignore resistance to poison damage.</li>
 				<li>You can coat a weapon in poison as a bonus action, instead of an action.</li>
-				<li>You gain proficiency with the poisoner’s kit if you don’t already have it. With one hour of work using a poisoner’s kit and expending 50 gp worth of materials, you can create a number of doses of potent poison equal to your proficiency bonus. Once applied, the poison retains potency for 1 minute, or until you hit with the weapon. When a weapon coated in this poison deals damage to a creature, that creature must succeed on a DC 14 Constitution saving throw or take 2d8 damage and become poisoned until the end of your next turn.</li>
+				<li>You gain proficiency with the poisoner’s kit if you don’t already have it. With one hour of work using a poisoner’s kit and expending 50 gp worth of materials, you can create a number of doses of potent poison equal to your proficiency bonus. Once applied, the poison retains potency for 1 minute, or until you hit with the weapon. When a weapon coated in this poison deals damage to a creature, that creature must succeed on a DC 14 Constitution saving throw or take 2d8 poison damage and become poisoned until the end of your next turn.</li>
 			</ul>
 		</description>
 		<sheet>
 			<description>When you make a damage roll, you ignore resistance to poison damage.
 			You can coat a weapon in poison as a bonus action, instead of an action.
-			With one hour of work using a poisoner’s kit and expending 50 gp worth of materials, you can create {{proficiency}} doses of potent poison. Once applied, the poison retains potency for 1 minute, or until you hit with the weapon. When a weapon coated in this poison deals damage to a creature, that creature must succeed on a DC 14 Constitution save or take 2d8 damage and become poisoned until the end of your next turn.</description>
+			With one hour of work using a poisoner’s kit and expending 50 gp worth of materials, you can create {{proficiency}} doses of potent poison. Once applied, the poison retains potency for 1 minute, or until you hit with the weapon. When a weapon coated in this poison deals damage to a creature, that creature must succeed on a DC 14 Constitution save or take 2d8 poison damage and become poisoned until the end of your next turn.</description>
 		</sheet>
 		<rules>
 			<grant type="Proficiency" id="ID_PROFICIENCY_TOOL_PROFICIENCY_POISONERS_KIT" />
