@@ -61,6 +61,10 @@ Strike. The target takes 1d4 more Cold, Fire, or Lightning damage (your choice).
 		<sheet alt="Consult the Spirits" usage="1/Short Rest">
 			<description>Cast Augury or Clairvoyance without a slot or Material components (Wisdom). [DWOW]</description>
 		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_AUGURY" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_CLAIRVOYANCE" />
+		</rules>
 	</element>
 
 	<element name="Level 14: Spirits’ Fury" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_BARBARIAN_PATH_OF_THE_SPIRITUAL_GUARDIAN_SPIRITS_FURY">

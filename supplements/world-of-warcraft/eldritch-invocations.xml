@@ -78,6 +78,7 @@
 			<description>Cast Planar Binding without a slot, summoning a Felguard, Felhunter, Incubus, or Succubus as its target. [DWOW]</description>
 		</sheet>
 		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_PLANAR_BINDING" />
 			<select type="Companion" name="Legion Summoning" supports="ID_DWOW_COMPANION_FELGUARD|ID_DWOW_COMPANION_FELHOUND" optional="true" />
 		</rules>
 	</element>

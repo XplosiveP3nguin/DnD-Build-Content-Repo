@@ -86,10 +86,12 @@
 		</description>
 		<sheet alt="Soul Fragments" usage="{{soul fragments:count}}/Long Rest">
 			<description>Spend 1 to cast Feather Fall or Jump without a slot. Soul Cleave (once per turn, spend 1): replace an attack with a 10-ft. Emanation, Dex save or 1d12+{{wisdom:modifier}} Psychic, and regain {{wisdom:modifier}} HP. Reaction when an enemy you can see within 30 ft. dies: regain 1. [DWOW]</description>
-			<description level="11">Spend 1 to cast Feather Fall or Jump without a slot. Bonus Action, spend 1: cast Throw Glaive without a slot. Spend 2: cast Counterspell in response to its trigger. Soul Cleave (once per turn, spend 1): replace an attack with a 10-ft. Emanation, Dex save or 1d12+{{wisdom:modifier}} Psychic, and regain {{wisdom:modifier}} HP. Reaction when an enemy you can see within 30 ft. dies: regain 1. [DWOW]</description>
-			<description level="15">Spend 1 to cast Feather Fall or Jump without a slot. Bonus Action, spend 1: cast Throw Glaive without a slot. Spend 2: cast Counterspell in response to its trigger. Soul Cleave (once per turn, spend 1): replace an attack with a 10-ft. Emanation, Dex save or 2d12+{{wisdom:modifier}} Psychic, and regain {{wisdom:modifier}} HP. Reaction when an enemy you can see within 30 ft. dies: regain 1. If you have none when you roll Initiative, regain 1. [DWOW]</description>
+			<description level="11">Spend 1 to cast Feather Fall or Jump without a slot. Soul Cleave (once per turn, spend 1): replace an attack with a 10-ft. Emanation, Dex save or 1d12+{{wisdom:modifier}} Psychic, and regain {{wisdom:modifier}} HP. Reaction when an enemy you can see within 30 ft. dies: regain 1. [DWOW]</description>
+			<description level="15">Spend 1 to cast Feather Fall or Jump without a slot. Soul Cleave (once per turn, spend 1): replace an attack with a 10-ft. Emanation, Dex save or 2d12+{{wisdom:modifier}} Psychic, and regain {{wisdom:modifier}} HP. Reaction when an enemy you can see within 30 ft. dies: regain 1. If you have none when you roll Initiative, regain 1. [DWOW]</description>
 		</sheet>
 		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_FEATHER_FALL" />
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_JUMP" />
 			<stat name="soul fragments:wisdom" value="1" bonus="base" />
 			<stat name="soul fragments:wisdom" value="wisdom:modifier" bonus="base" />
 			<stat name="soul fragments:count" value="soul fragments:wisdom" />
@@ -136,6 +138,33 @@ Chaos Strike. It takes 1d8 more Fire damage. [DWOW]</description>
 			<div class="reference"><div element="ID_DWOW_SPELL_THROW_GLAIVE" /></div>
 		</description>
 		<sheet display="false" />
+		<rules>
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_DISRUPT" />
+			<grant type="Archetype Feature" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_WARGLAIVE_MASTERY" />
+		</rules>
+	</element>
+
+	<element name="Disrupt" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_DISRUPT">
+		<description>
+			<p>Spend two soul fragments to cast <i>Counterspell</i> without a slot in response to its trigger, using your spellcasting ability.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet action="Reaction" usage="2 Soul Fragments">
+			<description>Cast Counterspell without a slot in response to its trigger. [DWOW]</description>
+		</sheet>
+		<rules>
+			<grant type="Spell" id="ID_WOTC_PHB24_SPELL_COUNTERSPELL" />
+		</rules>
+	</element>
+
+	<element name="Warglaive Mastery" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_WARGLAIVE_MASTERY">
+		<description>
+			<p>As a Bonus Action, spend one soul fragment to cast <i>Throw Glaive</i> without a slot.</p>
+			<p><i>Source: World of Warcraft, Chapter 1, p. 18-19</i></p>
+		</description>
+		<sheet action="Bonus Action" usage="1 Soul Fragments">
+			<description>Cast Throw Glaive without a slot. [DWOW]</description>
+		</sheet>
 	</element>
 
 	<element name="Level 15: Soul Shatter" type="Archetype Feature" source="World of Warcraft" id="ID_DWOW_ARCHETYPE_FEATURE_RANGER_DEMON_HUNTER_SOUL_SHATTER">
