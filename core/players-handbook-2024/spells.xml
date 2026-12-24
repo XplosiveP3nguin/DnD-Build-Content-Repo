@@ -7812,7 +7812,7 @@
 			<set name="hasVerbalComponent">true</set>
 			<set name="hasSomaticComponent">true</set>
 			<set name="hasMaterialComponent">true</set>
-			<set name="materialComponent">the stem of a thorny plant with thorns</set>
+			<set name="materialComponent">the stem of a thorny plant</set>
 			<set name="duration">Instantaneous</set>
 		</setters>
 	</element>
