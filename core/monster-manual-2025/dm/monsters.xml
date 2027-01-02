@@ -3,7 +3,7 @@
 	<info>
 		<name>Monsters</name>
 		<description>Stat blocks from the Monster Manual (2025) that aren’t in the free rules.</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/monster-manual-2025/dm/monsters.xml" />
 		</update>
 	</info>
@@ -2370,8 +2370,8 @@
 			<p><i>Source: Monster Manual (2025), p. 102</i></p>
 		</description>
 		<setters>
-			<set name="size">Huge</set>
-			<set name="type">or Gargantuan Undead</set>
+			<set name="size">Huge or Gargantuan</set>
+			<set name="type">Undead</set>
 			<set name="alignment">Lawful Evil</set>
 			<set name="ac">20</set>
 			<set name="initiative">+12</set>

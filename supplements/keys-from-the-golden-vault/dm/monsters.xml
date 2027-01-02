@@ -3,7 +3,7 @@
 	<info>
 		<name>Monsters</name>
 		<description>Stat blocks from Keys From The Golden Vault.</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/keys-from-the-golden-vault/dm/monsters.xml" />
 		</update>
 	</info>
@@ -304,7 +304,7 @@
 
 	<element name="Prisoner 13" type="Information" source="Keys From The Golden Vault" id="ID_WOTC_KFTGV_INFORMATION_PRISONER_13_STATBLOCK">
 		<description>
-			<p style="margin-bottom:-5px"><em>Medium Humanoid (Owarf, Monk), Neutral Evil</em></p>
+			<p style="margin-bottom:-5px"><em>Medium Humanoid (Dwarf, Monk), Neutral Evil</em></p>
 			<h4 style="margin-top:5px" />
 			<ul class="unstyled">
 				<li><strong>Armor Class</strong> 17 (Mountain Tattoo)</li>
@@ -348,7 +348,7 @@
 		</description>
 		<setters>
 			<set name="size">Medium</set>
-			<set name="type">Humanoid (Owarf, Monk)</set>
+			<set name="type">Humanoid (Dwarf, Monk)</set>
 			<set name="alignment">Neutral Evil</set>
 			<set name="ac">17 (Mountain Tattoo)</set>
 			<set name="hp">102 (12d8 + 48)</set>

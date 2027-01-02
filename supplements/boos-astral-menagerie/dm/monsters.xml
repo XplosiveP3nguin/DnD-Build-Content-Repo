@@ -3,7 +3,7 @@
 	<info>
 		<name>Monsters</name>
 		<description>Stat blocks from Boo’s Astral Menagerie.</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/boos-astral-menagerie/dm/monsters.xml" />
 		</update>
 	</info>
@@ -3491,7 +3491,7 @@
 
 	<element name="Ssurran Poisoner" type="Information" source="Boo’s Astral Menagerie" id="ID_WOTC_BAM_INFORMATION_SSURRAN_POISONER_STATBLOCK">
 		<description>
-			<p style="margin-bottom:-5px"><em>Medium Monstrosity (Lizard folk), Any Alignment</em></p>
+			<p style="margin-bottom:-5px"><em>Medium Monstrosity (Lizardfolk), Any Alignment</em></p>
 			<h4 style="margin-top:5px" />
 			<ul class="unstyled">
 				<li><strong>Armor Class</strong> 16 (natural armor, shield)</li>
@@ -3524,7 +3524,7 @@
 		</description>
 		<setters>
 			<set name="size">Medium</set>
-			<set name="type">Monstrosity (Lizard folk)</set>
+			<set name="type">Monstrosity (Lizardfolk)</set>
 			<set name="alignment">Any Alignment</set>
 			<set name="ac">16 (natural armor, shield)</set>
 			<set name="hp">22 (4d8 + 4)</set>

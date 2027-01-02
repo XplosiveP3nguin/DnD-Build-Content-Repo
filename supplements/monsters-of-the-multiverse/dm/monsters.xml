@@ -3,7 +3,7 @@
 	<info>
 		<name>Monsters</name>
 		<description>Stat blocks from Monsters of the Multiverse.</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/monsters-of-the-multiverse/dm/monsters.xml" />
 		</update>
 	</info>
@@ -3633,7 +3633,7 @@
 
 	<element name="Derro" type="Information" source="Monsters of the Multiverse" id="ID_WOTC_MOTM_INFORMATION_DERRO_STATBLOCK">
 		<description>
-			<p style="margin-bottom:-5px"><em>Small Aberration, Typically Chaotic</em></p>
+			<p style="margin-bottom:-5px"><em>Small Aberration, Typically Chaotic Evil</em></p>
 			<h4 style="margin-top:5px" />
 			<ul class="unstyled">
 				<li><strong>Armor Class</strong> 13 (leather armor)</li>
@@ -3666,7 +3666,7 @@
 		<setters>
 			<set name="size">Small</set>
 			<set name="type">Aberration</set>
-			<set name="alignment">Typically Chaotic</set>
+			<set name="alignment">Typically Chaotic Evil</set>
 			<set name="ac">13 (leather armor)</set>
 			<set name="hp">13 (3d6 + 3)</set>
 			<set name="speed">30 ft.</set>

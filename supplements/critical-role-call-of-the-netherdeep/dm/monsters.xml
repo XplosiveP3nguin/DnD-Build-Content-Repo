@@ -3,7 +3,7 @@
 	<info>
 		<name>Monsters</name>
 		<description>Stat blocks from Critical Role: Call of the Netherdeep.</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/critical-role-call-of-the-netherdeep/dm/monsters.xml" />
 		</update>
 	</info>
@@ -2306,7 +2306,7 @@
 
 	<element name="Verin Thelyss" type="Information" source="Critical Role: Call of the Netherdeep" id="ID_WOTC_CRCN_INFORMATION_VERIN_THELYSS_STATBLOCK">
 		<description>
-			<p style="margin-bottom:-5px"><em>Medium Humanoid (Drow, Elif), Lawful Good</em></p>
+			<p style="margin-bottom:-5px"><em>Medium Humanoid (Drow, Elf), Lawful Good</em></p>
 			<h4 style="margin-top:5px" />
 			<ul class="unstyled">
 				<li><strong>Armor Class</strong> 17 (half plate)</li>
@@ -2352,7 +2352,7 @@
 		</description>
 		<setters>
 			<set name="size">Medium</set>
-			<set name="type">Humanoid (Drow, Elif)</set>
+			<set name="type">Humanoid (Drow, Elf)</set>
 			<set name="alignment">Lawful Good</set>
 			<set name="ac">17 (half plate)</set>
 			<set name="hp">84 (13d8 + 26)</set>

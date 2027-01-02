@@ -3,7 +3,7 @@
 	<info>
 		<name>Equipment Packs</name>
 		<description>Equipment Packs from the Player’s Handbook 2024.</description>
-		<update version="0.0.3">
+		<update version="0.0.4">
 			<file name="items-packs.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/core/players-handbook-2024/items/items-packs.xml" />
 		</update>
 	</info>
@@ -717,7 +717,6 @@
 		<extract>
 			<item>ID_WOTC_PHB24_ITEM_BACKPACK</item>
 			<item>ID_WOTC_PHB24_ITEM_BALL_BEARINGS</item>
-			<item>ID_WOTC_PHB24_ITEM_STRING</item>
 			<item>ID_WOTC_PHB24_ITEM_BELL</item>
 			<item amount="10">ID_WOTC_PHB24_ITEM_CANDLE</item>
 			<item>ID_WOTC_PHB24_ITEM_CROWBAR</item>

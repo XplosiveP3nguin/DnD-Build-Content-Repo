@@ -3,7 +3,7 @@
 	<info>
 		<name>Monsters</name>
 		<description>Stat blocks from Bigby Presents: Glory of the Giants.</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/glory-of-the-giants/dm/monsters.xml" />
 		</update>
 	</info>
@@ -3999,7 +3999,7 @@
 
 	<element name="Storm Herald" type="Information" source="Bigby Presents: Glory of the Giants" id="ID_WOTC_GOTG_INFORMATION_STORM_HERALD_STATBLOCK">
 		<description>
-			<p style="margin-bottom:-5px"><em>Huge Aberration, Typically Lowful Evil</em></p>
+			<p style="margin-bottom:-5px"><em>Huge Aberration, Typically Lawful Evil</em></p>
 			<h4 style="margin-top:5px" />
 			<ul class="unstyled">
 				<li><strong>Armor Class</strong> 16 (natural armor)</li>
@@ -4042,7 +4042,7 @@
 		<setters>
 			<set name="size">Huge</set>
 			<set name="type">Aberration</set>
-			<set name="alignment">Typically Lowful Evil</set>
+			<set name="alignment">Typically Lawful Evil</set>
 			<set name="ac">16 (natural armor)</set>
 			<set name="hp">287 (23d12 + 138)</set>
 			<set name="speed">50 ft., swim 100 ft.</set>

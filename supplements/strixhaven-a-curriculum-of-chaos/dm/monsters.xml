@@ -3,7 +3,7 @@
 	<info>
 		<name>Monsters</name>
 		<description>Stat blocks from Strixhaven: A Curriculum Of Chaos.</description>
-		<update version="0.0.1">
+		<update version="0.0.2">
 			<file name="monsters.xml" url="https://raw.githubusercontent.com/XplosiveP3nguin/DnD-Build-Content-Repo/master/supplements/strixhaven-a-curriculum-of-chaos/dm/monsters.xml" />
 		</update>
 	</info>
@@ -1554,7 +1554,7 @@
 
 	<element name="Quandrix Apprentice" type="Information" source="Strixhaven: A Curriculum Of Chaos" id="ID_WOTC_SCOC_INFORMATION_QUANDRIX_APPRENTICE_STATBLOCK">
 		<description>
-			<p style="margin-bottom:-5px"><em>Medium or Smal! Humanoid (Wizard), Any Alignment</em></p>
+			<p style="margin-bottom:-5px"><em>Medium or Small Humanoid (Wizard), Any Alignment</em></p>
 			<h4 style="margin-top:5px" />
 			<ul class="unstyled">
 				<li><strong>Armor Class</strong> 11 (14 with mage armor)</li>
@@ -1585,8 +1585,8 @@
 			<p><em>Source: Strixhaven: A Curriculum Of Chaos, p. 208</em></p>
 		</description>
 		<setters>
-			<set name="size">Medium</set>
-			<set name="type">or Smal! Humanoid (Wizard)</set>
+			<set name="size">Medium or Small</set>
+			<set name="type">Humanoid (Wizard)</set>
 			<set name="alignment">Any Alignment</set>
 			<set name="ac">11 (14 with mage armor)</set>
 			<set name="hp">44 (8d8 + 8)</set>
